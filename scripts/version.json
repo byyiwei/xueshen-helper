@@ -1,12 +1,12 @@
 {
   "xueshen-sc": {
-    "version": "6.1.22",
+    "version": "6.1.23",
     "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-    "changelog": "v6.1.22 雨课堂加密字体还原与自动填题；智慧职教 AI、云班课新增自动填写"
+    "changelog": "v6.1.23 雨课堂新版作业浮层与自动翻页；智慧职教 MOOC 学院；修复超星公式图与智慧树题目对位"
   },
   "xueshen-gf": {
-    "version": "6.1.22",
+    "version": "6.1.23",
     "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-    "changelog": "v6.1.22 雨课堂加密字体还原与自动填题；智慧职教 AI、云班课新增自动填写"
+    "changelog": "v6.1.23 雨课堂新版作业浮层与自动翻页；智慧职教 MOOC 学院；修复超星公式图与智慧树题目对位"
   }
 }

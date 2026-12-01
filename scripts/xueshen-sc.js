@@ -1,7 +1,7 @@
 ﻿// ==UserScript==
 // @name         超星学习通｜知到智慧树 免费网课助手 - 学神助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @namespace    IPYIWEI
-// @version      6.1.22
+// @version      6.1.23
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -15,6 +15,12 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.1.23 (2026-12-01)
+// @changelog    1. 雨课堂：适配新版作业浮层，自动还原加密字体并填题；填完自动进入下一题，手动点「下一题」也能兼容，不会重复跳题
+// @changelog    2. 智慧职教：MOOC 学院（mooc.icve.com.cn）作业/考试页支持自动填写，默认不自动交卷
+// @changelog    3. 超星：修复公式图片地址带重复域名导致整道图片题被判失败
+// @changelog    4. 智慧树：考试页按选项和题干文字找回对应题目，完全对不上时不硬点，避免答案填错题
+// @changelog    5. 减少无效异常上报：用户协议页、配置请求和非答题页不再上报
 // @changelog    v6.1.22 (2026-12-01)
 // @changelog    1. 雨课堂：作业/考试页自动还原加密字体并填写当前题，翻页和交卷仍由用户操作
 // @changelog    2. 智慧职教 AI 版作业页、云班课新版测验页支持自动填写答案，默认不自动交卷
@@ -4835,8 +4841,10 @@ const MAX_RECORDS = 200;
     }
   };
   const toRemoteImgUrl = (url) => {
-    const s = String(url || '').trim();
+    let s = String(url || '').trim();
     if (!s || /^(blob|data):/i.test(s)) return '';
+    // 剥掉「域名 + 完整地址」的重复前缀（超星 latex 图偶发），否则下载必失败
+    s = s.replace(/^(https?:\/\/[^\/?#]+)(?=https?:\/\/)/i, "");
     if (s.startsWith('//')) return location.protocol + s;
     if (/^https?:\/\//i.test(s)) return s;
     try { return new URL(s, document.baseURI).href; } catch (_) { return ''; }
@@ -4924,9 +4932,13 @@ const MAX_RECORDS = 200;
     const imageSources = [];
     const seenImg = new Set();
     const pushImgSrc = (src) => {
-      const u = String(src || "").trim();
+      let u = String(src || "").trim();
       if (!u || /^data:image\/svg\+xml/i.test(u)) return;
       if (/(icon|emoji|avatar|logo|loading|placeholder|spacer|blank\.(gif|png)|pixel|1x1|transparent)/i.test(u)) return;
+      // 页面上偶有「域名 + 完整地址」拼在一起的坏图源（超星 latex 图见过
+      // https://mooc1.chaoxing.comhttps://mooc1.chaoxing.com/...），下载必然失败。
+      // 先把前面重复的域名剥掉，同时能和正常写法的同一张图去重。
+      u = u.replace(/^(https?:\/\/[^\/?#]+)(?=https?:\/\/)/i, "");
       if (seenImg.has(u)) return;
       seenImg.add(u);
     };
@@ -14781,7 +14793,40 @@ const MAX_RECORDS = 200;
             return rect.width > 0 && rect.height > 0;
           });
           const pool = visible.length ? visible : allNodes;
-          const nextNode = pool.find((n) => !done.has(normNode(n)));
+          const pickable = pool.filter((n) => !done.has(normNode(n)));
+          // 页面按题型分组或渲染顺序与接口不一致时，「第一个没答过的可见节点」会配错题
+          // （2026-12-01 上报：判断题节点上填了 3 选项单选题的答案，答案全对不上）。
+          // 先按选项文字、再按题干文字找回与当前 question 对应的节点，都对不上才退回原取法。
+          const stripText = (v) => this.removeHtml(String(v == null ? "" : v)).replace(/\s+/g, "");
+          const qOpts = (question.optionsText || []).map((t) => stripText(t).slice(0, 24)).filter(Boolean);
+          const qTitle = stripText(question.title || "").slice(0, 60);
+          const optionScore = (n) => {
+            if (!qOpts.length) return 0;
+            const texts = Array.from(n.querySelectorAll(".node_detail, .nodeLab, label"))
+              .map((el) => stripText(el.innerHTML || el.textContent));
+            let hit = 0;
+            qOpts.forEach((t) => { if (texts.some((o) => o && (o.includes(t) || t.includes(o)))) hit += 1; });
+            return hit;
+          };
+          let nextNode = null;
+          if (pickable.length && qOpts.length) {
+            let bestScore = 0;
+            pickable.forEach((n) => { const s = optionScore(n); if (s > bestScore) { bestScore = s; nextNode = n; } });
+            if (bestScore < Math.min(2, qOpts.length)) nextNode = null;
+          }
+          if (!nextNode && pickable.length && qTitle.length >= 6) {
+            nextNode = pickable.find((n) => stripText(n.textContent).includes(qTitle)) || null;
+          }
+          if (!nextNode) {
+            // 页面上的题和当前解析的题完全对不上（接口顺序与页面分组不一致）：
+            // 按旧的「第一个未答节点」硬填会把答案点到别的题上，页面也不会推进。
+            // 这里不乱点，交给后面的题去匹配；上报里留 question_mismatch 方便继续适配。
+            if (qOpts.length && qTitle.length >= 6) {
+              question.__xsFillReason = "question_mismatch";
+              return false;
+            }
+            nextNode = pickable[0] || null;
+          }
           if (!nextNode) {
             // 当前页面上能看到的题都已处理过，说明上一题没切走。
             // 此时绝不能退回最后一个节点继续写，否则下一题的答案会写进上一题。
@@ -26725,11 +26770,14 @@ const XS_EXT = (() => {
       {
         id: "ykt",
         domains: ["yuketang.cn"],
-        roots: [".container-problem .subject-item"],
-        title: [".problem-body"],
-        type: [".item-type"],
-        options: ['ul[class*="list-unstyled"] li label'],
-        optionText: [".radioText", ".checkboxText"],
+        // 旧版题块是 .subject-item；新版作业浮层（iframe-homework-overlay-managed）用
+        // Element UI 渲染，题块仍叫 .subject-item，但选项是 label.el-radio.homeworkElRadio。
+        // 最后用 .container-problem 兜底：一屏一题时整块就是一题。
+        roots: [".container-problem .subject-item", ".container-problem .el-scrollbar__view .subject-item", ".container-problem"],
+        title: [".problem-body", ".subject-title", ".problem-title"],
+        type: [".item-type", ".subject-type"],
+        options: ['ul[class*="list-unstyled"] li label', "label.el-radio.homeworkElRadio", "label.el-checkbox", 'ul[class*="-radio"] li label'],
+        optionText: [".radioText", ".checkboxText", ".el-radio__label", ".el-checkbox__label"],
         blanks: ['input.blank-item-dynamic', 'input[placeholder="输入答案"]', "textarea"],
         captcha: "#homework-automation-risk-challenge"
       },
@@ -26751,7 +26799,9 @@ const XS_EXT = (() => {
       // 选项文字在 .single-item-xxnr / .multiple-item-xxnr 里，含 A/B/C 字母。
       {
         id: "icve-ai",
-        domains: ["ai.icve.com.cn"],
+        // ai 版和 MOOC 学院（mooc.icve.com.cn / icve-mooc.icve.com.cn）是同一套
+        // examination-paper 页面结构，只是域名不同（2026-12-01 上报数据确认）
+        domains: ["ai.icve.com.cn", "mooc.icve.com.cn", "icve-mooc.icve.com.cn"],
         roots: [".examination-paper .content-item"],
         title: [".single-title-content", ".multiple-title-content", ".judge-title-content", ".fill-title-content", "[class*='title-content']"],
         type: [".single-title-fz", ".multiple-title-fz", "[class*='title-fz']"],
@@ -26872,7 +26922,11 @@ const XS_EXT = (() => {
 
     // 按平台选择器抓题；抓不到返回空数组，交给通用识别
     const findBlocksByProfile = (scope, profile) => {
-      const roots = Array.from(scope.querySelectorAll(profile.roots.join(",")));
+      // 同一个选择器列表里既有具体题块、又有外层容器兜底时（如雨课堂），
+      // 外层容器会连内层题块一起再解析一遍，导致同一题变两道。
+      // 这里只保留最内层的匹配元素：包含其他匹配元素的外层容器直接丢弃。
+      const allRoots = Array.from(scope.querySelectorAll(profile.roots.join(",")));
+      const roots = allRoots.filter((el) => !allRoots.some((other) => other !== el && other.contains(el)));
       if (!roots.length) return [];
       const blocks = [];
       for (const root of roots) {
@@ -30370,7 +30424,11 @@ const XS_EXT = (() => {
     // 题目和选项在页面上，题型靠题块类名区分；页面自己带「下一题」按钮，按题翻页。
     const isIcveAiQuizPage = () => {
       try {
-        if (!/(^|\.)ai\.icve\.com\.cn$/i.test(location.hostname)) return false;
+        const host = location.hostname;
+        const onIcveExamHost = /(^|\.)ai\.icve\.com\.cn$/i.test(host)
+          || /(^|\.)mooc\.icve\.com\.cn$/i.test(host)
+          || /^icve-mooc\.icve\.com\.cn$/i.test(host);
+        if (!onIcveExamHost) return false;
         if (!/preview-exam/i.test(String(location.pathname || ""))) return false;
         return !!document.querySelector(".examination-paper .content-item");
       } catch (_) { return false; }
@@ -30747,6 +30805,24 @@ const XS_EXT = (() => {
         return "";
       }
     };
+    // 雨课堂作业浮层底部的「下一题」：只认文字，不点交卷/提交
+    const yktNextButton = () => {
+      try {
+        const nodes = Array.from(document.querySelectorAll(
+          ".student-problem-footer button, .problem-fixedbar button, .container-body button, .container-problem button"
+        ));
+        return nodes.find((btn) => {
+          const t = TEXT(btn).replace(/\s+/g, "");
+          return /下一题|继续答题|下一页/.test(t)
+            && !btn.disabled
+            && !btn.classList.contains("btn_dis")
+            && !btn.classList.contains("is-disabled")
+            && !btn.classList.contains("ivu-btn-disabled");
+        }) || null;
+      } catch (_) {
+        return null;
+      }
+    };
     const yktState = { url: "", key: "", busy: false, warned: "" };
     const yktTick = async () => {
       if (yktState.busy) return;
@@ -30808,9 +30884,29 @@ const XS_EXT = (() => {
         const left = scan(true).filter((block) => !isAnswered(block));
         if (left.length) {
           log("雨课堂：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后点「下一题」", "warning");
-        } else {
-          log("雨课堂：当前题目已填好，请核对后点「下一题」，脚本会自动填下一题");
+          return;
         }
+        // 当前题填好后自动翻页：点页面自己的「下一题」，不碰交卷；翻页后下一轮 tick 接着答
+        const nextBtn = yktNextButton();
+        if (!nextBtn) {
+          log("雨课堂：当前题目已填好，已经是最后一题，请核对后手动交卷");
+          return;
+        }
+        log("雨课堂：当前题目已填好，准备进入下一题");
+        // 留 1.2 秒给用户核对，也支持手动翻页：这段时间用户自己点了「下一题」，
+        // 脚本就不再点；用户不动，才由脚本自动翻。两种用法都支持。
+        const filledKey = yktQuestionKey();
+        await sleep(1.2);
+        if (yktQuestionKey() === filledKey) {
+          const nextBtnNow = yktNextButton();
+          try { if (nextBtnNow && nextBtnNow.isConnected) nextBtnNow.click(); } catch (_) {}
+        }
+        let switched = false;
+        for (let wait = 0; wait < 20; wait++) {
+          await sleep(0.25);
+          if (yktQuestionKey() !== filledKey) { switched = true; break; }
+        }
+        if (!switched) log("雨课堂：点「下一题」没有切走，请手动翻页", "warning");
       } catch (e) {
         log("雨课堂自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
       } finally {
@@ -31306,8 +31402,10 @@ const XS_EXT = (() => {
       const isIcveMoocHost = plat.key === "icve" && /(^|\.)mooc\.icve\.com\.cn$|^icve-mooc\.icve\.com\.cn$/i.test(host);
       // 只在作业/考试/测验页面抓，普通课程播放页不抓
       if (!isIcveMoocHost && !/(homework|exam|test|quiz|paper|exercise|\/do\/|\/work)/i.test(path)) return;
-      // 已经支持自动答题的页面不再回传「未支持平台」：智慧职教 AI 作业/考试页、云班课测验页
-      if (plat.key === "icve" && /(^|\.)ai\.icve\.com\.cn$/i.test(host) && /preview-exam/i.test(path)) return;
+      // 已经支持自动答题的页面不再回传「未支持平台」：智慧职教作业/考试页（ai 版和
+      // MOOC 学院同一套 examination-paper 结构，URL 和 DOM 双保险）、云班课测验页
+      if (plat.key === "icve" && (/(preview|review)-exam/i.test(path)
+        || document.querySelector(".examination-paper .content-item"))) return;
       if (plat.key === "mskt" && /\/act\//i.test(path)) return;
       const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
       if (pageWin.__xsPageCaptureInstalled) return;
@@ -31402,6 +31500,12 @@ const XS_EXT = (() => {
         // 抓到的样本才对「照着写解析」有用。
         const questionBodyRe = /(?:^|[{,]\s*)"(?:options?|optionList|option_list|questionContent|questionTitle|questions?|subjects?|stem|choices?|content|type)"\s*:/i;
         if (!questionBodyRe.test(text.slice(0, 4000))) return;
+        // 配置类响应（用户协议、隐私政策、课程权限）不是题目：mooc/mskt 这类平台常在
+        // 非答题页误触发（2026-11-25~28 上报里抓到过 eula 和 getLearnModeRightsDto）
+        if (/(AGREEMENT|eula|privacy|用户协议|隐私政策)/i.test(text.slice(0, 2000))) return;
+        // 只做视频助手的平台再要求页面真的有作答控件，避免把课程播放页的接口当作业数据
+        if ((plat.key === "mooc" || plat.key === "mskt" || plat.key === "uschool")
+          && document.querySelectorAll('input:not([type="hidden"]), textarea, [contenteditable="true"]').length < 3) return;
         const key = u.split("?")[0];
         if (seenUrls.has(key)) return;
         seenUrls.add(key);
