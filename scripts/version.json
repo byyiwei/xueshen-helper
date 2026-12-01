@@ -1,0 +1,12 @@
+{
+  "xueshen-sc": {
+    "version": "6.1.22",
+    "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
+    "changelog": "v6.1.22 雨课堂加密字体还原与自动填题；智慧职教 AI、云班课新增自动填写"
+  },
+  "xueshen-gf": {
+    "version": "6.1.22",
+    "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
+    "changelog": "v6.1.22 雨课堂加密字体还原与自动填题；智慧职教 AI、云班课新增自动填写"
+  }
+}

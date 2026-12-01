@@ -1,0 +1,15 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 临时文件
+*.tmp
+*.bak
+
+# 敏感配置（本仓库不应出现）
+.env
+*.key
+*.pem
