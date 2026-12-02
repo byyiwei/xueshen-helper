@@ -9,6 +9,7 @@
 // @keywords     超星学习通,知到智慧树,学习通,超星,学习通助手,chaoxing,chaoxing.com,智慧树,知到,智慧树助手,zhihuishu,zhihuishu.com,免费刷课,免费搜题,免费答题,XS 网课助手,学神助手,网课助手,网课脚本,刷课,自动刷课,刷课脚本,视频倍速,题库,搜题,AI答题,作业,考试,网课答案,青书,青书学堂,qingshuxuetang,qingshuxuetang.com,出头,出头科技,superchutou,superchutou.com,雨课堂,雨课堂助手,yuketang,yuketang.cn,云班课,云班课助手,mosoteach,mosoteach.cn,智慧职教,职教云,智慧职教云,icve,icve.com.cn,国家开放大学,国开,国开在线,ouchn,ouchn.cn,中国大学MOOC,中国大学mooc,慕课,icourse163,icourse163.org,U校园,U校园助手,unipus,unipus.cn,学堂在线,学堂在线助手,xuetangx,xuetangx.com,绎通云,绎通,ytccr,ytccr.com,山东专技,山东专技教育,treewises,treewises.com,西财在线,西南财经大学,swufe,swufe-online.com
 // @description  超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、景德镇 o-learn、绎通云、山东专技、西财在线、成都职业培训网络学院｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
 // @description:zh-CN 超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、绎通云、山东专技、西财在线、成都职业培训网络学院｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
+// @description:en  XS Course Assistant: auto watch, auto answer and free question bank search for Chaoxing, Zhihuishu, U Campus, XuetangX and more.
 // @homepageURL  https://xs.openget.cn/
 // @supportURL   https://xs.openget.cn/user.html
 // @license      All Rights Reserved
