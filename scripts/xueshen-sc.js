@@ -1,8 +1,8 @@
-﻿// ==UserScript==
+// ==UserScript==
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.1.28
+// @version      6.1.29
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,9 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.1.29 (2026-12-02)
+// @changelog    1. 修复智慧树新学习页随堂练习多选题「多选不会选」：选项被连点两次导致选中又取消
+// @changelog    2. 修复智慧树旧版作业页最后一题被误报「点击后页面没有切走」，卡住时日志会带上页面提示
 // @changelog    v6.1.28 (2026-12-02)
 // @changelog    1. 修复设置面板下拉选中、开关点击后界面不刷新：值已保存但页面不更新，重新进面板才生效
 // @changelog    2. 新增启动清理：之前误粘贴的超长自定义题库配置会自动清空并备份，避免设置面板卡死
@@ -14875,6 +14878,17 @@ const MAX_RECORDS = 200;
                 } catch (_) {}
               }
             } else if (this.type == "zy") {
+              // 最后一题页面会把「下一题」换成「交卷」，找不到下一题属于正常结束，
+              // 不能再报「点击后页面没有切走」（2026-12-02 haha01 一天 20 多条误报）。
+              if (this.zhsAtLastQuestion()) {
+                if (!this.__zsLastQuestionLogged) {
+                  this.__zsLastQuestionLogged = 1;
+                  try {
+                    this.log.insertLog("已到最后一题，请核对答案后手动交卷");
+                  } catch (_) {}
+                }
+                break;
+              }
               const advanced = await this.zhsAdvancePage(
                 pagedMode,
                 pagedMode && this.__answeredNodes
@@ -14885,8 +14899,15 @@ const MAX_RECORDS = 200;
                 if (!advanced) {
                   // 记下失败原因，下一题报 page_not_advanced 时随上报带回后台
                   this.__zsLastAdvanceFail = this.__zsNextFail || { reason: "next_click_failed" };
+                  // 把页面自己的提示一起带回来：人机验证、答案保存失败、试卷已提交等，
+                  // 光看「没有切走」分不清是哪种，下一次反馈还要再猜。
+                  const pageHint = this.zhsPageHint();
+                  if (pageHint) this.__zsLastAdvanceFail.hint = pageHint;
                   try {
-                    this.log.insertLog(`「下一题」点击后页面没有切走，剩余题目先暂停，请手动翻页后重试`, "warning");
+                    this.log.insertLog(
+                      `「下一题」点击后页面没有切走${pageHint ? `（${pageHint}）` : ""}，剩余题目先暂停，请手动翻页后重试`,
+                      "warning"
+                    );
                   } catch (_) {}
                   // 页面卡在这道题上继续循环只会每道题都报 page_not_advanced，
                   // 还可能把下一题的答案写进当前题。直接结束本轮答题更安全。
@@ -15095,6 +15116,50 @@ const MAX_RECORDS = 200;
         return Array.from(doc.querySelectorAll("button, span, a")).find(
           (el) => !el.children.length && usable(el) && text(el).length <= 8 && text(el).includes("下一题")
         ) || null;
+      });
+      // 智慧树旧版作业页的按钮区：不是最后一题显示「下一题」，到最后一题换成「交卷」。
+      // 只认按钮区里的文字，避免页面上方一直存在的「提交」按钮造成误判。
+      __publicField(this, "zhsAtLastQuestion", () => {
+        const doc = this._document || document;
+        const box = doc.querySelector("div.switch-btn-box");
+        if (!box) return false;
+        const clean = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, "");
+        const boxText = clean(box);
+        const hasNext = Array.from(box.querySelectorAll("button, span, a")).some((el) => {
+          if (clean(el) !== "下一题") return false;
+          const rect = el.getBoundingClientRect();
+          return rect.width > 0 && rect.height > 0;
+        });
+        return !hasNext && /交卷|提交/.test(boxText);
+      });
+      // 卡住时抓页面自己的提示：Element 弹层、人机验证、提示条。
+      // 只取可见且文字不太长的，最多拼一小段，跟着警告一起写进日志。
+      __publicField(this, "zhsPageHint", () => {
+        const doc = this._document || document;
+        const parts = [];
+        const seen = /* @__PURE__ */ new Set();
+        const add = (el) => {
+          if (!el) return;
+          const t = String((el.innerText || el.textContent) || "").replace(/\s+/g, " ").trim();
+          if (!t || t.length > 120 || seen.has(t)) return;
+          seen.add(t);
+          parts.push(t.slice(0, 80));
+        };
+        try {
+          const cap = hasVisibleCaptcha(doc);
+          if (cap) parts.push("页面出现人机验证");
+        } catch (_) {}
+        try {
+          const nodes = Array.from(doc.querySelectorAll(
+            ".el-message, .el-message-box, .el-dialog, .el-notification, .yidun, #captchaYidun"
+          ));
+          for (const el of nodes) {
+            if (parts.length >= 3) break;
+            const rect = el.getBoundingClientRect();
+            if (rect.width > 1 && rect.height > 1) add(el);
+          }
+        } catch (_) {}
+        return parts.join("；").slice(0, 160);
       });
       __publicField(this, "zhsWaitAdvance", async (didAdvance, maxMs = 2e3) => {
         const deadline = Date.now() + maxMs;
@@ -20101,13 +20166,16 @@ const MAX_RECORDS = 200;
       );
       return true;
     };
-    // AI 随堂练习：选项是自绘组件，点击后选中态可能落在 class / input / aria 上，逐个位置都查一遍
+    // AI 随堂练习：选项是自绘组件，点击后选中态可能落在自身 class、子节点 class 或 input / aria 上。
+    // 智慧树新学习页（wisdom-mooc）把选中态挂在子元素 .class-question-select 的 isSelect 类上，
+    // 且整个选项里没有 input，旧写法永远判断为「未选中」，导致每个选项被连点两次。
     const isQuizOptionPicked = (el) => {
       if (!el) return false;
       const input = el.querySelector('input[type="radio"], input[type="checkbox"]');
       if (input && input.checked) return true;
       if (el.getAttribute("aria-checked") === "true") return true;
-      return /(^|\s)(active|checked|selected|is-checked|is-active|el-radio__input--checked|el-checkbox__input--checked)(\s|$)/.test(el.className || "");
+      if (/(^|\s)(active|checked|selected|is-checked|is-active|isSelect|is-select|is-selected|isSelected|el-radio__input--checked|el-checkbox__input--checked)(\s|$)/.test(el.className || "")) return true;
+      return !!el.querySelector(".isSelect, .is-select, .is-selected, .isSelected, .is-checked, .is-active, [aria-checked='true'], input:checked");
     };
     const normQuizAnswer = (s) => String(s || "").replace(/^[A-Za-z][.、．):：]\s*/, "").replace(/[（()）。，,、\s]/g, "").toLowerCase();
     const pickQuizOptionIndexes = (answers, optionTexts, type) => {
@@ -20147,14 +20215,26 @@ const MAX_RECORDS = 200;
       }
       return Array.from(result);
     };
-    // 先点选项本身，没反应再点整行（自绘组件常把点击绑在外层 label 上）
+    // 点选项只点一次：智慧树新学习页的复选选项点一次就切换，点两次等于又取消，
+    // 多选因此「怎么点都选不上」。已选中直接跳过，点击后再核对一次选中态。
     const clickQuizOption = async (el) => {
-      if (!el) return;
-      await clickNativeFirst(el);
-      if (!isQuizOptionPicked(el)) {
-        const row = el.closest("label, li, .item-row, .option-row") || el.parentElement;
-        if (row && row !== el) await clickNativeFirst(row);
+      if (!el) return false;
+      if (isQuizOptionPicked(el)) return true;
+      try {
+        el.scrollIntoView?.({ block: "center" });
+      } catch (_) {}
+      await sleep(0.15);
+      el.click();
+      await sleep(0.25);
+      if (isQuizOptionPicked(el)) return true;
+      // 少数版本把点击绑在外层行上；同样只点一次
+      const row = el.closest("label, li, .item-row, .option-row");
+      if (row && row !== el) {
+        row.click();
+        await sleep(0.25);
+        return isQuizOptionPicked(el);
       }
+      return false;
     };
     const handleQuizDialog = async () => {
       if (isHandlingQuiz) return;
@@ -20199,20 +20279,23 @@ const MAX_RECORDS = 200;
             }
             const pickedSet = new Set(picked);
             const order = Array.from(pickedSet).sort((a, b) => a - b);
-            const list = isMulti ? order : [order[0]];
+            // 题干里没写「多选」但答案命中多个选项时也按多选逐个点，
+            // 否则多选只会点上第一个（智慧树部分题型标题不带「多选」字样）。
+            const multi = isMulti || order.length > 1;
+            const list = multi ? order : [order[0]];
             for (const idx of list) {
-              const el = options[idx];
+              const el = Array.from(item.querySelectorAll(".option"))[idx] || options[idx];
               if (!el) continue;
               await clickQuizOption(el);
               await sleep(0.25);
             }
-            // 多选题补点：没点上的再点整行一次，避免只选上一个
-            if (isMulti) {
-              for (const idx of order) {
-                const el = options[idx];
+            // 复核：漏选的补点一次，已选中的绝不重复点（复选再点会取消）
+            if (multi) {
+              for (const idx of list) {
+                const el = Array.from(item.querySelectorAll(".option"))[idx];
                 if (el && !isQuizOptionPicked(el)) {
-                  const row = el.closest("label, li, .item-row, .option-row") || el.parentElement;
-                  if (row && row !== el) await clickNativeFirst(row);
+                  await clickQuizOption(el);
+                  await sleep(0.2);
                 }
               }
             }

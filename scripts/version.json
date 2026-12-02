@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.1.28",
+        "version": "6.1.29",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.1.28 修复设置面板下拉、开关点击后界面不刷新；启动时自动清理超长自定义题库配置，避免面板卡死"
+        "changelog": "v6.1.29 修复智慧树新学习页随堂练习多选题「多选不会选」；修复智慧树旧版作业页最后一题被误报翻页失败"
     },
     "xueshen-gf": {
-        "version": "6.1.28",
+        "version": "6.1.29",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.1.28 修复设置面板下拉、开关点击后界面不刷新；启动时自动清理超长自定义题库配置，避免面板卡死"
+        "changelog": "v6.1.29 修复智慧树新学习页随堂练习多选题「多选不会选」；修复智慧树旧版作业页最后一题被误报翻页失败"
     }
 }
