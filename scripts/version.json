@@ -1,12 +1,12 @@
 {
-  "xueshen-sc": {
-    "version": "6.1.26",
-    "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-    "changelog": "v6.1.26 更换全新 XS 网课助手 logo（面板、悬浮球、脚本图标）"
-  },
-  "xueshen-gf": {
-    "version": "6.1.26",
-    "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-    "changelog": "v6.1.26 更换全新 XS 网课助手 logo（面板、悬浮球、脚本图标）"
-  }
+    "xueshen-sc": {
+        "version": "6.1.28",
+        "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
+        "changelog": "v6.1.28 修复设置面板下拉、开关点击后界面不刷新；启动时自动清理超长自定义题库配置，避免面板卡死"
+    },
+    "xueshen-gf": {
+        "version": "6.1.28",
+        "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
+        "changelog": "v6.1.28 修复设置面板下拉、开关点击后界面不刷新；启动时自动清理超长自定义题库配置，避免面板卡死"
+    }
 }
