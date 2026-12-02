@@ -1,12 +1,12 @@
 {
   "xueshen-sc": {
-    "version": "6.1.23",
+    "version": "6.1.24",
     "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-    "changelog": "v6.1.23 雨课堂新版作业浮层与自动翻页；智慧职教 MOOC 学院；修复超星公式图与智慧树题目对位"
+    "changelog": "v6.1.24 智慧树考试页错位自动对齐；雨课堂作业页不再重复上报；减少无效异常记录"
   },
   "xueshen-gf": {
-    "version": "6.1.23",
+    "version": "6.1.24",
     "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-    "changelog": "v6.1.23 雨课堂新版作业浮层与自动翻页；智慧职教 MOOC 学院；修复超星公式图与智慧树题目对位"
+    "changelog": "v6.1.24 智慧树考试页错位自动对齐；雨课堂作业页不再重复上报；减少无效异常记录"
   }
 }

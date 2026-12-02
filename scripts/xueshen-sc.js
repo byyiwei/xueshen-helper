@@ -1,7 +1,7 @@
 ﻿// ==UserScript==
 // @name         超星学习通｜知到智慧树 免费网课助手 - 学神助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @namespace    IPYIWEI
-// @version      6.1.23
+// @version      6.1.24
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -15,6 +15,10 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.1.24 (2026-12-02)
+// @changelog    1. 智慧树考试页：页面和题目顺序错位时不再边错边翻页，改为留在当前题比对后续题目，错位自动对齐
+// @changelog    2. 雨课堂新版作业页已支持自动填题，不再重复上报「未支持平台」
+// @changelog    3. 人机检查「已自动修正」属正常状态，不再上报，减少后台无效记录
 // @changelog    v6.1.23 (2026-12-01)
 // @changelog    1. 雨课堂：适配新版作业浮层，自动还原加密字体并填题；填完自动进入下一题，手动点「下一题」也能兼容，不会重复跳题
 // @changelog    2. 智慧职教：MOOC 学院（mooc.icve.com.cn）作业/考试页支持自动填写，默认不自动交卷
@@ -14437,7 +14441,18 @@ const MAX_RECORDS = 200;
             }
             // 填不上也要切到下一题：不切题会导致下一题的答案被填到当前这题上，
             // 比漏填更糟（主动把对的题改错，还上报成功）。
-            if (this.type == "zy") {
+            // 页面上的题和接口题对不上（question_mismatch）时先别翻页：翻页会和接口
+            // 一起往前挪，错位永远对不齐（2026-12-01 智慧树考试页 22 条上报，每道题都在错位上翻页）。
+            // 留在当前题，继续用下一道接口题去匹配同一屏的题，错位能自己对齐。
+            const holdForMismatch = pagedMode && question.__xsFillReason === "question_mismatch";
+            if (this.type == "zy" && holdForMismatch) {
+              if (!this.__zsMismatchLogged) {
+                this.__zsMismatchLogged = 1;
+                try {
+                  this.log.insertLog(`第${index + 1}道接口题和页面上的题对不上，先不翻页，继续比对下一道`, "warning");
+                } catch (_) {}
+              }
+            } else if (this.type == "zy") {
               const advanced = await this.zhsAdvancePage(
                 pagedMode,
                 pagedMode && this.__answeredNodes
@@ -16011,6 +16026,9 @@ const MAX_RECORDS = 200;
             const snapNative = isNativeFn(NATIVE_SNAPSHOT.attachShadow);
             if (after.length && (!reportable.length || !snapNative)) {
               // 没有干净基线（或被更早的扩展改过）：修不回来也不该上报，只留本地日志
+              lastReportedSig = sig;
+            } else if (!after.length) {
+              // 检查项已自动修正：是正常成功状态，上报只是噪音（2026-12-01 一天 11 条），只留本地日志
               lastReportedSig = sig;
             } else if (window.__XSReportPageIssue) {
               window.__XSReportPageIssue({
@@ -31407,6 +31425,10 @@ const XS_EXT = (() => {
       if (plat.key === "icve" && (/(preview|review)-exam/i.test(path)
         || document.querySelector(".examination-paper .content-item"))) return;
       if (plat.key === "mskt" && /\/act\//i.test(path)) return;
+      // 雨课堂新版作业浮层（6.1.23 起支持自动填题）已经能自动作答，不再当未支持平台回传；
+      // 6.1.23 上线后仍收到 6 条 iframe-exercise 上报，就是这里没排掉
+      if (plat.key === "ykt" && (/iframe-exercise/i.test(path)
+        || document.querySelector(".container-problem, .subject-item, body.iframe-homework-overlay-managed"))) return;
       const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
       if (pageWin.__xsPageCaptureInstalled) return;
       pageWin.__xsPageCaptureInstalled = 1;
