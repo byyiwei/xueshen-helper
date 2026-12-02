@@ -34871,6 +34871,12 @@ const XS_EXT = (() => {
       };
       const changeBoxSize = () => {
         isMini.value = !isMini.value;
+        // 展开/收起后尺寸变化很大，立即按新尺寸把面板拉回可视区域，
+        // 否则收起成迷你球时可能停在屏幕边缘外，看起来像消失了。
+        vue.nextTick(() => {
+          updateBoxSize();
+          checkAndFixPosition();
+        });
       };
       const miniBallStatus = vue.ref({ text: "待命中", icon: "" });
       const miniBallLogSummary = vue.ref("暂无日志");
@@ -34919,6 +34925,7 @@ const XS_EXT = (() => {
       });
       vue.onUnmounted(() => {
         if (miniBallTimer) clearInterval(miniBallTimer);
+        window.removeEventListener("resize", checkAndFixPosition);
       });
       const miniBallRemainCount = vue.computed(() => {
         try {
@@ -35037,6 +35044,7 @@ const XS_EXT = (() => {
             resizeObserver.observe(mainWrapRef.value);
           }
         }
+        window.addEventListener("resize", checkAndFixPosition);
       });
       return (_ctx, _cache) => {
         const _component_a_alert = vue.resolveComponent("a-alert");
