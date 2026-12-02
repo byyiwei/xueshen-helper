@@ -1,12 +1,12 @@
 {
   "xueshen-sc": {
-    "version": "6.1.24",
+    "version": "6.1.26",
     "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-    "changelog": "v6.1.24 智慧树考试页错位自动对齐；雨课堂作业页不再重复上报；减少无效异常记录"
+    "changelog": "v6.1.26 更换全新 XS 网课助手 logo（面板、悬浮球、脚本图标）"
   },
   "xueshen-gf": {
-    "version": "6.1.24",
+    "version": "6.1.26",
     "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-    "changelog": "v6.1.24 智慧树考试页错位自动对齐；雨课堂作业页不再重复上报；减少无效异常记录"
+    "changelog": "v6.1.26 更换全新 XS 网课助手 logo（面板、悬浮球、脚本图标）"
   }
 }
