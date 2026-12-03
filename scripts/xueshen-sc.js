@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.1.29
+// @version      6.1.30
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,10 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.1.30 (2026-12-03)
+// @changelog    1. 修复智慧树作业页判断题对不上题：选项文字被嵌套容器重复抓取，改为去掉序号去重后再判断
+// @changelog    2. 修复智慧树作业页脚本显示与页面题目偶尔错开：填题前按选项唯一编号认题，页面跳题时自动同步题号
+// @changelog    3. 修复智慧树旧学习页完成提示每 2 秒重复刷屏和重复上报
 // @changelog    v6.1.29 (2026-12-02)
 // @changelog    1. 修复智慧树新学习页随堂练习多选题「多选不会选」：选项被连点两次导致选中又取消
 // @changelog    2. 修复智慧树旧版作业页最后一题被误报「点击后页面没有切走」，卡住时日志会带上页面提示
@@ -10809,6 +10813,25 @@ const MAX_RECORDS = 200;
                     return "";
                   }
                 })(),
+                // 选择题点击失败的诊断：点了哪些节点、每次点完页面有没有变化、页面报错与答题函数是否存在。
+                // 只记录不改行为，用来区分「页面没加载」「点击被拒绝」「页面只读」。
+                click_count: (_that.__xsClickTrace || []).length,
+                click_trace: (_that.__xsClickTrace || []).slice(0, 8),
+                click_errors: (_that.__xsClickErrors || []).slice(0, 3),
+                click_fns: String((_that && _that.__xsClickFns) || "").slice(0, 200),
+                input_state: (() => {
+                  try {
+                    const nodes = Object.values((question && question.options) || {});
+                    const inputs = [];
+                    nodes.forEach((node) => {
+                      if (!node || !node.querySelectorAll) return;
+                      node.querySelectorAll("input[type='radio'], input[type='checkbox']").forEach((i) => inputs.push(i));
+                    });
+                    return inputs.slice(0, 6).map((i) => (i.type || "") + (i.disabled ? "-disabled" : "") + (i.readOnly ? "-readonly" : "") + (i.checked ? "-checked" : "")).join(",");
+                  } catch (_) {
+                    return "";
+                  }
+                })(),
                 ...(() => {
                   const type = String((question && question.type) || "");
                   // 连线题/复合题以前只报「点了几个」，后台分不出是全没点上还是只填了一半
@@ -11377,14 +11400,68 @@ const MAX_RECORDS = 200;
         if (!optionContainer) return false;
         if (this.isChoiceOptionSelected(optionContainer)) return true;
         const clicked = new Set();
+        // 诊断用：记录每次点了哪个节点、点完页面有没有变化、页面报了什么错。
+        // 只记录不改点击行为，用于区分「页面没响应」「点击被拒绝」「页面只读」。
+        const trace = [];
+        this.__xsClickTrace = trace;
+        this.__xsClickErrors = [];
+        this.__xsClickFns = "";
+        let errWin = null;
+        const errHandler = (e) => {
+          try {
+            if (this.__xsClickErrors.length < 3) {
+              this.__xsClickErrors.push(String((e && (e.message || e.error)) || e).slice(0, 140));
+            }
+          } catch (_) {}
+        };
+        try {
+          const doc = optionContainer.ownerDocument || this._document || document;
+          errWin = doc.defaultView || this._window || window;
+          errWin.addEventListener("error", errHandler);
+          const names = ["addcheck", "addCheck", "addChoice", "addMultipleChoice", "checkAnswer", "saveSingleSelect", "clickSaveMultiSelect"];
+          this.__xsClickFns = names.map((n) => n + ":" + typeof errWin[n]).join(",");
+        } catch (_) {}
+        const describeClickTarget = (node) => {
+          try {
+            const tag = String(node.tagName || "").toLowerCase();
+            const cls = String(node.className || "").replace(/\s+/g, ".").slice(0, 30);
+            const onclick = String((node.getAttribute && node.getAttribute("onclick")) || "").slice(0, 30);
+            return tag + (cls ? "." + cls : "") + (onclick ? "[onclick=" + onclick + "]" : "");
+          } catch (_) {
+            return "?";
+          }
+        };
+        // 点击前后的廉价签名：选项自身 class/aria、内部 input.checked、题目容器 class 与长度。
+        // 只用于判断「页面有没有对这个点击做出反应」，不参与成功判定。
+        const clickSig = () => {
+          try {
+            const inputs = optionContainer.querySelectorAll ? optionContainer.querySelectorAll("input") : [];
+            const scope = (optionContainer.closest && optionContainer.closest(".TiMu, .questionLi, .reading_answer, [id^='question']")) || optionContainer;
+            return [
+              String(optionContainer.className || ""),
+              String((optionContainer.getAttribute && optionContainer.getAttribute("aria-checked")) || ""),
+              Array.from(inputs).map((i) => i.checked ? 1 : 0).join(""),
+              String(scope.className || ""),
+              String(scope.innerHTML || "").length
+            ].join("|");
+          } catch (_) {
+            return "";
+          }
+        };
         const tryClick = (el) => {
           if (!el || clicked.has(el)) return;
           clicked.add(el);
+          const sigBefore = clickSig();
           try {
             el.click();
           } catch (_) {
           }
+          const sigAfter = clickSig();
+          if (trace.length < 8) {
+            trace.push(describeClickTarget(el) + (sigBefore && sigAfter ? (sigBefore === sigAfter ? "=>nochange" : "=>changed") : ""));
+          }
         };
+        try {
         // 超星章节/作业常把事件绑在字母链或 input 上，只点外层 li 可能没反应
         // 注意多选的内联事件叫 addMultipleChoice（不是 addChoice）：只认 addChoice 会把
         // 多选当成普通选项，点一次读不到状态就连补点几次，把刚选上的又取消掉
@@ -11457,6 +11534,11 @@ const MAX_RECORDS = 200;
         } catch (_) {
         }
         return this.isChoiceOptionSelected(optionContainer);
+        } finally {
+          try {
+            errWin && errWin.removeEventListener("error", errHandler);
+          } catch (_) {}
+        }
       });
       __publicField(this, "optionTextMatches", (optionKey, answerText, strict = false) => {
         const rawOpt = String(optionKey || "").trim();
@@ -14693,11 +14775,21 @@ const MAX_RECORDS = 200;
             this.log.insertLog(`页面当前停在第${pageStartIndex + 1}题，从这道题开始答，不从头重答`);
           }
           for (let index = pageStartIndex; index < this.questions.length; index++) {
-            const question = this.questions[index];
             if (routeKey() !== startRouteKey) {
               this.log.insertLog("页面已切换，停止上一份作业的答题", "warning");
               break;
             }
+            // 平台偶尔会自己往前跳题（保存后自动下一题、刷新回来停在中途），
+            // 只在开答前认一次题号的话，后面会一直慢一拍。每一步前再对一次：
+            // 页面已经走到后面的题，就直接快进，脚本显示的题才不会和页面对不上。
+            if (pagedMode) {
+              const syncedIndex = this.zhsPageStartIndex(this.questions);
+              if (syncedIndex > index) {
+                this.log.insertLog(`页面已前进到第${syncedIndex + 1}题，跳过前面已经过的题`);
+                index = syncedIndex;
+              }
+            }
+            const question = this.questions[index];
             this.questionStore.currentQuestionIndex = index;
             let handled = false;
             if (mode !== "ai") {
@@ -15315,19 +15407,45 @@ const MAX_RECORDS = 200;
             return hit;
           };
           let nextNode = null;
-          if (pickable.length && qOpts.length) {
+          // 智慧树同一份卷子里每道题的选项 ID（input 的 value）都是唯一的。
+          // 页面停在哪道题、脚本循环走到哪道题偶尔会错开（刷新回来 / 平台自己跳题），
+          // 判断题又只有「对/错」两个词，光比文字会把下一题的答案填到眼前这道题上。
+          // 有 ID 就先用 ID 认题：对不上就是另一道题，宁可先不填。
+          const qIds = (Array.isArray(question.__xsOptionIds) ? question.__xsOptionIds : [])
+            .map((id) => String(id || "")).filter((id) => /^\d{6,}$/.test(id));
+          const optionIdHit = (n) => {
+            if (!qIds.length) return -1;
+            let vals = [];
+            try {
+              vals = Array.from(n.querySelectorAll("input[type='radio'], input[type='checkbox']"))
+                .map((inp) => String(inp.getAttribute("value") || "")).filter(Boolean);
+            } catch (_) {}
+            if (!vals.length || !vals.every((v) => /^\d{6,}$/.test(v))) return -1;
+            return qIds.filter((id) => vals.includes(id)).length;
+          };
+          let idChecked = false;
+          if (pickable.length && qIds.length) {
+            let bestIdHit = 0;
+            pickable.forEach((n) => {
+              const hit = optionIdHit(n);
+              if (hit >= 0) idChecked = true;
+              if (hit > bestIdHit) { bestIdHit = hit; nextNode = n; }
+            });
+            if (bestIdHit < Math.min(2, qIds.length)) nextNode = null;
+          }
+          if (!nextNode && !idChecked && pickable.length && qOpts.length) {
             let bestScore = 0;
             pickable.forEach((n) => { const s = optionScore(n); if (s > bestScore) { bestScore = s; nextNode = n; } });
             if (bestScore < Math.min(2, qOpts.length)) nextNode = null;
           }
-          if (!nextNode && pickable.length && qTitle.length >= 6) {
+          if (!nextNode && !idChecked && pickable.length && qTitle.length >= 6) {
             nextNode = pickable.find((n) => stripText(n.textContent).includes(qTitle)) || null;
           }
           if (!nextNode) {
             // 页面上的题和当前解析的题完全对不上（接口顺序与页面分组不一致）：
             // 按旧的「第一个未答节点」硬填会把答案点到别的题上，页面也不会推进。
             // 这里不乱点，交给后面的题去匹配；上报里留 question_mismatch 方便继续适配。
-            if (qOpts.length && qTitle.length >= 6) {
+            if (idChecked || (qOpts.length && qTitle.length >= 6)) {
               question.__xsFillReason = "question_mismatch";
               return false;
             }
@@ -15357,9 +15475,14 @@ const MAX_RECORDS = 200;
                 return /^(对|错|正确|错误|是|否|true|false|√|×|✓|✗)$/i.test(clean);
               };
               nextNode = pickable.find((n) => {
+                // .nodeLab / label / .node_detail 会互相嵌套，同一选项的文字会被重复取到；
+                // 先去掉序号并去重，两个选项都是「对/错」才算判断题节点。
                 const texts = Array.from(n.querySelectorAll(".node_detail, .nodeLab, label"))
-                  .map((el) => stripText(el.textContent)).filter(Boolean);
-                return texts.length === 2 && texts.every(isJudgeText);
+                  .map((el) => stripText(el.textContent)).filter(Boolean)
+                  .map((t) => t.replace(/^[A-Za-z][.、．)）:：\s]*/, "").trim())
+                  .filter(Boolean);
+                const uniq = [...new Set(texts)];
+                return uniq.length === 2 && uniq.every(isJudgeText);
               }) || null;
               if (!nextNode) {
                 question.__xsFillReason = "question_mismatch";
@@ -19775,6 +19898,7 @@ const MAX_RECORDS = 200;
     let visibilityTimer = null;
     let isSwitching = false;
     let visibilityWarned = false;
+    let finishNotified = false;
     const pageProfiles = [
       {
         name: "校内课",
@@ -19944,11 +20068,16 @@ const MAX_RECORDS = 200;
       cleanupVideo();
       const next = getNextItem(profile);
       if (!next) {
-        reportCourseResult("done", "章节视频全部完成");
-        log.insertLog("所有章节视频已完成！");
+        // 轮询每 2 秒会再走到这里，完成提示和后台上报只做一次，避免刷屏和重复请求。
+        if (!finishNotified) {
+          finishNotified = true;
+          reportCourseResult("done", "章节视频全部完成");
+          log.insertLog("所有章节视频已完成！");
+        }
         isSwitching = false;
         return;
       }
+      finishNotified = false;
       log.insertLog(`跳转到: ${getTitle(next, profile)}`);
       await clickEl(next);
       await sleep(5);

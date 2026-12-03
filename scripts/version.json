@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.1.29",
+        "version": "6.1.30",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.1.29 修复智慧树新学习页随堂练习多选题「多选不会选」；修复智慧树旧版作业页最后一题被误报翻页失败"
+        "changelog": "v6.1.30 修复智慧树作业页判断题识别与题目错位；修复智慧树旧学习页完成提示重复刷屏"
     },
     "xueshen-gf": {
-        "version": "6.1.29",
+        "version": "6.1.30",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.1.29 修复智慧树新学习页随堂练习多选题「多选不会选」；修复智慧树旧版作业页最后一题被误报翻页失败"
+        "changelog": "v6.1.30 修复智慧树作业页判断题识别与题目错位；修复智慧树旧学习页完成提示重复刷屏"
     }
 }
