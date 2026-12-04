@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.1.30",
+        "version": "6.2.0",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.1.30 修复智慧树作业页判断题识别与题目错位；修复智慧树旧学习页完成提示重复刷屏"
+        "changelog": "v6.2.0 新增安全微伴（视频/互动课件/结课考试自动答题）与优学院（视频+单元小测）；修复国开、超星章节测验重复提交、智慧树问答题与题目错位"
     },
     "xueshen-gf": {
-        "version": "6.1.30",
+        "version": "6.2.0",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.1.30 修复智慧树作业页判断题识别与题目错位；修复智慧树旧学习页完成提示重复刷屏"
+        "changelog": "v6.2.0 新增安全微伴（视频/互动课件/结课考试自动答题）与优学院（视频+单元小测）；修复国开、超星章节测验重复提交、智慧树问答题与题目错位"
     }
 }
