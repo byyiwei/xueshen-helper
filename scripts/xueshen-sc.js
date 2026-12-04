@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.2.0
+// @version      6.2.0.1
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,10 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.2.0.1 (2026-12-04)
+// @changelog    1. 修复超星章节测验还有空题也点提交、提交被平台拒收却显示「提交成功」并跳章
+// @changelog    2. 提交前检查空题并提示题号；提交后确认页面变成已完成/待批阅才算成功
+// @changelog    3. 修复测验还没答完就被自动跳到下一章：作答和提交期间不再切换章节
 // @changelog    v6.2.0 (2026-12-04)
 // @changelog    1. 新适配安全微伴（weiban.mycourse.cn）：视频课自动播放、2 倍速、播完自动切下一门，互动微课自动翻页并作答
 // @changelog    2. 安全微伴：结课考试自动读题作答，按题干匹配选项，题目顺序每次随机也能对应；默认只填不交卷，设置里开「自动交卷」才交
@@ -13501,63 +13505,125 @@ const MAX_RECORDS = 200;
       )) == null ? void 0 : _a.innerText) || "未知测验";
       log.insertLog(`发现测验：${workName}，正在解析..`);
       {
-        if (!iframeDocument) return;
-        // 该章节测验刚提交过（平台完成状态还没刷新）：不要重复解析、重复提交，
-        // 否则会出现「提交成功→跳转→又跳回→重新答题→重新提交」的死循环
-        if (isRecentlySubmitted(currentChapterId())) {
-          log.insertLog("该章节测验刚提交过，跳过重复处理");
-          return;
-        }
+        if (!iframeDocument) return { done: false };
         if (iframeDocument.documentElement.innerText.includes("已完成") || iframeDocument.documentElement.innerText.includes("待批阅")) {
           log.insertLog("测验已经完成，跳转中..");
-          return;
+          return { done: true };
+        }
+        // 该章节测验刚提交过（平台完成状态还没刷新）：不要重复解析、重复提交，
+        // 否则会出现「提交成功→跳转→又跳回→重新答题→重新提交」的死循环。
+        // 但页面还能看到题目，说明上次提交没被平台接收（常见于还有空题），
+        // 这时必须继续作答，不能空等冷却期把没完成的测验跳过去。
+        const showsQuestions = !!iframeDocument.querySelector(".TiMu, .questionLi");
+        if (isRecentlySubmitted(currentChapterId()) && !showsQuestions) {
+          log.insertLog("该章节测验刚提交过，跳过重复处理");
+          return { done: true };
+        }
+        if (isRecentlySubmitted(currentChapterId()) && showsQuestions) {
+          log.insertLog("上次提交未生效，页面仍有题目，重新作答", "warning", 4);
         }
         decrypt(iframeDocument);
         if (!setting.config.basicConfig.autoAnswer.value) {
           log.insertLog(
             settingJumpHtml("basicConfig.autoAnswer", "自动答题已关闭；如需继续，", "点这里开启「自动答题」")
           );
-          return;
+          return { done: true };
         }
         questionStore.accuracy = -1;
-        const accuracy = await new QuestionHandler$1("zj", iframe).init();
-        questionStore.accuracy = accuracy;
-        iframeWindow.alert = () => {
-        };
-        if (setting.config.basicConfig.autoSubmit.value && setting.config.basicConfig.autoAnswer.value && hasPendingManualPick()) {
-          log.insertLog("还有题目等待手动选择，已暂停自动提交，请先去「题目结果」选择", "warning", 8);
-          await iframeWindow.noSubmit();
-        } else if (setting.config.basicConfig.autoSubmit.value && setting.config.basicConfig.autoAnswer.value) {
-          log.insertLog("自动提交已开启，提交中...");
-          if (accuracy < Number(setting.config.basicConfig.accuracy.value)) {
-            log.insertLog(
-              `正确率小于${setting.config.basicConfig.accuracy.value}%，已暂存；如需调整，${settingJumpHtml("basicConfig.accuracy", "", "点这里设置正确率阈值")}`,
-              "warning",
-              4
-            );
+        cxQuizBusy += 1;
+        try {
+          const handler = new QuestionHandler$1("zj", iframe);
+          const accuracy = await handler.init();
+          questionStore.accuracy = accuracy;
+          const alertMessages = [];
+          iframeWindow.alert = (msg) => {
+            alertMessages.push(String(msg == null ? "" : msg));
+          };
+          if (setting.config.basicConfig.autoSubmit.value && setting.config.basicConfig.autoAnswer.value && hasPendingManualPick()) {
+            log.insertLog("还有题目等待手动选择，已暂停自动提交，请先去「题目结果」选择", "warning", 8);
             await iframeWindow.noSubmit();
-          } else {
+            return { done: false };
+          } else if (setting.config.basicConfig.autoSubmit.value && setting.config.basicConfig.autoAnswer.value) {
+            log.insertLog("自动提交已开启，提交中...");
+            if (accuracy < Number(setting.config.basicConfig.accuracy.value)) {
+              log.insertLog(
+                `正确率小于${setting.config.basicConfig.accuracy.value}%，已暂存；如需调整，${settingJumpHtml("basicConfig.accuracy", "", "点这里设置正确率阈值")}`,
+                "warning",
+                4
+              );
+              await iframeWindow.noSubmit();
+              return { done: true };
+            }
+            // 还有题没填上答案：要么 AI 没给答案，要么点击/写入没生效。
+            // 以前这种情况也照样点提交，提交被平台拒收后页面还是空题，脚本却以为成功并跳走。
+            const unanswered = cxUnansweredQuestions(handler);
+            if (unanswered.length) {
+              const preview = unanswered.slice(0, 8).map((n) => `第${n}题`).join("、");
+              log.insertLog(
+                `还有${unanswered.length}道题没填上答案（${preview}${unanswered.length > 8 ? " 等" : ""}），已暂停自动提交并停止跳转，请在页面手动补答后自己交卷`,
+                "warning",
+                8
+              );
+              try {
+                await iframeWindow.noSubmit();
+              } catch (_) {
+              }
+              return { done: false };
+            }
             log.insertLog(
               `正确率大于${setting.config.basicConfig.accuracy.value}%，提交中...`
             );
             await iframeWindow.btnBlueSubmit();
             await sleep(setting.config.basicConfig.reqIntervalTime.value / 2);
-            if (!setting.config.basicConfig.autoSubmit.value || !setting.config.basicConfig.autoAnswer.value) return;
+            if (!setting.config.basicConfig.autoSubmit.value || !setting.config.basicConfig.autoAnswer.value) return { done: false };
             await iframeWindow.submitCheckTimes();
             hideCxWorkConfirmPopup();
-            log.insertLog("提交成功");
-            // 记下刚提交的章节，避免跳转后又把它当未完成章节找回来重复答题、重复提交
-            markChapterSubmitted();
+            // 点完提交不等于平台收下了：等页面变成「已完成/待批阅」才算成功
+            const submitDeadline = Date.now() + 15000;
+            let submitted = false;
+            const confirmSubmitted = () => {
+              try {
+                // iframe 已经刷新成结果页，说明提交链路走完了
+                if (iframe.contentDocument && iframe.contentDocument !== iframeDocument) return true;
+                // 任务点图标变完成，或目录里本章已标记完成
+                if (iframe.parentElement && String(iframe.parentElement.className || "").includes("ans-job-finished")) return true;
+                if (isCurrentChapterFinishedByCatalog()) return true;
+              } catch (_) {
+              }
+              return !cxWorkStillShowsQuestions(iframeDocument);
+            };
+            while (Date.now() < submitDeadline) {
+              if (confirmSubmitted()) {
+                submitted = true;
+                break;
+              }
+              await sleep(0.5);
+            }
+            if (submitted) {
+              log.insertLog("提交成功");
+              // 记下刚提交的章节，避免跳转后又把它当未完成章节找回来重复答题、重复提交
+              markChapterSubmitted();
+              return { done: true };
+            }
+            const alertText = alertMessages.join(" ").trim();
+            log.insertLog(
+              `已点击提交，但页面仍显示题目${alertText ? `（平台提示：${alertText.slice(0, 40)}）` : ""}，提交未生效；已停止自动跳转，请检查后手动交卷`,
+              "warning",
+              8
+            );
+            return { done: false };
+          } else {
+            log.insertLog(
+              settingJumpHtml("basicConfig.autoSubmit", "自动提交未开启，答案已暂存；", "去开启自动提交"),
+              "warning",
+              4
+            );
+            await iframeWindow.noSubmit();
+            return { done: true };
           }
-        } else {
-          log.insertLog(
-            settingJumpHtml("basicConfig.autoSubmit", "自动提交未开启，答案已暂存；", "去开启自动提交"),
-            "warning",
-            4
-          );
-          await iframeWindow.noSubmit();
+        } finally {
+          cxQuizBusy -= 1;
         }
-        return;
       }
     };
     const setupInterceptor = () => {
@@ -13585,6 +13651,52 @@ const MAX_RECORDS = 200;
     // 这里记下刚提交的章节，冷却期内不再把它当作「待处理章节」找回来，等平台自己更新完成状态。
     const recentlySubmitted = /* @__PURE__ */ new Map();
     const SUBMITTED_COOLDOWN_MS = 10 * 60e3;
+    // 正在解析/作答/提交测验时禁止自动切章：同一页可能有多条 iframe 任务链并行，
+    // 另一条链先结束会把还没答完的测验页跳走（用户反馈「任务没完成就跳了」）。
+    let cxQuizBusy = 0;
+    // 提交后以页面最终状态为准：仍能看到题目就说明平台没接收，不能点完就当成功。
+    const cxWorkStillShowsQuestions = (doc) => {
+      try {
+        const text = String((doc.documentElement && doc.documentElement.innerText) || "");
+        if (/已完成|待批阅|已提交|提交成功/.test(text)) return false;
+        return !!doc.querySelector(".TiMu, .questionLi");
+      } catch (_) {
+        return false;
+      }
+    };
+    // 提交前检查还有没有空题：AI 没拿到答案的简答题、点击没生效的选择题都要拦住，
+    // 否则点提交等于交白卷/交空题，平台还可能直接拒收。
+    const cxUnansweredQuestions = (handler) => {
+      const list = (handler && handler.questions) || [];
+      const left = [];
+      list.forEach((q, i) => {
+        const type = String((q && q.type) || "");
+        const el = q && q.element;
+        if (!el) return;
+        try {
+          if (["0", "1", "3"].includes(type)) {
+            const picked = Object.values(q.options || {}).some((opt) => {
+              try {
+                return !!handler.isChoiceOptionSelected(opt);
+              } catch (_) {
+                return false;
+              }
+            });
+            if (!picked) left.push(i + 1);
+            return;
+          }
+          if (["2", "4", "5", "6", "7", "17", "26"].includes(type)) {
+            const fields = Array.from(el.querySelectorAll('textarea, input[type="text"], [contenteditable="true"], .ql-editor'));
+            const filled = fields.some((f) => String((f.value != null ? f.value : (f.innerText || f.textContent || "")) || "").trim());
+            // 富文本编辑器嵌在 iframe 里时读不到内容，无法判断就别拦，避免误伤正常提交
+            if (!filled && el.querySelector("iframe")) return;
+            if (!filled) left.push(i + 1);
+          }
+        } catch (_) {
+        }
+      });
+      return left;
+    };
     const currentChapterId = () => {
       const { topDocument } = getTopLearningContext();
       const el = topDocument.querySelector("#curChapterId");
@@ -13737,6 +13849,8 @@ const MAX_RECORDS = 200;
     const changeToNextChapter = async (documentElement, isCurrent = () => true) => {
       const enabled = () => setting.config.basicConfig.autoChangeChapter.value && isCurrent();
       if (!enabled()) return false;
+      // 测验正在解析/作答/提交：这一步不能跳走，否则没答完的测验会被后续任务链带过去
+      if (cxQuizBusy > 0) return false;
       if (hasPendingManualPick()) {
         log.insertLog("还有题目等待手动选择，已暂停自动切换章节；选完后继续", "warning", 8);
         return false;
@@ -14428,8 +14542,9 @@ const MAX_RECORDS = 200;
       }
       if (iframeSrc.includes("api/work")) {
         selectTextSearchLogic(iframeDocument, iframeWindow);
-        await processWork(iframe, iframeDocument, iframeWindow);
-        return TASK_RESULT.finished;
+        const workResult = await processWork(iframe, iframeDocument, iframeWindow);
+        // 没答完/提交没生效时不要报「已完成」，否则外层会立刻切到下一章
+        return workResult && workResult.done === false ? TASK_RESULT.unconfirmed : TASK_RESULT.finished;
       }
       const ansJobIcon = (_b = iframe.parentElement) == null ? void 0 : _b.querySelector(".ans-job-icon");
       if (ansJobIcon) {
