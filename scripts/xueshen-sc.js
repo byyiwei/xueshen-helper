@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.2.0.1
+// @version      6.2.0.2
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,12 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.2.0.2 (2026-12-05)
+// @changelog    1. 修复超星论述题被误判成选择题：新版考试页整卷共用题型码 0，题头明确写论述且本题没有选项控件时按论述题作答
+// @changelog    2. 修复超星题干公式图同一张图出现两次时地址被拼坏、整道图片题无法作答
+// @changelog    3. 修复智慧树多空填空：模型按行给出答案时拆到多个空，不再整串塞进第一个空
+// @changelog    4. 修复安全微伴互动课件开始页：认识「开始」按钮，不再卡在开始页
+// @changelog    5. 修复乱码识别误判：正常生僻字、日文题与港台繁体题不再被当成乱码处理
 // @changelog    v6.2.0.1 (2026-12-04)
 // @changelog    1. 修复超星章节测验还有空题也点提交、提交被平台拒收却显示「提交成功」并跳章
 // @changelog    2. 提交前检查空题并提示题号；提交后确认页面变成已完成/待批阅才算成功
@@ -403,6 +409,7 @@
 // @match        *://*.chaoxing.com/*
 // @match        *://*.neauce.com/*
 // @match        *://*.zhihuishu.com/*
+// @match        *://*.polymas.com/*
 // @match        *://*.edu.cn/*
 // @match        *://*.jxrtvu.com/*
 // @match        *://*.o-learn.cn/*
@@ -9391,6 +9398,280 @@ const MAX_RECORDS = 200;
     const elements = iframeDocument.querySelectorAll(".font-cxsecret");
     replaceEncryptedText(elements, decryptionTable);
   }
+  // ==================== 超星 font-cxsecret 解密（2026-12 新版） ====================
+  // 旧实现靠 Typr 的 glyphToPath 序列化结果做 MD5 查表；超星换字体后同一笔画序列化出的
+  // 路径对不上旧表，题干整段变成「壒壌壍」这类假字，AI 只能按乱码作答，正确率自然很低。
+  // 新实现直接对 glyf 原始字节做 MD5，对照表来源为 HanSans 字形轮廓（公开工具同款），
+  // 旧实现保留作兜底。
+  const CX_FONT_TABLE_KEY = "xs-cx-font-table-v2";
+  const CX_FONT_TABLE_URL = "https://xs.openget.cn/libs/ttf-cx/table.json";
+  const cxMd5Table = new Int32Array(64);
+  for (let cxI = 0; cxI < 64; cxI++) cxMd5Table[cxI] = Math.floor(Math.abs(Math.sin(cxI + 1)) * 4294967296) | 0;
+  const CX_MD5_SHIFT = [7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21];
+  const cxMd5Bytes = (bytes) => {
+    const len = bytes.length;
+    const total = ((len + 8 >> 6) + 1) * 64;
+    const buf = new Uint8Array(total);
+    buf.set(bytes);
+    buf[len] = 128;
+    const bv = new DataView(buf.buffer);
+    const bits = len * 8;
+    bv.setUint32(total - 8, bits >>> 0, true);
+    bv.setUint32(total - 4, Math.floor(bits / 4294967296), true);
+    let a0 = 1732584193, b0 = -271733879, c0 = -1732584194, d0 = 271733878;
+    const words = new Int32Array(16);
+    const rot = (x, c) => x << c | x >>> 32 - c;
+    for (let off = 0; off < total; off += 64) {
+      for (let i = 0; i < 16; i++) words[i] = bv.getInt32(off + i * 4, true);
+      let A = a0, B = b0, C = c0, D = d0;
+      for (let i = 0; i < 64; i++) {
+        let F, g;
+        if (i < 16) { F = B & C | ~B & D; g = i; }
+        else if (i < 32) { F = D & B | ~D & C; g = (5 * i + 1) % 16; }
+        else if (i < 48) { F = B ^ C ^ D; g = (3 * i + 5) % 16; }
+        else { F = C ^ (B | ~D); g = 7 * i % 16; }
+        const tmp = D; D = C; C = B;
+        B = B + rot(A + F + cxMd5Table[i] + words[g] | 0, CX_MD5_SHIFT[i]) | 0;
+        A = tmp;
+      }
+      a0 = a0 + A | 0; b0 = b0 + B | 0; c0 = c0 + C | 0; d0 = d0 + D | 0;
+    }
+    const out = new Uint8Array(16);
+    const ov = new DataView(out.buffer);
+    ov.setInt32(0, a0, true); ov.setInt32(4, b0, true); ov.setInt32(8, c0, true); ov.setInt32(12, d0, true);
+    let hex2 = "";
+    for (let i = 0; i < 16; i++) hex2 += out[i].toString(16).padStart(2, "0");
+    return hex2;
+  };
+  let cxFontTablePromise = null;
+  const loadCxFontTable = () => {
+    if (cxFontTablePromise) return cxFontTablePromise;
+    cxFontTablePromise = new Promise((resolve) => {
+      let cached = "";
+      try { cached = GM_getValue(CX_FONT_TABLE_KEY, "") || ""; } catch (e) {}
+      if (!cached) {
+        try { cached = localStorage.getItem(CX_FONT_TABLE_KEY) || ""; } catch (e) {}
+      }
+      if (cached) {
+        try { resolve(JSON.parse(cached)); return; } catch (e) {}
+      }
+      try {
+        GM_xmlhttpRequest({
+          method: "GET",
+          url: CX_FONT_TABLE_URL,
+          timeout: 3e4,
+          onload: (res) => {
+            let table = null;
+            try { table = JSON.parse(res.responseText); } catch (e) {}
+            if (table) {
+              try { GM_setValue(CX_FONT_TABLE_KEY, res.responseText); } catch (e) {}
+              try { localStorage.setItem(CX_FONT_TABLE_KEY, res.responseText); } catch (e) {}
+            }
+            resolve(table);
+          },
+          onerror: () => resolve(null),
+          ontimeout: () => resolve(null)
+        });
+      } catch (e) {
+        resolve(null);
+      }
+    });
+    return cxFontTablePromise;
+  };
+  const cxParseCmap = (view, tables) => {
+    const cmapTable = tables["cmap"];
+    if (!cmapTable) return {};
+    const base = cmapTable.offset;
+    const count2 = view.getUint16(base + 2);
+    let subOff = 0, subFormat = 0;
+    for (let i = 0; i < count2; i++) {
+      const o = base + 4 + i * 8;
+      const platformID = view.getUint16(o);
+      const encodingID = view.getUint16(o + 2);
+      const so = view.getUint32(o + 4);
+      const f = view.getUint16(base + so);
+      if (!subOff) { subOff = so; subFormat = f; }
+      if (platformID === 3 && encodingID === 1) { subOff = so; subFormat = f; break; }
+      if (platformID === 3 && encodingID === 10 && subFormat !== 4) { subOff = so; subFormat = f; }
+    }
+    if (!subOff) return {};
+    const sb = base + subOff;
+    const format = view.getUint16(sb);
+    const result = {};
+    if (format === 4) {
+      const segCount = view.getUint16(sb + 6) / 2;
+      const endOff = sb + 14;
+      const startOff = endOff + 2 + segCount * 2;
+      const deltaOff = startOff + segCount * 2;
+      const rangeOffOff = deltaOff + segCount * 2;
+      for (let seg = 0; seg < segCount; seg++) {
+        const endCode = view.getUint16(endOff + seg * 2);
+        const startCode = view.getUint16(startOff + seg * 2);
+        const delta = view.getInt16(deltaOff + seg * 2);
+        const rangeOffset = view.getUint16(rangeOffOff + seg * 2);
+        if (startCode === 65535) continue;
+        for (let ch = startCode; ch <= endCode; ch++) {
+          let gid;
+          if (rangeOffset === 0) {
+            gid = ch + delta & 65535;
+          } else {
+            const p = rangeOffOff + seg * 2 + rangeOffset + (ch - startCode) * 2;
+            if (p + 1 >= view.byteLength) continue;
+            gid = view.getUint16(p);
+            if (gid) gid = gid + delta & 65535;
+          }
+          if (gid) result[ch] = gid;
+        }
+      }
+    } else if (format === 12) {
+      const groups = view.getUint32(sb + 12);
+      for (let g = 0; g < groups; g++) {
+        const o = sb + 16 + g * 12;
+        const startCode = view.getUint32(o);
+        const endCode = view.getUint32(o + 4);
+        const startGid = view.getUint32(o + 8);
+        for (let ch = startCode; ch <= endCode; ch++) result[ch] = startGid + (ch - startCode);
+      }
+    } else if (format === 6) {
+      const firstCode = view.getUint16(sb + 6);
+      const entryCount = view.getUint16(sb + 8);
+      for (let e = 0; e < entryCount; e++) {
+        const gid = view.getUint16(sb + 10 + e * 2);
+        if (gid) result[firstCode + e] = gid;
+      }
+    }
+    return result;
+  };
+  const cxBuildFontMap = (bytes, lookup) => {
+    const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+    const numTables = view.getUint16(4);
+    const tables = {};
+    for (let i = 0; i < numTables; i++) {
+      const o = 12 + i * 16;
+      const tag = String.fromCharCode(bytes[o], bytes[o + 1], bytes[o + 2], bytes[o + 3]);
+      tables[tag] = { offset: view.getUint32(o + 8), length: view.getUint32(o + 12) };
+    }
+    const head = tables["head"], loca = tables["loca"], glyf = tables["glyf"], maxp = tables["maxp"];
+    if (!head || !loca || !glyf || !maxp) return null;
+    const locaFormat = view.getUint16(head.offset + 50);
+    const numGlyphs = view.getUint16(maxp.offset + 4);
+    const cmap = cxParseCmap(view, tables);
+    const map = /* @__PURE__ */ new Map();
+    let encoded = 0, unknown = 0, unknownSample = [];
+    for (const cpStr of Object.keys(cmap)) {
+      const cp = Number(cpStr);
+      if (cp < 19968 || cp >= 40870) continue;
+      const gid = cmap[cpStr];
+      if (!gid || gid >= numGlyphs) continue;
+      encoded += 1;
+      const start = locaFormat === 0 ? view.getUint16(loca.offset + gid * 2) * 2 : view.getUint32(loca.offset + gid * 4);
+      const end = locaFormat === 0 ? view.getUint16(loca.offset + (gid + 1) * 2) * 2 : view.getUint32(loca.offset + (gid + 1) * 4);
+      if (end <= start || glyf.offset + end > bytes.length) continue;
+      const raw = bytes.subarray(glyf.offset + start, glyf.offset + end);
+      const unicode = lookup[cxMd5Bytes(raw)];
+      if (typeof unicode === "number") {
+        let ch2;
+        try { ch2 = String.fromCodePoint(unicode); } catch (e) { ch2 = String.fromCharCode(unicode); }
+        // 康熙部首（U+2F00 段）是同一个字的兼容写法，统一成普通汉字，题库才能搜到
+        if (unicode >= 11904 && unicode <= 12287) {
+          try { ch2 = ch2.normalize("NFKC"); } catch (e) {}
+        }
+        map.set(cp, ch2);
+      } else {
+        unknown += 1;
+        if (unknownSample.length < 8) unknownSample.push(String.fromCharCode(cp));
+      }
+    }
+    return { map, encoded, unknown, unknownSample };
+  };
+  const cxDecodeTextNodes = (doc, map) => {
+    let scope = Array.from(doc.querySelectorAll(".font-cxsecret"));
+    if (!scope.length) scope = Array.from(doc.querySelectorAll(".TiMu, .questionLi"));
+    if (!scope.length) return 0;
+    let changed = 0;
+    for (const root of scope) {
+      const walker = doc.createTreeWalker(root, 4, null, false);
+      const nodes = [];
+      let node = null;
+      while (node = walker.nextNode()) nodes.push(node);
+      for (const textNode of nodes) {
+        const text = textNode.nodeValue || "";
+        let out = "", hit = false;
+        for (const ch2 of text) {
+          const real = map.get(ch2.codePointAt(0));
+          if (real) { out += real; hit = true; } else out += ch2;
+        }
+        if (hit) { textNode.nodeValue = out; changed += 1; }
+      }
+    }
+    for (const el of scope) {
+      try { el.classList.remove("font-cxsecret"); } catch (e) {}
+    }
+    return changed;
+  };
+  const cxLoadFontBytes = (fontStyle) => {
+    const styleText = String(fontStyle.textContent || "");
+    const base64 = styleText.match(/base64,([^'")]+)/);
+    if (base64) {
+      try { return Promise.resolve(base64ToUint8Array(base64[1].replace(/\s+/g, ""))); } catch (e) { return Promise.resolve(null); }
+    }
+    const ext = styleText.match(/url\((['"]?)(https?:\/\/[^)'"\s]+)\1\)/);
+    if (!ext) return Promise.resolve(null);
+    return new Promise((resolve) => {
+      try {
+        GM_xmlhttpRequest({
+          method: "GET",
+          url: ext[2],
+          responseType: "arraybuffer",
+          timeout: 3e4,
+          onload: (res) => {
+            try { resolve(new Uint8Array(res.response)); } catch (e) { resolve(null); }
+          },
+          onerror: () => resolve(null),
+          ontimeout: () => resolve(null)
+        });
+      } catch (e) {
+        resolve(null);
+      }
+    });
+  };
+  const decryptCx = async (doc, log2) => {
+    try {
+      if (!doc || !doc.querySelectorAll) return { found: false };
+      const fontStyle = findEncryptedFontStyle(doc);
+      if (!fontStyle) return { found: false };
+      const bytes = await cxLoadFontBytes(fontStyle);
+      if (!bytes || !bytes.length) {
+        if (log2) log2.insertLog("题目用了加密字体，但字体文件没找到，题面可能仍显示乱码", "warning");
+        return { found: true, decoded: 0, reason: "font" };
+      }
+      const lookup = await loadCxFontTable();
+      if (!lookup) {
+        if (log2) log2.insertLog("题目用了加密字体，但字体对照表没加载下来，题面可能仍显示乱码；请刷新页面重试", "warning");
+        return { found: true, decoded: 0, reason: "table" };
+      }
+      const built = cxBuildFontMap(bytes, lookup);
+      let changed = built && built.map.size ? cxDecodeTextNodes(doc, built.map) : 0;
+      if (!changed) {
+        // 新对照表没命中时，退回旧 Typr 路径查表，兼容老字体
+        const before = doc.querySelectorAll(".font-cxsecret").length;
+        decrypt(doc);
+        const after = doc.querySelectorAll(".font-cxsecret").length;
+        if (before > 0 && after === 0) changed = before;
+      }
+      if (log2) {
+        if (changed) {
+          log2.insertLog(`字体加密：已还原 ${changed} 处题面文字${built && built.unknown ? `（${built.unknown} 个字符未识别，可能显示为方框，请留意）` : ""}`);
+        } else if (built && built.encoded) {
+          log2.insertLog(`字体加密：${built.encoded} 个加密字符都没匹配上，题面可能仍是乱码`, "warning");
+        }
+      }
+      return { found: true, decoded: changed, unknown: built ? built.unknown : 0 };
+    } catch (e) {
+      if (log2) log2.insertLog(`字体解密出错：${e && e.message || e}`, "warning");
+      return { found: true, decoded: 0, error: true };
+    }
+  };
   function isFunction(value) {
     return typeof value === "function";
   }
@@ -10583,18 +10864,22 @@ const MAX_RECORDS = 200;
         let imgArr = htmlStr.match(imgReg);
         if (imgArr) {
           htmlStr = htmlStr.replace(new RegExp("<img([^>]*)(?<!\\/)>", "g"), "<img$1/>");
+          // 按每个 img 标签自己的 src 补全，不能对整段 HTML 做子串替换：
+          // 同一张相对地址图片出现两次时，第二次会把上一步补全的绝对地址里的路径子串
+          // 再换一遍，拼出「https://hosthttps://host/path」的坏地址，后端下载必失败，
+          // 整道图片题被拦（2026-12-05 超星公式图 p/19363 在同一题出现两次）。
           imgArr.forEach((item) => {
             let src = item.match(/src="(.*?)"/);
-            if (src) {
-              if (src[1].indexOf("http") == -1 && !src[1].includes("data:image")) {
-                if (src[1].startsWith("/")) {
-                  htmlStr = htmlStr.replace(src[1], location.origin + src[1]);
-                } else {
-                  const fullURL = new URL(src[1], document.baseURI).href;
-                  htmlStr = htmlStr.replace(src[1], fullURL);
-                }
-              }
-            }
+            if (!src) return;
+            if (src[1].indexOf("http") != -1 || src[1].includes("data:image")) return;
+            let fullURL = "";
+            try {
+              fullURL = src[1].startsWith("/") ? location.origin + src[1] : new URL(src[1], document.baseURI).href;
+            } catch (_) { return; }
+            const tag = item.match(/<img[^>]*>/i);
+            if (!tag || !fullURL) return;
+            const fixedTag = tag[0].replace('src="' + src[1] + '"', 'src="' + fullURL + '"');
+            htmlStr = htmlStr.replace(tag[0], () => fixedTag);
           });
         }
         return htmlStr.trim();
@@ -10605,18 +10890,22 @@ const MAX_RECORDS = 200;
         let imgArr = htmlStr.match(imgReg);
         if (imgArr) {
           htmlStr = htmlStr.replace(new RegExp("<img([^>]*)(?<!\\/)>", "g"), "<img$1/>");
+          // 按每个 img 标签自己的 src 补全，不能对整段 HTML 做子串替换：
+          // 同一张相对地址图片出现两次时，第二次会把上一步补全的绝对地址里的路径子串
+          // 再换一遍，拼出「https://hosthttps://host/path」的坏地址，后端下载必失败，
+          // 整道图片题被拦（2026-12-05 超星公式图 p/19363 在同一题出现两次）。
           imgArr.forEach((item) => {
             let src = item.match(/src="(.*?)"/);
-            if (src) {
-              if (src[1].indexOf("http") == -1 && !src[1].includes("data:image")) {
-                if (src[1].startsWith("/")) {
-                  htmlStr = htmlStr.replace(src[1], location.origin + src[1]);
-                } else {
-                  const fullURL = new URL(src[1], document.baseURI).href;
-                  htmlStr = htmlStr.replace(src[1], fullURL);
-                }
-              }
-            }
+            if (!src) return;
+            if (src[1].indexOf("http") != -1 || src[1].includes("data:image")) return;
+            let fullURL = "";
+            try {
+              fullURL = src[1].startsWith("/") ? location.origin + src[1] : new URL(src[1], document.baseURI).href;
+            } catch (_) { return; }
+            const tag = item.match(/<img[^>]*>/i);
+            if (!tag || !fullURL) return;
+            const fixedTag = tag[0].replace('src="' + src[1] + '"', 'src="' + fullURL + '"');
+            htmlStr = htmlStr.replace(tag[0], () => fixedTag);
           });
         } else {
           htmlStr = htmlStr.replace(/[\p{P}\s]/gu, "").toLowerCase();
@@ -11234,7 +11523,10 @@ const MAX_RECORDS = 200;
           try {
             // 不要再用裸 li 和 .reading_answer 判断：选词填空的词库、材料题的段落也是 li，
             // 这类题本来就没有选项，会把「结构变了」天天报一遍（2026-11-22 十条假异常）。
-            return !!el.querySelector('.answerBg, [class*="before-after"], [onclick*="addChoice"], [onclick*="saveSingleSelect"], [onclick*="saveMultiSelect"], [role="radio"], [role="checkbox"], .stem_answer');
+            // .stem_answer 也不能单独当证据：论述/简答/名词解释的答题区也是 .stem_answer，
+            // 里面只有 textarea。真正的选择题选项在 .stem_answer 里必带 addChoice 或
+            // radio/checkbox，前面的选择器已经能命中（2026-12-05 论述题 30 分被误报）。
+            return !!el.querySelector('.answerBg, [class*="before-after"], [onclick*="addChoice"], [onclick*="saveSingleSelect"], [onclick*="saveMultiSelect"], [role="radio"], [role="checkbox"]');
           } catch (_) {
             return false;
           }
@@ -11353,6 +11645,16 @@ const MAX_RECORDS = 200;
           if (typeFromCode === "2" || typeFromCode === "4") {
             const textType = this.resolveQuestionType(questionTypeText);
             if (["4", "5", "6", "7", "9"].includes(textType)) return textType;
+          }
+          // 新版考试页（reVersionTestStartNew 整卷预览）的答题表单里有整卷共用的
+          // <input id="type" name="type" value="0">，题目节点包着表单时会被当成本题
+          // 的题型码，论述题因此被标成单选（2026-12-05 一条 30 分论述题被误报结构变了）。
+          // 码是选择类、题头明确写论述/简答且本题没有任何选项控件时，以题头为准。
+          if (["0", "1"].includes(typeFromCode)) {
+            const textType = this.resolveQuestionType(questionTypeText);
+            const hasChoiceControl = !!(element && element.querySelector
+              && element.querySelector('.answerBg, [class*="before-after"], [role="radio"], [role="checkbox"], input[type="radio"], input[type="checkbox"], [onclick*="addChoice"]'));
+            if (!hasChoiceControl && ["4", "5", "6", "7", "9"].includes(textType)) return textType;
           }
           return typeFromCode;
         }
@@ -13522,7 +13824,7 @@ const MAX_RECORDS = 200;
         if (isRecentlySubmitted(currentChapterId()) && showsQuestions) {
           log.insertLog("上次提交未生效，页面仍有题目，重新作答", "warning", 4);
         }
-        decrypt(iframeDocument);
+        await decryptCx(iframeDocument, log);
         if (!setting.config.basicConfig.autoAnswer.value) {
           log.insertLog(
             settingJumpHtml("basicConfig.autoAnswer", "自动答题已关闭；如需继续，", "点这里开启「自动答题」")
@@ -14646,6 +14948,7 @@ const MAX_RECORDS = 200;
       return;
     }
     questionStore.accuracy = -1;
+    await decryptCx(document, log);
     const accuracy = await new QuestionHandler$1("zy").init();
     questionStore.accuracy = accuracy;
     log.insertLog(
@@ -14732,6 +15035,7 @@ const MAX_RECORDS = 200;
     let rounds = 0;
     while (setting.config.basicConfig.autoAnswer.value && rounds < 200) {
       rounds += 1;
+      await decryptCx(document, log);
       await new QuestionHandler$1("ks").init();
       if (!setting.config.basicConfig.autoAnswer.value) return;
       const nextBtn = getNextQuestionBtn();
@@ -14792,6 +15096,7 @@ const MAX_RECORDS = 200;
       );
       return;
     }
+    await decryptCx(document, log);
     await new QuestionHandler$1("ks").init();
     await submitCxExam(log, setting);
   };
@@ -19696,10 +20001,20 @@ const MAX_RECORDS = 200;
       if (!inputs.length) return false;
       let values = (answers || []).map((a) => String(a == null ? "" : a).trim()).filter(Boolean);
       if (values.length < inputs.length) {
+        // 模型对多空题常按「一行一个空」作答；normalizeLocalBackendAnswers 为保护
+        // 带标点的选项正文不做拆分，换行串原样传到这里。以前只按逗号拆，换行整串
+        // 塞进第一个输入框、换行又被 input 吞掉（2026-12-04 液体/溶解度/气体混合物，
+        // 电阻/电感/电容/电源两题）。按行拆一层再按标点拆。
         const flat = [];
-        values.forEach((v) => v.split(/[,，、;；|]+/).forEach((p) => {
-          if (p.trim()) flat.push(p.trim());
-        }));
+        values.forEach((v) => {
+          const lines = splitMultilineAnswerItems(v);
+          (lines.length ? lines : [v]).forEach((line) => {
+            line.split(/[,，、;；|]+/).forEach((p) => {
+              const t = p.trim();
+              if (t) flat.push(t);
+            });
+          });
+        });
         if (flat.length > values.length) values = flat;
       }
       let filledCount = 0;
@@ -20988,6 +21303,35 @@ const MAX_RECORDS = 200;
       if (progressBarTimer) clearInterval(progressBarTimer);
       if (finishMonitorTimer) clearInterval(finishMonitorTimer);
       if (visibilityTimer) clearInterval(visibilityTimer);
+    };
+  };
+  // 智慧树「我的学堂」2026-12 起会跳到 AI 智慧课程中心（hike-teaching-center.polymas.com）。
+  // 入口页本身没有视频，课程卡片点进去打开的是 studyvideoh5 / wisdom-mooc 学习页，
+  // 那里已有完整的视频加速与随堂练习逻辑。这里负责读课程列表并提示进入方式，
+  // 避免用户停在入口页以为脚本没生效。
+  const aiCenterLogic = () => {
+    const log = useLogStore();
+    let timer = null;
+    let lastTitles = "";
+    let noted = false;
+    const readCards = () => Array.from(document.querySelectorAll(".course-card h4 .line1")).map((el) => (el.textContent || "").replace(/\s+/g, " ").trim()).filter(Boolean);
+    const tick = () => {
+      const titles = readCards();
+      const key = titles.join("|");
+      if (titles.length && key !== lastTitles) {
+        lastTitles = key;
+        log.insertLog(`AI 智慧课程中心：找到 ${titles.length} 门课程（${titles.slice(0, 6).join("、")}${titles.length > 6 ? " 等" : ""}）`);
+      }
+      if (titles.length && !noted) {
+        noted = true;
+        log.insertLog("点课程卡片进入学习页即可：视频会自动加速，随堂练习和弹题由自动答题处理");
+      }
+    };
+    timer = setInterval(tick, 2e3);
+    log.insertLog("进入智慧树 AI 智慧课程中心，正在读取课程列表..");
+    tick();
+    return () => {
+      if (timer) clearInterval(timer);
     };
   };
 /* ==================== 青书学堂 / 出头科技（接口直通模块） ====================
@@ -25119,7 +25463,7 @@ const XS_EXT = (() => {
       { keyword: "zhihuishu.com/atHomeworkExam/stu/homeworkQ/exerciseList", tab: "1", logic: smartAnswerLogic, assist: "answer" },
       { keyword: "zhihuishu.com/atHomeworkExam/stu/examQ/examexercise", tab: "1", logic: smartAnswerLogic, assist: "answer" },
       { keyword: "zhihuishu.com/aidedteaching/sourceLearning", tab: "1", logic: specialStudyLogic, assist: "video" },
-      { keyword: "hike-teaching-center.polymas.com/stu-hike/agent-course-hike/ai-course-center", tab: "1", logic: specialStudyLogic, assist: "video" },
+      { keyword: "hike-teaching-center.polymas.com/stu-hike/agent-course-hike/ai-course-center", tab: "1", logic: aiCenterLogic, assist: "video" },
       { keyword: "tools-hike/studentStudyResource", tab: "1", logic: specialStudyLogic, assist: "video" },
       { keyword: "fusioncourseh5.zhihuishu.com", tab: "1", logic: aiSmartLogic, assist: "video" },
       { keyword: "zhihuishu.com/learnPage", tab: "1", logic: learnPageLogic, assist: "video" },
@@ -27800,10 +28144,12 @@ const XS_EXT = (() => {
       // 普通页：开始、进入习题、下一节、最后一节，按页面当前可见的按钮走；
       // 答对后的提示页只有 .btn-at（继续下一题/结束），也要能点。
       // 有的模板把「下一页」放在活动页外面（btn-next-prev 那一栏），活动页里找不到时全容器找
-      const nav = wbPickVisible(active, ["[class*=btn-next]", ".btn-ce", ".btn-start", ".btn-at", ".btn-h", ".tip"])
+      // 开始页模板的按钮是 span.pri-start-btn（2026-12-04 八条卡在开始页的现场），
+      // 和 .btn-start / .page-start-btn 是两套 class，必须单独认。
+      const nav = wbPickVisible(active, ["[class*=btn-next]", ".btn-ce", ".btn-start", ".btn-at", ".btn-h", ".tip", ".pri-start-btn"])
         // 全容器兜底时只认精确的 btn-next，否则会误点 .btn-next-prev 那个外壳
-        || wbPickVisible(container, [".page-start-btn", ".btn-next", ".page-success-button", ".page-fail-button", ".page-1-commit", ".btn-start"])
-        || (active.classList.contains("page-start") ? wbPickVisible(container, [".btn-start"]) : null);
+        || wbPickVisible(container, [".page-start-btn", ".btn-next", ".page-success-button", ".page-fail-button", ".page-1-commit", ".btn-start", ".pri-start-btn"])
+        || (active.classList.contains("page-start") ? wbPickVisible(container, [".btn-start", ".pri-start-btn"]) : null);
       if (nav) {
         if (Date.now() - (weibanGuide.lastNavAt || 0) < 1500) return true;
         weibanGuide.lastNavAt = Date.now();

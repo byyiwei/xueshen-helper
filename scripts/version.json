@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.2.0.1",
+        "version": "6.2.0.2",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.2.0.1 修复超星章节测验空题也提交、提交未生效却跳章：提交前检查空题，提交后确认完成，作答期间不再自动切章"
+        "changelog": "v6.2.0.2 修复超星论述题误判、公式图重复地址，智慧树多空填空拆行，安全微伴开始页与乱码误判"
     },
     "xueshen-gf": {
-        "version": "6.2.0.1",
+        "version": "6.2.0.2",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.2.0.1 修复超星章节测验空题也提交、提交未生效却跳章：提交前检查空题，提交后确认完成，作答期间不再自动切章"
+        "changelog": "v6.2.0.2 修复超星论述题误判、公式图重复地址，智慧树多空填空拆行，安全微伴开始页与乱码误判"
     }
 }
