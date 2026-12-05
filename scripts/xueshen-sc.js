@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.2.0.2
+// @version      6.2.1
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,8 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.2.1 (2026-12-05)
+// @changelog    1. 优学院设置新增「视频静音」：勾选后学习页视频自动静音播放，切到下一节也保持静音，不用每次手动点播放器里的喇叭图标
 // @changelog    v6.2.0.2 (2026-12-05)
 // @changelog    1. 修复超星论述题被误判成选择题：新版考试页整卷共用题型码 0，题头明确写论述且本题没有选项控件时按论述题作答
 // @changelog    2. 修复超星题干公式图同一张图出现两次时地址被拼坏、整道图片题无法作答
@@ -3136,6 +3138,15 @@
               type: "switch",
               tips: "仅优学院。单元小测全部答完后，自动点页面「提交」并让平台保存（提交后立即判分，不可撤销，建议第一次先手动确认）；有题没填上时不会提交；只想勾选不想交时保持关闭"
             },
+            // 优学院视频默认带声自动播放，很多课程一打开就外放；勾选后统一静音，
+            // 不用每节课手动点播放器里的喇叭图标。默认关闭，听力类课程仍按原样出声。
+            ulVideoMute: {
+              text: "视频静音",
+              platforms: ["ulearning"],
+              value: false,
+              type: "switch",
+              tips: "仅优学院。勾选后学习页视频自动静音播放，切到下一节也会保持静音，不用每次手动点视频里的喇叭图标；关闭则恢复平台默认音量"
+            },
             autoRefresh: {
               text: "定时刷新（防卡死）",
               platforms: ANSWER_PLATFORM_KEYS,
@@ -4190,7 +4201,8 @@
           ["basicConfig", "autoChangeChapter"],
           ["basicConfig", "skipFinishedChapter"],
           ["basicConfig", "skipWatchDone"],
-          ["basicConfig", "xtzxMarkDoc"]
+          ["basicConfig", "xtzxMarkDoc"],
+          ["basicConfig", "ulVideoMute"]
         ]);
         addGroup("submit", "提交与刷新", true, [
           ["basicConfig", "autoSubmit"],
@@ -25672,7 +25684,7 @@ const XS_EXT = (() => {
   const xsWatchSupported = () => Boolean(xsWatchProfileFor(location.hostname));
   // 倍速、自动翻页、开关都直接用「设置」里的现成项，视频页不再单独放一份
   const readWatchSettings = () => {
-    const fallback = { speed: 1.5, autoNext: true, autoScroll: true, enabled: true, skipDone: true, markDoc: true };
+    const fallback = { speed: 1.5, autoNext: true, autoScroll: true, enabled: true, skipDone: true, markDoc: true, mute: false };
     try {
       const basic = useSettingStore().config.basicConfig;
       const speed = Number(basic.videoPlayrate && basic.videoPlayrate.value) || 1.5;
@@ -25683,7 +25695,9 @@ const XS_EXT = (() => {
         autoScroll: autoNext,
         enabled: basic.watchAssist ? !!basic.watchAssist.value : true,
         skipDone: basic.skipWatchDone ? !!basic.skipWatchDone.value : true,
-        markDoc: basic.xtzxMarkDoc ? !!basic.xtzxMarkDoc.value : true
+        markDoc: basic.xtzxMarkDoc ? !!basic.xtzxMarkDoc.value : true,
+        // 优学院专属：勾选后学习页视频保持静音，不用每节手动点播放器里的喇叭
+        mute: basic.ulVideoMute ? !!basic.ulVideoMute.value : false
       };
     } catch (e) {
       return fallback;
@@ -27838,6 +27852,14 @@ const XS_EXT = (() => {
         return;
       }
       setSpeed(video, settings.speed);
+      // 优学院视频静音：HLS 播放器切页或重新加载会重置音轨，每轮 tick 都校一次，
+      // 不用用户每节课手动点播放器里的喇叭图标；设置关掉后只恢复被我们静音的元素。
+      if (settings.mute) {
+        try { video.muted = true; video.__xsUlMuted = true; } catch (_) {}
+      } else if (video.__xsUlMuted) {
+        try { video.muted = false; } catch (_) {}
+        video.__xsUlMuted = false;
+      }
       if (video.paused) safePlay(video);
       const duration = Number(video.duration) || 0;
       const current = Number(video.currentTime) || 0;

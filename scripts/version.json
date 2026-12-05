@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.2.0.2",
+        "version": "6.2.1",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.2.0.2 修复超星论述题误判、公式图重复地址，智慧树多空填空拆行，安全微伴开始页与乱码误判"
+        "changelog": "v6.2.1 优学院设置新增「视频静音」：勾选后学习页视频自动静音，切到下一节也保持静音"
     },
     "xueshen-gf": {
-        "version": "6.2.0.2",
+        "version": "6.2.1",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.2.0.2 修复超星论述题误判、公式图重复地址，智慧树多空填空拆行，安全微伴开始页与乱码误判"
+        "changelog": "v6.2.1 优学院设置新增「视频静音」：勾选后学习页视频自动静音，切到下一节也保持静音"
     }
 }
