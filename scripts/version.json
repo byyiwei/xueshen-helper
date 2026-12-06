@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.2.1",
+        "version": "6.2.2",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.2.1 优学院设置新增「视频静音」：勾选后学习页视频自动静音，切到下一节也保持静音"
+        "changelog": "v6.2.2 新适配网梯、酷学院；国开修复手动返回被拉回、资料页不刷、播完漏报进度、考试自动开始与交卷"
     },
     "xueshen-gf": {
-        "version": "6.2.1",
+        "version": "6.2.2",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.2.1 优学院设置新增「视频静音」：勾选后学习页视频自动静音，切到下一节也保持静音"
+        "changelog": "v6.2.2 新适配网梯、酷学院；国开修复手动返回被拉回、资料页不刷、播完漏报进度、考试自动开始与交卷"
     }
 }
