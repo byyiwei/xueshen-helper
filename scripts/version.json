@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.2.2",
+        "version": "6.3.0",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.2.2 新适配网梯、酷学院；国开修复手动返回被拉回、资料页不刷、播完漏报进度、考试自动开始与交卷"
+        "changelog": "v6.3.0 超星共用选项题自动拆分作答；修复章节作业页误报找不到题目容器；异常回传降噪"
     },
     "xueshen-gf": {
-        "version": "6.2.2",
+        "version": "6.3.0",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.2.2 新适配网梯、酷学院；国开修复手动返回被拉回、资料页不刷、播完漏报进度、考试自动开始与交卷"
+        "changelog": "v6.3.0 超星共用选项题自动拆分作答；修复章节作业页误报找不到题目容器；异常回传降噪"
     }
 }

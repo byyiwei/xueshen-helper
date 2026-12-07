@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.2.2
+// @version      6.3.0
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,11 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.0 (2026-12-07)
+// @changelog    1. 超星：共用选项题（同一组 A-J 选项共用多个小问）自动拆分并作答，不再整题跳过
+// @changelog    2. 超星：章节里的作业页（题目容器 .questionLi）不再误报「找不到题目容器」，改为按作业解析并作答
+// @changelog    3. 后台异常降噪：网梯、智慧职教的视频学习/进度接口不再被当成题目数据回传
+// @changelog    4. 后台异常降噪：优学院视频页结构诊断每个浏览器每天最多上报一条
 // @changelog    v6.2.2 (2026-12-06)
 // @changelog    1. 新适配网梯（webtrn.cn，西安理工大学继续教育 xaut.windf.cn）：视频/文档/图文资料自动学习，自动识别平台 2 倍速上限，学完自动切下一节
 // @changelog    2. 新适配酷学院（coolcollege.cn）：视频/文档自动学习，素材学完主动触发解锁；考试自动填答案，默认只填不交卷
@@ -12757,6 +12762,14 @@ const MAX_RECORDS = 200;
             }
             return;
           }
+          // 共用选项题（data=20 / 题头【共用选项题】）：拆成每小问一道普通单选，
+          // 选项文字是 A-J 英文，作答/点击全部复用现有单选流程。
+          const sharedQuestions = this.extractSharedOptionQuestions(element);
+          if (sharedQuestions.length) {
+            this.log.insertLog(`共用选项题已拆成${sharedQuestions.length}道单选题作答`);
+            sharedQuestions.forEach((q) => this.questions.push(q));
+            return;
+          }
           if (["14", "15"].includes(resolvedQuestionType)) {
             [optionsObject, optionTexts] = this.extractCompositeChoiceOptions(
               element,
@@ -13002,6 +13015,84 @@ const MAX_RECORDS = 200;
             options: optionsObject,
             __xsOptionCount: optionNodes.length,
             __xsOptionSelector: optionSel,
+            answer: { code: -1, answer: [] },
+            workType: this.type,
+            refer: this._window.location.href
+          });
+        });
+        return out;
+      } catch (_) {
+        return [];
+      }
+    }
+    // 共用选项题（data=20、题头【共用选项题】）：一道题里套着 (1)-(10) 个小问，
+    // 小问共用 A-J 备选答案，每个小问下面各有一组 A-J 按钮（.B-answer-ct / .B-answerCon）。
+    // 旧解析按「一道题一组选项」处理，认不出题型整题跳过（2026-12-06 用户 3273972609 两条）。
+    // 这里拆成每小问一道普通单选：题干是中文、选项是 A-J 英文，题库/AI 和点击都复用现有流程。
+    // 只在题型码 20 或题头明确写「共用选项题」、且确实有共用选项和小题按钮时才拆，
+    // 避免误伤普通题。
+    extractSharedOptionQuestions(element) {
+      try {
+        if (!element || !element.querySelectorAll) return [];
+        const data = String((element.getAttribute && element.getAttribute("data")) || "");
+        const titleEl = element.querySelector(".newZy_TItle");
+        const titleText = this.removeHtml((titleEl && titleEl.innerHTML) || "");
+        if (!(data === "20" || /共用选项题/.test(titleText))) return [];
+        // 小问容器：每个 .B-answer-ct 里有一个 .B-tit（中文）和一个 .B-answerCon（A-J 按钮）
+        const areas = [...element.querySelectorAll(".B-answer-ct")].filter((area) => {
+          const con = area.querySelector(".B-answerCon");
+          return !!con && con.querySelectorAll("label").length >= 2;
+        });
+        if (!areas.length) return [];
+        // 共用选项文字在 .mark_letter 里（A. English text），按顺序与每个小问的 A-J 按钮对应
+        const sharedItems = [...element.querySelectorAll(".mark_letter li")];
+        const optionTexts = [];
+        const optionLetters = [];
+        sharedItems.forEach((li, index) => {
+          let text = this.removeHtml(li.innerHTML || "");
+          text = String(text || "").replace(/^\s*(?:[（(]\s*[A-Za-z]\s*[)）]\s*|[A-Za-z]\s*[.、．)）:：]\s*)/, "").trim();
+          if (!text) text = `选项${String.fromCharCode(65 + index)}`;
+          optionTexts.push(text);
+          optionLetters.push(String.fromCharCode(65 + index));
+        });
+        // 没有 .mark_letter 时退回用第一组按钮的字母兜底（至少还能按字母作答）
+        if (optionTexts.length < 2) {
+          [...areas[0].querySelectorAll(".B-answerCon label")].forEach((label, index) => {
+            const span = label.querySelector(".num_option, span");
+            const letter = String((span && span.getAttribute("data")) || String.fromCharCode(65 + index)).toUpperCase();
+            optionTexts.push(letter);
+            optionLetters.push(letter);
+          });
+        }
+        if (optionTexts.length < 2) return [];
+        const directions = this.removeHtml(
+          (element.querySelector(".Zy_TItle") && element.querySelector(".Zy_TItle").innerHTML) || ""
+        ).replace(/\s+/g, " ").trim();
+        const out = [];
+        areas.forEach((area, areaIndex) => {
+          const con = area.querySelector(".B-answerCon");
+          const labels = con ? [...con.querySelectorAll("label")] : [];
+          if (labels.length < 2) return;
+          const optionsObject = {};
+          optionLetters.forEach((letter, index) => {
+            const label = labels[index];
+            if (!label || !optionTexts[index]) return;
+            optionsObject[`${letter}. ${optionTexts[index]}`] = label;
+          });
+          if (Object.keys(optionsObject).length < 2) return;
+          const subTitleEl = area.querySelector(".B-tit");
+          const subTitle = this.removeHtml((subTitleEl && subTitleEl.innerHTML) || "").replace(/\s+/g, " ").trim();
+          out.push({
+            element: con,
+            type: "0",
+            __xsCompositeSub: 1,
+            __xsSharedOption: 1,
+            title: this.clean(subTitle || `第${areaIndex + 1}小问`).slice(0, 600),
+            context: directions.slice(0, 800),
+            optionsText: optionTexts.slice(),
+            options: optionsObject,
+            __xsOptionCount: Object.keys(optionsObject).length,
+            __xsOptionSelector: ".B-answer-ct .B-answerCon label",
             answer: { code: -1, answer: [] },
             workType: this.type,
             refer: this._window.location.href
@@ -13531,7 +13622,13 @@ const MAX_RECORDS = 200;
         questionStore.accuracy = -1;
         cxQuizBusy += 1;
         try {
-          const handler = new QuestionHandler$1("zj", iframe);
+          // api/work 里也可能是「作业」页（容器 .questionLi），不一定是章节测验（.TiMu）。
+          // 以前一律按 zj 解析，等不到 .TiMu 就报「找不到题目容器」，题也答不了
+          // （2026-12-05~07 后台 6 位用户同类记录）。
+          const workKind = iframeDocument.querySelector(".TiMu")
+            ? "zj"
+            : (iframeDocument.querySelector(".questionLi") ? "zy" : "zj");
+          const handler = new QuestionHandler$1(workKind, iframe);
           const accuracy = await handler.init();
           questionStore.accuracy = accuracy;
           const alertMessages = [];
@@ -27327,6 +27424,13 @@ const XS_EXT = (() => {
     // 用来核对「右上角箭头」的真实 DOM（客户反馈 2026-12-02，视频页此前没有样本）
     const reportWatchStructure = (profile) => {
       if (profile.id !== "ykt") return;
+      // 每个视频页都是一次整页加载，window 级去重管不住：换一集视频又报一条
+      // （2026-12-05~06 一位用户一天 24 条，结构其实完全一样）。
+      // 同一浏览器一天留一条样本就够了。
+      try {
+        const lastAt = Number(localStorage.getItem("xs-ykt-struct-report-at") || 0);
+        if (lastAt && Date.now() - lastAt < 864e5) return;
+      } catch (_) {}
       const seen = window.__xsWatchStructReported || (window.__xsWatchStructReported = new Set());
       const video = findVideo();
       if (!video) return;
@@ -27368,6 +27472,7 @@ const XS_EXT = (() => {
           expected: "下一节箭头/按钮的真实结构（用于适配）",
           found: { video: { w: Math.round(vr.width), h: Math.round(vr.height) }, top_right: cands }
         });
+        try { localStorage.setItem("xs-ykt-struct-report-at", String(Date.now())); } catch (_) {}
       }
     };
     const clickNext = (profile) => {
@@ -36189,7 +36294,11 @@ const XS_EXT = (() => {
         // hasEndHomework 就命中了 homework），回传的数据完全没法用来适配。
         // 要求响应体里真的出现题目类字段（options/question/stem/choices…），
         // 抓到的样本才对「照着写解析」有用。
-        const questionBodyRe = /(?:^|[{,]\s*)"(?:options?|optionList|option_list|questionContent|questionTitle|questions?|subjects?|stem|choices?|content|type)"\s*:/i;
+        // 视频学习项、学习时长、考试列表这类接口里没有题目字段：以前用 "type"/"content"
+        // 泛匹配，webtrn 的 queryLearningItem（"type":"video"）被当成作业数据回传
+        // （2026-12-07 haha01 一天 25 条）。排掉视频/进度/考试列表接口，并收紧到真正的题目字段。
+        if (/queryLearningItem|learningTime|saveVideoLearn|videoLearn|playRecord|studyRecord|getExamList/i.test(u)) return;
+        const questionBodyRe = /(?:^|[{,]\s*)"(?:options?|optionList|option_list|questionContent|questionTitle|questions?|subjects?|stem|choices?)"\s*:/i;
         if (!questionBodyRe.test(text.slice(0, 4000))) return;
         // 配置类响应（用户协议、隐私政策、课程权限）不是题目：mooc/mskt 这类平台常在
         // 非答题页误触发（2026-11-25~28 上报里抓到过 eula 和 getLearnModeRightsDto）
