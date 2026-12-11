@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.3.1",
+        "version": "6.3.2",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.3.1 雨课堂 AI 自测题自动填题；青书学堂考试页答题；国开自动进章节测验；智慧树答案实体解码与判断题修复；异常降噪"
+        "changelog": "v6.3.2 超星任务点 iframe 恢复；智慧树分页错位；雨课堂假字；学堂在线合并选项；国开交卷后继续；新增答题正确率统计"
     },
     "xueshen-gf": {
-        "version": "6.3.1",
+        "version": "6.3.2",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.3.1 雨课堂 AI 自测题自动填题；青书学堂考试页答题；国开自动进章节测验；智慧树答案实体解码与判断题修复；异常降噪"
+        "changelog": "v6.3.2 超星任务点 iframe 恢复；智慧树分页错位；雨课堂假字；学堂在线合并选项；国开交卷后继续；新增答题正确率统计"
     }
 }

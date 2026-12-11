@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.3.1
+// @version      6.3.2
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,15 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.2 (2026-12-11)
+// @changelog    1. 超星：学习页任务点 iframe 被平台重载时自动恢复读取，不再误报「找不到题目」；读不到时不再把未作答标记为完成
+// @changelog    2. 智慧树：分页作业按选项 ID 在整页定位题目，修复分页错位导致的「题目对不上」；判断题「正确/错误」与「对/错」统一比较
+// @changelog    3. 雨课堂：AI 工作台练习页先还原加密字体再发题，还原不了就跳过并提示，不再拿假字硬答
+// @changelog    4. 学堂在线：平台把两个选项合并成一段时按字母标号拆开，修复答案与页面选项对不上
+// @changelog    5. 国开：已交卷的形考不再重复进入；交卷后自动返回测试并继续下一个，未解锁视频会等平台刷新
+// @changelog    6. 安全微伴：互动课件说明页/新版底部按钮可继续，不再停在同页
+// @changelog    7. 新增「答题正确率统计」：交卷后在答案/成绩页读取逐题对错并上报，后台可按平台/来源/模型查看
+// @changelog    8. 异常上报补充现场信息（iframe、连线题结构、视频控件），减少误报噪音
 // @changelog    v6.3.1 (2026-12-09)
 // @changelog    1. 雨课堂：AI 工作台自测题自动填题，只填答案不自动提交，换题后继续答
 // @changelog    2. 青书学堂：考试页接入自动答题，默认只填答案，交卷由你自己点
@@ -4464,7 +4473,7 @@ const MAX_RECORDS = 200;
           .slice(0, MAX_VIDEO_RECORDS);
         this.persistVideoRecords();
       },
-      insertRecord({ question, answer, token, source }) {
+      insertRecord({ question, answer, token, source, model }) {
         const timestamp = Date.now();
         const record = {
           cacheKey: createAnswerRecordCacheKey(question),
@@ -4477,7 +4486,8 @@ const MAX_RECORDS = 200;
           optionsText: Array.isArray(question == null ? void 0 : question.optionsText) ? question.optionsText : [],
           workType: (question == null ? void 0 : question.workType) || "",
           refer: (question == null ? void 0 : question.refer) || "",
-          source: source || "accurate"
+          source: source || "accurate",
+          model: String(model || "")
         };
         this.records.unshift(record);
         this.records = this.records.slice(0, MAX_RECORDS);
@@ -4494,6 +4504,226 @@ const MAX_RECORDS = 200;
   });
   const getApiBaseUrl = () => {
     return "https://xs.openget.cn";
+  };
+  // 判分比对用：去空白/标点/字母序号后判断答案是否一致或互相包含
+  const normCompare = (a, b) => {
+    const clean = (s) => String(s || "").replace(/[\s　"“”'‘’·,，。:：、;；!！?？()（）[\]【】]/g, "")
+      .replace(/^[A-Ha-hＡ-Ｈａ-ｈ][.、．)）:：]\s*/, "").trim();
+    const x = clean(a).toLowerCase();
+    const y = clean(b).toLowerCase();
+    if (!x || !y) return false;
+    if (x === y) return true;
+    // 多选/字母答案：A,B 与 B,A 顺序不同也应算对，按字符集合比较
+    if (/^[a-z0-9]+$/.test(x) && /^[a-z0-9]+$/.test(y) && x.length <= 12 && y.length <= 12) {
+      const sx = [...new Set(x.split(""))].sort().join("");
+      const sy = [...new Set(y.split(""))].sort().join("");
+      if (sx === sy) return true;
+    }
+    return x.length >= 4 && y.length >= 4 && (x.includes(y) || y.includes(x));
+  };
+  // ===== 判分回传：交卷后平台显示的逐题对错，与本地答题记录配对，按来源/模型统计正确率 =====
+  // 答题小结（answer_summary）在交卷前上报，只有「填上了没」；判分只有交卷后在查看答案页/成绩页
+  // 才看得到。这里在交卷后采集逐题对错，用题干指纹（createAnswerRecordCacheKey）和答题记录里
+  // 的来源/模型配对，生成 answer_score 事件，后台按模型/来源/平台聚合正确率。
+  const SCORE_REPORT_DEDUP = /* @__PURE__ */ new Map();
+  const cxScoreQuestion = (element) => {
+    // 超星已批阅/查看答案页：.TiMu 保留题目结构，答案区是 .newAnswerBx/.myAnswerBx，
+    // 判断题对错常写在 .answerScore .scoreNum（得分>0=对）。容错读，读不到某块就不判。
+    try {
+      if (!element || !element.querySelector) return null;
+      const title = String((element.querySelector(".qtContent, .mark_name, .TiMu .title, .subjectTitle, [class*='stem']") || element).textContent || "")
+        .replace(/\s+/g, " ").trim().slice(0, 300);
+      if (!title) return null;
+      // 我的答案：新答案块里第一个「我的答案」后的文字；拿不到就用选中态选项拼
+      let mine = "";
+      try {
+        const box = element.querySelector(".newAnswerBx, .myAnswerBx");
+        const mineText = box && box.textContent ? String(box.textContent || "") : "";
+        const mm = mineText.match(/我的答案[:：]?\s*([\s\S]*?)(?:正确答案|答案解析|$)/);
+        if (mm) mine = mm[1].replace(/\s+/g, " ").trim();
+        else if (/正确答案|答案解析/.test(mineText)) mine = mineText.replace(/正确答案|答案解析/g, " ").replace(/\s+/g, " ").trim();
+      } catch (_) {}
+      // 正确答案
+      let right = "";
+      try {
+        const box = element.querySelector(".newAnswerBx, .myAnswerBx");
+        const rightText = box && box.textContent ? String(box.textContent || "") : "";
+        const rm = rightText.match(/正确答案[:：]?\s*([\s\S]*?)(?:我的答案|答案解析|$)/);
+        if (rm) right = rm[1].replace(/\s+/g, " ").trim();
+      } catch (_) {}
+      // 得分（有 scoreNum 时按得分判；判断题常只给得分不给文字答案）
+      let score = null;
+      try {
+        const sn = element.querySelector(".answerScore .scoreNum");
+        if (sn) {
+          const s = String(sn.textContent || "").replace(/[^\d.-]/g, "");
+          if (s) score = Number(s);
+        }
+      } catch (_) {}
+      return { title, mine, right, score };
+    } catch (_) {
+      return null;
+    }
+  };
+  const yktScoreQuestion = (element) => {
+    // 雨课堂成绩/解析页：题目区 .problem-common 结构，答案常带对错标记或正确答案文字。
+    // 结构不如超星确定，容错读：读不到不判。具体解析交给真实页面验证后迭代。
+    try {
+      if (!element || !element.querySelector) return null;
+      const title = String(element.textContent || "").replace(/\s+/g, " ").trim().slice(0, 300);
+      if (!title) return null;
+      let mine = "";
+      let right = "";
+      let score = null;
+      try {
+        const ansBox = element.querySelector("[class*='answer'], [class*='Answer']");
+        const t = String(ansBox ? ansBox.textContent : "").replace(/\s+/g, " ").trim();
+        const mm = t.match(/我的答案[:：]?\s*([\s\S]*?)(?:正确答案|答案解析|$)/);
+        if (mm) mine = mm[1].replace(/\s+/g, " ").trim();
+        const rm = t.match(/正确答案[:：]?\s*([\s\S]*?)(?:我的答案|答案解析|$)/);
+        if (rm) right = rm[1].replace(/\s+/g, " ").trim();
+      } catch (_) {}
+      return { title, mine, right, score };
+    } catch (_) {
+      return null;
+    }
+  };
+  const isCxScorePage = () => {
+    try {
+      // 超星有很多镜像域名（edu.cn / xueyinonline.com 等），用平台配置里的 cx 域名列表判断，
+      // 只认 chaoxing.com 会让镜像域名的判分永远采不到
+      const host = String(location.hostname || "").toLowerCase();
+      const cxCfg = platformConfigs.find((c) => c.key === "cx");
+      const onCx = !!cxCfg && cxCfg.domains.some((d) => host === d || host.endsWith("." + d));
+      if (!onCx) return false;
+      // 已批阅/查看答案页：.TiMu 里带答案块或得分
+      return !!document.querySelector(".TiMu .newAnswerBx, .TiMu .myAnswerBx, .TiMu .answerScore .scoreNum");
+    } catch (_) {
+      return false;
+    }
+  };
+  const isYktScorePage = () => {
+    try {
+      if (!/(^|\.)yuketang\.cn$/i.test(location.hostname)) return false;
+      // 成绩/解析页：题目区还渲染着答案，且不在可作答状态（没有可点选项）。
+      // 不能把页面上的 button 当成「仍在作答」：成绩页常有「展开解析/返回」按钮，会漏判。
+      if (!document.querySelector(".problem-common, section.problem-common__main")) return false;
+      return !document.querySelector(".problem-common input[type='radio']:not([disabled]), .problem-common input[type='checkbox']:not([disabled]), section.problem-common__main input[type='radio']:not([disabled])");
+    } catch (_) {
+      return false;
+    }
+  };
+  const collectAndReportScore = async () => {
+    try {
+      const isCx = isCxScorePage();
+      const isYkt = isYktScorePage();
+      if (!isCx && !isYkt) return;
+      const pageKey = location.hostname + location.pathname;
+      if (SCORE_REPORT_DEDUP.has(pageKey)) return;
+      // 判分要等页面把答案渲染出来，留两次延迟探测
+      await sleep(1.5);
+      let rows = [];
+      const scope = document;
+      let questions = isCx
+        ? Array.from(scope.querySelectorAll(".TiMu"))
+        : Array.from(scope.querySelectorAll(".problem-common, section.problem-common__main"));
+      // 雨课堂两个选择器可能互为嵌套，只保留最外层，避免同一题被采两次
+      if (!isCx && questions.length > 1) {
+        questions = questions.filter((el) => !questions.some((other) => other !== el && other.contains(el)));
+      }
+      if (!questions.length) return;
+      const store = useAnswerRecordStore();
+      const records = (store && store.records) || [];
+      for (const el of questions) {
+        const parsed = isCx ? cxScoreQuestion(el) : yktScoreQuestion(el);
+        if (!parsed || (!parsed.title)) continue;
+        // 判断题对错可能只体现在得分：有得分按得分判，否则按文字判
+        let rightFlag = null;
+        if (parsed.score !== null) {
+          rightFlag = parsed.score > 0 ? 1 : 0;
+        } else if (parsed.mine && parsed.right) {
+          rightFlag = normCompare(parsed.mine, parsed.right) ? 1 : 0;
+        }
+        if (rightFlag === null) continue;
+        // 配对答题记录里的来源/模型：保存时指纹含题型/选项，判分页拿不到，改成按题干归一化匹配
+        const parsedTitle = normalizeText(parsed.title);
+        let hit = null;
+        if (parsedTitle) {
+          for (const r of records) {
+            const rt = normalizeText(r && r.title);
+            if (!rt) continue;
+            if (rt === parsedTitle ||
+                (rt.length >= 6 && parsedTitle.length >= 6 &&
+                 (rt.includes(parsedTitle) || parsedTitle.includes(rt)))) {
+              hit = r;
+              break;
+            }
+          }
+        }
+        let src = "unknown";
+        let model = "";
+        if (hit) {
+          const hs = String(hit.source || "");
+          if (hs === "ai") {
+            src = "ai";
+            model = String(hit.model || "");
+          } else if (hs === "bank" || hs === "cache") {
+            src = hs;
+          } else if (hs === "accurate") {
+            // 精确答案本质是题库命中，归到 bank
+            src = "bank";
+          } else if (hit.model) {
+            src = "ai";
+            model = String(hit.model || "");
+          } else {
+            src = hs || "unknown";
+          }
+        }
+        // 有来源或模型才算进统计；纯页面已有答案/无法判断来源的不计
+        if (src === "unknown" && !model) continue;
+        // 题干指纹用 sha256；HTTP 镜像域名下 crypto.subtle 不可用时退化为轻量 hash（不含原文）
+        let keyHash = "";
+        try {
+          keyHash = await sha256Text(JSON.stringify({ title: parsedTitle }));
+        } catch (_) {
+          keyHash = "";
+        }
+        if (!keyHash) {
+          let h = 0;
+          for (let i = 0; i < parsedTitle.length; i += 1) h = (h * 31 + parsedTitle.charCodeAt(i)) | 0;
+          keyHash = "h" + (h >>> 0).toString(16) + "-" + parsedTitle.length.toString(16);
+        }
+        rows.push({
+          key: keyHash.slice(0, 64),
+          src,
+          model: String(model).slice(0, 60),
+          right: rightFlag
+        });
+        if (rows.length >= 60) break;
+      }
+      if (!rows.length) return;
+      SCORE_REPORT_DEDUP.set(pageKey, Date.now());
+      if (SCORE_REPORT_DEDUP.size > 50) {
+        const now = Date.now();
+        for (const [k, at] of SCORE_REPORT_DEDUP) {
+          if (now - at > 6e5) SCORE_REPORT_DEDUP.delete(k);
+        }
+      }
+      const rightN = rows.filter((r) => r.right === 1).length;
+      await enqueueScriptEvent({
+        platform: isCx ? "cx-score" : "ykt-score",
+        total: rows.length,
+        right: rightN,
+        rate: Number((rightN / rows.length * 100).toFixed(1)),
+        items: rows
+      }, { eventType: "answer_score", message: `[判分] ${isCx ? "超星" : "雨课堂"} 共${rows.length}题 答对${rightN}题` });
+    } catch (_) {}
+  };
+  // 定时探测判分页：答题结束停在查看答案/成绩页时采集一次
+  let scoreTimer = null;
+  const startScoreWatcher = () => {
+    if (scoreTimer) return;
+    scoreTimer = setInterval(() => { void collectAndReportScore(); }, 3e3);
   };
   const LOCAL_BACKEND_ANSWER_URL = "https://xs.openget.cn/api/v1/cx";
   const LOCAL_BACKEND_SEARCH_URL = "https://xs.openget.cn/api/web/search";
@@ -5217,7 +5447,16 @@ const MAX_RECORDS = 200;
               reason_code: "unsupported_type",
               selector: "连线题/匹配题",
               expected: "连线题需要手动作答",
-              found: { type: String((question && question.type) || ""), images: seenImg.size, text_len: textOnlyLen },
+              found: {
+                type: String((question && question.type) || ""),
+                images: seenImg.size,
+                text_len: textOnlyLen,
+                // 节点摘要只留 4000 字，连线题的左侧/右侧两组选项常常被截断；
+                // 完整节点放 question_html（后端保留 6000 字），后续适配照着写。
+                question_html: (() => {
+                  try { return String((question && question.element && question.element.outerHTML) || "").slice(0, 20000); } catch (_) { return ""; }
+                })()
+              },
               nodes: question && question.element ? [question.element] : []
             });
           }
@@ -5275,6 +5514,7 @@ const MAX_RECORDS = 200;
             data: {
               answer: normalizeLocalBackendAnswers(obj.data.answer, question.optionsText),
               src: obj.data.bank ? "bank" : obj.data.cache ? "cache" : obj.data.multimatch ? "pick" : "ai",
+              model: String(obj.data.model || "").slice(0, 60),
               multimatch: !!obj.data.multimatch && candidates.length > 0,
               candidates,
               remainCount: obj.data.remainCount !== void 0 ? formatLocalRemainCount(obj.data.remainCount) : getProfileRemainingCount(obj.data.profile)
@@ -5374,14 +5614,15 @@ const MAX_RECORDS = 200;
     }
     return result;
   };
-  const saveAnswerRecord = ({ question, answer, source = "accurate" }) => {
+  const saveAnswerRecord = ({ question, answer, source = "accurate", model = "" }) => {
     const setting = useSettingStore();
     const answerRecordStore = useAnswerRecordStore();
     return answerRecordStore.insertRecord({
       question,
       answer,
       token: setting.config.basicConfig.token.value,
-      source
+      source,
+      model
     });
   };
   const getAccurateAnswer = async (question) => {
@@ -10737,6 +10978,25 @@ const MAX_RECORDS = 200;
       __publicField(this, "answerSeparators", ["===", "#", "---", "###", "|", ";", "；", ",", "，", "、"]);
       __publicField(this, "init", async () => {
         var _that = this;
+        // 任务点 iframe 在 waitIframeLoad 等待期间可能被平台重新导航/重挂，
+        // 构造时抓到的 contentDocument 会变成 null。以前 null 文档下等待循环一次都不走，
+        // 直接按「没解析到题目」上报 no_container（2026-12-10 后台十几条：frame_text_len=0、
+        // frame_body_cls 为空，正是文档没读到的特征），把「没读到页面」误报成「容器改版」。
+        // 先等文档重新可读，再走下面的容器等待；仍读不到由上报分支单独归类。
+        if (!this._document && this.__xsIframe) {
+          for (let i = 0; i < 20 && !this._document; i += 1) {
+            try {
+              const doc = this.__xsIframe.contentDocument;
+              if (doc) {
+                this._document = doc;
+                this._window = this.__xsIframe.contentWindow;
+                break;
+              }
+              if (!this.__xsIframe.isConnected) break;
+            } catch (_) {}
+            await sleep(0.3);
+          }
+        }
         // 章节测验/作业的题目是异步渲染的：iframe 先出现、题目后出现，直接解析会误报「找不到题目容器」
         const containerSelector = this.type === "zj" ? ".TiMu" : ".questionLi";
         // 题目内容可能在同源子 iframe 里渲染：外层学习页实例解析不到不是页面异常，
@@ -11018,7 +11278,8 @@ const MAX_RECORDS = 200;
                 question.answer = {
                   code: 2,
                   answer: answerData.data.answer,
-                  src: answerData.data.src || "ai"
+                  src: answerData.data.src || "ai",
+                  model: answerData.data.model || ""
                 };
                 this.setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
                 // 同上：模型回的是「请提供音频/题目不完整」时不填，标成需人工
@@ -11030,7 +11291,8 @@ const MAX_RECORDS = 200;
                 saveAnswerRecord({
                   question,
                   answer: answerData.data.answer,
-                  source: "ai"
+                  source: "ai",
+                  model: answerData.data.model || ""
                 });
                 let fillSuccess = this.fillQuestion(question);
                 // 第一次就成功不再重试；只有「页面可能还没更新完」的原因重试有意义，
@@ -11118,6 +11380,8 @@ const MAX_RECORDS = 200;
             }
           }
           this.questionStore.currentQuestionIndex += 1;
+        } else if (this.__xsAllAnswered) {
+          this.log.insertLog("这份测验已经答过，页面在显示答案，无需重复作答");
         } else {
           this.log.insertLog(
             "没有解析到题目，请检查是否进入正确页面...",
@@ -11177,7 +11441,36 @@ const MAX_RECORDS = 200;
           // （2026-12-05 两条：nomi / 实施搜，found.iframes=0 说明是子框架实例）。
           let inSubFrame = false;
           try { inSubFrame = window !== window.top; } catch (_) { inSubFrame = true; }
-          window.__XSReportPageIssue && !inSubFrame && !emptyQuiz && !finishedQuiz && !containerInFrame && !surveyPage && !mediaWork && !frameBlank && window.__XSReportPageIssue({
+          // 整页题目都已答（查看答案页）：.TiMu 还在但都被 isAnsweredQuestion 跳过了，
+          // 这是「已经答过」不是「找不到容器」，报 no_container 是假异常。
+          let answeredDom = false;
+          try {
+            answeredDom = !!(this._document && this._document.querySelector(
+              ".TiMu .newAnswerBx, .TiMu .myAnswerBx, .TiMu .answerScore .scoreNum"
+            ));
+          } catch (_) {}
+          // 文档为 null 说明解析根本没发生（parseHtml 在 null 文档上直接返回空数组），
+          // 不是「容器改版」：单独归类为 frame_unreadable，并带上 iframe 现场。
+          if (!this._document) {
+            window.__XSReportPageIssue && !inSubFrame && window.__XSReportPageIssue({
+              page_type: "cx-" + this.type,
+              stage: "parse",
+              reason_code: "frame_unreadable",
+              selector: this.__xsFrameSrc || (this.type === "zj" ? ".TiMu" : ".questionLi"),
+              expected: "任务点 iframe 文档可读",
+              found: {
+                iframe_src: this.__xsFrameSrc || "",
+                iframe_connected: (() => {
+                  try { return !!this.__xsIframe && this.__xsIframe.isConnected; } catch (_) { return false; }
+                })(),
+                doc_present: false,
+                top_url: (() => {
+                  try { return String((this._window || window).location.href).slice(0, 100); } catch (_) { return ""; }
+                })()
+              },
+              nodes: []
+            });
+          } else window.__XSReportPageIssue && !inSubFrame && !emptyQuiz && !finishedQuiz && !containerInFrame && !surveyPage && !mediaWork && !frameBlank && !answeredDom && window.__XSReportPageIssue({
             page_type: "cx-" + this.type,
             stage: "parse",
             reason_code: "no_container",
@@ -11186,6 +11479,8 @@ const MAX_RECORDS = 200;
             found: {
               containers: 0,
               iframes: this._document ? this._document.querySelectorAll("iframe").length : 0,
+              // 是哪个任务点 iframe：跨域/被重挂时靠 src 才能分清
+              iframe_src: this.__xsFrameSrc || "",
               // 题目在 api/work 子 iframe 里时，reportPageIssue 补的 found.dom 反映的是外层页面，
               // 看不到子文档里有什么。这里把子文档自己的计数带回去，下次再出现能直接区分
               // 「空白壳」「容器换了」「题目没渲染」。
@@ -11207,6 +11502,58 @@ const MAX_RECORDS = 200;
                 } catch (_) {
                   return "";
                 }
+              })(),
+              // 候选容器计数：区分「容器换了名字」还是「题目根本没渲染」。
+              // containers 恒为 0 时，只有这里能看出页面里到底有没有近似容器。
+              candidates_detail: (() => {
+                try {
+                  const d = this._document;
+                  if (!d) return "no_document";
+                  const c = (sel) => d.querySelectorAll(sel).length;
+                  return "TiMu:" + c(".TiMu") + " questionLi:" + c(".questionLi")
+                    + " Zy_TItle:" + c(".Zy_TItle") + " subject:" + c("[class*='TiMu']")
+                    + " mark_item:" + c(".mark_item") + " stem_answer:" + c(".stem_answer")
+                    + " answerBg:" + c(".answerBg") + " exercise:" + c("[class*='question']");
+                } catch (_) {
+                  return "";
+                }
+              })(),
+              // iframe 现场：src、是否同源可读、内部有没有题目容器。
+              // 字段名以 _detail 结尾，后端允许保留到 2 万字，不会像普通字段那样截在 100 字。
+              iframes_detail: (() => {
+                try {
+                  const d = this._document;
+                  if (!d) return "";
+                  return Array.from(d.querySelectorAll("iframe")).slice(0, 6).map((f) => {
+                    let same = false;
+                    let read = false;
+                    let inner = "";
+                    try { same = !!f.contentDocument; } catch (_) {}
+                    try {
+                      const cd = f.contentDocument;
+                      if (cd) {
+                        read = true;
+                        inner = "li:" + cd.querySelectorAll("li").length
+                          + " timu:" + cd.querySelectorAll(".TiMu").length
+                          + " qli:" + cd.querySelectorAll(".questionLi").length
+                          + " input:" + cd.querySelectorAll("input").length;
+                      }
+                    } catch (_) {}
+                    return "[" + String(f.getAttribute("src") || "").slice(0, 100)
+                      + " | id=" + String(f.id || "").slice(0, 30)
+                      + " cls=" + String(f.className || "").slice(0, 50)
+                      + " same=" + same + " read=" + read + " " + inner + "]";
+                  }).join(" ").slice(0, 4000);
+                } catch (_) {
+                  return "";
+                }
+              })(),
+              doc_present: !!this._document,
+              doc_ready: (() => {
+                try { return String((this._document && this._document.readyState) || ""); } catch (_) { return ""; }
+              })(),
+              top_url: (() => {
+                try { return String((this._window || window).location.href).slice(0, 100); } catch (_) { return ""; }
               })()
             },
             nodes: this._document && this._document.body ? [this._document.body] : []
@@ -11221,12 +11568,36 @@ const MAX_RECORDS = 200;
           (this.correctNum / this.questions.length * 100).toFixed(1)
         );
       });
+      // 已提交/已批阅的题目：页面显示「我的答案」「得分」「正确答案」，选项不再是可点击的
+      // before-after/answerBg。超星「查看答案」页仍保留 .TiMu 结构，旧逻辑会当成新题解析，
+      // 整题报「结构变了 / 找不到选项按钮 / 答案里的选项找不到」（2026-12-09 hanhjhhan 等 4 条）。
+      // 这类题已经答过，直接跳过，不解析、不填写、不上报。
+      __publicField(this, "isAnsweredQuestion", (element) => {
+        try {
+          if (!element || !element.querySelector) return false;
+          const box = element.querySelector(".newAnswerBx, .myAnswerBx");
+          if (box && /我的答案|正确答案|答案解析/.test(String(box.textContent || ""))) return true;
+          return !!element.querySelector(".answerScore .scoreNum")
+            && /我的答案/.test(String(element.textContent || "").slice(0, 600));
+        } catch (_) {
+          return false;
+        }
+      });
       __publicField(this, "parseHtml", () => {
         this.questionStore.currentQuestionIndex = 0;
         if (!this._document) return [];
+        this.__xsAllAnswered = 0;
         if (["zj"].includes(this.type)) {
-          const questionElements = this._document.querySelectorAll(".TiMu");
-          this.addQuestions(questionElements);
+          const all = Array.from(this._document.querySelectorAll(".TiMu"));
+          const pending = all.filter((el) => !this.isAnsweredQuestion(el));
+          if (all.length && !pending.length) this.__xsAllAnswered = 1;
+          if (pending.length < all.length && !this.__xsAnsweredNoted) {
+            this.__xsAnsweredNoted = 1;
+            this.log.insertLog(pending.length
+              ? `这份测验有 ${all.length - pending.length} 道题已经答过，跳过`
+              : "这份测验已经答过，页面在显示答案，跳过");
+          }
+          this.addQuestions(pending);
         } else if (["zy", "ks"].includes(this.type)) {
           const questionElements = this._document.querySelectorAll(".questionLi");
           this.addQuestions(questionElements);
@@ -12721,6 +13092,8 @@ const MAX_RECORDS = 200;
       __publicField(this, "addQuestions", (questionElements) => {
         questionElements.forEach((element) => {
           var _a, _b, _c, _d;
+          // 已答/已批阅的题目（有「我的答案」区块）不再解析，避免当成新题反复报错
+          if (this.isAnsweredQuestion(element)) return;
           // 超星新版作业页（fanyaMarking / ans-cc）：一个 .questionLi 里套着多道
           // .reading_answer 子题，选项是可点击的 div.hoverDiv（onclick="addChoice(this)"），
           // 页面上没有 .answerBg。旧逻辑只认 .answerBg，会把整页只当成 1~2 道空题，
@@ -12893,6 +13266,14 @@ const MAX_RECORDS = 200;
       if (iframe) {
         this._document = iframe.contentDocument;
         this._window = iframe.contentWindow;
+        // 留着 iframe 引用与 src：contentDocument 可能在「等待加载」期间因平台重新导航变 null，
+        // init 里要靠它把文档等回来；异常上报也靠 src 分清是哪个任务点 iframe。
+        this.__xsIframe = iframe;
+        try {
+          this.__xsFrameSrc = String(iframe.getAttribute("src") || iframe.src || "").slice(0, 200);
+        } catch (_) {
+          this.__xsFrameSrc = "";
+        }
       }
     }
     // 同一题偶尔会出现两组选项：一组可见、一组 aria-hidden 的重复结构（外观/动画用）。
@@ -13626,6 +14007,23 @@ const MAX_RECORDS = 200;
       });
     };
 
+    // 与任务无关的 iframe（广告、追踪、内层空壳）不需要等加载，否则每个都要白等 15 秒并刷一条超时提醒
+    const cxIframeTaskHints = ("modules/read modules/live api/work video audio modules/ppt modules/doc modules/pptx modules/docx modules/pdf modules/innerbook").split(" ");
+    const isCxTaskIframe = (iframe) => {
+      const src = iframe.src || "";
+      if (src.includes("javascript:")) return false;
+      if (cxIframeTaskHints.some((hint) => src.includes(hint))) return true;
+      return !!(iframe.parentElement && iframe.parentElement.querySelector(".ans-job-icon"));
+    };
+    const cxIframeSrcLabel = (src) => {
+      try {
+        const url = new URL(src, location.href);
+        return url.pathname + (url.search ? "?" + url.search.slice(0, 80) : "");
+      } catch (_) {
+        return src.slice(0, 120);
+      }
+    };
+
     const hideCxWorkConfirmPopup = () => {
       var _a, _b, _c;
       try {
@@ -13683,6 +14081,12 @@ const MAX_RECORDS = 200;
           const handler = new QuestionHandler$1(workKind, iframe);
           const accuracy = await handler.init();
           questionStore.accuracy = accuracy;
+          // 文档始终读不到：init 里只能解析出 0 道题，不能按「正确率低」当成功跳过，
+          // 否则任务点被标成处理完毕、测验却一题没答（2026-12-10 定位的 no_container 假异常同源）。
+          if (!handler._document) {
+            log.insertLog("任务点页面内容读不到（可能被平台重新加载），本轮未作答；稍后会自动重试，仍不行请刷新页面", "warning", 4);
+            return { done: false };
+          }
           const alertMessages = [];
           iframeWindow.alert = (msg) => {
             alertMessages.push(String(msg == null ? "" : msg));
@@ -14657,6 +15061,8 @@ const MAX_RECORDS = 200;
       }
     };
     const inFlightTasks = /* @__PURE__ */ new WeakMap();
+    // 同一地址只提醒一次：同一地址反复超时时，刷屏的提醒看不出是哪几个任务点
+    const warnedCxIframeSrcs = new Set();
     const processIframe = (iframe) => {
       const cached = inFlightTasks.get(iframe);
       if (cached && cached.src === iframe.src && iframe.isConnected) {
@@ -14678,10 +15084,15 @@ const MAX_RECORDS = 200;
       const iframeWindow = iframe.contentWindow;
       if (!iframeDocument || !iframeWindow) return TASK_RESULT.skipped;
       if (iframeSrc.includes("javascript:")) return TASK_RESULT.skipped;
-      const iframeReady = await waitIframeLoad(iframe);
-      if (!iframeReady) log.insertLog("iframe 加载超时，继续处理后续任务点", "warning");
       const parentClass = ((_a = iframe.parentElement) == null ? void 0 : _a.className) || "";
       if (parentClass.includes("ans-job-finished")) return TASK_RESULT.skipped;
+      // 先认出「不是任务点」再决定要不要等：广告、追踪、已完成任务、内层空壳都不用等
+      if (!isCxTaskIframe(iframe)) return TASK_RESULT.skipped;
+      const iframeReady = await waitIframeLoad(iframe);
+      if (!iframeReady && !warnedCxIframeSrcs.has(iframeSrc)) {
+        warnedCxIframeSrcs.add(iframeSrc);
+        log.insertLog(`iframe 加载超时，继续处理后续任务点：${cxIframeSrcLabel(iframeSrc)}`, "warning");
+      }
       if (iframeSrc.includes("modules/read")) {
         return processRead(iframe, iframeWindow);
       }
@@ -15074,6 +15485,8 @@ const MAX_RECORDS = 200;
           const reportFillFail = (question) => {
             // 答案本身不完整（比如填空只答了一半）不是页面问题，只本地提示不上报
             if (question && question.__xsSkipPageReport) return;
+            // 页面正弹人机验证（滑块）时，填不上是平台风控挡的，不是页面改版：本地提示即可，不上报异常
+            try { if (hasVisibleCaptcha(this._document)) return; } catch (_) {}
             const el = question && question.element;
             const isChoice = ["单选题", "多选题", "判断题", "多项选择题", "X型选择题", "X型题", "不定项选择题", "不定项"].includes(String((question && question.type) || ""));
             const controls = el && el.querySelectorAll ? el.querySelectorAll('input, textarea, [contenteditable="true"]') : [];
@@ -15215,7 +15628,8 @@ const MAX_RECORDS = 200;
                 question.answer = {
                   code: 1,
                   answer: answerData.data.answer,
-                  src: answerData.data.src
+                  src: answerData.data.src,
+                  model: answerData.data.model || ""
                 };
                 this.setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
                 saveAnswerRecord({
@@ -15270,13 +15684,15 @@ const MAX_RECORDS = 200;
                   question.answer = {
                     code: 2,
                     answer: aiAnswerData.data.answer,
-                    src: aiAnswerData.data.src || "ai"
+                    src: aiAnswerData.data.src || "ai",
+                    model: aiAnswerData.data.model || ""
                   };
                   this.setting.userInfo.remainCount = formatLocalRemainCount(aiAnswerData.data.remainCount);
                   saveAnswerRecord({
                     question,
                     answer: aiAnswerData.data.answer,
-                    source: "ai"
+                    source: "ai",
+                    model: aiAnswerData.data.model || ""
                   });
                   const errorStatus = !(await this.fillQuestion(question, index));
                   if (errorStatus) {
@@ -15890,12 +16306,24 @@ const MAX_RECORDS = 200;
           const stripText = (v) => this.removeHtml(String(v == null ? "" : v)).replace(/\s+/g, "");
           const qOpts = (question.optionsText || []).map((t) => stripText(t).slice(0, 24)).filter(Boolean);
           const qTitle = stripText(question.title || "").slice(0, 60);
+          // 判断题接口里是「正确/错误」，页面上是「对/错」（或 √/×）：直接比文字一个都对不上，
+          // 页面 ID 又常和接口不一致，最终整题报 question_mismatch、卡住不往下走
+          // （2026-12-09 用户 19917637116 智慧树考试页）。比较前先把两边归一成「对/错」。
+          const isJudgeQ = /判断/.test(String(question.type || ""));
+          const judgeNorm = (t) => {
+            const s = String(t || "").replace(/^[A-Za-z][.、．)）:：\s]*/, "").trim();
+            if (/^(正确|对|√|✓|true|是|t|y)$/i.test(s)) return "对";
+            if (/^(错误|错|×|✗|false|否|f|n)$/i.test(s)) return "错";
+            return s;
+          };
           const optionScore = (n) => {
             if (!qOpts.length) return 0;
             const texts = Array.from(n.querySelectorAll(".node_detail, .nodeLab, label"))
               .map((el) => stripText(el.innerHTML || el.textContent));
+            const want = isJudgeQ ? qOpts.map(judgeNorm) : qOpts;
+            const have = isJudgeQ ? texts.map(judgeNorm) : texts;
             let hit = 0;
-            qOpts.forEach((t) => { if (texts.some((o) => o && (o.includes(t) || t.includes(o)))) hit += 1; });
+            want.forEach((t) => { if (have.some((o) => o && (o.includes(t) || t.includes(o)))) hit += 1; });
             return hit;
           };
           let nextNode = null;
@@ -15916,9 +16344,14 @@ const MAX_RECORDS = 200;
             return qIds.filter((id) => vals.includes(id)).length;
           };
           let idChecked = false;
-          if (pickable.length && qIds.length) {
+          if (qIds.length) {
+            // 先用选项 ID 在「整页所有题目节点」里找，而不是只在当前可见题里找：
+            // 分页模式一屏只显示一道，目标题的 rect 为 0 时不在可见池里，明明接口选项 ID
+            // 和页面 input value 完全一致也定位不到，整卷卡在 question_mismatch（2026-12-10 用户 20 条）。
+            // 已答过的节点跳过，避免多选题重复点击把已勾选的答案取消。
             let bestIdHit = 0;
-            pickable.forEach((n) => {
+            allNodes.forEach((n) => {
+              if (done.has(this.zhsNodeKey(n))) return;
               const hit = optionIdHit(n);
               if (hit >= 0) idChecked = true;
               if (hit > bestIdHit) { bestIdHit = hit; nextNode = n; }
@@ -15957,7 +16390,6 @@ const MAX_RECORDS = 200;
             // 会把另一道四选项题当成判断题去点（2026-12-02 haha01 的张弼士题）。
             // 填空/简答类同样没有选项，也必须找带输入框的节点，不能去点选择题的选项。
             const typeName = String(question.type || "");
-            const isJudgeQ = /判断/.test(typeName);
             const isBlankQ = ["填空题", "简答题", "问答题", "名词解释", "论述题", "计算题", "写作题", "作文题"].includes(typeName);
             const hasBlankField = (root) => {
               if (!root || !root.querySelectorAll) return false;
@@ -16025,10 +16457,13 @@ const MAX_RECORDS = 200;
         // stuExamWeb 考试页有的只有 .nodeLab > label > input。写死 .node_detail 时
         // 考试页一个选项都取不到，答案拿到了也点不上（异常页 zhs-web 的那类上报）。
         const collectOptionNodes = () => {
-          // .radio-view 是智慧树考试页的单选题结构（li 里放选项正文，没有 input）
-          const selectors = [".node_detail", ".nodeLab", "label", ".option_item", ".radio-view > li"];
+          // .radio-view 是智慧树考试页的单选题结构（li 里放选项正文，没有 input）。
+          // label 放到最后：附件上传行也是 label，先命中会把 input[type=file] 当成选项。
+          const selectors = [".node_detail", ".nodeLab", ".option_item", ".radio-view > li", "label"];
           for (const sel of selectors) {
-            const list = Array.from(subjectNode.querySelectorAll(sel)).filter((n) => this.removeHtml(n.innerHTML).trim());
+            const list = Array.from(subjectNode.querySelectorAll(sel)).filter((n) =>
+              this.removeHtml(n.innerHTML).trim() &&
+              !(n.querySelector && n.querySelector("input[type='file']")));
             if (list.length >= 2) {
               // 去掉被其他命中项包住的内层节点，避免 .nodeLab 和它的 label 重复计数
               const outer = list.filter((n) => !list.some((m) => m !== n && n.contains(m)));
@@ -20410,12 +20845,13 @@ const MAX_RECORDS = 200;
           return true;
         }
         if (answerData.code === 1) {
-          question.answer = { code: 1, answer: answerData.data.answer, src: answerData.data.src };
+          question.answer = { code: 1, answer: answerData.data.answer, src: answerData.data.src, model: answerData.data.model || "" };
           setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
           saveAnswerRecord({
             question: apiQuestion,
             answer: answerData.data.answer,
-            source: "accurate"
+            source: "accurate",
+            model: answerData.data.model || ""
           });
           if (await fillQuestion(question)) {
             bankFilled = true;
@@ -20434,12 +20870,13 @@ const MAX_RECORDS = 200;
         if (isChoiceType(question.type) || (isFillBlankType(question.type) && hasFillInputs(question.element))) {
           const aiAnswerData = await getAIAnswer(apiQuestion);
           if (aiAnswerData.code === 1) {
-            question.answer = { code: 2, answer: aiAnswerData.data.answer, src: aiAnswerData.data.src || "ai" };
+            question.answer = { code: 2, answer: aiAnswerData.data.answer, src: aiAnswerData.data.src || "ai", model: aiAnswerData.data.model || "" };
             setting.userInfo.remainCount = formatLocalRemainCount(aiAnswerData.data.remainCount);
             saveAnswerRecord({
               question: apiQuestion,
               answer: aiAnswerData.data.answer,
-              source: "ai"
+              source: "ai",
+              model: aiAnswerData.data.model || ""
             });
           } else if (!(question.answer && question.answer.code === 0 && Array.isArray(question.answer.answer) && question.answer.answer.length)) {
             // 错误情况：不将 msg 设为 answer，避免将错误提示当作答案显示
@@ -25978,7 +26415,14 @@ const XS_EXT = (() => {
       // 或重新启动视频助手，否则浏览器后退后又立刻被拽进视频，用户退不出来
       overviewCooling: 0,
       // 重看模式（关掉「已完成任务自动跳过」）下每节最多重看一次，防止全部看完后无限轮转
-      replayed: new Set()
+      replayed: new Set(),
+      // 后一个任务还没解锁时记下它：等平台刷新前面的完成记录，别越过它去开后面的课件
+      blockedId: "",
+      blockedAt: 0,
+      blockedReloadAt: 0,
+      // 切任务后残留在页面上的旧播放器（已播完），不能当成新任务的视频反复 play
+      staleVideos: new WeakSet(),
+      videoTaskId: ""
     };
     // 用户手动返回课程总览时暂停自动进入：不马上把课程又拉回视频里。
     // 从任务页按浏览器后退回来时，Chrome 多数会直接恢复缓存页（bfcache），
@@ -26163,10 +26607,10 @@ const XS_EXT = (() => {
         if (timer) clearTimeout(timer);
       }
     };
-    const ouchnLoadAllVideos = async () => {
-      if (Date.now() - ouchnAll.at < 60e3) return ouchnAll.videos;
+    const ouchnLoadAllVideos = async (force) => {
+      if (!force && Date.now() - ouchnAll.at < 60e3) return ouchnAll.videos;
       // 刚拉过但没拿到数据（课程还没加载好），15 秒内不重复拉
-      if (ouchnAll.triedAt && Date.now() - ouchnAll.triedAt < 15e3) return ouchnAll.videos;
+      if (!force && ouchnAll.triedAt && Date.now() - ouchnAll.triedAt < 15e3) return ouchnAll.videos;
       if (ouchnAll.loading) {
         for (let wait = 0; wait < 40 && ouchnAll.loading; wait += 1) await sleep(0.25);
         return ouchnAll.videos;
@@ -26316,7 +26760,14 @@ const XS_EXT = (() => {
     const ouchnExamDone = (activity) => {
       if (!activity || activity.type !== "exam") return false;
       if (activity.is_closed) return true;
-      return Array.isArray(activity.exam_submissions) && activity.exam_submissions.length > 0;
+      if (Array.isArray(activity.exam_submissions) && activity.exam_submissions.length > 0) return true;
+      // 本标签页里已经确认交过卷的形考：国开允许重复作答，不能再自动把人送进考场
+      try {
+        const map = JSON.parse(sessionStorage.getItem("xs-ouchn-exam-done") || "{}");
+        if (map && map[String(activity.id)]) return true;
+      } catch (e) {
+      }
+      return false;
     };
     // 刚自动打开过的测验 10 分钟内不再自动打开：交卷后平台记账有延迟，
     // 立刻回到课程页会被再次拽进同一个测验
@@ -26340,6 +26791,47 @@ const XS_EXT = (() => {
         && !ouchnExamDone(activity)
         && !ouchnExamCooling(activity))
     );
+    // 从当前任务往后看：第一个还没完成的自动任务如果还没解锁，就返回它。
+    // 平台记完成有延迟，前一个视频刚播完时后一个视频常常还是「未解锁」；
+    // 以前会跳过它去打开后面已经解锁的课件，用户看到的就是「视频不播、直接跳最后课件」。
+    // 这里改成等它解锁：每 15 秒重新拉一次整门课程进度，解锁后再接着播。
+    const ouchnBlockedTask = (currentId) => {
+      const activities = (ouchnAll.list && ouchnAll.list.length) ? ouchnAll.list : null;
+      if (!activities) return null;
+      const index = activities.findIndex((activity) => String(activity.id) === String(currentId));
+      const skipDone = readWatchSettings().skipDone;
+      for (const activity of activities.slice(index + 1)) {
+        if (!ouchnAutoTask(activity)) continue;
+        if (skipDone && ouchnIsFull(activity.id)) continue;
+        if (!skipDone && ouchn.replayed.has(String(activity.id))) continue;
+        if (ouchnPdfCooling(activity)) continue;
+        if (!ouchnIsLocked(activity)) break;
+        const now = Date.now();
+        const blockedId = String(activity.id);
+        if (ouchn.blockedId !== blockedId) {
+          ouchn.blockedId = blockedId;
+          ouchn.blockedAt = now;
+          ouchn.blockedReloadAt = 0;
+        }
+        if (!ouchnAll.loading && now - (ouchn.blockedReloadAt || 0) > 15000) {
+          ouchn.blockedReloadAt = now;
+          void ouchnLoadAllVideos(true);
+        }
+        // 等了两分钟还没解锁：前面可能卡着必须人工完成的任务，
+        // 这时别再死等，退回按顺序找后面已经解锁的任务
+        if (now - (ouchn.blockedAt || now) > 120e3) {
+          if (Date.now() - ouchn.lastSkipLogAt > 60000) {
+            ouchn.lastSkipLogAt = Date.now();
+            log(`${ouchnLabel(blockedId)}等了 2 分钟还没解锁，先看后面已解锁的任务`);
+          }
+          ouchn.blockedId = "";
+          return null;
+        }
+        return activity;
+      }
+      ouchn.blockedId = "";
+      return null;
+    };
     // 从当前任务往后找第一个没完成的视频或课件（按课程顺序）。
     // 「已完成任务自动跳过」关闭时是重看模式：不排除已完成任务，但要挡两件事——
     // 一是不能把当前任务自己当「下一节」（单视频课程会反复重开自己），
@@ -26348,6 +26840,8 @@ const XS_EXT = (() => {
       // 整门课程数据还没拉回来时先返回 null，让调用方走跨模块接口重新拉
       const activities = (ouchnAll.list && ouchnAll.list.length) ? ouchnAll.list : null;
       if (!activities) return null;
+      // 紧跟着的下一个任务还没解锁：先等它，不能越过它去开后面的课件
+      if (ouchnBlockedTask(currentId)) return null;
       let index = activities.findIndex((activity) => String(activity.id) === String(currentId));
       if (index < 0) index = -1;
       const ordered = activities.slice(index + 1).concat(activities.slice(0, index + 1));
@@ -26424,7 +26918,7 @@ const XS_EXT = (() => {
       return !!activity && ouchnIsPdfLike(activity.type);
     };
     // 国开课件（PDF/PPT）用 note-bene 阅读器打开，自动往下翻到最后一页
-    const ouchnPdfState = { id: "", viewerId: "", done: /* @__PURE__ */ new Set(), doneAt: 0, clickedAt: 0, at: {} };
+    const ouchnPdfState = { id: "", viewerId: "", done: /* @__PURE__ */ new Set(), doneAt: 0, clickedAt: 0, at: {}, clicks: {}, gaveUp: /* @__PURE__ */ new Set() };
     // 关掉课件阅读器浮层；不关的话它会一直挡在新打开的页面上
     const ouchnCloseViewer = () => {
       try {
@@ -26474,19 +26968,46 @@ const XS_EXT = (() => {
       } catch (e) {
         frame = null;
       }
+      const viewerOpen = (() => {
+        try { return !!document.querySelector("#file-previewer.open, .pdf-reader-wrapper.open"); } catch (e) { return false; }
+      })();
       if (!frame || !frame.contentDocument) {
+        // 阅读器已经开着（用户自己点开的）也算当前课件，好让课件里的视频被接管
+        if (viewerOpen && !ouchnPdfState.viewerId) ouchnPdfState.viewerId = String(id);
+        // 阅读器出现了却读不到内容（跨域/沙箱 iframe），再点「查看」也没用。
+        // 以前会每 8 秒点一次并刷日志，实测刷了上百条还不往下走；
+        // 这里累计 4 次仍打不开就记一次结构、不重复提示，并跳过这个任务先看后面的。
+        const clicks = ouchnPdfState.clicks[id] || 0;
+        if (clicks >= 4) {
+          if (!ouchnPdfState.gaveUp.has(String(id))) {
+            ouchnPdfState.gaveUp.add(String(id));
+            ouchnPdfState.at[id] = Date.now();
+            log(`${ouchnLabel(id)}的课件打不开（可能是外部页面或视频文件），先跳过`, "warning");
+            try {
+              console.log("[视频助手] 国开课件页结构：", describeWatchPage());
+            } catch (e) {
+            }
+          }
+          return "stalled";
+        }
         // 课件页先点「查看」把阅读器打开
         if (Date.now() - ouchnPdfState.clickedAt > 8000) {
           const view = queryAll("a, button, span").find((el) => isVisible(el) && textOf(el) === "查看");
           if (view) {
             ouchnPdfState.clickedAt = Date.now();
             ouchnPdfState.viewerId = String(id);
+            ouchnPdfState.clicks[id] = clicks + 1;
             try {
               view.click();
               log(`打开${ouchnLabel(id)}的课件文件`);
             } catch (e) {
             }
             return "opening";
+          }
+          // 阅读器开着但没有可点的「查看」，也计一次失败，免得一直卡住不往下走
+          if (viewerOpen) {
+            ouchnPdfState.clickedAt = Date.now();
+            ouchnPdfState.clicks[id] = clicks + 1;
           }
         }
         return "";
@@ -26538,6 +27059,8 @@ const XS_EXT = (() => {
       await ouchnLoadAllVideos();
       const all = (ouchnAll.list && ouchnAll.list.length) ? ouchnAll.list : ouchnAll.videos;
       if (!all.length) return null;
+      // 紧跟着的下一个任务还没解锁：先等它，不要跨过去开后面的课件
+      if (ouchnBlockedTask(currentId)) return null;
       let index = all.findIndex((activity) => String(activity.id) === String(currentId));
       if (index < 0) index = -1;
       const ordered = all.slice(index + 1).concat(all.slice(0, index + 1));
@@ -26629,6 +27152,39 @@ const XS_EXT = (() => {
       const videos = queryAll("video").filter((video) => isVisible(video) || Number(video.duration) > 0);
       if (!videos.length) return null;
       return videos.find((video) => !video.paused) || videos[0];
+    };
+    // 国开切任务后，上一个视频的播放器可能还挂在页面上（已经播完）。
+    // 它不能算当前任务的视频，否则会对着旧播放器反复 play，新视频一直不开始。
+    const ouchnPickVideo = () => {
+      const videos = queryAll("video").filter((video) => isVisible(video) || Number(video.duration) > 0);
+      const fresh = videos.filter((video) => !(video.ended && ouchn.staleVideos.has(video)));
+      return fresh.find((video) => !video.paused) || fresh[0] || null;
+    };
+    // 国开有些「课件」其实是上传的视频文件：点开「查看」后播放器可能挂在页面上，
+    // 也可能在课件阅读器的 iframe 里。只在已经为当前课件点过「查看」之后才认，
+    // 免得把上一个视频残留的播放器当成本次课件。
+    const ouchnMaterialVideo = (id) => {
+      if (!id || String(ouchnPdfState.viewerId || "") !== String(id)) return null;
+      const collect = (root) => {
+        if (!root) return [];
+        try {
+          return Array.from(root.querySelectorAll("video")).filter((video) =>
+            !video.ended && (isVisible(video) || Number(video.duration) > 0));
+        } catch (e) {
+          return [];
+        }
+      };
+      const found = collect(document);
+      try {
+        for (const frame of Array.from(document.querySelectorAll("iframe"))) {
+          if (!isVisible(frame)) continue;
+          let doc = null;
+          try { doc = frame.contentDocument; } catch (e) { doc = null; }
+          if (doc) found.push(...collect(doc));
+        }
+      } catch (e) {
+      }
+      return found.find((video) => !video.paused) || found[0] || null;
     };
     const setSpeed = (video, speed) => {
       if (!video || !speed) return;
@@ -27753,10 +28309,24 @@ const XS_EXT = (() => {
           aria: String(el.getAttribute("aria-label") || el.getAttribute("title") || "").slice(0, 40),
           html: String(el.outerHTML || "").replace(/\s+/g, " ").slice(0, 200)
         }));
-      if (!cands.length) return;
+      // 「下一节」不一定在视频右上角：6.3.x 样本里右上角只抓到「完成度」标签，
+      // 真正可点的切换控件可能在播放器下方/侧边。把页面上所有可见的
+      // next/arrow/prev 类控件连同相对视频的位置一起回传，才能照着适配。
+      const altControls = queryAll("button, a, [role=button], [class*=next], [class*=arrow], [class*=prev], svg use")
+        .filter((el) => isVisible(el))
+        .slice(0, 12)
+        .map((el) => {
+          const r = el.getBoundingClientRect();
+          return "[" + el.tagName + " cls=" + String(el.getAttribute("class") || "").slice(0, 50)
+            + " text=" + textOf(el).slice(0, 12)
+            + " pos=" + Math.round(r.left - vr.left) + "," + Math.round(r.top - vr.top)
+            + "," + Math.round(r.width) + "," + Math.round(r.height)
+            + " html=" + String(el.outerHTML || "").replace(/\s+/g, " ").slice(0, 200) + "]";
+        }).join(" ").slice(0, 8000);
+      if (!cands.length && !altControls) return;
       // 同一套右上角结构只回传一次：一节课一个视频 URL，按地址去重会把整门课刷成几十条。
       // 结构没变就没有新信息，按结构签名去重即可。
-      const sig = "sig:" + cands.map((c) => [c.tag, c.cls, c.text, c.aria].join("|")).join("~");
+      const sig = "sig:" + cands.map((c) => [c.tag, c.cls, c.text, c.aria].join("|")).join("~") + "||" + altControls.slice(0, 400);
       if (seen.has(sig)) return;
       seen.add(sig);
       if (window.__XSReportPageIssue) {
@@ -27767,7 +28337,14 @@ const XS_EXT = (() => {
           url_path: location.pathname + location.hash,
           selector: "视频右上角控件",
           expected: "下一节箭头/按钮的真实结构（用于适配）",
-          found: { video: { w: Math.round(vr.width), h: Math.round(vr.height) }, top_right: cands }
+          found: {
+            video: { w: Math.round(vr.width), h: Math.round(vr.height) },
+            top_right: cands,
+            // 普通字段后端只留 100 字，完整控件结构放 _detail（保留 2 万字）
+            top_right_detail: cands.map((c) => "[" + c.tag + " cls=" + c.cls + " text=" + c.text
+              + " aria=" + c.aria + " html=" + c.html + "]").join(" ").slice(0, 8000),
+            page_controls_detail: altControls
+          }
         });
         try { localStorage.setItem("xs-ykt-struct-report-at", String(Date.now())); } catch (_) {}
       }
@@ -28556,9 +29133,15 @@ const XS_EXT = (() => {
       const inputs = Array.from(active.querySelectorAll("input[type=radio], input[type=checkbox]"));
       const submit = inputs.length ? wbPickVisible(active, ["[class*=btn-aq]", "[class*=btn-10]", ".btn-at"]) : null;
       // 已作答提交过、但提交按钮已经隐藏的页面（比如答题后只显示「下一页」），
-      // 别再对着同一批选项反复勾选，直接翻页
-      const pageNext = !submit ? wbPickVisible(active, ["[class*=btn-next]", ".btn-ce", ".btn-start", ".btn-at", ".btn-h", ".tip"]) : null;
-      if (pageNext && inputs.some((el) => el.checked)) {
+      // 别再对着同一批选项反复勾选，直接翻页。
+      // 纯说明/起始页没有输入框，但同样要往下走：旧逻辑要求「有选项被勾选」，
+      // 这类页面永远不动，停在同一页直到 45 秒后上报 weiban_guide_stuck
+      // （2026-12-08 用户 看koko 的 btn-next-end 起始页 3 条）。
+      const pageNext = !submit ? wbPickVisible(active, ["[class*=btn-next]", ".btn-ce", ".btn-start", ".btn-at", ".btn-h", ".tip", "[class*=p8-bottom-btn]", "[class*=p0807]"]) : null;
+      const pageNextCls = String((pageNext && pageNext.className) || "");
+      // 新模板的底部按钮 class 是 base-an p8-bottom-btn / p0807，不带 next，也要当作推进按钮
+      const nextIsAdvance = pageNext && (/next/i.test(pageNextCls) || /p8-bottom-btn|p0807/.test(pageNextCls));
+      if (pageNext && ((!inputs.length && nextIsAdvance) || inputs.some((el) => el.checked))) {
         wbGuideClick(pageNext);
         state.status = "互动课件：继续学习";
         return true;
@@ -30064,6 +30647,14 @@ const XS_EXT = (() => {
             ouchn.endedAt = 0;
             ouchn.lastSkipLogAt = 0;
             pausedTicks = 0;
+            // 旧任务的播放器还留在页面上时先标记成「陈旧」：已播完的不再当成当前视频
+            if (ouchn.videoTaskId !== ouchnId) {
+              ouchn.videoTaskId = ouchnId;
+              try {
+                queryAll("video").forEach((item) => { if (item.ended) ouchn.staleVideos.add(item); });
+              } catch (e) {
+              }
+            }
           }
         }
         // 青书：跟随地址里的 nodeId，进新节点时重置；学习记录 30 秒刷一次。
@@ -30146,9 +30737,14 @@ const XS_EXT = (() => {
         }
         // 国开切到课件/测验后，上一个视频的播放器可能还挂在页面里，别拿它当当前视频
         let video = findVideo();
-        if (video && isOuchnWatch(profile)) {
+        if (isOuchnWatch(profile)) {
           const task = ouchn.currentId ? ouchnActivityOf(ouchn.currentId) : null;
-          if (task && task.type !== "online_video") video = null;
+          // 课件里也可能放的是视频文件：阅读器打开后出现播放器就按视频接管
+          const materialVideo = task && ouchnIsPdfLike(task.type) ? ouchnMaterialVideo(task.id) : null;
+          video = materialVideo || ouchnPickVideo();
+          // 只有视频任务，或课件里确实出现了视频播放器，才按视频接管；
+          // 页面、测验等任务里的残留播放器不算数
+          if (task && task.type !== "online_video" && !materialVideo) video = null;
         }
         // 安全微伴：风控拼图验证期间页面里没有视频，先提示用户完成验证，验证后再接着学
         if (profile.id === "weiban" && weibanCaptchaVisible()) {
@@ -30185,8 +30781,11 @@ const XS_EXT = (() => {
           if (isOuchnWatch(profile)) {
             const pdfState = await ouchnReadPdf();
             if (pdfState) {
-              state.media = pdfState === "done" ? "课件已翻到最后一页" : (pdfState === "skip" ? "课件已完成，跳过" : "课件：正在自动翻页");
-              if ((pdfState === "done" || pdfState === "skip") && Date.now() - ouchnPdfState.doneAt > 8000 && Date.now() - ouchn.lastOpenAt > 8000) {
+              state.media = pdfState === "done" ? "课件已翻到最后一页"
+                : pdfState === "skip" ? "课件已完成，跳过"
+                : pdfState === "stalled" ? "课件打不开，先跳过"
+                : "课件：正在自动翻页";
+              if ((pdfState === "done" || pdfState === "skip" || pdfState === "stalled") && Date.now() - ouchnPdfState.doneAt > 8000 && Date.now() - ouchn.lastOpenAt > 8000) {
                 const pdfId = ouchn.currentId || ouchnCurrentId();
                 // 平台要过几秒才把课件记成完成；没确认前先别切走，切走了会被反复重读
                 if (pdfState === "done" && pdfId && !ouchnIsFull(pdfId) && Date.now() - (ouchnPdfState.at[pdfId] || ouchnPdfState.doneAt) < 45000) {
@@ -30197,8 +30796,12 @@ const XS_EXT = (() => {
                 if (next) {
                   ouchn.lastOpenAt = Date.now();
                   if (ouchnOpen(next)) {
-                    log(pdfState === "skip" ? `${ouchnLabel(pdfId)}已完成，接着看「${next.title || next.id}」` : `${ouchnLabel(pdfId)}已翻到最后一页，接着看「${next.title || next.id}」`);
-                    state.media = pdfState === "skip" ? "已跳过完成的课件" : "已翻完课件，继续下一个视频";
+                    log(pdfState === "skip" ? `${ouchnLabel(pdfId)}已完成，接着看「${next.title || next.id}」`
+                      : pdfState === "stalled" ? `${ouchnLabel(pdfId)}的课件打不开，先看「${next.title || next.id}」`
+                      : `${ouchnLabel(pdfId)}已翻到最后一页，接着看「${next.title || next.id}」`);
+                    state.media = pdfState === "skip" ? "已跳过完成的课件"
+                      : pdfState === "stalled" ? "已跳过打不开的课件"
+                      : "已翻完课件，继续下一个视频";
                     return;
                   }
                 } else if (Date.now() - ouchn.lastSkipLogAt > 60000) {
@@ -30463,7 +31066,10 @@ const XS_EXT = (() => {
                 }
               } else if (Date.now() - ouchn.lastSkipLogAt > 60000) {
                 ouchn.lastSkipLogAt = Date.now();
-                log(ouchnWaitText());
+                const blocked = ouchnBlockedTask(ouchn.currentId);
+                log(blocked
+                  ? `${ouchnLabel(blocked.id)}还没解锁，等平台刷新进度后自动接着播`
+                  : ouchnWaitText());
               }
             }
             state.status = next ? "等待下一个视频解锁" : "本模块视频已完成";
@@ -30636,11 +31242,13 @@ const XS_EXT = (() => {
                     xsWatchWritePrefs(prefs);
                     return;
                   }
-                } else if (Date.now() - ouchn.lastSkipLogAt > 60000) {
-                  ouchn.lastSkipLogAt = Date.now();
-                  log(ouchnWaitText());
                 }
-                state.status = "视频任务已完成";
+                const blocked = ouchnBlockedTask(ouchn.currentId);
+                if (blocked && Date.now() - ouchn.lastSkipLogAt > 60000) {
+                  ouchn.lastSkipLogAt = Date.now();
+                  log(`${ouchnLabel(blocked.id)}还没解锁，等平台刷新进度后自动接着播`);
+                }
+                state.status = blocked ? "等待下一个任务解锁" : "视频任务已完成";
                 return;
               }
             } else if (waited < 20000) {
@@ -30728,6 +31336,15 @@ const XS_EXT = (() => {
       }
     };
     const watchApi = { prefs, state, start, stop, tick, open: ouchnOpen, nextGlobal: ouchnNextGlobal, profileFor: xsWatchProfileFor, supported: xsWatchSupported,
+      // 国开形考是否已交过卷：答题模块自己拿不到整门课程数据，借这里查一次
+      examDone: async (id) => {
+        try {
+          if (!ouchnActivityOf(id)) await ouchnLoadAllVideos();
+          return ouchnExamDone(ouchnActivityOf(id));
+        } catch (e) {
+          return false;
+        }
+      },
       // 安全微伴：顶层流程由 weibanRoutes 调用；课件 iframe 里由 bootstrap 定时调用
       startWeiban,
       startWeibanPlayer: () => {
@@ -31304,7 +31921,17 @@ const XS_EXT = (() => {
       // 填空、简答：不属于任何选择题块的输入框
       const textInputs = Array.from(scope.querySelectorAll('input[type="text"], input:not([type]), textarea'))
         .filter((el) => !el.disabled && !el.readOnly && isShownControl(el))
-        .filter((el) => !blocks.some((b) => b.el.contains(el)));
+        .filter((el) => !blocks.some((b) => b.el.contains(el)))
+        // 侧栏目录、AI 对话框里的输入框不是题目：雨课堂 AI 工作台练习页把左侧课程目录的
+        // 搜索框当成填空题，整段目录文字当题干发给模型（2026-12-10 用户 1974921265）。
+        // 这类框一旦被填还会触发页面自己的搜索/AI 对话，必须排除。
+        .filter((el) => !(el.closest && el.closest(
+          'aside, nav, [class*="catalog"], [class*="directory"], [class*="outline"], [class*="sidebar"], [class*="chat"], [class*="dialog"]'
+        )))
+        .filter((el) => {
+          const hint = String(el.getAttribute("placeholder") || "") + " " + String(el.getAttribute("aria-label") || "");
+          return !/问|搜索|查找|消息|发送|回复|聊天/.test(hint);
+        });
       const seen = new Set();
       for (const input of textInputs) {
         let host = input.parentElement;
@@ -31341,7 +31968,14 @@ const XS_EXT = (() => {
         if (block.kind === "click") block.type = /多选|多项选择|不定项/.test(block.title) ? "多选" : "单选";
         else if (block.type === "单选" && /多选|多项选择|不定项/.test(block.title)) block.type = "多选";
       }
-      return blocks.sort(blockOrder);
+      // 目录/课程大纲被上溯成了一道填空题：题干里出现「完成度 54.97%」这类进度字样，
+      // 同时还夹着「视频/课件/图文」目录项，就不是题（2026-12-10 雨课堂 AI 工作台练习页）。
+      // 只丢这种整段目录样子的填空块，选择题和普通填空题不受影响。
+      const kept = blocks.filter((block) => !(block.kind === "input"
+        && /完成度\s*\d/.test(block.title || "")
+        && /目录|视频|课件|图文/.test(block.title || "")));
+      kept.sort(blockOrder);
+      return kept;
     };
 
     // 答案匹配选项：先按字母，再按文字包含，避免选项文字有前后缀时匹配不上
@@ -32205,15 +32839,45 @@ const XS_EXT = (() => {
     const XTZX_QUIZ_TYPES = { 1: "单选题", 2: "多选题", 3: "单选题", 4: "填空题", 5: "简答题", 6: "判断题" };
     const xtzxQuizType = (q) => XTZX_QUIZ_TYPES[q && q.type] || "单选题";
     // 判断题接口只有 true/false 两个空选项，页面上显示的是对/错，这里补成后端和模型都认的文字
-    const xtzxQuizOptions = (q) => ((q && q.content && q.content.Options) || []).map((o, i) => {
-      let text = xtzxHtmlText(o.value);
-      if (!text) text = String(o.key) === "true" ? "对" : String(o.key) === "false" ? "错" : "";
-      return {
-        src: o,
-        text,
-        letter: /^[A-H]$/i.test(String(o.key || "")) ? String(o.key).toUpperCase() : String.fromCharCode(65 + i)
-      };
-    });
+    // 平台有时把两个选项的正文放在一个 value 里（文本里带多个字母标号，如
+    // 「推动…做大。E.坚持…」），页面会拆成两个选项显示；整体取文本发出去会少一个选项，
+    // 模型答案里的后一个字母会被后端判「答案与页面选项对不上」。按标号拆成独立选项。
+    const xtzxQuizOptions = (q) => {
+      const raw = ((q && q.content && q.content.Options) || []);
+      const out = [];
+      raw.forEach((o, i) => {
+        let text = xtzxHtmlText(o.value);
+        if (!text) text = String(o.key) === "true" ? "对" : String(o.key) === "false" ? "错" : "";
+        const baseLetter = /^[A-H]$/i.test(String(o.key || "")) ? String(o.key).toUpperCase() : String.fromCharCode(65 + i);
+        const marks = [...String(text).matchAll(/[A-H][.、．)）]/gi)];
+        const pushSeg = (seg, ch, src) => {
+          if (!String(seg || "").trim()) return;
+          out.push({ src, text: String(seg).trim(), letter: ch });
+        };
+        if (marks.length >= 2) {
+          // 开头标号之前的正文（如「xxx。D.yyy。E.zzz」里的 xxx）先按原字母单独占一项
+          if (marks[0].index > 0) pushSeg(String(text).slice(0, marks[0].index), baseLetter, o);
+          marks.forEach((mk, k) => {
+            const ch = String(mk[0][0]).toUpperCase();
+            const start = mk.index + mk[0].length;
+            const end = k + 1 < marks.length ? marks[k + 1].index : String(text).length;
+            const seg = String(text).slice(start, end).replace(/^\s+/, "");
+            pushSeg(seg, ch, k === 0 && marks[0].index === 0 ? o : Object.assign({}, o, { key: ch }));
+          });
+          return;
+        }
+        if (marks.length === 1 && !/^\s*[A-H][.、．)）]/i.test(String(text))) {
+          // 文本中间带一个标号（「xxx。E.yyy」）：拆成两段，第一段用原字母，第二段用标号字母
+          const mk = marks[0];
+          const ch = String(mk[0][0]).toUpperCase();
+          pushSeg(String(text).slice(0, mk.index), baseLetter, o);
+          pushSeg(String(text).slice(mk.index + mk[0].length), ch, Object.assign({}, o, { key: ch }));
+          return;
+        }
+        out.push({ src: o, text, letter: baseLetter });
+      });
+      return out;
+    };
     const xtzxQuizQid = (q, i) => String(
       (q && q.problem_id) || (q && q.content && q.content.ProblemID) || ("idx-" + i)
     );
@@ -34511,6 +35175,24 @@ const XS_EXT = (() => {
       }
       const auto = !!(opts && opts.auto);
       if (state.running) return;
+      // 雨课堂 AI 工作台练习页（/ai-workspace/lms-graph/.../exercise）走的是通用结构，
+      // 不在作业浮层（.container-problem）和自测页那两条专用流程里，加密字体没人还原：
+      // 题干和选项读出来是假字，模型只能瞎猜还白花额度（2026-12-10 用户 1974921265）。
+      // 这里在发题前统一还原一次；还原不了就不答，把现场报回后台。
+      if (/(^|\.)yuketang\.cn$/i.test(location.hostname) && !isYktQuizPage() && !isYktAiQuizPage()) {
+        try {
+          const prep = await yktPrepareGenericPage();
+          // 只认题目区里还没还原的加密字：页面别处（页脚、提示）解不出来不阻塞答题
+          if (prep.leftEncrypted > 0 || prep.styled.unresolved > 0) {
+            log(prep.fontsOk
+              ? "雨课堂：题目文字是加密字体但没能还原（字库对不上），为避免拿乱码搜答案，本轮先跳过"
+              : "雨课堂：题目文字是加密字体，还原组件没加载成功，请刷新页面再试", "warning");
+            yktReportFontIssue(prep.fontsOk, { total: prep.decoded.total, remaining: prep.leftEncrypted }, prep.styled);
+            return;
+          }
+          if (prep.decoded.decoded > 0 || prep.styled.decoded > 0) log("雨课堂：已还原题目中的加密字体");
+        } catch (_) {}
+      }
       // 一卷一报由调用方决定是否上报（opts.reportSummary）：
       // 自动补答的中间轮不报，只有 autoExamTick 判定不再重试的那轮才报；
       // 这里不能自己读 examNextAt——它在 start() 返回之后才被置成 Infinity，当时读到的还是旧值
@@ -34745,7 +35427,78 @@ const XS_EXT = (() => {
     };
     // 国开测验入口页（规则页）：题目要点了「开始答题」才渲染，脚本不会自动点就等于卡住。
     // 自动答题开启时先点「开始答题」进入作答页，之后由 autoExamTick 接管。
-    const ouchnExamStart = { at: 0, busy: false };
+    const ouchnExamStart = { at: 0, busy: false, entryClicked: "", noted: /* @__PURE__ */ new Set() };
+    // 国开形考允许多次作答：交过卷的入口页还会出现「开始答题（再答一次）」。
+    // 自动点它会生成新的一次提交（用户实测同一份交了两次、后一份交了四次），
+    // 所以交过卷的形考记在本标签页里，不再自动进考场，并接着去下一个任务。
+    const OUCHN_EXAM_DONE_KEY = "xs-ouchn-exam-done";
+    const ouchnExamDoneMap = () => {
+      try {
+        const map = JSON.parse(sessionStorage.getItem(OUCHN_EXAM_DONE_KEY) || "{}");
+        const out = {};
+        for (const key of Object.keys(map || {})) {
+          if (Number(map[key]) && Date.now() - Number(map[key]) < 7 * 24 * 3600e3) out[String(key)] = Number(map[key]);
+        }
+        return out;
+      } catch (e) {
+        return {};
+      }
+    };
+    const ouchnMarkExamDone = (id) => {
+      if (!id) return;
+      try {
+        const map = ouchnExamDoneMap();
+        map[String(id)] = Date.now();
+        sessionStorage.setItem(OUCHN_EXAM_DONE_KEY, JSON.stringify(map));
+      } catch (e) {
+      }
+    };
+    // 交卷页的停留时间与提示只记一次，避免每 2 秒刷日志
+    let ouchnExamSubmitPage = "";
+    let ouchnExamSubmitAt = 0;
+    // 「返回测试」的点击节流：点完页面没立刻跳转时别每 2 秒再点一次
+    let ouchnExamBackAt = 0;
+    const ouchnExamAdvance = { at: 0 };
+    // 交卷后平台会停在答题情况页（#/submission/<提交id>，页面上有「返回测试」「试卷得分」）。
+    // 这页既不是答题页也不是入口页，点「返回测试」才能回到测试页/入口继续后面的任务。
+    const ouchnBackToTestBtn = () => {
+      try {
+        const list = Array.from(document.querySelectorAll("a, button, [role=button], span, div"))
+          .filter((el) => isVisibleEl(el) && /返回测试|返回答题|回到测试|返回试卷|back to test/i.test(TEXT(el)));
+        const clickable = list.filter((el) => {
+          const tag = String(el.tagName || "").toLowerCase();
+          if (tag === "a" || tag === "button" || el.getAttribute("role") === "button") return true;
+          if (el.getAttribute("onclick") || el.getAttribute("ng-click")) return true;
+          return String(el.className || "").split(/\s+/).some((t) => /^(btn|button)(-|$)/.test(t));
+        });
+        // 外层容器也会带上按钮文字，取文字最短的那个才是按钮本身
+        clickable.sort((a, b) => TEXT(a).trim().length - TEXT(b).trim().length);
+        return clickable[0] || null;
+      } catch (e) {
+        return null;
+      }
+    };
+    // 交过卷后别再停在入口页：打开下一个没完成的任务；找不到就回课程总览重新排
+    const ouchnAdvanceAfterExam = async (activityId) => {
+      if (Date.now() - ouchnExamAdvance.at < 15000) return;
+      ouchnExamAdvance.at = Date.now();
+      const watch = typeof xsWatch !== "undefined" ? xsWatch : null;
+      try {
+        if (watch && watch.nextGlobal && activityId) {
+          const next = await watch.nextGlobal(activityId);
+          if (next && watch.open(next)) {
+            log(`这份形考已经交过卷，接着打开「${next.title || next.id}」`);
+            return;
+          }
+        }
+      } catch (e) {
+      }
+      const courseId = (String(location.pathname || "").match(/\/course\/(\d+)/) || [])[1];
+      if (courseId) {
+        log("这份形考已经交过卷，返回课程继续后面的任务");
+        location.assign(`/course/${courseId}/ng#/`);
+      }
+    };
     const ouchnExamStartTick = async () => {
       if (ouchnExamStart.busy) return;
       if (!useSettingStore().config.basicConfig.autoAnswer.value) return;
@@ -34753,6 +35506,34 @@ const XS_EXT = (() => {
       if (!/#\/exam\//.test(String(location.hash || ""))) return;
       // 已经进入作答页（有题目节点）就交给 autoExamTick，别重复点
       if (isOuchnExamPage()) return;
+      const examId = (String(location.hash || "").match(/#\/exam\/(\d+)/) || [])[1] || "";
+      if (examId) {
+        try {
+          sessionStorage.setItem("xs-ouchn-exam-current", String(examId));
+          sessionStorage.setItem("xs-ouchn-exam-current-at", String(Date.now()));
+        } catch (e) {
+        }
+      }
+      // 入口页出现「最后交卷时间」「再答一次」：这份形考已经交过卷。
+      // 这时再点「开始答题」就是又提交一份，必须停手并接着看下一个任务。
+      let submitted = (examId && ouchnExamDoneMap()[String(examId)])
+        || /最后交卷时间|是否再答一次|再答一次/.test(TEXT(document.body));
+      // 再向整门课程数据确认一次（页面数据可能还没渲染出来）
+      if (!submitted && examId && typeof xsWatch !== "undefined" && xsWatch && xsWatch.examDone) {
+        try {
+          submitted = !!(await xsWatch.examDone(examId));
+        } catch (e) {
+        }
+      }
+      if (submitted) {
+        ouchnMarkExamDone(examId);
+        if (examId && !ouchnExamStart.noted.has(String(examId))) {
+          ouchnExamStart.noted.add(String(examId));
+          log("这份形考已经交过卷，不再重新答题");
+        }
+        await ouchnAdvanceAfterExam(examId);
+        return;
+      }
       if (Date.now() - ouchnExamStart.at < 5000) return;
       const dialogOf = (el) => el && el.closest
         ? el.closest("[class*=dialog], [class*=modal], [class*=popup], [class*=layer], .reveal-modal")
@@ -34796,8 +35577,13 @@ const XS_EXT = (() => {
         ? pickClickable(candidates.filter((el) => inDialog(el)))
         : pickClickable(candidates.filter((el) => !inDialog(el)));
       if (!btn) return;
+      // 入口上的「开始答题」只点一次：国开可能在新窗口里开考，本页还停在入口，
+      // 定时器继续点就会又开一次、又交一份。弹窗里的确认按钮不受这个限制。
+      const entryClick = !inDialog(btn);
+      if (entryClick && examId && ouchnExamStart.entryClicked === examId) return;
       ouchnExamStart.at = Date.now();
       ouchnExamStart.busy = true;
+      if (entryClick) ouchnExamStart.entryClicked = examId;
       try {
         btn.click();
         log(`已点击「${TEXT(btn).trim().slice(0, 12)}」进入答题`);
@@ -35270,6 +36056,9 @@ const XS_EXT = (() => {
     // 翻页或交卷交给用户点，脚本只负责把题读懂、把答案点上。
     const YKT_LOOKUP_URL = "https://xs.openget.cn/libs/ttf-ykt/table.json";
     const yktFontState = { lookup: null, lookupAt: 0, fonts: {}, tables: {}, built: {}, failed: {}, loading: null, loadingFonts: null };
+    // 已经还原过的节点用 data 属性留个记号：按字体名再扫时跳过它和它的祖先，
+    // 否则父元素会把已经变回真字的文字再当假字查一次表
+    const YKT_DECODED_MARK = "data-xs-ykt-done";
     const yktRequest = (url, responseType) => new Promise((resolve, reject) => {
       if (typeof GM_xmlhttpRequest === "function") {
         GM_xmlhttpRequest({
@@ -35504,6 +36293,7 @@ const XS_EXT = (() => {
           if (changed) decoded += 1;
           // 类名去掉后用正常字体显示还原后的文字；页面重新渲染会再加回来，下一轮再解
           try { el.classList.remove("xuetangx-com-encrypted-font"); } catch (_) {}
+          try { el.setAttribute(YKT_DECODED_MARK, "1"); } catch (_) {}
         }
       });
       // 只有答题区里的加密字会影响读题；页面其他位置（课程名、页脚）解不出来不阻塞作答
@@ -35513,6 +36303,160 @@ const XS_EXT = (() => {
         remaining = scope ? scope.querySelectorAll(".xuetangx-com-encrypted-font").length : 0;
       } catch (_) {}
       return { total: els.length, remaining, decoded };
+    };
+    // 有些页面的加密字没有 .xuetangx-com-encrypted-font 类，只把 font-family 换成了加密字体。
+    // 按元素实际使用的字体把这类文字找出来，用同一套字表逐字还原；
+    // 返回没解出来的汉字数量，由调用方决定是跳过还是照常发题。
+    // （2026-12-10 雨课堂 AI 工作台练习页：题干和选项是假字，模型只能瞎猜）
+    const yktDecodeStyledIn = (scope) => {
+      if (!Object.keys(yktFontState.fonts).length) return { total: 0, decoded: 0, unresolved: 0 };
+      const faces = yktFontFaces();
+      const familyUrl = {};
+      faces.forEach((row) => { if (row.family) familyUrl[row.family] = row.url; });
+      let all = [];
+      try { all = Array.from((scope || document).querySelectorAll("*")); } catch (_) {}
+      if (all.length > 6000) all = all.slice(0, 6000);
+      const els = [];
+      all.forEach((el) => {
+        try {
+          if (el.closest && el.closest("script, style, noscript, svg")) return;
+          if (el.hasAttribute && el.hasAttribute(YKT_DECODED_MARK)) return;
+          // 后代已经还原过：再解父元素会把真字当假字查表
+          if (el.querySelector && el.querySelector("[" + YKT_DECODED_MARK + "]")) return;
+          const family = String(getComputedStyle(el).fontFamily || "").split(",")[0].replace(/['"]/g, "").trim().toLowerCase();
+          const url = family && familyUrl[family];
+          if (url && yktFontState.fonts[url]) els.push(el);
+        } catch (_) {}
+      });
+      if (!els.length) return { total: 0, decoded: 0, unresolved: 0 };
+      // 命中元素太多说明整页都挂了加密字体，截断防止节点两两比对的耗时失控
+      if (els.length > 400) els.length = 400;
+      // 父元素和子元素都命中时只处理最内层：解父元素会连子元素的文字一起换掉，
+      // 再解子元素就变成拿真字去查假字表，容易二次乱码和误报
+      const leaves = els.filter((el) => !els.some((other) => other !== el && el.contains(other)));
+      if (!leaves.length) return { total: 0, decoded: 0, unresolved: 0 };
+      const urls = Object.keys(yktFontState.fonts);
+      const readText = (el) => {
+        const parts = [];
+        const walk = (node) => {
+          if (node.nodeType === 3) { parts.push(String(node.nodeValue || "")); return; }
+          if (node.nodeType !== 1 && node.nodeType !== 11) return;
+          Array.prototype.forEach.call(node.childNodes || [], walk);
+        };
+        walk(el);
+        return parts.join("");
+      };
+      const texts = leaves.map(readText);
+      const codeSet = {};
+      texts.forEach((text) => { for (const ch of text) codeSet[ch.codePointAt(0)] = 1; });
+      const codes = Object.keys(codeSet).map(Number);
+      urls.forEach((url) => yktBuildTable(url, codes));
+      const tables = urls.map((url) => ({ url, table: yktFontState.tables[url] })).filter((row) => row.table && Object.keys(row.table).length);
+      if (!tables.length) {
+        const han = texts.filter((text) => /[㐀-鿿豈-﫿]/.test(text)).length;
+        return { total: leaves.length, decoded: 0, unresolved: han };
+      }
+      let decoded = 0;
+      let unresolved = 0;
+      leaves.forEach((el, index) => {
+        const text = texts[index];
+        // 选表和 yktDecodeVisible 一致：先按元素字体名，单份字体直接用，多份时命中数必须唯一领先
+        let table = null;
+        try {
+          const family = String((getComputedStyle(el).fontFamily || "")).split(",")[0].replace(/['"]/g, "").trim().toLowerCase();
+          const face = faces.find((row) => row.family === family);
+          if (face) {
+            const hit = tables.find((row) => row.url === face.url);
+            if (hit) table = hit.table;
+          }
+        } catch (_) {}
+        if (!table && tables.length === 1) table = tables[0].table;
+        if (!table && tables.length > 1) {
+          let bestRows = [];
+          let bestHits = 0;
+          tables.forEach((row) => {
+            let hits = 0;
+            for (const ch of text) { if (row.table[ch.codePointAt(0)]) hits += 1; }
+            if (hits > bestHits) { bestHits = hits; bestRows = [row]; }
+            else if (hits === bestHits && hits > 0) bestRows.push(row);
+          });
+          if (bestHits > 0 && bestRows.length === 1) table = bestRows[0].table;
+        }
+        if (!table) {
+          if (/[㐀-鿿豈-﫿]/.test(text)) unresolved += 1;
+          return;
+        }
+        let changed = false;
+        const walk = (node) => {
+          if (node.nodeType === 3) {
+            const raw = String(node.nodeValue || "");
+            let out = "";
+            for (const ch of raw) {
+              const target = table[ch.codePointAt(0)];
+              if (target) out += String.fromCodePoint(target);
+              else {
+                out += ch;
+                if (/[㐀-鿿豈-﫿]/.test(ch)) unresolved += 1;
+              }
+            }
+            if (out !== raw) { node.nodeValue = out; changed = true; }
+            return;
+          }
+          if (node.nodeType !== 1 && node.nodeType !== 11) return;
+          Array.prototype.forEach.call(node.childNodes || [], walk);
+        };
+        try { walk(el); } catch (_) {}
+        if (changed) decoded += 1;
+        try { el.setAttribute(YKT_DECODED_MARK, "1"); } catch (_) {}
+      });
+      return { total: leaves.length, decoded, unresolved };
+    };
+    // 通用页面（雨课堂 AI 工作台练习页等）答题前的字体还原：同一时刻只跑一次，
+    // 定时器和用户点击同时触发时共用同一个 Promise，避免重复解码同一批节点。
+    let yktPreparePending = null;
+    const yktPrepareGenericPage = async () => {
+      if (yktPreparePending) return yktPreparePending;
+      yktPreparePending = (async () => {
+        const fontsOk = await yktEnsureFonts();
+        const decoded = yktDecodeVisible();
+        const styled = fontsOk ? yktDecodeStyledIn(document.body) : { total: 0, decoded: 0, unresolved: 0 };
+        let leftEncrypted = 0;
+        try { leftEncrypted = document.body.querySelectorAll(".xuetangx-com-encrypted-font").length; } catch (_) {}
+        return { fontsOk, decoded, styled, leftEncrypted };
+      })();
+      try { return await yktPreparePending; } finally { yktPreparePending = null; }
+    };
+    // 字体没还原成功时把现场报回后台：后台能看到是字库对不上还是还原组件没加载，
+    // 而不是只看到一个「答错」的结果（2026-12-10 用户要求这类要上报）。
+    const yktFontIssueReported = {};
+    const yktReportFontIssue = (fontsOk, decoded, styled) => {
+      try {
+        const key = String(location.pathname || "") + "|" + String(location.search || "");
+        if (yktFontIssueReported[key]) return;
+        yktFontIssueReported[key] = 1;
+        let dom = "";
+        try {
+          const root = document.querySelector("section.problem-common__main, .problem-common, .container-problem") || document.body;
+          dom = String((root && root.innerHTML) || "").replace(/\s+/g, " ").slice(0, 3000);
+        } catch (_) {}
+        reportPageIssue({
+          page_type: "ykt-ai",
+          stage: "parse",
+          reason_code: "ykt_font_undecodable",
+          selector: ".xuetangx-com-encrypted-font / @font-face",
+          expected: "雨课堂加密字体能还原成正常题干再发题",
+          found: {
+            fonts_loaded: !!fontsOk,
+            font_files: Object.keys(yktFontState.fonts).length,
+            encrypted_nodes: (decoded && decoded.total) || 0,
+            remaining: (decoded && decoded.remaining) || 0,
+            styled_nodes: (styled && styled.total) || 0,
+            styled_unresolved: (styled && styled.unresolved) || 0,
+            snippet: dom
+          },
+          nodes: []
+        });
+      } catch (_) {}
     };
     // ===== 雨课堂整卷接口：一次拿到全部题目 =====
     // 新版作业/考试页会请求 /mooc-api/v1/lms/exercise/get_exercise_list/{exerciseId}/{classroomId}/，
@@ -36211,6 +37155,41 @@ const XS_EXT = (() => {
       if (examBusy || state.running || state.pick) return;
       // 国开测验入口页：先点「开始答题」进入作答页，还没进作答页就等下一轮
       if (isOuchnHost()) {
+        if (!/#\/exam\//.test(String(location.hash || ""))) ouchnExamStart.entryClicked = "";
+        if (!/#\/submiss/i.test(String(location.hash || "")) && ouchnExamSubmitPage) {
+          ouchnExamSubmitPage = "";
+          ouchnExamSubmitAt = 0;
+        }
+        // 交卷后停在答题情况页（#/submission/<提交id>）：试卷已经交上去了，不能再当成
+        // 答题页重扫、重填、反复找交卷按钮。先记这份形考已完成，能点「返回测试」
+        // 就点回测试页（入口页会认出已交卷再接着做下一个任务）；点不到再直接推进。
+        if (/#\/submiss/i.test(String(location.hash || "")) && useSettingStore().config.basicConfig.autoAnswer.value) {
+          let actId = "";
+          try {
+            const at = Number(sessionStorage.getItem("xs-ouchn-exam-current-at") || 0);
+            if (at && Date.now() - at < 4 * 3600e3) actId = sessionStorage.getItem("xs-ouchn-exam-current") || "";
+          } catch (e) {
+          }
+          if (actId) ouchnMarkExamDone(actId);
+          if (ouchnExamSubmitPage !== location.hash) {
+            ouchnExamSubmitPage = location.hash;
+            ouchnExamSubmitAt = Date.now();
+            log("试卷已提交，停在了答题情况页");
+          }
+          const backBtn = ouchnBackToTestBtn();
+          if (backBtn && Date.now() - ouchnExamBackAt > 15000) {
+            ouchnExamBackAt = Date.now();
+            try {
+              backBtn.click();
+              log("已点「返回测试」回到测试页");
+              return;
+            } catch (e) {
+            }
+          }
+          // 找不到返回按钮或点了没反应：停留几秒后直接去下一个任务
+          if (Date.now() - ouchnExamSubmitAt > 5000) await ouchnAdvanceAfterExam(actId);
+          return;
+        }
         await ouchnExamStartTick();
         if (!isOuchnExamPage()) return;
       } else if (!isOuchnExamPage()) return;
@@ -36403,6 +37382,8 @@ const XS_EXT = (() => {
       booted = true;
       // 国开考试页没有独立路由，进入后由这里负责发现并自动作答
       startExamWatcher();
+      // 判分采集：交卷后停在查看答案/成绩页时读逐题对错上报
+      try { startScoreWatcher(); } catch (_) {}
       setTimeout(() => { try { scan(true); } catch (_) {} }, 2500);
       setTimeout(() => { try { scan(true); } catch (_) {} }, 6000);
     };
@@ -36704,7 +37685,9 @@ const XS_EXT = (() => {
       pageWin.__xsPageCaptureInstalled = 1;
 
       const MAX_RECORDS = 10;
-      const MAX_SAMPLE = 8000;
+      // 整卷 JSON 常上万字符：8000 只够看到前一两题，18 题的作业后半截的题型/字段全丢。
+      // 后端单条样本允许 12 万字符，这里放到 2 万，够看到多题型结构，又不会让回传体积失控。
+      const MAX_SAMPLE = 20000;
       const records = [];
       const seenUrls = new Set();
       const TOPIC_RE = /(question|subject|exercise|homework|paper|answer|item|题目|试题|作业|选项)/i;
@@ -36785,6 +37768,9 @@ const XS_EXT = (() => {
         const text = String(body || "");
         if (text.length < 40) return;
         const u = String(url || "").slice(0, 200);
+        // 雨课堂 AI 工作台的讨论区/帖子页不是作业页，接口里的课程信息也不含题目，
+        // 不进样本采集（2026-12-08 讨论区页面 36 条无效回传）。
+        if (/ai-workspace\/[^/]+\/forum\//i.test(u)) return;
         if (!TOPIC_RE.test(u + text.slice(0, 800))) return;
         // 2026-11-23：只看关键词会把「课程学习权限」这类接口也收进来（正文里带
         // hasEndHomework 就命中了 homework），回传的数据完全没法用来适配。
@@ -36795,8 +37781,12 @@ const XS_EXT = (() => {
         // （2026-12-07 haha01 一天 25 条）。排掉视频/进度/考试列表接口，并收紧到真正的题目字段。
         // 中国大学 MOOC 的 AI 学习助手聊天记录带 "answer" 字段但不是题目（2026-12-07 Dynamic 样本），也排掉
         if (/queryLearningItem|learningTime|saveVideoLearn|videoLearn|playRecord|studyRecord|getExamList|getImageSettingInfo|SettingInfo|moocAiChat|AiChatAndChatRecordList|getAiChat/i.test(u)) return;
-        const questionBodyRe = /(?:^|[{,]\s*)"(?:options?|optionList|option_list|questionContent|questionTitle|questions?|subjects?|stem|choices?)"\s*:/i;
-        if (!questionBodyRe.test(text.slice(0, 4000))) return;
+        const questionBodyRe = /(?:^|[{,]\s*)"(?:options?|optionList|option_list|questionContent|questionTitle|subjects?|stem|choices?)"\s*:/i;
+        // "questions" 必须是数组/对象才算题目数据：雨课堂课程信息里
+        // settings.questions 只是一个布尔开关（true），旧正则会把整段课程信息当题目回传，
+        // 讨论区页面刷出几十条「未支持平台已回传题目数据」（2026-12-08 lv/haha01 36 条）。
+        const questionListRe = /(?:^|[{,]\s*)"questions?"\s*:\s*[\[{]/i;
+        if (!questionBodyRe.test(text.slice(0, 4000)) && !questionListRe.test(text.slice(0, 4000))) return;
         // 配置类响应（用户协议、隐私政策、课程权限）不是题目：mooc/mskt 这类平台常在
         // 非答题页误触发（2026-11-25~28 上报里抓到过 eula 和 getLearnModeRightsDto）
         if (/(AGREEMENT|eula|privacy|用户协议|隐私政策)/i.test(text.slice(0, 2000))) return;
