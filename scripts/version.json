@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.3.2",
+        "version": "6.3.3",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.3.2 超星任务点 iframe 恢复；智慧树分页错位；雨课堂假字；学堂在线合并选项；国开交卷后继续；新增答题正确率统计"
+        "changelog": "v6.3.3 新增华医网/举名教育/河南继续医学教育；雨课堂练习页连续作答；正确率统计修复；超星任务点恢复；智慧职教 SPOC 作业答题"
     },
     "xueshen-gf": {
-        "version": "6.3.2",
+        "version": "6.3.3",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.3.2 超星任务点 iframe 恢复；智慧树分页错位；雨课堂假字；学堂在线合并选项；国开交卷后继续；新增答题正确率统计"
+        "changelog": "v6.3.3 新增华医网/举名教育/河南继续医学教育；雨课堂练习页连续作答；正确率统计修复；超星任务点恢复；智慧职教 SPOC 作业答题"
     }
 }
