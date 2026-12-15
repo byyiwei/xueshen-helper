@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.3.3",
+        "version": "6.3.4",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.3.3 新增华医网/举名教育/河南继续医学教育；雨课堂练习页连续作答；正确率统计修复；超星任务点恢复；智慧职教 SPOC 作业答题"
+        "changelog": "v6.3.4 U校园视听说新课件：视频/听力音频播放、字幕优先、排序匹配与多选题、自动提交与章节推进优化"
     },
     "xueshen-gf": {
-        "version": "6.3.3",
+        "version": "6.3.4",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.3.3 新增华医网/举名教育/河南继续医学教育；雨课堂练习页连续作答；正确率统计修复；超星任务点恢复；智慧职教 SPOC 作业答题"
+        "changelog": "v6.3.4 U校园视听说新课件：视频/听力音频播放、字幕优先、排序匹配与多选题、自动提交与章节推进优化"
     }
 }

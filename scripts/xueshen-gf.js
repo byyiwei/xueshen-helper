@@ -2,14 +2,14 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.3.3
+// @version      6.3.4
 // @updateURL    https://xs.openget.cn/scripts/xueshen-gf.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-gf.user.js
 // @author       IPYIWEI
-// @keywords     超星学习通,知到智慧树,学习通,超星,学习通助手,chaoxing,chaoxing.com,智慧树,知到,智慧树助手,zhihuishu,zhihuishu.com,免费刷课,免费搜题,免费答题,XS 网课助手,学神助手,网课助手,网课脚本,刷课,自动刷课,刷课脚本,视频倍速,题库,搜题,AI答题,作业,考试,网课答案,青书,青书学堂,qingshuxuetang,qingshuxuetang.com,出头,出头科技,superchutou,superchutou.com,雨课堂,雨课堂助手,yuketang,yuketang.cn,云班课,云班课助手,mosoteach,mosoteach.cn,智慧职教,职教云,智慧职教云,icve,icve.com.cn,国家开放大学,国开,国开在线,ouchn,ouchn.cn,中国大学MOOC,中国大学mooc,慕课,icourse163,icourse163.org,U校园,U校园助手,unipus,unipus.cn,学堂在线,学堂在线助手,xuetangx,xuetangx.com,绎通云,绎通,ytccr,ytccr.com,山东专技,山东专技教育,treewises,treewises.com,西财在线,西南财经大学,swufe,swufe-online.com,安全微伴,weiban,weiban.mycourse.cn,mycourse.cn,优学院,ulearning,ulearning.cn,酷学院,coolcollege,coolcollege.cn,pro.coolcollege.cn,网梯,webtrn,webtrn.cn,西安理工大学继续教育,xaut.windf.cn,windf.cn,华医网,华医,91huayi,91huayi.com,举名教育,举名,jumingedu,jumingedu.com,河南继续医学教育,河南省继续医学教育,继续医学教育,henanyixue,henanyixue.com
-// @description  超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、景德镇 o-learn、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院、酷学院、网梯（西安理工大学继续教育 xaut.windf.cn）、华医网、举名教育、河南继续医学教育｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
-// @description:zh-CN 超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院（ulearning.cn）、酷学院（coolcollege.cn）、网梯（webtrn.cn，西安理工大学继续教育 xaut.windf.cn）、华医网（91huayi.com）、举名教育（jumingedu.com）、河南继续医学教育（henanyixue.com）｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
-// @description:en  XS Course Assistant: auto watch, auto answer and free question bank search for Chaoxing, Zhihuishu, U Campus, XuetangX, Webtrn (webtrn.cn), Huayi (91huayi.com), Juming Education (jumingedu.com), Henan CME (henanyixue.com) and more.
+// @keywords     超星学习通,知到智慧树,学习通,超星,学习通助手,chaoxing,chaoxing.com,智慧树,知到,智慧树助手,zhihuishu,zhihuishu.com,免费刷课,免费搜题,免费答题,XS 网课助手,学神助手,网课助手,网课脚本,刷课,自动刷课,刷课脚本,视频倍速,题库,搜题,AI答题,作业,考试,网课答案,青书,青书学堂,qingshuxuetang,qingshuxuetang.com,出头,出头科技,superchutou,superchutou.com,雨课堂,雨课堂助手,yuketang,yuketang.cn,云班课,云班课助手,mosoteach,mosoteach.cn,智慧职教,职教云,智慧职教云,icve,icve.com.cn,国家开放大学,国开,国开在线,ouchn,ouchn.cn,中国大学MOOC,中国大学mooc,慕课,icourse163,icourse163.org,U校园,U校园助手,unipus,unipus.cn,学堂在线,学堂在线助手,xuetangx,xuetangx.com,绎通云,绎通,ytccr,ytccr.com,山东专技,山东专技教育,treewises,treewises.com,西财在线,西南财经大学,swufe,swufe-online.com,安全微伴,weiban,weiban.mycourse.cn,mycourse.cn,优学院,ulearning,ulearning.cn,酷学院,coolcollege,coolcollege.cn,pro.coolcollege.cn,网梯,webtrn,webtrn.cn,西安理工大学继续教育,xaut.windf.cn,windf.cn,华医网,华医,91huayi,91huayi.com,举名教育,举名,jumingedu,jumingedu.com,hwonline,hwonline.jumingedu.com,举名教育新版,河南继续医学教育,河南省继续医学教育,河南公需课,河南继续教育公需课,继续医学教育,henanyixue,henanyixue.com,yuancheng,yuancheng.henanyixue.com,公需课,zjooc,zjooc.cn,浙江在线开放课程
+// @description  超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、景德镇 o-learn、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院、酷学院、网梯（西安理工大学继续教育 xaut.windf.cn）、华医网、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
+// @description:zh-CN 超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院（ulearning.cn）、酷学院（coolcollege.cn）、网梯（webtrn.cn，西安理工大学继续教育 xaut.windf.cn）、华医网（91huayi.com）、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
+// @description:en  XS Course Assistant: auto watch, auto answer and free question bank search for Chaoxing, Zhihuishu, U Campus, XuetangX, Webtrn (webtrn.cn), Huayi (91huayi.com), Juming Education (jumingedu.com / hwonline.jumingedu.com), Henan CME (henanyixue.com / yuancheng.henanyixue.com, incl. public courses), Zhejiang Online Open Course (zjooc.cn) and more.
 // @homepageURL  https://xs.openget.cn/
 // @supportURL   https://xs.openget.cn/user.html
 // @license      All Rights Reserved
@@ -17,6 +17,11 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.4 (2026-12-15)
+// @changelog    1. U 校园视听说新课件页：课件视频和听力音频自动播放，视频字幕自动交给 AI
+// @changelog    2. U 校园新增排序匹配题、多选题自动作答，判断题、选词填空、段落匹配、听力填空和简答题继续支持
+// @changelog    3. U 校园题目上下文补充题目要求和生词提示，答题更准
+// @changelog    4. U 校园自动提交更稳：过滤已关闭的旧弹窗，已完成章节直接跳下一节，上传/录音等手动任务自动跳过
 // @changelog    v6.3.3 (2026-12-12)
 // @changelog    1. 新增华医网、举名教育、河南继续医学教育：视频助手与考试自动填答，默认不交卷
 // @changelog    2. 雨课堂 AI 工作台练习页：自动识别题目并填当前题，提交后换题继续答
@@ -143,6 +148,7 @@
 // @match        *://*.91huayi.com/*
 // @match        *://*.jumingedu.com/*
 // @match        *://*.henanyixue.com/*
+// @match        *://*.zjooc.cn/*
 // @require      https://cdn.jsdelivr.net/npm/vue@3.4.31/dist/vue.global.prod.js
 // @require      https://cdn.jsdelivr.net/npm/vue-demi@0.14.7/lib/index.iife.js
 // @require      data:application/javascript,window.Vue%3DVue%3B
@@ -2172,6 +2178,7 @@
         dom: "li:" + domCount("li") + " img:" + domCount("img") + " iframe:" + domCount("iframe"),
         body_cls: clipDiagText((doc.body && doc.body.className) || "", 120),
         image_sources: clipDiagText((infoObj.image_sources || []).join(" | "), 1200),
+        http_status: clipDiagText(infoObj.http_status || "", 1200),
         error: clipDiagText(infoObj.error || "", 300)
       },
       nodes: question && question.element ? [question.element] : [],
@@ -2680,11 +2687,13 @@
     return result;
   }
   // 哪些平台有哪些能力：设置页按当前平台过滤，没这个功能的平台不显示对应设置
-  const ANSWER_PLATFORM_KEYS = ["cx", "zhs", "qs", "ct", "jdz", "ouchn", "xtzx", "uschool", "wlxy", "ulearning", "weiban"];
+  // 有自动答题能力的平台：设置里的答题模式、匹配方式、搜题间隔、自动答题等对它们显示；
+  // 绎通云、山东专技、西财在线目前只有视频助手，不放进来。
+  const ANSWER_PLATFORM_KEYS = ["cx", "zhs", "qs", "ct", "jdz", "ykt", "mskt", "icve", "ouchn", "mooc", "uschool", "xtzx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc"];
   // 国开考试拿不到答案对照，交卷前算不出正确率，也没有章节自动提交；
   // 这几项只给有完整作业/考试流程的平台显示
   const ANSWER_REPORT_KEYS = ["cx", "zhs", "qs", "ct", "jdz"];
-  const WATCH_PLATFORM_KEYS = ["ykt", "mskt", "icve", "ouchn", "qs", "mooc", "uschool", "xtzx", "ytccr", "sdzj", "xczx", "wlxy", "ulearning", "weiban"];
+  const WATCH_PLATFORM_KEYS = ["ykt", "mskt", "icve", "ouchn", "qs", "mooc", "uschool", "xtzx", "ytccr", "sdzj", "xczx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc"];
   // 自动切换页签时，别抢用户手动点开的页签（设置、搜题、记录、队列）
   const AUTO_TAB_KEYS = ["0", "1"];
   const autoSetTab = (settingStore, key) => {
@@ -2861,6 +2870,15 @@
               type: "switch",
               tips: "仅优学院。单元小测全部答完后，自动点页面「提交」并让平台保存（提交后立即判分，不可撤销，建议第一次先手动确认）；有题没填上时不会提交；只想勾选不想交时保持关闭"
             },
+            // 雨课堂作业/练习提交不可撤回：单独一个开关，默认关闭；
+            // 开启后切题确认弹窗自动点「帮我提交」，关闭时点「先不用了」继续切题不提交
+            yktAutoSubmit: {
+              text: "雨课堂答完自动提交",
+              platforms: ["ykt"],
+              value: false,
+              type: "switch",
+              tips: "仅雨课堂。开启后作业/练习答完一题自动点弹窗「帮我提交」，把当前题提交给平台并自动进入下一题；关闭时自动点「先不用了」跳过提交（答案不会提交到平台）。提交后不可撤回，建议先确认答案"
+            },
             // 优学院、中国大学MOOC 的视频默认带声自动播放，很多课程一打开就外放；
             // 勾选后统一静音，不用每节课手动点播放器里的喇叭图标。默认关闭，
             // 听力类课程仍按原样出声。
@@ -2910,7 +2928,7 @@
               text: "已完成任务自动跳过",
               value: true,
               type: "switch",
-              platforms: ["ouchn", "qs", "xtzx", "jdz", "uschool", "wlxy"],
+              platforms: ["ouchn", "qs", "xtzx", "jdz", "uschool", "wlxy", "ulearning", "coolcollege", "webtrn"],
               tips: "开启后，平台上已经完成的视频、课件不再重播，直接打开下一个没完成的任务；关闭则按顺序继续"
             },
             // 学堂在线：视频/音频由平台自己的心跳记进度，图文、PDF/Word/PPT 课件必须点「标记看完」才算任务点完成
@@ -3395,10 +3413,15 @@
       });
       const quotaHit = vue.computed(() => questionList.value.some((q) => q.answer && isQuotaFailReason(q.answer.msg)));
       const checkAnswer = (index) => {
-        if (index > currentIndex.value) return;
-        const dom = answerDom.value.getElementsByClassName("answer-item")[index];
-        answerDom.value.scrollTo({ top: dom.offsetTop });
-        selectedIndex.value = index;
+        // 面板只渲染到当前题；点还没渲染出来的题号时不要强行取 DOM，
+        // 否则 dom 为 undefined，.offsetTop 抛错会让整个面板渲染中断（只能刷新重进）。
+        try {
+          if (!answerDom.value) return;
+          const dom = answerDom.value.getElementsByClassName("answer-item")[index];
+          if (!dom) return;
+          answerDom.value.scrollTo({ top: dom.offsetTop });
+          selectedIndex.value = index;
+        } catch (_) {}
       };
       const pickCandidate = async (qIndex, candidate) => {
         const filled = await applyPickedCandidate(qIndex, candidate);
@@ -3884,7 +3907,7 @@
       const settingGroups = vue.computed(() => {
         const platformKey = resolvePlatformKey();
         const isWatchPlatform = WATCH_PLATFORM_KEYS.includes(platformKey);
-        const examAllowed = !isWatchPlatform || ["ouchn", "xtzx", "jdz", "wlxy"].includes(platformKey);
+        const examAllowed = !isWatchPlatform || ["ouchn", "xtzx", "jdz", "wlxy", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc"].includes(platformKey);
         const fieldOf = (sectionName, name) => {
           if (sectionName === "examConfig" && !examAllowed) return null;
           const field = setting.config[sectionName] && setting.config[sectionName][name];
@@ -3934,7 +3957,8 @@
           ["basicConfig", "autoRefresh"],
           ["basicConfig", "moocAutoSubmit"],
           ["basicConfig", "uschoolAutoSubmit"],
-          ["basicConfig", "ulAutoSubmit"]
+          ["basicConfig", "ulAutoSubmit"],
+          ["basicConfig", "yktAutoSubmit"]
         ]);
         addGroup("platform", "平台助手", true, [
           ["basicConfig", "assistAnswer"],
@@ -4530,8 +4554,19 @@ const MAX_RECORDS = 200;
   const normCompare = (a, b) => {
     const clean = (s) => String(s || "").replace(/[\s　"“”'‘’·,，。:：、;；!！?？()（）[\]【】]/g, "")
       .replace(/^[A-Ha-hＡ-Ｈａ-ｈ][.、．)）:：]\s*/, "").trim();
-    const x = clean(a).toLowerCase();
-    const y = clean(b).toLowerCase();
+    // 判断题不同页面写法不一样：对/正确/√/T 与 错/错误/×/F 统一后再比
+    const judgeNorm = (s) => {
+      if (/^(?:对|正确|√|✓|✔|true|t|yes|y)$/i.test(s)) return "正确";
+      if (/^(?:错|错误|×|✗|✘|false|f|no|n)$/i.test(s)) return "错误";
+      return s;
+    };
+    // 答案块文本里常混入「50.0分」「得分：2」这类得分文字，先清掉再比
+    const stripScore = (s) => s
+      .replace(/^(?:得分|本题得分)[:：]?\s*[\d.]+\s*分?/, "")
+      .replace(/[\d.]+\s*分$/, "")
+      .trim();
+    const x = judgeNorm(stripScore(clean(a).toLowerCase()));
+    const y = judgeNorm(stripScore(clean(b).toLowerCase()));
     if (!x || !y) return false;
     if (x === y) return true;
     // 多选/字母答案：A,B 与 B,A 顺序不同也应算对，按字符集合比较
@@ -4548,31 +4583,77 @@ const MAX_RECORDS = 200;
   // 的来源/模型配对，生成 answer_score 事件，后台按模型/来源/平台聚合正确率。
   const SCORE_REPORT_DEDUP = /* @__PURE__ */ new Map();
   const cxScoreQuestion = (element) => {
-    // 超星已批阅/查看答案页：.TiMu 保留题目结构，答案区是 .newAnswerBx/.myAnswerBx，
-    // 判断题对错常写在 .answerScore .scoreNum（得分>0=对）。容错读，读不到某块就不判。
+    // 超星已批阅/查看答案页：.TiMu 保留题目结构，答案区是 .newAnswerBx/.myAnswerBx。
+    // 新版批阅页答案是分块放的：
+    //   .myAnswerBx > .myAnswer > .fl.answerCon ....... 我的答案
+    //   .answerScore > .CorrectOrNot > .marking_dui/cuo  对错标记；.scoreNum 得分
+    //   .correctAnswerBx > .correctAnswer > .fl.answerCon / p  正确答案（填空题是多个 p）
+    // 旧写法把整个 .newAnswerBx 的文本拼起来取「我的答案/正确答案」，得分「50.0分」会被
+    // 当成答案内容，导致明明答对也判错（后台出现整场 0% 正确率）。这里按块分别取内容，
+    // 并优先用对错标记。
     try {
       if (!element || !element.querySelector) return null;
-      const title = String((element.querySelector(".qtContent, .mark_name, .TiMu .title, .subjectTitle, [class*='stem']") || element).textContent || "")
+      const titleEl = element.querySelector(".qtContent, .Zy_TItle .clearfix, .Zy_TItle, .mark_name, .TiMu .title, .subjectTitle, [class*='stem']");
+      const title = String((titleEl || element).textContent || "")
         .replace(/\s+/g, " ").trim().slice(0, 300);
       if (!title) return null;
-      // 我的答案：新答案块里第一个「我的答案」后的文字；拿不到就用选中态选项拼
+      const cleanText = (s) => String(s || "").replace(/\s+/g, " ").trim();
+      const stripAnswerText = (s) => cleanText(s)
+        .replace(/^我的答案[:：]?\s*/, "")
+        .replace(/^正确答案[:：]?\s*/, "")
+        .replace(/\s*(?:得分|本题得分)[:：]?\s*[\d.]+\s*分?\s*$/, "")
+        .replace(/\s*[\d.]+\s*分\s*$/, "")
+        .replace(/\s*(?:正确答案|我的答案|答案解析)[:：]?[\s\S]*$/, "")
+        .trim();
       let mine = "";
-      try {
-        const box = element.querySelector(".newAnswerBx, .myAnswerBx");
-        const mineText = box && box.textContent ? String(box.textContent || "") : "";
-        const mm = mineText.match(/我的答案[:：]?\s*([\s\S]*?)(?:正确答案|答案解析|$)/);
-        if (mm) mine = mm[1].replace(/\s+/g, " ").trim();
-        else if (/正确答案|答案解析/.test(mineText)) mine = mineText.replace(/正确答案|答案解析/g, " ").replace(/\s+/g, " ").trim();
-      } catch (_) {}
-      // 正确答案
       let right = "";
       try {
-        const box = element.querySelector(".newAnswerBx, .myAnswerBx");
-        const rightText = box && box.textContent ? String(box.textContent || "") : "";
-        const rm = rightText.match(/正确答案[:：]?\s*([\s\S]*?)(?:我的答案|答案解析|$)/);
-        if (rm) right = rm[1].replace(/\s+/g, " ").trim();
+        const mineEl = element.querySelector(".myAnswer > .answerCon, .myAnswer .fl.answerCon, .myAnswer .answerCon");
+        if (mineEl) mine = stripAnswerText(mineEl.textContent);
       } catch (_) {}
-      // 得分（有 scoreNum 时按得分判；判断题常只给得分不给文字答案）
+      try {
+        const rightEl = element.querySelector(".correctAnswer > .answerCon, .correctAnswer .fl.answerCon, .correctAnswer .answerCon");
+        if (rightEl) right = stripAnswerText(rightEl.textContent);
+      } catch (_) {}
+      // 判断题/选择题没有 .answerCon 时退回整块答案区；填空多空题取整块文本
+      if (!mine) {
+        try {
+          const myBox = element.querySelector(".myAllAnswerBx, .myAnswerBx");
+          if (myBox) mine = stripAnswerText(myBox.textContent);
+        } catch (_) {}
+      }
+      if (!right) {
+        try {
+          const rightBox = element.querySelector(".correctAnswerBx, .correctAnswer");
+          if (rightBox) right = stripAnswerText(rightBox.textContent);
+        } catch (_) {}
+      }
+      // 更老的页面只有单个 .newAnswerBx 文本，按关键词切分（并清掉得分后缀）
+      if (!mine || !right) {
+        try {
+          const box = element.querySelector(".newAnswerBx");
+          const boxText = cleanText(box && box.textContent);
+          if (!mine) {
+            const mm = boxText.match(/我的答案[:：]?\s*([\s\S]*?)(?:正确答案|答案解析|得分|$)/);
+            if (mm) mine = stripAnswerText(mm[1]);
+          }
+          if (!right) {
+            const rm = boxText.match(/正确答案[:：]?\s*([\s\S]*?)(?:我的答案|答案解析|得分|$)/);
+            if (rm) right = stripAnswerText(rm[1]);
+          }
+        } catch (_) {}
+      }
+      // 对错标记：marking_dui=对，marking_cuo=错（填空多空只要有空没全对就算整题错）
+      let mark = null;
+      try {
+        const duiCount = element.querySelectorAll(".marking_dui").length;
+        const hasDui = duiCount > 0;
+        const hasCuo = !!element.querySelector(".marking_cuo");
+        const blankCount = element.querySelectorAll(".myAllAnswerBx > .myAnswerBx").length;
+        if (hasCuo) mark = 0;
+        else if (hasDui) mark = (blankCount > 1 && duiCount < blankCount) ? 0 : 1;
+      } catch (_) {}
+      // 得分（没有对错标记、也没有可比的文字答案时才用）
       let score = null;
       try {
         const sn = element.querySelector(".answerScore .scoreNum");
@@ -4581,7 +4662,7 @@ const MAX_RECORDS = 200;
           if (s) score = Number(s);
         }
       } catch (_) {}
-      return { title, mine, right, score };
+      return { title, mine, right, score, mark };
     } catch (_) {
       return null;
     }
@@ -4643,10 +4724,12 @@ const MAX_RECORDS = 200;
       const isCx = isCxScorePage();
       const isYkt = isYktScorePage();
       if (!isCx && !isYkt) return;
-      const pageKey = location.hostname + location.pathname;
+      // 同一路径可能对应不同作业（workId 在查询串里），不能只按 pathname 去重
+      const pageKey = location.hostname + location.pathname + location.search;
       if (SCORE_REPORT_DEDUP.has(pageKey)) return;
       // 判分要等页面把答案渲染出来，留两次延迟探测
       await sleep(1.5);
+      if (SCORE_REPORT_DEDUP.has(pageKey)) return;
       let rows = [];
       const scope = document;
       let questions = isCx
@@ -4665,10 +4748,12 @@ const MAX_RECORDS = 200;
       for (const el of questions) {
         const parsed = isCx ? cxScoreQuestion(el) : yktScoreQuestion(el);
         if (!parsed || (!parsed.title)) continue;
-        // 判断题对错可能只体现在得分：有文字答案时先按文字判，读不到再按得分。
-        // （.scoreNum 有些页面显示的是本题满分，先信文字更稳）
+        // 对错优先级：页面明确的对错标记（marking_dui/cuo）> 我的答案与正确答案文字比对 > 得分
+        // （.scoreNum 有些页面显示的是本题满分，不能当成得分；文字也比不了时才退回得分）
         let rightFlag = null;
-        if (parsed.mine && parsed.right) {
+        if (parsed.mark === 1 || parsed.mark === 0) {
+          rightFlag = parsed.mark;
+        } else if (parsed.mine && parsed.right) {
           rightFlag = normCompare(parsed.mine, parsed.right) ? 1 : 0;
         } else if (parsed.score !== null) {
           rightFlag = parsed.score > 0 ? 1 : 0;
@@ -4693,17 +4778,22 @@ const MAX_RECORDS = 200;
         let model = "";
         if (hit) {
           const hs = String(hit.source || "");
+          const hm = String(hit.model || "");
           if (hs === "ai") {
             src = "ai";
-            model = String(hit.model || "");
+            model = hm;
+          } else if (hs === "cache" && hm) {
+            // 后端 cache 是 AI 答案缓存，带模型名时仍算模型答的题
+            src = "ai";
+            model = hm;
           } else if (hs === "bank" || hs === "cache") {
             src = hs;
           } else if (hs === "accurate") {
-            // 精确答案本质是题库命中，归到 bank
+            // 旧版本把后端返回的所有答案都记成 accurate，只能按题库算
             src = "bank";
-          } else if (hit.model) {
+          } else if (hm) {
             src = "ai";
-            model = String(hit.model || "");
+            model = hm;
           } else {
             src = hs || "unknown";
           }
@@ -5148,6 +5238,9 @@ const MAX_RECORDS = 200;
     if (/^https?:\/\//i.test(s)) return s;
     try { return new URL(s, document.baseURI).href; } catch (_) { return ''; }
   };
+  // 图片下载失败时记下每个地址的响应码/错误类型：后台只能看到「下载失败」，
+  // 分不清是图片失效（404）、防盗链（403）还是网络超时，补诊断数据后可直接判断。
+  const _imgFailStatus = new Map();
   const _downloadImg = (url) => new Promise((resolve) => {
     const src = String(url || '').trim();
     if (/^data:image\/[^;]+;base64,/i.test(src)) { resolve(src); return; }
@@ -5159,6 +5252,7 @@ const MAX_RECORDS = 200;
       url: src, method: 'GET', responseType: 'arraybuffer', timeout: 15000,
       onload: (res) => {
         try {
+          _imgFailStatus.set(src, 'http:' + res.status);
           if (res.status < 200 || res.status >= 300) { fallback(); return; }
           const bytes = new Uint8Array(res.response);
           if (!bytes.length) { fallback(); return; }
@@ -5171,8 +5265,8 @@ const MAX_RECORDS = 200;
           resolve('data:' + type + ';base64,' + btoa(binary));
         } catch (e) { fallback(); }
       },
-      onerror: fallback,
-      ontimeout: fallback,
+      onerror: () => { _imgFailStatus.set(src, 'error'); fallback(); },
+      ontimeout: () => { _imgFailStatus.set(src, 'timeout'); fallback(); },
     });
   });
   // 「手动选择」时的处理方式：wait=停下来等我选完再继续；skip=跳过本题、本轮不自动提交
@@ -5522,7 +5616,8 @@ const MAX_RECORDS = 200;
             downloaded: images.length,
             text_len: textOnlyLen,
             image_sources: Array.from(seenImg),
-            source: "client"
+            source: "client",
+            http_status: Array.from(seenImg).map((src) => String(src).slice(0, 160) + " => " + (_imgFailStatus.get(src) || "unknown")).join(" | ").slice(0, 1200)
           });
         }
         return {
@@ -10790,6 +10885,9 @@ const MAX_RECORDS = 200;
         "论述题": "6",
         "写作题": "26",
         "作文题": "26",
+        // 翻译题：题头只有「【翻译题】」，没有题型编码、也没有选项，
+        // 以前整题判成 999 被跳过（2026-12-13 后台 cx-zj 两条）。翻译按长文本作答，走简答的文本框
+        "翻译题": "4",
         "计算题": "7",
         "证明题": "7",
         "连线题": "11",
@@ -10836,6 +10934,12 @@ const MAX_RECORDS = 200;
         },
         {
           keywords: ["简答", "shortanswer"],
+          type: "4"
+        },
+        {
+          // 翻译题题面只有「【翻译题】」或英文 Translation，没有编码、没有选项；
+          // 按长文本（简答）作答，输出完整译文
+          keywords: ["翻译", "translation"],
           type: "4"
         },
         {
@@ -11082,6 +11186,8 @@ const MAX_RECORDS = 200;
       __publicField(this, "answerSeparators", ["===", "#", "---", "###", "|", ";", "；", ",", "，", "、"]);
       __publicField(this, "init", async () => {
         var _that = this;
+        this.__xsAllAnswered = 0;
+        this.__xsNoQuestionHarmless = false;
         // 任务点 iframe 在 waitIframeLoad 等待期间可能被平台重新导航/重挂，
         // 构造时抓到的 contentDocument 会变成 null。以前 null 文档下等待循环一次都不走，
         // 直接按「没解析到题目」上报 no_container（2026-12-10 后台十几条：frame_text_len=0、
@@ -11340,7 +11446,10 @@ const MAX_RECORDS = 200;
           };
           for (const [index, question] of this.questions.entries()) {
             if (!this.setting.config.basicConfig.autoAnswer.value) break;
-            this.questionStore.currentQuestionIndex = index;
+            // 面板按「已进行到第几题」显示并渲染到当前题：这里必须是 1 基。
+            // 原来写 index（0 基），等待人工选相似题时当前题的候选根本不在面板里，
+            // 点题号取不到 DOM，直接抛错把面板渲染打断（2026-12-12 用户 ngm）。
+            this.questionStore.currentQuestionIndex = index + 1;
             if (mode !== "ai") {
               const answerData = mode === "questionBank" ? await getQuestionBankAnswer(question) : await getAccurateAnswer(question);
               if (noteAnswerLoginState(answerData) >= 3) {
@@ -11370,7 +11479,9 @@ const MAX_RECORDS = 200;
                 saveAnswerRecord({
                   question,
                   answer: answerData.data.answer,
-                  source: "accurate"
+                  // 保留后端实际来源（题库/模型/模型缓存）和模型名，判分统计才能分清是谁答的
+                  source: answerData.data.src || "accurate",
+                  model: answerData.data.model || ""
                 });
                 let fillSuccess = this.fillQuestion(question);
                 // 第一次就成功不再重试；只有「页面可能还没更新完」的原因重试有意义，
@@ -11514,7 +11625,6 @@ const MAX_RECORDS = 200;
               );
             }
           }
-          this.questionStore.currentQuestionIndex += 1;
         } else if (this.__xsAllAnswered) {
           this.log.insertLog("这份测验已经答过，页面在显示答案，无需重复作答");
         } else {
@@ -11584,6 +11694,7 @@ const MAX_RECORDS = 200;
               ".TiMu .newAnswerBx, .TiMu .myAnswerBx, .TiMu .answerScore .scoreNum"
             ));
           } catch (_) {}
+          this.__xsNoQuestionHarmless = !!(emptyQuiz || finishedQuiz || surveyPage || mediaWork || frameBlank || answeredDom);
           // 文档为 null 说明解析根本没发生（parseHtml 在 null 文档上直接返回空数组），
           // 不是「容器改版」：单独归类为 frame_unreadable，并带上 iframe 现场。
           if (!this._document) {
@@ -11887,7 +11998,20 @@ const MAX_RECORDS = 200;
       __publicField(this, "getCxQuestionTypeInput", (element) => {
         if (!element) return null;
         if (["ks"].includes(this.type)) {
-          return element.querySelector('input[name^="type"]');
+          // 考试整卷预览页的题目节点可能包着整卷共用的表单，
+          // 里面有个 <input id="type" name="type" value="0">（表示单选），
+          // 直接取 input[name^="type"] 会先命中它，把每题都判成单选
+          // （SQL 程序题、论述题因此被当成单选题，答案落到选项范围外）。
+          // 本题自己的题型码在 <input name="type<题目id>"> 里，优先取它。
+          const qid = String(element.getAttribute("data") || element.id || "").replace(/[^\d]/g, "");
+          if (qid) {
+            const own = element.querySelector('input[name="type' + qid + '"]');
+            if (own) return own;
+          }
+          const inputs = Array.from(element.querySelectorAll('input[name^="type"]'));
+          const specific = inputs.find((el) => /^type\d+$/.test(String(el.getAttribute("name") || "")));
+          if (specific) return specific;
+          return inputs.find((el) => String(el.getAttribute("name") || "") === "type") || null;
         }
         return element.querySelector('input[id^="answertype"]');
       });
@@ -12334,6 +12458,82 @@ const MAX_RECORDS = 200;
         const allEditable = collectFields(false);
         if (allEditable.length) return allEditable;
         return [...root.querySelectorAll('[contenteditable="true"]')];
+      });
+      // 选词填空（answertype=24）：没有输入框，平台要求把词库里的词拖进句中的空位。
+      // 平台脚本 fill-in-blank.js 的落点只是往 .textTarget 写入词、把字母记到
+      // data-choose-name，再按顺序回填隐藏域 #answer<题目id>。这里直接照它的落点写入，
+      // 不模拟拖拽事件（拖拽在不同浏览器/插件下经常带不过去），也顺带兼容答案给字母的情况。
+      // 返回 null 表示不是选词填空、交给普通填空逻辑；否则返回 { total, answers, filled }。
+      __publicField(this, "fillWordChoiceBlanks", (question) => {
+        try {
+          const el = question && question.element;
+          const wrap = el && el.querySelector && el.querySelector(".fillBlanksChoose");
+          if (!wrap) return null;
+          const targets = [...wrap.querySelectorAll(".textTarget")];
+          if (!targets.length) return null;
+          const words = [...wrap.querySelectorAll(".blanksBox span")].map((sp) => {
+            let text = "";
+            try {
+              text = String((sp.childNodes[0] && sp.childNodes[0].nodeValue) || sp.textContent || "").trim();
+            } catch (_) {
+              text = "";
+            }
+            let name = "";
+            try { name = String(sp.getAttribute("data-choose-name") || ""); } catch (_) {}
+            return { el: sp, text, name };
+          }).filter((w) => w.text);
+          if (!words.length) return null;
+          const answers = this.resolveBlankAnswers(question.answer && question.answer.answer, targets.length);
+          const norm = (s) => String(s || "").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim().toLowerCase();
+          const escapeHtml = (s) => String(s || "").replace(/[&<">']/g, (a) => ({
+            "<": "&lt;", "&": "&amp;", '"': "&quot;", ">": "&gt;", "'": "&#39;"
+          }[a]));
+          let filled = 0;
+          targets.forEach((target, index) => {
+            const want = String(answers[index] == null ? "" : answers[index]).trim();
+            if (!want) return;
+            let pick = words.find((w) => norm(w.text) === norm(want))
+              || words.find((w) => norm(w.text).includes(norm(want)) || norm(want).includes(norm(w.text)));
+            // 答案可能给的是词库字母（A/B/...）
+            if (!pick && /^[A-Za-z]$/.test(want)) {
+              pick = words.find((w) => String(w.name || "").toUpperCase() === want.toUpperCase());
+            }
+            if (!pick) return;
+            try {
+              target.innerHTML = escapeHtml(pick.text);
+              target.classList.add("hasFill");
+              target.setAttribute("data-choose-name", pick.name);
+              target.setAttribute("draggable", "true");
+              filled += 1;
+            } catch (_) {}
+          });
+          // 回填隐藏答案域：先试平台自己的刷新函数（它还会触发答题状态变更），失败再自己写
+          try {
+            const win = (el.ownerDocument && el.ownerDocument.defaultView)
+              || (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
+            const qid = String(
+              (wrap.getAttribute && wrap.getAttribute("data"))
+              || (el.getAttribute && el.getAttribute("data")) || ""
+            );
+            if (qid && typeof win.getFillinBlanksDataForQuestion === "function") {
+              win.getFillinBlanksDataForQuestion(qid);
+            } else {
+              const payload = targets.map((t, i) => ({
+                name: i + 1,
+                content: String((t.getAttribute && t.getAttribute("data-choose-name")) || "")
+              }));
+              const hidden = el.querySelector('input[id^="answer"]');
+              if (hidden) {
+                hidden.value = JSON.stringify(payload);
+                try { hidden.dispatchEvent(new Event("input", { bubbles: true })); } catch (_) {}
+                try { hidden.dispatchEvent(new Event("change", { bubbles: true })); } catch (_) {}
+              }
+            }
+          } catch (_) {}
+          return { total: targets.length, answers: answers.length, filled };
+        } catch (_) {
+          return null;
+        }
       });
       __publicField(this, "fillBlankField", (field, rawText) => {
         const text = String(rawText == null ? "" : rawText);
@@ -13039,6 +13239,30 @@ const MAX_RECORDS = 200;
             question.__xsFillReason = allTargetsOn && extrasOn ? "extra_selected" : "click_not_effective";
           }
         } else if (question.type === "2") {
+          // 选词填空题（题型码 24）没有输入框：答案是把词库里词放进句子空位。
+          // 以前整题报 no_input 放弃（2026-12-13 用户一条）。这里优先走选词填空专用写入。
+          const wordFill = this.fillWordChoiceBlanks(question);
+          if (wordFill) {
+            question.__xsBlankFields = wordFill.total;
+            question.__xsBlankAnswers = wordFill.answers;
+            question.__xsBlankFilled = wordFill.filled;
+            filled = wordFill.filled === wordFill.total;
+            if (!filled) {
+              question.__xsBlankPartial = wordFill.total - wordFill.filled;
+              if (wordFill.answers < wordFill.total) {
+                question.__xsFillReason = "answer_incomplete";
+                question.__xsSkipPageReport = 1;
+              } else {
+                question.__xsFillReason = wordFill.filled > 0 ? "blank_partial" : "no_input";
+              }
+              try {
+                this.log.insertLog(
+                  `选词填空还有${question.__xsBlankPartial}个空没填上，按未完成处理`,
+                  "warning"
+                );
+              } catch (_) {}
+            }
+          } else {
           const blankFields = this.getBlankFields(question.element);
           if (blankFields.length === 0) {
             question.__xsFillReason = "no_input";
@@ -13082,6 +13306,7 @@ const MAX_RECORDS = 200;
                 "warning"
               );
             } catch (_) {}
+          }
           }
         } else if (question.type === "3") {
           const rawJudge = cleanChoiceAnswer(String(question.answer.answer[0] == null ? "" : question.answer.answer[0]));
@@ -13603,9 +13828,78 @@ const MAX_RECORDS = 200;
       try {
         if (!element || !element.querySelectorAll) return [];
         const data = String((element.getAttribute && element.getAttribute("data")) || "");
+        const typename = String((element.getAttribute && element.getAttribute("typename")) || "");
         const titleEl = element.querySelector(".newZy_TItle");
         const titleText = this.removeHtml((titleEl && titleEl.innerHTML) || "");
-        if (!(data === "20" || /共用选项题/.test(titleText))) return [];
+        const shallowText = this.removeHtml(
+          ((element.querySelector(".colorShallow") || {}).innerHTML) || ""
+        );
+        if (!(data === "20" || typename === "共用选项题"
+          || /共用选项题/.test(titleText) || /共用选项题/.test(shallowText))) return [];
+        // 新版作业页（mooc-ans/mooc2/work/dowork）的结构：
+        // .bTypeWrap 里先是共用备选答案（.stem_answer > .clearfix，每行字母 + 正文），
+        // 再是若干 .B-answer-ct 小问（.B-tit 是设问，.B-answerCon 里是 A-E 字母按钮）。
+        // 每个小问都要单独作答，答案就是选一个字母。旧逻辑只认 .B-answer-ct 外层，
+        // 这一版整组包在 .bTypeWrap 里、题头也只有「(共用选项题)」，所以一个都没拆出来，
+        // 整题按 999 跳过（2026-12-13 后台两条 cx-zy）。
+        const wrap = element.querySelector(".bTypeWrap");
+        if (wrap) {
+          const optionTexts = [];
+          const optionLetters = [];
+          [...wrap.querySelectorAll(".stem_answer > .clearfix")].forEach((row, index) => {
+            const letterEl = row.querySelector(".fl");
+            let letter = String((letterEl && letterEl.textContent) || "")
+              .replace(/[^A-Za-z]/g, "").toUpperCase();
+            if (!letter) letter = String.fromCharCode(65 + index);
+            const textEl = row.querySelector(".fr") || row.querySelector(".p_wid805");
+            let text = this.removeHtml((textEl && textEl.innerHTML) || "").trim();
+            text = text.replace(/^\s*[A-Za-z]\s*[.、．)）:：]\s*/, "").trim();
+            if (!text) return;
+            optionTexts.push(text);
+            optionLetters.push(letter);
+          });
+          if (optionTexts.length < 2) return [];
+          const directions = this.removeHtml(
+            ((wrap.querySelector(".B-info") || {}).innerHTML) || ""
+          ).replace(/\s+/g, " ").trim();
+          const out = [];
+          [...wrap.querySelectorAll(".B-answer-ct")].forEach((area, areaIndex) => {
+            const con = area.querySelector(".B-answerCon");
+            if (!con) return;
+            const btnEls = [...con.querySelectorAll("[data]")].filter(
+              (el) => /^[A-Za-z]$/.test(String(el.getAttribute("data") || ""))
+            );
+            if (btnEls.length < 2) return;
+            const optionsObject = {};
+            optionLetters.forEach((letter, i) => {
+              const btn = btnEls.find(
+                (el) => String(el.getAttribute("data") || "").toUpperCase() === letter
+              );
+              if (!btn || !optionTexts[i]) return;
+              optionsObject[`${letter}. ${optionTexts[i]}`] = btn;
+            });
+            if (Object.keys(optionsObject).length < 2) return;
+            const subTitle = this.removeHtml(
+              ((area.querySelector(".B-tit") || {}).innerHTML) || ""
+            ).replace(/\s+/g, " ").trim();
+            out.push({
+              element: con,
+              type: "0",
+              __xsCompositeSub: 1,
+              __xsSharedOption: 1,
+              title: this.clean(subTitle || `第${areaIndex + 1}小问`).slice(0, 600),
+              context: directions.slice(0, 800),
+              optionsText: optionTexts.slice(),
+              options: optionsObject,
+              __xsOptionCount: Object.keys(optionsObject).length,
+              __xsOptionSelector: ".bTypeWrap .B-answerCon [data]",
+              answer: { code: -1, answer: [] },
+              workType: this.type,
+              refer: this._window.location.href
+            });
+          });
+          return out;
+        }
         // 小问容器：每个 .B-answer-ct 里有一个 .B-tit（中文）和一个 .B-answerCon（A-J 按钮）
         const areas = [...element.querySelectorAll(".B-answer-ct")].filter((area) => {
           const con = area.querySelector(".B-answerCon");
@@ -14000,9 +14294,44 @@ const MAX_RECORDS = 200;
   };
   const BOOK_READ_EXTRA_SECONDS = 8;
   const BOOK_READ_MAX_ROUNDS = 4;
+  // 任务点图标不一定和模块 iframe 同级：PDF/PPT 外壳常会多包一层，
+  // 只查 iframe.parentElement 会拿不到 .ans-job-icon，整章就会被当成“没有任务”跳过。
+  // 从 iframe 往上找最近的、带任务点图标/完成态/ans-job 的祖先（最多 6 层），
+  // 停在 body/documentElement 之前，避免把知识卡片容器误当成任务点。
+  const cxJobBoxOf = (iframe) => {
+    if (!iframe) return null;
+    try {
+      const doc = iframe.ownerDocument || document;
+      let el = iframe;
+      for (let depth = 0; el && depth < 6; depth += 1, el = el.parentElement) {
+        if (!el || el.nodeType !== 1) break;
+        if (el === doc.body || el === doc.documentElement) break;
+        const cls = String(el.className || "");
+        if (cls.includes("ans-job") || el.querySelector(".ans-job-icon")) return el;
+      }
+      return iframe.parentElement || null;
+    } catch (_) {
+      return iframe.parentElement || null;
+    }
+  };
+  // 任务点还没完成：没有 ans-job-finished，且图标 aria-label 不是“任务点已完成”
+  const cxJobBoxUnfinished = (box) => {
+    try {
+      if (!box) return false;
+      const cls = String(box.className || "");
+      if (cls.includes("ans-job-finished")) return false;
+      const icon = box.querySelector(".ans-job-icon");
+      if (!icon && !cls.includes("ans-job")) return false;
+      const aria = String(icon && icon.getAttribute("aria-label") || "");
+      if (aria.includes("已完成")) return false;
+      return true;
+    } catch (_) {
+      return false;
+    }
+  };
   const jobContainerOf = (target) => {
     if (!target) return null;
-    if (target.tagName === "IFRAME") return target.closest(".ans-job") || target.parentElement;
+    if (target.tagName === "IFRAME") return cxJobBoxOf(target);
     return target;
   };
 
@@ -14027,6 +14356,17 @@ const MAX_RECORDS = 200;
     }
     const originalSend = prototype.send;
     let reportSettled = null;
+    let lastReportAt = 0;
+    let lastReportValue = false;
+    const reportListeners = new Set();
+    const publishReport = (value) => {
+      lastReportAt = Date.now();
+      lastReportValue = !!value;
+      try { reportSettled(lastReportValue); } catch (_) {}
+      Array.from(reportListeners).forEach((fn) => {
+        try { fn(lastReportValue, lastReportAt); } catch (_) {}
+      });
+    };
     const result = new Promise((resolve) => {
       reportSettled = resolve;
     });
@@ -14036,15 +14376,33 @@ const MAX_RECORDS = 200;
       this.addEventListener("load", () => {
         try {
           if (String(this.responseURL || "").includes("/ananas/job")) {
-            reportSettled(parseJobReport(this.responseText));
+            let ok = false;
+            try { ok = parseJobReport(this.responseText); } catch (_) { ok = false; }
+            publishReport(ok);
           }
-        } catch (_) { reportSettled(false); }
+        } catch (_) { publishReport(false); }
       });
-      this.addEventListener("error", () => { try { reportSettled(false); } catch (_) {} });
+      this.addEventListener("error", () => { try { publishReport(false); } catch (_) {} });
       return originalSend.apply(this, args);
     };
     return {
       result,
+      // 视频播完后要等「播完之后」的那次上报结果，不能拿播放途中已经返回过 true 的旧结果
+      waitReportAfter: (ts, timeoutSec = JOB_CONFIRM_TIMEOUT) => new Promise((resolve) => {
+        let finished = false;
+        const done = (value) => {
+          if (finished) return;
+          finished = true;
+          reportListeners.delete(onReport);
+          resolve(!!value);
+        };
+        const onReport = (value, at) => {
+          if (at >= ts) done(value);
+        };
+        if (lastReportAt >= ts) return done(lastReportValue);
+        reportListeners.add(onReport);
+        sleep(timeoutSec).then(() => done(false));
+      }),
       restore: () => {
         prototype.send = originalSend;
       }
@@ -14105,8 +14463,123 @@ const MAX_RECORDS = 200;
         });
       }, 3e3);
     };
+    // ===== 同一门课多标签页互斥：多个标签页同时跑同一章会重复作答、重复提交、互相抢跳 =====
+    // 用 localStorage 记录活跃标签页，编号最小的当主标签页，其它页暂停并提示，主标签页关掉后自动接手
+    const cxTabId = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    const cxCourseStorageKey = (() => {
+      try {
+        const u = new URL(location.href);
+        const cid = u.searchParams.get("courseId") || u.searchParams.get("courseid") || "";
+        return "xs-cx-tabs:" + (cid || (u.host + u.pathname));
+      } catch (_) {
+        return "xs-cx-tabs:" + location.pathname;
+      }
+    })();
+    const cxReadTabMap = () => {
+      try {
+        const raw = JSON.parse(localStorage.getItem(cxCourseStorageKey) || "{}");
+        const now = Date.now();
+        const out = {};
+        Object.keys(raw || {}).forEach((id) => {
+          if (now - Number(raw[id] || 0) < 8000) out[id] = Number(raw[id]);
+        });
+        return out;
+      } catch (_) {
+        return {};
+      }
+    };
+    const cxTabBeat = () => {
+      let leader = true;
+      try {
+        const map = cxReadTabMap();
+        map[cxTabId] = Date.now();
+        localStorage.setItem(cxCourseStorageKey, JSON.stringify(map));
+        const ids = Object.keys(map).sort();
+        leader = ids.length === 0 || ids[0] === cxTabId;
+      } catch (_) {
+        leader = true;
+      }
+      cxIsLeader = leader;
+      return leader;
+    };
+    let cxIsLeader = true;
+    let cxFollowerWarnedAt = 0;
+    const cxWarnFollowerOnce = () => {
+      if (Date.now() - cxFollowerWarnedAt < 30000) return;
+      cxFollowerWarnedAt = Date.now();
+      log.insertLog(
+        "检测到另一个标签页也在学习同一门课程，本页已暂停自动作答和切章；请关闭多余的标签页（只留一个），关掉后本页会自动继续",
+        "warning",
+        4
+      );
+    };
+    // ===== 超星人机验证/滑块弹层识别：只认可见、有验证文案和验证组件的弹层 =====
+    const cxCaptchaVisible = (doc) => {
+      try {
+        const targetDoc = doc || document;
+        const strong = /(拖动.{0,6}滑块|请完成.{0,8}验证|安全验证|人机验证|行为验证|请依次点击|请按顺序点击|向右滑动|滑动验证|请完成验证|请输入验证码|验证码)/;
+        const selector = [
+          ".yidun", ".yidun_popup", ".yidun_intelli-tips", "#captchaYidun",
+          "[class*='captcha']", "[id*='captcha']", "[class*='verify']", "[id*='verify']",
+          "[class*='slider']", "[class*='drag']", ".cx-verify", ".popup", ".modal",
+          ".ant-modal", ".layui-layer", "[role='dialog']"
+        ].join(",");
+        const nodes = Array.from(targetDoc.querySelectorAll(selector));
+        for (const el of nodes) {
+          try {
+            const win = targetDoc.defaultView || window;
+            const style = win.getComputedStyle(el);
+            if (!style || style.display === "none" || style.visibility === "hidden" || Number(style.opacity) === 0) continue;
+            const rect = el.getBoundingClientRect();
+            if (!(rect.width > 60 && rect.height > 20)) continue;
+            const vw = Number(win.innerWidth || 0);
+            const vh = Number(win.innerHeight || 0);
+            if (vw > 0 && vh > 0 && (rect.bottom <= 0 || rect.right <= 0 || rect.left >= vw || rect.top >= vh)) continue;
+            const text = String(el.innerText || el.textContent || "");
+            const attrText = String(el.className || "") + " " + String(el.id || "");
+            if (!strong.test(text)) continue;
+            const hasWidget = !!el.querySelector("canvas, iframe, [class*='slider'], [class*='drag'], input, [class*='verify'], [class*='captcha']");
+            if (hasWidget || /(yidun|captcha|verify|slider|drag|popup|modal|dialog)/i.test(attrText)) return true;
+          } catch (_) {}
+        }
+        try {
+          if (typeof hasVisibleCaptcha === "function" && hasVisibleCaptcha(targetDoc)) return true;
+        } catch (_) {}
+      } catch (_) {}
+      return false;
+    };
+    let cxCaptchaPausedAt = 0;
+    const waitCxCaptchaCleared = async (docs, timeoutSec = 90) => {
+      const list = (Array.isArray(docs) ? docs : [docs]).filter(Boolean);
+      const find = () => list.some((doc) => {
+        try { return cxCaptchaVisible(doc); } catch (_) { return false; }
+      });
+      if (!find()) return true;
+      if (Date.now() - cxCaptchaPausedAt > 60000) {
+        cxCaptchaPausedAt = Date.now();
+        log.insertLog(
+          "检测到平台人机验证/安全验证，已暂停自动作答和跳转；请在页面上手动完成验证，完成后脚本会自动继续",
+          "warning",
+          10
+        );
+      }
+      const deadline = Date.now() + timeoutSec * 1e3;
+      while (Date.now() < deadline) {
+        await sleep(2);
+        if (!find()) {
+          cxCaptchaPausedAt = 0;
+          log.insertLog("人机验证已通过，继续自动作答");
+          return true;
+        }
+      }
+      return false;
+    };
     const processIframeTask = async () => {
       var _a;
+      if (!cxTabBeat()) {
+        cxWarnFollowerOnce();
+        return;
+      }
       const documentElement = document.documentElement;
       const iframe = documentElement.querySelector("iframe");
       if (!iframe) {
@@ -14116,9 +14589,24 @@ const MAX_RECORDS = 200;
       if (setting.config.basicConfig.autoChangeChapter.value && ((_a = setting.config.basicConfig.skipFinishedChapter) == null ? void 0 : _a.value) && isCurrentChapterFinishedByCatalog() && await changeToNextUnfinishedChapter()) {
         return;
       }
+      // 新模板把章节资源拆成多个标签（学习指南/学习视频/学习课件...），
+      // 真正装任务内容的是 #iframe（knowledge/cards）。以前只给 document 里第一个 iframe
+      // （页面隐藏的 ueditor_0）绑加载事件，切到下一个标签后脚本收不到通知就停住了。
+      const loadWatchFrames = /* @__PURE__ */ new Set();
+      Array.from(documentElement.querySelectorAll("iframe")).forEach((frame) => {
+        try {
+          const src = String(frame.src || "");
+          if (frame.id === "iframe" || src.includes("knowledge/cards")) loadWatchFrames.add(frame);
+        } catch (_) {}
+      });
+      loadWatchFrames.add(iframe);
       watchIframe(documentElement);
-      iframe.addEventListener("load", function() {
-        watchIframe(documentElement);
+      loadWatchFrames.forEach((frame) => {
+        if (frame.__xsCxLoadBound) return;
+        frame.__xsCxLoadBound = true;
+        frame.addEventListener("load", function() {
+          watchIframe(documentElement);
+        });
       });
     };
     const waitIframeLoad = (iframe, timeoutSec = 15) => {
@@ -14147,8 +14635,12 @@ const MAX_RECORDS = 200;
     const isCxTaskIframe = (iframe) => {
       const src = iframe.src || "";
       if (src.includes("javascript:")) return false;
+      // knowledge/cards 只是装着任务点的外层容器，它本身不是任务点；
+      // 真正的任务点在它内部的模块 iframe 里。
+      if (src.includes("knowledge/cards")) return false;
       if (cxIframeTaskHints.some((hint) => src.includes(hint))) return true;
-      return !!(iframe.parentElement && iframe.parentElement.querySelector(".ans-job-icon"));
+      const box = cxJobBoxOf(iframe);
+      return !!(box && box.querySelector(".ans-job-icon"));
     };
     const cxIframeSrcLabel = (src) => {
       try {
@@ -14173,16 +14665,59 @@ const MAX_RECORDS = 200;
         console.warn("hide work popup failed.", error);
       }
     };
+    // 跨域/iframe 被平台重挂时，直接调 iframeWindow.btnBlueSubmit() 会抛异常（日志里 45 次
+    // 「btnBlueSubmit is not a function」和 43 次 submitCheckTimes 跨域读取失败），
+    // 导致整条提交链路中断、被当成未确认。这里按当前连接着的窗口重新取函数并逐个尝试。
+    const cxWindowCall = async (iframe, iframeDocument, iframeWindow, name, args = []) => {
+      const candidates = [];
+      const add = (win) => { if (win && candidates.indexOf(win) < 0) candidates.push(win); };
+      try { if (iframe && iframe.isConnected && iframe.contentDocument) add(iframe.contentWindow); } catch (_) {}
+      add(iframeWindow);
+      try { if (iframeDocument && iframeDocument.defaultView) add(iframeDocument.defaultView); } catch (_) {}
+      try {
+        const liveDoc = iframe && iframe.isConnected ? iframe.contentDocument : null;
+        if (liveDoc) {
+          add(liveDoc.defaultView);
+          Array.from(liveDoc.querySelectorAll("iframe")).forEach((frame) => {
+            try { if (frame.contentDocument) add(frame.contentWindow); } catch (_) {}
+          });
+        }
+      } catch (_) {}
+      let lastError = "";
+      for (const win of candidates) {
+        try {
+          if (typeof win[name] !== "function") continue;
+          return { ok: true, value: await win[name].apply(win, args) };
+        } catch (e) {
+          lastError = String((e && e.message) || e);
+        }
+      }
+      return { ok: false, error: lastError };
+    };
     const processWork = async (iframe, iframeDocument, iframeWindow) => {
       var _a;
       if (!iframeDocument) return { done: false };
+      if (!cxTabBeat()) {
+        cxWarnFollowerOnce();
+        return { done: false };
+      }
       const workName = ((_a = iframeDocument.documentElement.querySelector(
         "#RightCon > div.radiusBG > div > div.ceyan_name>h3"
       )) == null ? void 0 : _a.innerText) || "未知测验";
       log.insertLog(`发现测验：${workName}，正在解析..`);
       {
         if (!iframeDocument) return { done: false };
-        if (iframeDocument.documentElement.innerText.includes("已完成") || iframeDocument.documentElement.innerText.includes("待批阅")) {
+        const showsQuestions = !!iframeDocument.querySelector(".TiMu, .questionLi");
+        const allShownAnswered = showsQuestions && Array.from(iframeDocument.querySelectorAll(".TiMu, .questionLi")).every((el) => {
+          try {
+            return !!(el.querySelector(".newAnswerBx, .myAnswerBx, .answerScore .scoreNum"));
+          } catch (_) {
+            return false;
+          }
+        });
+        const pageNowText = String(iframeDocument.documentElement.innerText || "");
+        // 页面上出现「已完成/待批阅」但还有没答的题目时不能直接跳走（可能是说明文字或旧状态）
+        if ((pageNowText.includes("已完成") || pageNowText.includes("待批阅")) && (!showsQuestions || allShownAnswered)) {
           log.insertLog("测验已经完成，跳转中..");
           return { done: true };
         }
@@ -14190,13 +14725,16 @@ const MAX_RECORDS = 200;
         // 否则会出现「提交成功→跳转→又跳回→重新答题→重新提交」的死循环。
         // 但页面还能看到题目，说明上次提交没被平台接收（常见于还有空题），
         // 这时必须继续作答，不能空等冷却期把没完成的测验跳过去。
-        const showsQuestions = !!iframeDocument.querySelector(".TiMu, .questionLi");
         if (isRecentlySubmitted(currentChapterId()) && !showsQuestions) {
           log.insertLog("该章节测验刚提交过，跳过重复处理");
           return { done: true };
         }
         if (isRecentlySubmitted(currentChapterId()) && showsQuestions) {
           log.insertLog("上次提交未生效，页面仍有题目，重新作答", "warning", 4);
+        }
+        if (!(await waitCxCaptchaCleared([document, iframeDocument]))) {
+          log.insertLog("人机验证仍未完成，已暂停作答并停止跳转；验证后请刷新页面重试", "warning", 8);
+          return { done: false };
         }
         await decryptCx(iframeDocument, log);
         if (!setting.config.basicConfig.autoAnswer.value) {
@@ -14223,27 +14761,29 @@ const MAX_RECORDS = 200;
             log.insertLog("任务点页面内容读不到（可能被平台重新加载），本轮未作答；稍后会自动重试，仍不行请刷新页面", "warning", 4);
             return { done: false };
           }
+          // 0 道题时不能稀里糊涂按「正确率小于阈值」当完成跳过：
+          // 已答过/未发布/问卷/附件这类本来就没题的可跳过；真正没解析到题（还没加载/结构变了）要停下并提示
+          if (!handler.questions || handler.questions.length === 0) {
+            if (handler.__xsAllAnswered || handler.__xsNoQuestionHarmless) {
+              return { done: true };
+            }
+            return { done: false };
+          }
           const alertMessages = [];
-          iframeWindow.alert = (msg) => {
-            alertMessages.push(String(msg == null ? "" : msg));
-          };
+          try {
+            iframeWindow.alert = (msg) => {
+              alertMessages.push(String(msg == null ? "" : msg));
+            };
+          } catch (_) {}
           if (setting.config.basicConfig.autoSubmit.value && setting.config.basicConfig.autoAnswer.value && hasPendingManualPick()) {
             log.insertLog("还有题目等待手动选择，已暂停自动提交，请先去「题目结果」选择", "warning", 8);
-            await iframeWindow.noSubmit();
+            await cxWindowCall(iframe, iframeDocument, iframeWindow, "noSubmit");
             return { done: false };
           } else if (setting.config.basicConfig.autoSubmit.value && setting.config.basicConfig.autoAnswer.value) {
             log.insertLog("自动提交已开启，提交中...");
-            if (accuracy < Number(setting.config.basicConfig.accuracy.value)) {
-              log.insertLog(
-                `正确率小于${setting.config.basicConfig.accuracy.value}%，已暂存；如需调整，${settingJumpHtml("basicConfig.accuracy", "", "点这里设置正确率阈值")}`,
-                "warning",
-                4
-              );
-              await iframeWindow.noSubmit();
-              return { done: true };
-            }
             // 还有题没填上答案：要么 AI 没给答案，要么点击/写入没生效。
-            // 以前这种情况也照样点提交，提交被平台拒收后页面还是空题，脚本却以为成功并跳走。
+            // 这段必须放在“正确率小于阈值就暂存跳走”之前：否则只填了一部分、
+            // 正确率被算低时，会直接当完成跳过，留下空题和没交的测验（用户反馈“跳题”）。
             const unanswered = cxUnansweredQuestions(handler);
             if (unanswered.length) {
               const preview = unanswered.slice(0, 8).map((n) => `第${n}题`).join("、");
@@ -14253,37 +14793,67 @@ const MAX_RECORDS = 200;
                 8
               );
               try {
-                await iframeWindow.noSubmit();
+                await cxWindowCall(iframe, iframeDocument, iframeWindow, "noSubmit");
               } catch (_) {
               }
+              return { done: false };
+            }
+            if (accuracy < Number(setting.config.basicConfig.accuracy.value)) {
+              log.insertLog(
+                `正确率小于${setting.config.basicConfig.accuracy.value}%，已暂存；如需调整，${settingJumpHtml("basicConfig.accuracy", "", "点这里设置正确率阈值")}`,
+                "warning",
+                4
+              );
+              await cxWindowCall(iframe, iframeDocument, iframeWindow, "noSubmit");
+              return { done: true };
+            }
+            if (!(await waitCxCaptchaCleared([document, iframeDocument]))) {
+              log.insertLog("检测到人机验证且尚未完成，已暂停自动提交并停止跳转；完成验证后请刷新页面重试", "warning", 8);
               return { done: false };
             }
             log.insertLog(
               `正确率大于${setting.config.basicConfig.accuracy.value}%，提交中...`
             );
-            await iframeWindow.btnBlueSubmit();
+            const submitCall = await cxWindowCall(iframe, iframeDocument, iframeWindow, "btnBlueSubmit");
+            if (!submitCall.ok) {
+              log.insertLog("没找到页面上的提交按钮（可能页面已刷新或结构变化），已停止自动跳转，请刷新页面后重试", "warning", 8);
+              return { done: false };
+            }
             await sleep(setting.config.basicConfig.reqIntervalTime.value / 2);
             if (!setting.config.basicConfig.autoSubmit.value || !setting.config.basicConfig.autoAnswer.value) return { done: false };
-            await iframeWindow.submitCheckTimes();
+            // 提交后的复查可能因页面跳转/跨域读不到，读不到不影响已经点出的提交，后面的页面状态确认说了算
+            await cxWindowCall(iframe, iframeDocument, iframeWindow, "submitCheckTimes");
             hideCxWorkConfirmPopup();
             // 点完提交不等于平台收下了：等页面变成「已完成/待批阅」才算成功
             const submitDeadline = Date.now() + 15000;
+            let effectiveDeadline = submitDeadline;
+            let captchaNoted = false;
             let submitted = false;
             const confirmSubmitted = () => {
               try {
                 // iframe 已经刷新成结果页，说明提交链路走完了
                 if (iframe.contentDocument && iframe.contentDocument !== iframeDocument) return true;
                 // 任务点图标变完成，或目录里本章已标记完成
-                if (iframe.parentElement && String(iframe.parentElement.className || "").includes("ans-job-finished")) return true;
+                const box = cxJobBoxOf(iframe);
+                if (box && String(box.className || "").includes("ans-job-finished")) return true;
                 if (isCurrentChapterFinishedByCatalog()) return true;
               } catch (_) {
               }
               return !cxWorkStillShowsQuestions(iframeDocument);
             };
-            while (Date.now() < submitDeadline) {
+            while (Date.now() < effectiveDeadline) {
               if (confirmSubmitted()) {
                 submitted = true;
                 break;
+              }
+              if (!captchaNoted) {
+                try {
+                  if (cxCaptchaVisible(document) || cxCaptchaVisible(iframeDocument)) {
+                    captchaNoted = true;
+                    effectiveDeadline = Date.now() + 90000;
+                    log.insertLog("提交时遇到平台人机验证，请手动完成验证；脚本会继续等待提交结果", "warning", 8);
+                  }
+                } catch (_) {}
               }
               await sleep(0.5);
             }
@@ -14306,7 +14876,7 @@ const MAX_RECORDS = 200;
               "warning",
               4
             );
-            await iframeWindow.noSubmit();
+            await cxWindowCall(iframe, iframeDocument, iframeWindow, "noSubmit");
             return { done: true };
           }
         } finally {
@@ -14423,7 +14993,11 @@ const MAX_RECORDS = 200;
     const isChapterPending = (chapter) => chapter.finished === false;
     const isCurrentChapterFinishedByCatalog = () => {
       const { topDocument } = getTopLearningContext();
-      const activeChapter = topDocument.querySelector(".posCatalog_active");
+      let activeChapter = topDocument.querySelector(".posCatalog_active");
+      if (!activeChapter) {
+        const id = currentChapterId();
+        activeChapter = (id && topDocument.getElementById("cur" + id)) || topDocument.querySelector(".menulist-menu-title.cur-list-li");
+      }
       if (!activeChapter) return false;
       return resolveChapterFinished(activeChapter) === true;
     };
@@ -14436,8 +15010,13 @@ const MAX_RECORDS = 200;
     const isInFinalChapter = () => {
       const { topDocument } = getTopLearningContext();
       const chapterNodes = Array.from(topDocument.querySelectorAll(".posCatalog_select:not(.firstLayer)"));
-      if (chapterNodes.length === 0) return false;
-      return chapterNodes[chapterNodes.length - 1].classList.contains("posCatalog_active");
+      if (chapterNodes.length > 0) {
+        return chapterNodes[chapterNodes.length - 1].classList.contains("posCatalog_active");
+      }
+      const menuNodes = Array.from(topDocument.querySelectorAll(".menulist-menu-title"));
+      if (menuNodes.length === 0) return false;
+      const active = topDocument.querySelector(".cur-list-li");
+      return !!active && active === menuNodes[menuNodes.length - 1];
     };
     const hasLockedChapters = () => {
       const { topDocument } = getTopLearningContext();
@@ -14634,12 +15213,111 @@ const MAX_RECORDS = 200;
       } finally { _afterPickBusy = false; }
     };
     onManualPickResolved(afterManualPickResolved);
+    const collectCxIframes = (root) => new Promise((resolve) => {
+      let last = [];
+      try {
+        IframeUtils.getAllNestedIframes(root).subscribe({
+          next: (list) => { last = Array.isArray(list) ? list : []; },
+          error: () => resolve(last),
+          complete: () => resolve(last)
+        });
+      } catch (_) { resolve(last); }
+    });
+    const cxPageHasTaskMarkers = () => {
+      try {
+        return !!(document.querySelector(".ans-job, .ans-job-icon, #prev_tab .prev_ul li, .prev_ul > li"));
+      } catch (_) { return false; }
+    };
+    // 新版超星章节页把「学习指南 / 学习视频 / 学习课件...」做成章节内的标签页，
+    // 默认落在「学习指南」这类没有任务点的页面上，iframe 里没有任何 .ans-job 标记。
+    // 这里判断当前标签内容是否已经加载完且确实没有任务点，避免把还在加载的任务页误判成空页。
+    const cxContentFrameState = () => {
+      try {
+        const frames = Array.from(document.querySelectorAll("iframe"));
+        const frame = frames.find((item) => item.id === "iframe" || String(item.src || "").includes("knowledge/cards"));
+        if (!frame) return "none";
+        let doc = null;
+        try { doc = frame.contentDocument; } catch (_) { return "loading"; }
+        if (!doc || doc.readyState !== "complete" || !doc.body) return "loading";
+        if (doc.querySelector(".ans-job, .ans-job-icon, .ans-attach-ct, .ans-attach-online, .TiMu, .questionLi")) return "task";
+        const text = String(doc.body.innerText || doc.body.textContent || "").trim();
+        if (!text) return "loading";
+        return "empty";
+      } catch (_) {
+        return "loading";
+      }
+    };
+    const cxActiveTabLabel = () => {
+      try {
+        const active = document.querySelector(".prev_ul > li.active .spanText");
+        return active ? String(active.textContent || "").trim() : "";
+      } catch (_) { return ""; }
+    };
+    let cxWaitTaskFrameRetries = 0;
     const watchIframe = (documentElement) => {
       const thisTaskId = ++currentWatchIframeTaskId;
       pendingChapterAdvance = null;
-      IframeUtils.getAllNestedIframes(documentElement).subscribe((allIframes) => {
+      (async () => {
+        // 页面刚打开时任务点 iframe 还没加载好，以前拿到空列表就直接按「已处理完毕」切下一章
+        // （用户反馈「有些章节不刷就跳」「刷一半就跳」）。先等任务点 iframe 就绪再处理。
+        let allIframes = [];
+        let sawTaskFrame = false;
+        let emptySince = 0;
+        const waitDeadline = Date.now() + 12000;
+        while (true) {
+          allIframes = await collectCxIframes(documentElement);
+          sawTaskFrame = allIframes.some((frame) => {
+            try { return isCxTaskIframe(frame); } catch (_) { return false; }
+          });
+          if (sawTaskFrame) break;
+          const markers = cxPageHasTaskMarkers();
+          if (!markers) break;
+          if (cxContentFrameState() === "empty") {
+            if (!emptySince) emptySince = Date.now();
+            if (Date.now() - emptySince >= 2000) break;
+          } else {
+            emptySince = 0;
+          }
+          if (Date.now() >= waitDeadline || thisTaskId !== currentWatchIframeTaskId) break;
+          await sleep(0.8);
+        }
+        if (thisTaskId !== currentWatchIframeTaskId) return;
+        if (!cxTabBeat()) {
+          cxWarnFollowerOnce();
+          return;
+        }
+        if (!sawTaskFrame && cxPageHasTaskMarkers()) {
+          // 当前标签本身没有任务点（如「学习指南」「实践训练」），直接切到下一个标签/章节
+          if (cxContentFrameState() === "empty") {
+            const tabLabel = cxActiveTabLabel();
+            log.insertLog(`当前标签${tabLabel ? `「${tabLabel}」` : ""}没有任务点，继续下一个任务`);
+            if (setting.config.basicConfig.autoChangeChapter.value) {
+              pendingChapterAdvance = null;
+              await changeToNextChapter(documentElement, () => thisTaskId === currentWatchIframeTaskId);
+            } else {
+              log.insertLog(
+                settingJumpHtml("basicConfig.autoChangeChapter", "自动切换章节未开启；如需继续，", "点这里开启「自动切换章节」"),
+                "warning",
+                4
+              );
+            }
+            return;
+          }
+          cxWaitTaskFrameRetries += 1;
+          if (cxWaitTaskFrameRetries <= 5) {
+            log.insertLog("任务点内容还没有加载出来，已暂停自动跳转，稍后自动重试", "warning", 4);
+            setTimeout(() => {
+              if (thisTaskId === currentWatchIframeTaskId) watchIframe(documentElement);
+            }, 3000);
+          } else {
+            log.insertLog("任务点长时间没有加载出来，已停止自动跳转，请刷新页面后重试", "warning", 8);
+          }
+          return;
+        }
+        cxWaitTaskFrameRetries = 0;
+        const frames = allIframes.length ? allIframes : await collectCxIframes(documentElement);
         const taskResults = [];
-        rxjs.from(allIframes).pipe(
+        rxjs.from(frames).pipe(
           concatMap((iframe) => processIframe(iframe).catch((error) => {
             console.warn("[cx] 任务点处理异常。", error);
             log.insertLog(`当前任务点处理异常：${error && (error.message || String(error)) || "未知错误"}`, "warning");
@@ -14658,6 +15336,10 @@ const MAX_RECORDS = 200;
             )) == null ? void 0 : _a.innerText) || "未知章节";
             const currentTaskName = ((_b = document.querySelector(".prev_ul > li.active .spanText")) == null ? void 0 : _b.textContent.trim()) || "";
             if (thisTaskId !== currentWatchIframeTaskId) return;
+            if (!cxTabBeat()) {
+              cxWarnFollowerOnce();
+              return;
+            }
             if (taskResults.includes(TASK_RESULT.unconfirmed)) {
               log.insertLog(
                 `任务点 ${chapterName}-${currentTaskName} 未确认完成，已停止自动跳转，请手动确认后继续`,
@@ -14665,6 +15347,22 @@ const MAX_RECORDS = 200;
                 4
               );
               return;
+            }
+            // 有些任务点（常见是 PDF/PPT 外壳）会被当成“非任务 iframe”直接算 skipped，
+            // 任务点还挂着未完成，脚本却当整章处理完跳走（用户反馈“还是会跳题”）。
+            // 只要页面上还有未完成任务点，而这一轮没有任何任务点真正完成，就不能自动跳章。
+            if (!taskResults.includes(TASK_RESULT.finished)) {
+              const pendingBoxes = Array.from(new Set(
+                frames.map((frame) => cxJobBoxOf(frame)).filter(cxJobBoxUnfinished)
+              ));
+              if (pendingBoxes.length) {
+                log.insertLog(
+                  `还有${pendingBoxes.length}个任务点没有确认完成，已停止自动跳转，请刷新页面或手动完成后继续`,
+                  "warning",
+                  8
+                );
+                return;
+              }
             }
             log.insertLog(`任务点 ${chapterName}-${currentTaskName} 已处理完毕`);
             // 刚提交了测验：先等平台把本章标记完成（最多 20 秒）再跳转，
@@ -14675,6 +15373,13 @@ const MAX_RECORDS = 200;
                 if (isCurrentChapterFinishedByCatalog()) break;
                 await sleep(1);
               }
+            }
+            const captchaDocs = [document].concat(frames.map((frame) => {
+              try { return frame.contentDocument; } catch (_) { return null; }
+            }));
+            if (!(await waitCxCaptchaCleared(captchaDocs))) {
+              log.insertLog("人机验证仍未完成，已停止自动跳转", "warning", 8);
+              return;
             }
             pendingChapterAdvance = { root: documentElement, id: thisTaskId };
             if (setting.config.basicConfig.autoChangeChapter.value) {
@@ -14688,8 +15393,27 @@ const MAX_RECORDS = 200;
             }
           }
         });
-      });
+      })();
     };
+    // 标签页心跳：主标签页关闭/崩溃后，其它标签页约 8 秒内自动接手继续学习
+    setInterval(() => {
+      const wasLeader = cxIsLeader;
+      const leader = cxTabBeat();
+      if (!wasLeader && leader) {
+        log.insertLog("另一个标签页已关闭，本页继续自动学习");
+        processIframeTask();
+      }
+    }, 2000);
+    try {
+      window.addEventListener("pagehide", () => {
+        try {
+          const map = cxReadTabMap();
+          delete map[cxTabId];
+          if (Object.keys(map).length) localStorage.setItem(cxCourseStorageKey, JSON.stringify(map));
+          else localStorage.removeItem(cxCourseStorageKey);
+        } catch (_) {}
+      });
+    } catch (_) {}
     const logDocumentDiagnostics = (iframeWindow) => {
       var _a;
       try {
@@ -14814,7 +15538,7 @@ const MAX_RECORDS = 200;
     };
     const processMedia = async (mediaType, iframeDocument, iframe) => {
       return new Promise((resolve) => {
-        const taskContainer = iframe && (iframe.closest(".ans-job") || iframe.parentElement);
+        const taskContainer = iframe && cxJobBoxOf(iframe);
         const iframeWindow = iframe && iframe.contentWindow;
         const userRate = setting.config.basicConfig.videoPlayrate.value;
         const isRateDisabled = mediaType === "video" && isVideoPlaybackRateDisabled(iframeDocument);
@@ -15004,8 +15728,14 @@ const MAX_RECORDS = 200;
                 finishTask();
                 return;
               }
+              const endedAt = Date.now();
               log.insertLog(`${mediaType}已播放完成，等待平台确认学习进度…`);
-              const reportPromise = (jobWatcher && jobWatcher.result) || Promise.resolve(false);
+              // 播放途中每次进度上报都可能返回 status:true，直接拿旧结果会在最后一次上报
+              // 还没到服务器时就跳章，平台只记了一半进度（用户反馈「章节刷一半就跳」）。
+              // 必须等播完之后的新一次上报，或者任务点完成图标真正变绿。
+              const reportPromise = jobWatcher && typeof jobWatcher.waitReportAfter === "function"
+                ? jobWatcher.waitReportAfter(endedAt - 1500, JOB_CONFIRM_TIMEOUT)
+                : ((jobWatcher && jobWatcher.result) || Promise.resolve(false));
               let jobReportConfirmed = false;
               reportPromise.then((value) => { jobReportConfirmed = !!value; }).catch(() => {});
               const confirmed = await confirmJobFinished(taskContainer, reportPromise, JOB_CONFIRM_TIMEOUT);
@@ -15169,7 +15899,7 @@ const MAX_RECORDS = 200;
         };
         let waited = 0;
         while (waited < 3 * 60 * 60 * 1000) {
-          const parentEl = iframe.parentElement;
+          const parentEl = cxJobBoxOf(iframe);
           if (parentEl && parentEl.className.includes("ans-job-finished")) {
             log.insertLog("直播任务已完成，自动继续", "success", 4);
             return TASK_RESULT.finished;
@@ -15197,6 +15927,26 @@ const MAX_RECORDS = 200;
       }
     };
     const inFlightTasks = /* @__PURE__ */ new WeakMap();
+    // 同一任务点的处理结果按地址+任务点缓存：多条任务链/iframe 重新加载时复用同一次处理，
+    // 不再出现 4 个实例同秒解析、作答、提交同一份测验，导致答案互相覆盖、只答一部分、多次提交触发人机验证。
+    const cxTaskPromises = /* @__PURE__ */ new Map();
+    const cxTaskDone = /* @__PURE__ */ new Map();
+    const cxTaskKeyOf = (iframe) => {
+      try {
+        const src = String(iframe.getAttribute("src") || iframe.src || "");
+        let norm = src;
+        try {
+          const url = new URL(src, location.href);
+          norm = url.host + url.pathname + url.search;
+        } catch (_) {}
+        const box = cxJobBoxOf(iframe);
+        const jobId = box ? String(box.id || box.getAttribute("data") || "") : "";
+        const frameId = jobId ? "" : String(iframe.id || "");
+        return norm + "|" + jobId + "|" + frameId;
+      } catch (_) {
+        return "";
+      }
+    };
     // 同一地址只提醒一次：同一地址反复超时时，刷屏的提醒看不出是哪几个任务点
     const warnedCxIframeSrcs = new Set();
     const processIframe = (iframe) => {
@@ -15204,13 +15954,34 @@ const MAX_RECORDS = 200;
       if (cached && cached.src === iframe.src && iframe.isConnected) {
         return cached.task;
       }
-      const task = runIframeTask(iframe).finally(() => {
+      const key = cxTaskKeyOf(iframe);
+      const now = Date.now();
+      if (key) {
+        const pending = cxTaskPromises.get(key);
+        if (pending && pending.src === iframe.src) return pending.task;
+        const done = cxTaskDone.get(key);
+        if (done && done.src === iframe.src && now - done.at < 10 * 60e3) {
+          return Promise.resolve(done.result);
+        }
+      }
+      const task = runIframeTask(iframe).then((result) => {
+        if (key && (result === TASK_RESULT.finished || result === TASK_RESULT.skipped)) {
+          cxTaskDone.set(key, { src: iframe.src, result, at: Date.now() });
+          if (cxTaskDone.size > 100) cxTaskDone.delete(cxTaskDone.keys().next().value);
+        }
+        return result;
+      }).finally(() => {
         var _a;
         if (((_a = inFlightTasks.get(iframe)) == null ? void 0 : _a.task) === task) {
           inFlightTasks.delete(iframe);
         }
+        if (key) {
+          const cur = cxTaskPromises.get(key);
+          if (cur && cur.task === task) cxTaskPromises.delete(key);
+        }
       });
       inFlightTasks.set(iframe, { src: iframe.src, task });
+      if (key) cxTaskPromises.set(key, { src: iframe.src, task });
       return task;
     };
     // 平台会在等待加载期间重新挂载/导航任务点 iframe：旧元素上的 contentDocument 会变成 null，
@@ -15241,8 +16012,9 @@ const MAX_RECORDS = 200;
       const iframeSrc = String(iframe.getAttribute("src") || iframe.src || "");
       // 任务点 iframe 可能在平台重新渲染时被替换，先按 src 记下，等待后重新取文档
       if (iframeSrc.includes("javascript:")) return TASK_RESULT.skipped;
-      const parentClass = ((_a = iframe.parentElement) == null ? void 0 : _a.className) || "";
-      if (parentClass.includes("ans-job-finished")) return TASK_RESULT.skipped;
+      const taskBox = cxJobBoxOf(iframe);
+      const parentClass = (taskBox == null ? void 0 : taskBox.className) || "";
+      if (String(parentClass).includes("ans-job-finished")) return TASK_RESULT.skipped;
       // 先认出「不是任务点」再决定要不要等：广告、追踪、已完成任务、内层空壳都不用等
       if (!isCxTaskIframe(iframe)) return TASK_RESULT.skipped;
       const iframeReady = await waitIframeLoad(iframe);
@@ -15301,7 +16073,7 @@ const MAX_RECORDS = 200;
         // 没答完/提交没生效时不要报「已完成」，否则外层会立刻切到下一章
         return workResult && workResult.done === false ? TASK_RESULT.unconfirmed : TASK_RESULT.finished;
       }
-      const ansJobIcon = (_b = iframe.parentElement) == null ? void 0 : _b.querySelector(".ans-job-icon");
+      const ansJobIcon = taskBox == null ? void 0 : taskBox.querySelector(".ans-job-icon");
       if (ansJobIcon) {
         if (iframeSrc.includes("video")) {
           return await processMedia("video", iframeDocument, iframe) || TASK_RESULT.finished;
@@ -15791,7 +16563,9 @@ const MAX_RECORDS = 200;
               }
             }
             const question = this.questions[index];
-            this.questionStore.currentQuestionIndex = index;
+            // 1 基：停在这一题等待人工选相似题时，这一题的候选要显示在面板里，
+            // 否则点题号没有对应 DOM，会把面板渲染打断（2026-12-12 用户 ngm）。
+            this.questionStore.currentQuestionIndex = index + 1;
             let handled = false;
             if (mode !== "ai") {
               const answerData = mode === "questionBank" ? await getQuestionBankAnswer(question) : await getAccurateAnswer(question);
@@ -15831,7 +16605,8 @@ const MAX_RECORDS = 200;
                 saveAnswerRecord({
                   question,
                   answer: answerData.data.answer,
-                  source: "accurate"
+                  source: answerData.data.src || "accurate",
+                  model: answerData.data.model || ""
                 });
                 const errorStatus = !(await this.fillQuestion(question, index));
                 if (errorStatus) {
@@ -16026,7 +16801,6 @@ const MAX_RECORDS = 200;
               }
             }
           }
-          this.questionStore.currentQuestionIndex += 1;
         } else {
           this.log.insertLog(
             "没有解析到题目，请检查是否进入正确页面...",
@@ -20825,12 +21599,17 @@ const MAX_RECORDS = 200;
       const targetIdx = new Set();
       optionEls.forEach((option, idx) => {
         const optionText = normalize(option.textContent);
+        // 有的平台判断题选项文字会带 A/B 前缀（如「A 对」「B 错」），
+        // 判对错前把字母前缀也去掉，避免 对/错 两种写法对不上
+        const judgeOptionText = question.type === "判断题"
+          ? normalize(String(option.textContent || "").replace(/^\s*[A-Ha-h]\s*(?:[.、．)）:：]\s*|\s+)/, ""))
+          : optionText;
         const isLetterMatched = letterMappingOk && letterAnswers.includes(String.fromCharCode(65 + idx));
         if (useLettersOnly) {
           if (isLetterMatched) targetIdx.add(idx);
           return;
         }
-        const isJudgementMatched = question.type === "判断题" && (/^(正确|是|对|√|t|true|right)$/i.test(judgementAnswer) && /^(正确|是|对|√|t|true|right)$/i.test(optionText) || /^(错误|否|错|×|f|false|wrong)$/i.test(judgementAnswer) && /^(错误|否|错|×|f|false|wrong)$/i.test(optionText));
+        const isJudgementMatched = question.type === "判断题" && (/^(正确|是|对|√|t|true|right)$/i.test(judgementAnswer) && /^(正确|是|对|√|t|true|right)$/i.test(judgeOptionText) || /^(错误|否|错|×|f|false|wrong)$/i.test(judgementAnswer) && /^(错误|否|错|×|f|false|wrong)$/i.test(judgeOptionText));
         if (isLetterMatched || normalizedAnswers.includes(optionText) || isJudgementMatched) {
           targetIdx.add(idx);
           return;
@@ -21046,7 +21825,7 @@ const MAX_RECORDS = 200;
           saveAnswerRecord({
             question: apiQuestion,
             answer: answerData.data.answer,
-            source: "accurate",
+            source: answerData.data.src || "accurate",
             model: answerData.data.model || ""
           });
           if (await fillQuestion(question)) {
@@ -22555,22 +23334,95 @@ const XS_EXT = (() => {
     return labels.join('');
   }
 
-  function qsFillPage(question, labels) {
+  // 青书新模板把可点区域放在 <label> 或 .option-input-preview 上，只点外层
+  // .question-detail-option 不会触发原生勾选（2026-12-15 haha01 反馈 20 题全部
+  // 「页面勾选未生效」）。这里按 label → 预览圆点 → 外层 → 输入框 逐个试，
+  // 每点一次等页面响应后再看选中状态，最后兜底直接写 checked 并派发 input/change。
+  function qsOptionInput(opt) {
+    if (!opt) return null;
+    if (opt.element) {
+      const fresh = opt.element.querySelector('input.option-input, input[type="radio"], input[type="checkbox"]');
+      if (fresh) return fresh;
+    }
+    return opt.input || null;
+  }
+
+  function qsOptionSelected(opt) {
+    const input = qsOptionInput(opt);
+    if (input && input.checked) return true;
+    const el = opt && opt.element;
+    if (!el) return false;
+    const nodes = [el, el.querySelector('.option-input-preview'), el.querySelector('label')].filter(Boolean);
+    return nodes.some((node) => {
+      const cls = String(node.className || '');
+      const checked = node.getAttribute && (node.getAttribute('aria-checked') === 'true' || node.getAttribute('aria-selected') === 'true');
+      return checked || /(^|[\s_-])(active|selected|checked|is-checked|choose|chosen)([\s_-]|$)/i.test(cls);
+    });
+  }
+
+  function qsClickTargets(opt) {
+    const el = opt && opt.element;
+    const out = [];
+    if (el) {
+      const label = el.tagName === 'LABEL' ? el : el.querySelector('label');
+      if (label) out.push(label);
+      const preview = el.querySelector('.option-input-preview');
+      if (preview) out.push(preview);
+      out.push(el);
+    }
+    const input = qsOptionInput(opt);
+    if (input) out.push(input);
+    return out;
+  }
+
+  async function qsFillPage(question, labels) {
     // 勾选判定必须用解析时定好的 label（可能来自 input.value，也可能来自 .option-input-preview 的 content）。
     // 原来直接拿 input.value 和 labels 比，label 来自 preview 的题 input 没 value，一个都勾不上。
     let filled = 0;
     let matched = 0;
-    question.options.forEach((opt) => {
-      if (!opt.input) return;
-      const wanted = labels.includes(String(opt.label || '').trim().toUpperCase());
-      if (wanted) matched += 1;
-      if (opt.input.checked !== wanted) {
-        try { (opt.element || opt.input).click(); } catch (e) { /* ignore */ }
+    const wantedOpts = question.options.filter((opt) =>
+      labels.includes(String(opt.label || '').trim().toUpperCase()) && (opt.element || qsOptionInput(opt)));
+    matched = wantedOpts.length;
+    for (const opt of wantedOpts) {
+      let selected = qsOptionSelected(opt);
+      if (!selected) {
+        for (const node of qsClickTargets(opt)) {
+          try { node.click(); } catch (e) { /* ignore */ }
+          await extSleep(60);
+          if (qsOptionSelected(opt)) { selected = true; break; }
+        }
       }
-      if (opt.input.checked) filled += 1;
-    });
+      if (!selected) {
+        const input = qsOptionInput(opt);
+        if (input) {
+          try {
+            const desc = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'checked');
+            if (desc && desc.set) desc.set.call(input, true);
+            else input.checked = true;
+            input.dispatchEvent(new Event('input', { bubbles: true }));
+            input.dispatchEvent(new Event('change', { bubbles: true }));
+          } catch (e) { /* ignore */ }
+          await extSleep(60);
+          selected = qsOptionSelected(opt);
+        }
+      }
+      if (selected) filled += 1;
+    }
     // matched 为 0 说明 label 全对不上（页面结构变了或答案不是字母），一个都别勾
     return { filled, matched };
+  }
+
+  // 勾选失败时给排查用的现场信息：输入框在不在、外层标签名和类名
+  function qsFillDiag(question) {
+    const opt = (question.options || [])[0];
+    if (!opt) return '无选项';
+    const el = opt.element;
+    const input = qsOptionInput(opt);
+    return [
+      el ? ('容器=' + el.tagName + '.' + String(el.className || '').split(/\s+/).slice(0, 2).join('.')) : '容器=无',
+      input ? ('输入框=' + input.type + (input.disabled ? '(禁用)' : '') + (input.value ? '(' + input.value + ')' : '')) : '输入框=无',
+      el && el.querySelector('label') ? '有label' : '无label'
+    ].join('，');
   }
 
   function qsBuildQuestionPayload(question) {
@@ -22656,13 +23508,13 @@ const XS_EXT = (() => {
         question.answer.msg = '主观题需手动填写';
       } else {
         const labels = qsResolveLabels(question, answers);
-        const { filled, matched } = qsFillPage(question, labels);
+        const { filled, matched } = await qsFillPage(question, labels);
         // matched=0 说明一个都没勾上（label 对不上），不能报成功
         if (labels.length && matched > 0 && filled > 0) {
           extLog(`${rowText}：已选择 ${labels.join('')}`, 'success');
           question.answer = { code: 1, answer: answers, src: result.data.src || 'bank', msg: '' };
         } else {
-          extLog(`${rowText}：页面勾选未生效（答案 ${labels.join('') || '无'}），请手动核对`, 'warning');
+          extLog(`${rowText}：页面勾选未生效（答案 ${labels.join('') || '无'}，${qsFillDiag(question)}），请手动核对`, 'warning');
           question.answer = { code: 0, answer: answers, src: result.data.src || '', msg: '页面勾选未生效' };
           skipped += 1;
           continue;
@@ -26434,13 +27286,14 @@ const XS_EXT = (() => {
       verified: false
     },
     {
-      // 举名教育：学习页 MedicalIndex/videoPlay（另有 MedicalIndexdqpd 频道），
+      // 举名教育：学习页 MedicalIndex/videoPlay（另有 MedicalIndexdqpd 等频道），
       // 左侧目录 .directoryList .item，播完点目录里的下一个未学课程；
       // 考核页 MedicalIndex/medicalAssess 由答题助手处理。
+      // 新版（hwonline.jumingedu.com）播放器是阿里 Aliplayer，播放按钮 class 不同。
       id: "juming",
       name: "举名教育",
       test: (host) => /(^|\.)jumingedu\.com$/.test(host),
-      play: ["video", ".vjs-big-play-button", "[class*=play]"],
+      play: ["video", ".prism-big-play-btn", ".prism-play-btn", ".vjs-big-play-button", "[class*=play]"],
       next: [],
       doc: false,
       verified: false
@@ -26453,6 +27306,20 @@ const XS_EXT = (() => {
       name: "河南继续医学教育",
       test: (host) => /(^|\.)henanyixue\.com$/.test(host),
       play: ["video", ".by-player__play-btn--center", ".by-player__replay-btn", "button[aria-label=播放]"],
+      next: [],
+      doc: false,
+      verified: false
+    },
+    {
+      // 浙江在线开放课程共享平台（zjooc.cn）：Vue2 单页，章节在
+      // /course/study/<课程id>/plan/detail/<章节id>，视频是 CKPlayer + HLS。
+      // 学习进度由平台的 learningmonitor 接口记（videoPlaying 的 percent 由客户端上报，
+      // >=95 平台记 100；音频/PDF/图文走 finishTextChapter），所以不需要真正挂机播放，
+      // 由 zjoocTick 读章节树后逐节补齐，签名算法见 zjoocApi。
+      id: "zjooc",
+      name: "浙江在线开放课程",
+      test: (host) => /(^|\.)zjooc\.cn$/.test(host),
+      play: ["video", ".ckplayer"],
       next: [],
       doc: false,
       verified: false
@@ -26728,6 +27595,11 @@ const XS_EXT = (() => {
       } catch (e) { /* ignore */ }
       return qsWatch.teachplanCourseId || "";
     };
+    // 学校代码在路径第一段（/shdx/、/dlgr/ 等），不能写死 shdx：haha01 的学校是 /dlgr/
+    const qsOrgCode = () => {
+      const m = String(location.pathname || "").match(/^\/([^/]+)\/Student(?:\/|$)/i);
+      return m ? m[1] : "shdx";
+    };
     const qsRefreshRecords = (force) => {
       if (!force && Date.now() - qsWatch.recordsAt < 30000) return Promise.resolve();
       const periodId = (String(location.search || "").match(/[?&]periodId=(\d+)/) || [])[1];
@@ -26739,7 +27611,7 @@ const XS_EXT = (() => {
         try {
           const jq = (_unsafeWindow || window).jQuery || window.jQuery;
           if (!jq) { clearTimeout(timer); return resolve(); }
-          jq.get("/shdx/Student/Course/GetStudyRecordAndScore?teachPlanCourseId=" + tpcid + "&periodId=" + periodId + "&_=" + (Date.now() - 100), (j) => {
+          jq.get("/" + qsOrgCode() + "/Student/Course/GetStudyRecordAndScore?teachPlanCourseId=" + tpcid + "&periodId=" + periodId + "&_=" + (Date.now() - 100), (j) => {
             try {
               const list = (j && j.data && j.data.studyRecordList) || [];
               const next = {};
@@ -28633,8 +29505,8 @@ const XS_EXT = (() => {
         return "other";
       }
       if (kind === "juming") {
-        if (/\/medicalAssess\/?$/i.test(path)) return "exam";
-        if (/\/(?:MedicalIndex|MedicalIndexdqpd)\/videoPlay\/?$/i.test(path)) return "video";
+        if (/\/(?:medicalAssess|pharmacistAssess|ztAssess|ztPractice|assessment)\/?$/i.test(path)) return "exam";
+        if (/\/(?:videoPlay|featuresVideoPlay|annualCourseVideo)\/?$/i.test(path)) return "video";
         return "other";
       }
       if (kind === "henanyixue") {
@@ -28781,7 +29653,10 @@ const XS_EXT = (() => {
       state.status = "正在播放（1 倍速，保持静音）";
     };
     // 举名教育：左侧目录 .directoryList .item，播完点下一个未学课程；
-    // 播放中出现签到按钮和「我们继续」休息提醒，顺手处理掉。
+    // 播放中出现签到按钮和休息提醒，顺手处理掉。
+    // 旧版签到是页面上「点击签到」按钮、休息提醒写「我们继续」；
+    // 新版（hwonline.jumingedu.com）统一弹 .el-dialog.clockReminder，
+    // 按钮「继续学习」（休息倒计时期间是禁用状态，要等它可点再点）。
     const medJumingSignIn = () => {
       if (Date.now() - medWatch.lastSignAt < 10000) return false;
       const btn = Array.from(document.querySelectorAll("span, button, a, div"))
@@ -28789,6 +29664,23 @@ const XS_EXT = (() => {
       if (!btn) return false;
       medWatch.lastSignAt = Date.now();
       try { btn.click(); log("举名教育：已点「点击签到」"); } catch (e) {}
+      return true;
+    };
+    const medJumingClockDialog = () => {
+      if (Date.now() - medWatch.lastDialogsAt < 8000) return false;
+      const dialog = Array.from(document.querySelectorAll(".el-dialog.clockReminder,.el-message-box.clockReminder,[class*=clockReminder],.el-dialog,.el-message-box,[role=dialog],[role=alertdialog]"))
+        .find((el) => medVisible(el) && (/clockReminder/.test(String(el.className || "")) || /点击签到|我们继续|继续学习/.test(textOf(el))));
+      if (!dialog) return false;
+      const btn = Array.from(dialog.querySelectorAll("button,.el-button,[role=button],a"))
+        .find((el) => medVisible(el) && /^(继续学习|继续观看|我们继续|点击签到)$/.test(textOf(el)));
+      if (!btn) return false;
+      const disabled = !!btn.disabled || /disabled|is-disabled/.test(String(btn.className || "")) || btn.getAttribute("aria-disabled") === "true";
+      if (disabled) {
+        state.status = "举名教育：休息倒计时中，结束后自动继续";
+        return true;
+      }
+      medWatch.lastDialogsAt = Date.now();
+      try { btn.click(); log("举名教育：已确认学习提醒，继续播放"); } catch (e) {}
       return true;
     };
     const medJumingRestDialog = () => {
@@ -28810,7 +29702,12 @@ const XS_EXT = (() => {
       const idx = current ? items.indexOf(current) : -1;
       const usable = (el) => {
         const status = textOf(el.querySelector(".status")) || textOf(el);
-        return !/^已学|已考核|已完成/.test(status) && !/已学\s*100/.test(status);
+        // 新版未学课程也显示「已学0%」，只有百分比到 100 或已学完/待考核/已考核才算不用再看；
+        // 试听是未订阅卡片，点进去也只能看 10 分钟，不能算可学课程。
+        if (/待考核|已考核|已完成|已学完|试听/.test(status)) return false;
+        const pct = status.match(/已学\s*(\d+)\s*%/);
+        if (pct) return Number(pct[1]) < 100;
+        return !/^已学/.test(status);
       };
       for (let i = idx + 1; i < items.length; i += 1) if (usable(items[i])) return items[i];
       for (let i = 0; i < items.length; i += 1) if (i !== idx && usable(items[i])) return items[i];
@@ -28819,8 +29716,17 @@ const XS_EXT = (() => {
     const medJumingTick = async (profile, settings) => {
       const kind = medPageKind();
       if (kind === "exam") { state.status = "考核页面，由答题助手处理"; return; }
-      if (kind !== "video") { state.status = "等待进入学习页"; return; }
+      if (kind !== "video") {
+        if (/(^|\.)stucard\.jumingedu\.com$/i.test(location.hostname)) {
+          state.media = "";
+          state.status = "学习卡专区：激活学习卡后点「去选课」进入学习页";
+          return;
+        }
+        state.status = "等待进入学习页";
+        return;
+      }
       if (medJumingSignIn()) return;
+      if (medJumingClockDialog()) return;
       if (medJumingRestDialog()) return;
       // 刚点过下一项：旧播放器还没换掉，先等新视频加载，别对着旧视频重复切
       if (Date.now() - medWatch.lastAdvanceAt < 4000) { state.status = "已切换，等待下一个视频加载"; return; }
@@ -28845,49 +29751,199 @@ const XS_EXT = (() => {
       state.media = `视频 ${Math.round(Number(video.currentTime) || 0)} 秒`;
       state.status = "正在播放（1 倍速，保持静音）";
     };
-    // 河南继续医学教育：右侧课程列表 li[id]，切课改 hash 到目标课程
+    // 河南继续医学教育：右侧课程列表 li[id]，点课程行走平台自己的切换逻辑（只改 hash 不会换课）；
+    // 公需课和专业课共用这套页面，观看途中会弹滑块「打卡」验证。
     const medHenanLessons = () => Array.from(document.querySelectorAll(".listRight li.flexbtw.mousePointer[id]"))
       .filter((row) => medVisible(row));
+    const medHenan = { pending: null, doneProject: "", doneIds: new Set(), lastSlideAt: 0 };
+    const medHenanProjectId = () => {
+      const m = String(location.hash || "").match(/^#\/remoteProject\/studyInterface\/([^/?#]+)/);
+      return m ? m[1] : "";
+    };
+    // 切课不刷新页面，列表状态可能还是旧的：脚本自己记住本次已经看完的课程
+    const medHenanDoneSet = () => {
+      const pid = medHenanProjectId();
+      if (medHenan.doneProject !== pid) {
+        medHenan.doneProject = pid;
+        medHenan.doneIds = new Set();
+        medHenan.pending = null;
+      }
+      return medHenan.doneIds;
+    };
+    const medHenanCurrentRow = () => {
+      const rows = medHenanLessons();
+      return rows.find((row) => row.querySelector(".indexLeft.animat"))
+        || rows.find((row) => /active|current|selected/.test(String(row.className || ""))) || null;
+    };
+    // 状态条 .wxx 的背景色由 learnStatusValue 决定：红/青=未学或学习中，蓝/绿=已完成或已考试
+    const medHenanRowDone = (row) => {
+      if (!row) return false;
+      const tag = row.querySelector(".wxx");
+      if (tag) {
+        const label = textOf(tag);
+        const bg = String((tag.style && tag.style.backgroundColor) || "").replace(/\s+/g, "").toLowerCase();
+        if (bg === "rgb(25,137,250)" || bg === "rgb(0,188,105)" || bg === "#1989fa" || bg === "#00bc69") return true;
+        if (/已完成|已学完|已学习|已考试|已通过|待考试|待考核|已考核|100%/.test(label)) return true;
+      }
+      const examBtn = Array.from(row.querySelectorAll("button,.el-button,span"))
+        .find((el) => /^已考试$/.test(textOf(el)));
+      return !!examBtn;
+    };
+    // 公需课打卡：.myDialogClass 里的滑动拼图（纯前端校验）。
+    // 缺口处盖了 70% 白色，用拼图块原色反推，在原图里找最吻合的横坐标，
+    // 再模拟按住/拖动/松开滑块，并让 Y 轴有轻微波动（平台会检查轨迹是否为直线）。
+    const medHenanPunchSlide = () => {
+      const wrap = Array.from(document.querySelectorAll(".myDialogClass .vertifyWrap,.el-dialog .vertifyWrap,.vertifyWrap"))
+        .find((el) => medVisible(el));
+      if (!wrap) return false;
+      const now = Date.now();
+      if (medHenan.lastSlideAt && now - medHenan.lastSlideAt < 1800) {
+        state.status = "河南继续医学教育：正在完成打卡滑块验证";
+        return true;
+      }
+      const canvases = wrap.querySelectorAll("canvas");
+      const bg = canvases[0];
+      const bl = canvases[1] || wrap.querySelector("canvas.block");
+      if (!bg || !bl) { state.status = "河南继续医学教育：打卡验证加载中"; return true; }
+      let bgd;
+      let bld;
+      try {
+        bgd = bg.getContext("2d").getImageData(0, 0, bg.width, bg.height);
+        bld = bl.getContext("2d").getImageData(0, 0, bl.width, bl.height);
+      } catch (e) {
+        state.status = "河南继续医学教育：打卡验证加载中";
+        return true;
+      }
+      const W = bg.width;
+      const H = bg.height;
+      const bw = bl.width;
+      const bh = bl.height;
+      if (!W || !H || !bw) { state.status = "河南继续医学教育：打卡验证加载中"; return true; }
+      const alphaAt = (x, y) => bld.data[(y * bw + x) * 4 + 3];
+      const pts = [];
+      for (let y = 4; y < bh - 4; y += 2) {
+        for (let x = 4; x < bw - 4; x += 2) {
+          if (alphaAt(x, y) === 255 && alphaAt(x - 2, y) === 255 && alphaAt(x + 2, y) === 255 &&
+              alphaAt(x, y - 2) === 255 && alphaAt(x, y + 2) === 255) pts.push([x, y]);
+        }
+      }
+      if (pts.length < 20) { state.status = "河南继续医学教育：打卡验证图片加载中"; return true; }
+      let bestLeft = -1;
+      let bestCost = Infinity;
+      for (let left = 0; left <= W - bw; left += 1) {
+        let cost = 0;
+        let n = 0;
+        for (const [x, y] of pts) {
+          const bx = left + x;
+          if (bx < 0 || bx >= W) continue;
+          const bi = (y * bw + x) * 4;
+          const gi = (y * W + bx) * 4;
+          cost += Math.abs(bgd.data[gi] - (bld.data[bi] * 0.3 + 178.5))
+            + Math.abs(bgd.data[gi + 1] - (bld.data[bi + 1] * 0.3 + 178.5))
+            + Math.abs(bgd.data[gi + 2] - (bld.data[bi + 2] * 0.3 + 178.5));
+          n += 1;
+        }
+        if (!n) continue;
+        const avg = cost / n;
+        if (avg < bestCost) { bestCost = avg; bestLeft = left; }
+      }
+      if (bestLeft < 0) { state.status = "河南继续医学教育：识别打卡缺口失败，稍后重试"; return true; }
+      const slider = wrap.querySelector(".slider");
+      if (!slider) { state.status = "河南继续医学教育：打卡滑块未就绪，稍后重试"; return true; }
+      const sr = slider.getBoundingClientRect();
+      if (!sr.width && !sr.height) { state.status = "河南继续医学教育：打卡滑块未显示"; return true; }
+      const factor = W > 60 ? (W - 60) / (W - 40) : 1;
+      const delta = bestLeft / factor;
+      const startX = sr.left + sr.width / 2;
+      const startY = sr.top + sr.height / 2;
+      const fire = (el, type, x, y) => el.dispatchEvent(new MouseEvent(type, {
+        bubbles: true, cancelable: true, clientX: x, clientY: y, view: window
+      }));
+      medHenan.lastSlideAt = now;
+      try {
+        fire(slider, "mousedown", startX, startY);
+        const bob = [0, 1, 0, 2, 1, 0, 1, 2, 1, 0, 1, 2];
+        const steps = 12;
+        for (let i = 1; i <= steps; i += 1) {
+          fire(wrap, "mousemove", startX + (delta * i) / steps, startY + bob[i % bob.length]);
+        }
+        fire(wrap, "mouseup", startX + delta, startY + 1);
+        log("河南继续医学教育：已自动完成打卡滑块验证");
+      } catch (e) {
+        log("河南继续医学教育：打卡滑块验证出错：" + String((e && e.message) || e).slice(0, 60), "warning");
+      }
+      state.status = "河南继续医学教育：已自动完成打卡滑块验证";
+      return true;
+    };
     const medHenanNext = () => {
       const rows = medHenanLessons();
       if (!rows.length) return null;
-      const current = rows.find((row) => row.querySelector(".indexLeft.animat"))
-        || rows.find((row) => /active|current|selected/.test(String(row.className || "")));
+      const doneIds = medHenanDoneSet();
+      const current = medHenanCurrentRow();
       const idx = current ? rows.indexOf(current) : -1;
-      const usable = (row) => !/已学习|已学\s*100|100%/.test(textOf(row));
+      const usable = (row) => {
+        if (!row || !row.id || doneIds.has(row.id)) return false;
+        return !medHenanRowDone(row);
+      };
       for (let i = idx + 1; i < rows.length; i += 1) if (usable(rows[i])) return rows[i];
       for (let i = 0; i < rows.length; i += 1) if (i !== idx && usable(rows[i])) return rows[i];
       return null;
     };
     const medHenanOpen = (row) => {
       try {
-        const id = row.id;
-        const m = String(location.hash || "").match(/^#\/remoteProject\/studyInterface\/([^/?#]+)/);
-        if (!id || !m) return false;
-        location.hash = `#/remoteProject/studyInterface/${m[1]}/${encodeURIComponent(id)}`;
+        if (!row) return false;
+        const oldVideo = findVideo();
+        row.click();
+        medHenan.pending = { id: row.id, at: Date.now(), oldVideo };
         return true;
       } catch (e) { return false; }
     };
     const medHenanTick = async (profile, settings) => {
       const kind = medPageKind();
       if (kind === "exam") { state.status = "考试页面，由答题助手处理"; return; }
-      // 刚切过课：等新视频挂上来，避免拿旧播放器重复判断
-      if (Date.now() - medWatch.lastAdvanceAt < 4000) { state.status = "已切换，等待下一节视频加载"; return; }
+      if (kind !== "video") {
+        state.media = "";
+        state.status = "等待进入课程学习页（公需课点进课程目录里的课程）";
+        return;
+      }
+      if (medHenanPunchSlide()) return;
+      // 刚点过课程行：等平台加载完新课程、旧播放器移除后再继续
+      if (medHenan.pending) {
+        const p = medHenan.pending;
+        const active = medHenanCurrentRow();
+        const oldGone = !p.oldVideo || !p.oldVideo.isConnected || findVideo() !== p.oldVideo;
+        if ((active && active.id === p.id && oldGone) || Date.now() - p.at > 12000) {
+          medHenan.pending = null;
+        } else {
+          state.status = "已切换，等待下一节视频加载";
+          return;
+        }
+      }
+      if (Date.now() - medWatch.lastAdvanceAt < 1200) { state.status = "已切换，等待下一节视频加载"; return; }
       const video = findVideo();
       if (!video) {
         state.media = "";
-        state.status = kind === "video" ? "页面加载中，等待播放器" : "等待进入学习页";
+        state.status = "页面加载中，等待播放器";
         return;
       }
       if (medPlayVideo(video, profile)) {
         if (!settings.autoNext) { state.status = "本节已播完（自动切换已关闭）"; return; }
-        if (medHoldAfterEnd(6000, "视频已播完，等平台记录后切下一节")) return;
+        const current = medHenanCurrentRow();
+        // 播完后页面会异步上报完成；页面自己刷新的列表可能早于上报，
+        // 这里等当前行变蓝/绿，最多等 12 秒，避免没记完成就切走
+        const waitMs = current && medHenanRowDone(current) ? 1500 : 12000;
+        if (medHoldAfterEnd(waitMs, "视频已播完，等待平台记录完成")) return;
         medWatch.endedAt = 0;
+        if (current && current.id) medHenanDoneSet().add(current.id);
         const next = medHenanNext();
         if (next && medHenanOpen(next)) {
           medWatch.lastAdvanceAt = Date.now();
           log("河南继续医学教育：本节已播完，切到下一节");
           state.status = "已切换到下一节";
+          return;
+        }
+        if (!next) {
+          state.status = "课程列表里能学的课程都已完成";
           return;
         }
         const btn = Array.from(document.querySelectorAll("button,a,[role=button],span,div"))
@@ -28912,6 +29968,12 @@ const XS_EXT = (() => {
     };
     // ===== U 校园课件（ucontent.unipus.cn）：视频自动播放 + 按右侧目录切节 =====
     const isUschoolContentWatch = (profile) => !!profile && profile.id === "uschool" && /\/courseware\//.test(String(location.hash || ""));
+    const uschoolIsVisible = (el) => {
+      try {
+        const rect = el.getBoundingClientRect();
+        return !!rect && rect.width > 0 && rect.height > 0;
+      } catch (_) { return false; }
+    };
     const uschoolMenuItems = () => Array.from(document.querySelectorAll(".pc-slider-menu-micro, .pc-slider-menu-node"));
     const uschoolMenuDone = (el) => !!el && !!el.querySelector(".pc-slider-menu-status-circle-all");
     const uschoolCurrentMenu = () => document.querySelector(".pc-slider-menu-micro.pc-menu-activity, .pc-slider-menu-node.pc-menu-activity");
@@ -28937,25 +29999,40 @@ const XS_EXT = (() => {
         try { const rect = el.getBoundingClientRect(); return rect.width > 0 && rect.height > 0; } catch (_) { return false; }
       }) || null;
     };
-    const uschoolContentNext = (settings, reason) => {
+    // 顶部标签（Before/While/After you listen）：当前标签外层带 pc-header-tab-activity，
+    // 必须点里面的 .pc-tab-view-container 才生效
+    const uschoolHeaderTabs = () => Array.from(document.querySelectorAll(".pc-header-tabs-container .pc-tab-view-container")).filter(uschoolIsVisible);
+    const uschoolNextTab = () => {
+      const tabs = uschoolHeaderTabs();
+      const idx = tabs.findIndex((el) => {
+        try { return !!el.closest(".pc-header-tab-activity"); } catch (_) { return false; }
+      });
+      if (idx < 0) return null;
+      return tabs[idx + 1] || null;
+    };
+    const uschoolUsableLabel = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim().slice(0, 24) || "下一项";
+    const uschoolClickStep = (reason, target, label) => {
+      uschoolContent.lastClickAt = Date.now();
+      try { target.click(); } catch (_) { return false; }
+      advanceGuard.at = Date.now();
+      advanceGuard.href = location.href;
+      advanceGuard.src = "";
+      state.segments += 1;
+      prefs.segments = state.segments;
+      xsWatchWritePrefs(prefs);
+      log(`U 校园：${reason}，打开「${label}」`);
+      state.status = "已切换到下一节";
+      return true;
+    };
+    // 已完成的任务：直接跳到目录里下一个未完成的节点，不在已完成节点里继续翻小题
+    const uschoolOpenNextMenu = (settings, reason, force) => {
       if (!settings.autoNext) {
         state.status = "已完成（自动切换章节已关闭）";
         return false;
       }
-      if (Date.now() - uschoolContent.lastClickAt < 6000) return false;
-      const nextTask = uschoolNextTask();
-      if (nextTask) {
-        uschoolContent.lastClickAt = Date.now();
-        try { nextTask.click(); } catch (_) { return false; }
-        state.segments += 1;
-        prefs.segments = state.segments;
-        xsWatchWritePrefs(prefs);
-        log(`U 校园：${reason}，打开「${uschoolMenuLabel(nextTask)}」`);
-        state.status = "已切换到下一节";
-        return true;
-      }
+      if (!force && Date.now() - uschoolContent.lastClickAt < 6000) return false;
       const cur = uschoolCurrentMenu();
-      const next = uschoolNextMenu(cur, settings.skipDone);
+      const next = uschoolNextMenu(cur, settings.skipDone !== false);
       if (!next) {
         state.status = "本课程任务已全部完成";
         if (Date.now() - uschoolContent.lastLogAt > 60000) {
@@ -28964,17 +30041,56 @@ const XS_EXT = (() => {
         }
         return false;
       }
-      uschoolContent.lastClickAt = Date.now();
-      try { next.click(); } catch (_) { return false; }
-      advanceGuard.at = Date.now();
-      advanceGuard.href = location.href;
-      advanceGuard.src = "";
-      state.segments += 1;
-      prefs.segments = state.segments;
-      xsWatchWritePrefs(prefs);
-      log(`U 校园：${reason}，打开「${uschoolMenuLabel(next)}」`);
-      state.status = "已切换到下一节";
-      return true;
+      return uschoolClickStep(reason, next, uschoolMenuLabel(next));
+    };
+    const uschoolContentNext = (settings, reason, force) => {
+      if (!settings.autoNext) {
+        state.status = "已完成（自动切换章节已关闭）";
+        return false;
+      }
+      if (!force && Date.now() - uschoolContent.lastClickAt < 6000) return false;
+      // 当前这节已经完成：别再进去翻它剩下的任务，直接去目录里下一个未完成节点
+      const curMenu = uschoolCurrentMenu();
+      if (settings.skipDone && curMenu && uschoolMenuDone(curMenu)) {
+        return uschoolOpenNextMenu(settings, `${uschoolMenuLabel(curMenu)}已完成`, force);
+      }
+      const nextTask = uschoolNextTask();
+      if (nextTask) return uschoolClickStep(reason, nextTask, uschoolUsableLabel(nextTask));
+      const nextTab = uschoolNextTab();
+      if (nextTab) return uschoolClickStep(reason, nextTab, uschoolUsableLabel(nextTab));
+      const cur = curMenu || uschoolCurrentMenu();
+      const next = uschoolNextMenu(cur, settings.skipDone !== false);
+      if (!next) {
+        state.status = "本课程任务已全部完成";
+        if (Date.now() - uschoolContent.lastLogAt > 60000) {
+          uschoolContent.lastLogAt = Date.now();
+          log("U 校园：目录里能自动学习的课件都已完成");
+        }
+        return false;
+      }
+      return uschoolClickStep(reason, next, uschoolMenuLabel(next));
+    };
+    // 听力/选词题常把主音频藏在材料区，另有生词发音的小音频；优先挑材料区里时长最长的那一个
+    const uschoolPickAudio = () => {
+      try {
+        const list = Array.from(document.querySelectorAll("audio")).filter((audio) => {
+          if (!audio) return false;
+          // 生词提示里每个单词的发音小音频不算主音频
+          try {
+            if (audio.closest(".qc-abs-word-tips, .word-tips-wrap, .word-audio, .word-item")) return false;
+          } catch (_) {}
+          if (uschoolIsVisible(audio) || Number(audio.duration) > 0 || audio.src) return true;
+          return !!audio.querySelector("source");
+        });
+        if (!list.length) return null;
+        const inMaterial = list.filter((audio) => {
+          try { return !!audio.closest(".question-common-abs-material, .question-abs-material, .question-abs-question"); } catch (_) { return false; }
+        });
+        const pool = inMaterial.length ? inMaterial : list;
+        const playing = pool.find((audio) => !audio.paused);
+        if (playing) return playing;
+        return pool.slice().sort((a, b) => (Number(b.duration) || 0) - (Number(a.duration) || 0))[0] || pool[0];
+      } catch (_) { return null; }
     };
     const uschoolContentTick = async (profile, settings) => {
       if (!/\/courseware\//.test(String(location.hash || ""))) {
@@ -28986,13 +30102,56 @@ const XS_EXT = (() => {
         state.media = "U 校园：等待课程目录";
         return;
       }
-      // 已完成任务自动跳过：当前节点进度已满就切下一个
+      // 已完成任务自动跳过：当前节点进度已满就切下一个未完成节点，不再播放已完成的内容
       if (settings.skipDone && uschoolMenuDone(cur)) {
-        if (uschoolContentNext(settings, `${uschoolMenuLabel(cur)}已完成`)) return;
+        if (uschoolOpenNextMenu(settings, `${uschoolMenuLabel(cur)}已完成`)) return;
+        return;
+      }
+      // 上传附件/录音/讨论这类需要本人操作的任务：不自动点，直接去下一个任务
+      if (uschoolManualTaskPresent(document)) {
+        state.media = "U 校园：上传/录音等手动任务，自动跳过";
+        state.status = "运行中";
+        uschoolContentNext(settings, "跳过手动任务");
+        return;
       }
       const video = findVideo();
       if (!video) {
-        state.media = "U 校园：当前课件没有视频（图文/练习页）";
+        // 听力课件只有音频：自动播放主音频；页面有题目时不自动跳走，交给答题助手
+        const audio = uschoolPickAudio();
+        if (audio) {
+          state.media = "U 校园听力音频";
+          const hasQuiz = !!document.querySelector(".question-abs-question");
+          const duration = Number(audio.duration) || 0;
+          const current = Number(audio.currentTime) || 0;
+          if (audio.ended || (duration > 0 && current >= duration - 0.5)) {
+            if (!hasQuiz) {
+              state.progress = "音频已播完，正在切换";
+              uschoolContentNext(settings, "音频播完");
+            } else {
+              state.progress = duration > 0 ? `${formatTime(duration)} / ${formatTime(duration)}` : "";
+              state.media = "U 校园听力音频（已播完，等待答题）";
+              state.status = "运行中";
+            }
+            return;
+          }
+          state.progress = duration > 0 ? `${formatTime(current)} / ${formatTime(duration)}` : "";
+          if (audio.paused) {
+            try {
+              const result = audio.play();
+              if (result && result.catch) {
+                result.catch(() => {
+                  try { audio.muted = true; safePlay(audio); } catch (_) {}
+                });
+              }
+            } catch (_) {
+              try { audio.muted = true; safePlay(audio); } catch (_) {}
+            }
+          }
+          pausedTicks = 0;
+          state.status = "运行中";
+          return;
+        }
+        state.media = document.querySelector(".question-abs-question") ? "U 校园：练习页，等待答题助手处理" : "U 校园：当前课件没有视频/音频";
         state.progress = "";
         return;
       }
@@ -29523,7 +30682,7 @@ const XS_EXT = (() => {
     };
     // 互动微课（mcwk 课件页的另一种类型）：一页页点开始/下一节，中间夹课后习题，
     // 最后点结束按钮，页面自己调用完成接口。这里只做点击，不调平台接口。
-    const weibanGuide = { lastClickAt: 0, lastSubmitAt: 0, attempts: {}, combos: {}, analysis: {}, pageKey: "", pageAt: 0, stuckAt: 0, scrollKey: "" };
+    const weibanGuide = { lastClickAt: 0, lastSubmitAt: 0, attempts: {}, combos: {}, analysis: {}, pageKey: "", pageAt: 0, stuckAt: 0, scrollKey: "", fbKey: "", fbIdx: 0, fbAt: 0 };
     const wbGuideClick = (el) => {
       if (!el) return false;
       weibanGuide.lastClickAt = Date.now();
@@ -29827,6 +30986,45 @@ const XS_EXT = (() => {
         wbGuideClick(nav);
         state.status = "互动课件：自动学习中";
         return true;
+      }
+      // 部分 page-WH 课件把「下一页」藏在互动动画后面：初始 .btn-base 是 display:none，
+      // 必须依次点一遍页面上的热区（第 5 页那组 p5 图片、第 9 页 p09xx，或 dtxA/dtxB 选项热区），
+      // 平台脚本才会放出 .btn-next / .btn-at。以前只找按钮，这类页会一直停住，
+      // 后台 45 秒后上报 weiban_guide_stuck（2026-12-13 一位用户六门课都卡在这里）。
+      // 只点图片热区和 dtx 热区，不碰输入框、选项表单和背景图。
+      {
+        const fbKey = String(active.className || "");
+        if (weibanGuide.fbKey !== fbKey) {
+          weibanGuide.fbKey = fbKey;
+          weibanGuide.fbIdx = 0;
+          weibanGuide.fbAt = 0;
+        }
+        // 动画一般 0.2~3 秒播完；点太早平台没反应，先等一会儿再开始
+        if (Date.now() - (weibanGuide.pageAt || 0) > 3500 && Date.now() - (weibanGuide.fbAt || 0) > 1200) {
+          const cands = [];
+          const seen = new Set();
+          const addCand = (el) => {
+            if (!el || seen.has(el) || !wbIsVisible(el)) return;
+            seen.add(el);
+            cands.push(el);
+          };
+          try {
+            Array.from(active.querySelectorAll(".page-slide img")).forEach((img) => {
+              if (!/pagebg/i.test(String(img.className || ""))) addCand(img);
+            });
+          } catch (e) {}
+          try {
+            Array.from(active.querySelectorAll('[class*="dtx"]')).forEach(addCand);
+          } catch (e) {}
+          if (cands.length) {
+            const idx = (weibanGuide.fbIdx || 0) % cands.length;
+            weibanGuide.fbIdx = idx + 1;
+            weibanGuide.fbAt = Date.now();
+            wbGuideClick(cands[idx]);
+            state.status = "互动课件：自动操作页面";
+            return true;
+          }
+        }
       }
       return true;
     };
@@ -31137,6 +32335,547 @@ const XS_EXT = (() => {
       state.media = "加载中";
       state.status = "内容页加载中，稍等";
     };
+    // ===== 浙江在线开放课程共享平台（zjooc.cn）=====
+    // 平台是 Vue2 单页，接口统一走 /ajax 网关，
+    // 地址形如 /ajax?time=<32位随机串+毫秒时间戳>&service=<接口>&params[key]=<值>&checkTimeout=true，
+    // 请求头除了登录态 token 和平台签名，还要带 appid/timestamp/nonce/clientsign 这组校验参数
+    // （只带 SignCheck 会被网关判成 -1，登录态是 Cookie + Authorization 一起用的）：
+    //   SignCheck = md5(毫秒时间戳 + "gxpt_lanao")、TimeDate = 同一个毫秒时间戳，
+    //   clientsign = md5("appid=<appid>&timestamp=<时间戳>&nonce=<随机串>")。
+    // 学习进度由平台信任客户端上报：videoPlaying 的 percent 客户端给多少记多少（>=95 记 100），
+    // 音频/PDF/图文用 finishTextChapter 记完成。这里读章节树，按顺序补齐未完成的章节，
+    // 面板实时显示「学完 X / 共 Y 节」。
+    const ZJOOC_APPID = "D1R0m75G";
+    const ZJOOC_SIGN_SALT = "gxpt_lanao";
+    const zjoocWatch = {
+      courseId: "",
+      leaves: [],
+      loadedAt: 0,
+      total: 0,
+      done: 0,
+      pending: [],
+      lastTickAt: 0,
+      lastLogAt: 0,
+      failed: {}
+    };
+    const isZjoocWatch = (profile) => !!profile && profile.id === "zjooc";
+    const zjoocCourseFromUrl = () => {
+      const match = String(location.pathname || "").match(/\/course\/study\/([^/]+)/);
+      return match ? match[1] : "";
+    };
+    const zjoocChapterFromUrl = () => {
+      const match = String(location.pathname || "").match(/\/plan\/detail\/([^/?#]+)/);
+      return match ? match[1] : "";
+    };
+    const zjoocRandom = (length, chars) => {
+      let text = "";
+      for (let i = 0; i < length; i += 1) text += chars.charAt(Math.floor(Math.random() * chars.length));
+      return text;
+    };
+    // 和平台 createAjaxTimestamp 一致：32 位随机串（这个字符集没有 I/O/l/o/0/1/9）拼毫秒时间戳
+    const zjoocAjaxTime = () => zjoocRandom(32, "ABCDEFGHJKMNPQRSTWXYZabcdefhijkmnprstwxyz2345678") + Date.parse(new Date());
+    const zjoocApi = async (service, params) => {
+      const token = (() => {
+        try { return localStorage.getItem("token") || ""; } catch (error) { return ""; }
+      })();
+      if (!token) throw new Error("登录已失效，请重新登录");
+      const ts = Date.parse(new Date());
+      const query = ["time=" + zjoocAjaxTime(), "service=" + encodeURIComponent(service)];
+      Object.keys(params || {}).forEach((key) => {
+        const value = params[key];
+        if (value === undefined || value === null) return;
+        query.push("params[" + key + "]=" + encodeURIComponent(String(value)));
+      });
+      if (String(location.pathname || "").indexOf("/ucenter/") === 0) query.push("checkTimeout=true");
+      const nonce = zjoocRandom(32, "ABCDEFGHJKMNPQRSTWXYZabcdefhijkmnprstwxyz2345678");
+      const res = await fetch("/ajax?" + query.join("&"), {
+        credentials: "include",
+        headers: {
+          "Authorization": token,
+          "SignCheck": md5(ts + ZJOOC_SIGN_SALT),
+          "TimeDate": String(ts),
+          "appid": ZJOOC_APPID,
+          "timestamp": String(ts),
+          "nonce": nonce,
+          "clientsign": md5("appid=" + ZJOOC_APPID + "&timestamp=" + ts + "&nonce=" + nonce)
+        }
+      });
+      const text = await res.text();
+      let data = null;
+      try { data = JSON.parse(text); } catch (error) { throw new Error("接口返回不是 JSON"); }
+      if (data && (data.resultCode === 401 || data.resultCode === 409 || data.resultCode === 220005)) {
+        throw new Error("登录已失效，请重新登录");
+      }
+      return data;
+    };
+    const zjoocFlattenChapters = (nodes, out) => {
+      (nodes || []).forEach((node) => {
+        if (node.resourceType) out.push(node);
+        if (node.children && node.children.length) zjoocFlattenChapters(node.children, out);
+      });
+      return out;
+    };
+    const zjoocLoadChapters = async (courseId) => {
+      const res = await zjoocApi("/jxxt/api/course/courseStudent/v2/getStudentCourseChapters", { pageNo: 1, courseId, urlNeed: 1 });
+      // 网关成功码有 success:true 和 resultCode:0 两种写法，都算成功
+      const ok = res && (res.success === true || res.resultCode === 0);
+      if (!ok || !res.data) throw new Error((res && (res.message || res.msg)) || "读取章节失败");
+      return zjoocFlattenChapters(res.data, []);
+    };
+    // 视频按 30/60/100 三步上报，时间点和平台自己的 20 秒一报一样单调递增；
+    // 音频/PDF/图文直接记完成
+    const zjoocReportChapter = async (leaf) => {
+      const courseId = zjoocWatch.courseId;
+      if (leaf.resourceType === 1) {
+        const duration = Number(leaf.vedioTimeLength) || 0;
+        const steps = [30, 60, 100];
+        for (const percent of steps) {
+          const res = await zjoocApi("/learningmonitor/api/learning/monitor/videoPlaying", {
+            chapterId: leaf.id,
+            courseId,
+            playTime: duration ? Math.ceil(duration * percent / 100) : 0,
+            percent
+          });
+          if (!res || !res.success) return { ok: false, msg: (res && res.message) || "进度上报失败" };
+          await sleep(0.3);
+        }
+        return { ok: true };
+      }
+      const res = await zjoocApi("/learningmonitor/api/learning/monitor/finishTextChapter", { courseId, chapterId: leaf.id });
+      return { ok: !!(res && res.success), msg: res && res.message };
+    };
+    const zjoocRefreshStats = () => {
+      zjoocWatch.total = zjoocWatch.leaves.length;
+      zjoocWatch.done = zjoocWatch.leaves.filter((leaf) => leaf.learnStatus === 2).length;
+      zjoocWatch.pending = zjoocWatch.leaves.filter((leaf) => leaf.learnStatus !== 2);
+    };
+    const zjoocTick = async (profile, settings) => {
+      // 作业/测验/考试（含单题作答页）交给答题助手，视频助手不在这里找视频
+      if (/\/(homework|test|exam)\/|singleQuestion\//.test(String(location.pathname || ""))) {
+        state.media = "";
+        state.status = "作业/考试页面，由答题助手处理";
+        return;
+      }
+      // 只在「章节内容」页自动学：公告、学习进度这些页面是查看用的，不该顺手把课刷完
+      if (!/\/plan(\/|$)/.test(String(location.pathname || ""))) {
+        state.media = "";
+        state.status = "打开课程「章节内容」后自动学习";
+        return;
+      }
+      if (Date.now() - zjoocWatch.lastTickAt < 800) return;
+      zjoocWatch.lastTickAt = Date.now();
+      const courseId = zjoocCourseFromUrl();
+      if (!courseId) {
+        state.media = "";
+        state.status = "打开课程「章节内容」后自动学习";
+        return;
+      }
+      // 进新课程、第一次运行、或章节树超过 3 分钟没刷新时重新读一次
+      if (zjoocWatch.courseId !== courseId || !zjoocWatch.leaves.length || Date.now() - zjoocWatch.loadedAt > 180000) {
+        try {
+          const leaves = await zjoocLoadChapters(courseId);
+          zjoocWatch.courseId = courseId;
+          zjoocWatch.leaves = leaves;
+          zjoocWatch.loadedAt = Date.now();
+          zjoocWatch.failed = {};
+          zjoocRefreshStats();
+        } catch (error) {
+          state.status = "读取章节失败：" + String((error && error.message) || error).slice(0, 40);
+          return;
+        }
+      }
+      zjoocRefreshStats();
+      state.media = "章节学习";
+      state.progress = `已完成 ${zjoocWatch.done} / ${zjoocWatch.total} 节`;
+      if (!zjoocWatch.pending.length) {
+        state.status = "全部章节已完成";
+        if (Date.now() - zjoocWatch.lastLogAt > 60000) {
+          zjoocWatch.lastLogAt = Date.now();
+          log(`浙江在线开放课程：${zjoocWatch.total} 个章节已全部学完`);
+        }
+        return;
+      }
+      // 关闭「自动切换下一章」时只处理当前打开的章节，不替用户往后翻
+      let leaf = null;
+      if (!settings.autoNext) {
+        const currentId = zjoocChapterFromUrl();
+        leaf = currentId ? zjoocWatch.pending.find((item) => item.id === currentId) : null;
+        if (!leaf) {
+          state.status = "当前章节已完成，自动切换下一章已关闭";
+          return;
+        }
+      } else {
+        leaf = zjoocWatch.pending[0];
+      }
+      const label = String(leaf.name || "").slice(0, 40);
+      state.status = `正在学习「${label}」`;
+      const result = await zjoocReportChapter(leaf);
+      if (result.ok) {
+        leaf.learnStatus = 2;
+        zjoocRefreshStats();
+        state.progress = `已完成 ${zjoocWatch.done} / ${zjoocWatch.total} 节`;
+        if (Date.now() - zjoocWatch.lastLogAt > 1200) {
+          zjoocWatch.lastLogAt = Date.now();
+          log(`浙江在线开放课程：已学完「${label}」（${zjoocWatch.done}/${zjoocWatch.total}）`);
+        }
+      } else {
+        zjoocWatch.failed[leaf.id] = Date.now();
+        state.status = `「${label}」上报失败：${result.msg || "未知原因"}`;
+        if (Date.now() - zjoocWatch.lastLogAt > 30000) {
+          zjoocWatch.lastLogAt = Date.now();
+          log(`浙江在线开放课程：「${label}」没记上进度（${result.msg || "未知原因"}），稍后重试`, "warning");
+        }
+        // 连续失败多半是登录态或接口变了，先停几秒，避免请求风暴
+        const recentFails = Object.keys(zjoocWatch.failed).filter((id) => Date.now() - zjoocWatch.failed[id] < 300000).length;
+        if (recentFails >= 3) await sleep(3);
+      }
+    };
+    // ===== 雨课堂 PPT 课件（studentCards/.../ppt）自动观看 =====
+    // 从课程日志「未完成」列表点课件进入；页面自己每 100ms 给当前页累加观看时长，
+    // 超过阈值（默认 1 秒、简页 0.3 秒、清华规则 0.1 秒）后消掉该页「未读」并通过
+    // WebSocket 上报。所有页看完后必须点一次「返回」，页面会补发 type=page 的上报，
+    // 平台返回 done 后才会把课件记为完成。脚本只做三件事：等当前页记上再翻页、
+    // 全部看完自动点返回、按设置回到未完成列表继续打开下一个课件。
+    const yktPpt = {
+      key: "",
+      arrivedAt: 0,
+      lastTurnAt: 0,
+      pendingFrom: -1,
+      pendingAt: 0,
+      pendingFallback: false,
+      finishedAt: 0,
+      lastCloseClickAt: 0,
+      lastWarnAt: 0,
+      logClickAt: 0,
+      logWaitAt: 0,
+      postAt: 0,
+      hadUnread: true
+    };
+    const yktPptSessionGet = (name) => {
+      try { return sessionStorage.getItem(name) || ""; } catch (e) { return ""; }
+    };
+    const yktPptSessionSet = (name, value) => {
+      try {
+        if (value === "" || value == null) sessionStorage.removeItem(name);
+        else sessionStorage.setItem(name, String(value));
+      } catch (e) {
+      }
+    };
+    const yktPptContinueFlag = () => {
+      const raw = yktPptSessionGet("xs-ykt-continue");
+      if (!raw) return null;
+      try {
+        const parsed = JSON.parse(raw);
+        if (!parsed || Date.now() - Number(parsed.at || 0) > 300000) return null;
+        return parsed;
+      } catch (e) {
+        return null;
+      }
+    };
+    const yktPptLogUrl = (classroomId) => {
+      const saved = yktPptSessionGet("xs-ykt-log-url");
+      if (saved && saved.indexOf("/studentLog/" + classroomId) >= 0) return saved;
+      let university = "";
+      let platform = "";
+      try {
+        university = localStorage.getItem("university_id") || "";
+        platform = localStorage.getItem("platform_id") || "";
+      } catch (e) {
+      }
+      return "https://www.yuketang.cn/v2/web/studentLog/" + classroomId
+        + "?university_id=" + encodeURIComponent(university)
+        + "&platform_id=" + encodeURIComponent(platform)
+        + "&classroom_id=" + encodeURIComponent(classroomId)
+        + "&content_url=&tab=unfinished";
+    };
+    const yktPptVisible = (el) => {
+      try {
+        if (!el) return false;
+        const rect = el.getBoundingClientRect();
+        return !!(rect.width && rect.height) && getComputedStyle(el).visibility !== "hidden";
+      } catch (e) {
+        return false;
+      }
+    };
+    const yktPptVm = () => {
+      try {
+        const el = document.querySelector(".basePPT__component");
+        let vm = el && el.__vue__ ? el.__vue__ : null;
+        if (vm && vm.$options && vm.$options.name === "basePPT-component") return vm;
+        let hop = vm;
+        for (let i = 0; hop && i < 8; i += 1) {
+          if (hop.$options && hop.$options.name === "basePPT-component") return hop;
+          hop = hop.$parent;
+        }
+      } catch (e) {
+      }
+      return null;
+    };
+    const yktPptInfo = () => {
+      const path = String(location.pathname || "");
+      const route = path.match(/\/v2\/web\/studentCards\/(\d+)\/(\d+)\/(\d+)\/ppt\/?$/);
+      if (!route) return null;
+      const root = document.querySelector(".studentCoursewarePPT__component");
+      if (!root) return null;
+      const vm = yktPptVm();
+      if (vm && Array.isArray(vm.allSlides) && vm.allSlides.length) {
+        const slides = vm.allSlides;
+        const idx = Math.max(0, Math.min(slides.length - 1, Number(vm.activeSlideIndex) || 0));
+        const current = slides[idx] || {};
+        const depth = vm.prepareProgressData && Array.isArray(vm.prepareProgressData.depth_detail)
+          ? vm.prepareProgressData.depth_detail : [];
+        const thumbs = document.querySelectorAll(".pptThumbsSwiper .swiper-slide");
+        const duration = Array.isArray(vm.cardsPrepareDuration) ? Number(vm.cardsPrepareDuration[idx]) || 0 : 0;
+        const threshold = vm.isQinghuaRule ? 0.1 : (current && current.is_simple ? 0.3 : 1);
+        const readMap = slides.map((slide, i) => {
+          if (slide && slide.noRead === false) return true;
+          if (depth.indexOf(i) >= 0) return true;
+          const thumb = thumbs[i];
+          if (thumb && !thumb.querySelector(".noRead")) return true;
+          return false;
+        });
+        return {
+          vm, slides, total: slides.length, idx, current, depth, duration, threshold,
+          readMap, title: String(vm.title || "").trim(),
+          classroomId: route[1], cardsId: route[2], activityId: route[3]
+        };
+      }
+      // 页面改版读不到 Vue 组件时的兜底：主轮播/缩略图 DOM 判断页数和已读
+      const mainSlides = Array.from(document.querySelectorAll(".pptSwiper .swiper-slide"));
+      const thumbs = Array.from(document.querySelectorAll(".pptThumbsSwiper .swiper-slide"));
+      const total = mainSlides.length || thumbs.length;
+      if (!total) return null;
+      let idx = mainSlides.findIndex((el) => /(^|\s)swiper-slide-active(\s|$)/.test(String(el.className || "")));
+      if (idx < 0) idx = thumbs.findIndex((el) => /(^|\s)swiper-slide-active(\s|$)/.test(String(el.className || "")));
+      if (idx < 0) idx = 0;
+      const readMap = [];
+      for (let i = 0; i < total; i += 1) {
+        const thumb = thumbs[i];
+        readMap.push(!!thumb && !thumb.querySelector(".noRead"));
+      }
+      return {
+        vm: null, slides: null, total, idx, current: null, depth: [], duration: 0, threshold: 1,
+        readMap, title: "", classroomId: route[1], cardsId: route[2], activityId: route[3]
+      };
+    };
+    const yktPptNextPage = (info, targetIndex) => {
+      if (typeof targetIndex === "number" && targetIndex >= 0 && info.vm && info.vm.pptSwiper
+        && typeof info.vm.pptSwiper.slideTo === "function") {
+        try { info.vm.pptSwiper.slideTo(targetIndex); return true; } catch (e) {}
+      }
+      try {
+        document.body.dispatchEvent(new KeyboardEvent("keydown", {
+          key: "ArrowDown", code: "ArrowDown", keyCode: 40, which: 40,
+          bubbles: true, cancelable: true
+        }));
+        return true;
+      } catch (e) {
+        if (info.vm && info.vm.pptSwiper && typeof info.vm.pptSwiper.slideNext === "function") {
+          try { info.vm.pptSwiper.slideNext(); return true; } catch (_) {}
+        }
+        return false;
+      }
+    };
+    const yktPptLogTick = (settings) => {
+      const path = String(location.pathname || "");
+      if (!/^\/v2\/web\/studentLog\/\d+/.test(path)) return false;
+      if (/^https?:/.test(location.href)) yktPptSessionSet("xs-ykt-log-url", location.href);
+      const flag = yktPptContinueFlag();
+      if (!flag || !settings.autoNext) {
+        yktPpt.logWaitAt = 0;
+        return false;
+      }
+      state.media = "课件列表";
+      state.progress = "";
+      if (!yktPpt.logWaitAt) yktPpt.logWaitAt = Date.now();
+      const items = Array.from(document.querySelectorAll(".unfinished-study__item")).filter(yktPptVisible);
+      if (!items.length) {
+        if (Date.now() - yktPpt.logWaitAt > 15000) {
+          yktPptSessionSet("xs-ykt-continue", "");
+          yktPpt.logWaitAt = 0;
+          state.status = "未完成列表已空";
+          log("雨课堂：未完成列表里没有待看内容");
+        } else {
+          state.status = "等待未完成列表加载";
+        }
+        return true;
+      }
+      const next = items.map((el) => {
+        const type = textOf(el.querySelector(".unfinished-study__type-text") || el);
+        const title = textOf(el.querySelector(".unfinished-study__item-title")) || type;
+        const prog = String(el.innerText || "").match(/(\d+)\s*\/\s*(\d+)\s*页/);
+        const totalPages = prog ? parseInt(prog[2], 10) || 0 : 0;
+        const donePages = prog ? parseInt(prog[1], 10) || 0 : 0;
+        return { el, type, title, full: totalPages > 0 && donePages >= totalPages };
+      }).find((row) => row.type === "课件" && !row.full);
+      if (!next) {
+        yktPptSessionSet("xs-ykt-continue", "");
+        yktPpt.logWaitAt = 0;
+        state.status = "未完成列表里的课件已看完";
+        log("雨课堂：未完成列表里的课件已看完");
+        return true;
+      }
+      state.status = "准备打开下一个课件";
+      if (!yktPpt.logClickAt || Date.now() - yktPpt.logClickAt > 4000) {
+        yktPpt.logClickAt = Date.now();
+        const btn = next.el.querySelector(".unfinished-study__arrow") || next.el;
+        try {
+          log(`雨课堂：自动打开未完成课件「${next.title || "课件"}」`);
+          state.status = "已打开下一个课件";
+          btn.click();
+        } catch (e) {
+        }
+      }
+      return true;
+    };
+    const yktPptTick = (settings) => {
+      const path = String(location.pathname || "");
+      // 刚看完 PPT 后平台会跳到课件详情页；在这里回未完成列表继续下一个
+      if (/^\/v2\/web\/studentCards\/\d+\/\d+\/\d+\/?$/.test(path)) {
+        const flag = yktPptContinueFlag();
+        if (!flag || !settings.autoNext) return false;
+        if (!yktPpt.postAt) {
+          yktPpt.postAt = Date.now();
+          state.media = "PPT 已完成";
+          state.progress = "";
+          state.status = "正在返回未完成列表";
+          log("雨课堂：PPT 已完成，返回未完成列表继续下一个");
+        }
+        if (Date.now() - yktPpt.postAt > 1200) {
+          const target = flag.logUrl || yktPptLogUrl((path.match(/studentCards\/(\d+)/) || [])[1] || "");
+          yktPpt.postAt = 0;
+          try { location.href = target; } catch (e) {}
+        }
+        return true;
+      }
+      if (/^\/v2\/web\/studentLog\/\d+/.test(path)) return yktPptLogTick(settings);
+      const info = yktPptInfo();
+      if (!info) return false;
+      const key = [info.classroomId, info.cardsId, info.activityId].join("/");
+      if (key !== yktPpt.key) {
+        yktPpt.key = key;
+        yktPpt.arrivedAt = Date.now();
+        yktPpt.lastTurnAt = Date.now();
+        yktPpt.pendingFrom = -1;
+        yktPpt.pendingAt = 0;
+        yktPpt.pendingFallback = false;
+        yktPpt.finishedAt = 0;
+        yktPpt.lastCloseClickAt = 0;
+        yktPpt.lastWarnAt = 0;
+        yktPpt.logClickAt = 0;
+        yktPpt.logWaitAt = 0;
+        yktPpt.postAt = 0;
+        yktPpt.hadUnread = info.readMap.some((v) => !v);
+        yktPptSessionSet("xs-ykt-continue", "");
+        log(`雨课堂：检测到 PPT 课件${info.title ? "「" + info.title + "」" : ""}，开始自动翻页`);
+      }
+      state.media = "PPT";
+      const readCount = info.readMap.filter(Boolean).length;
+      state.progress = `第 ${info.idx + 1} / ${info.total} 页（已看 ${readCount}/${info.total}）`;
+      // 当前页计时刚超过阈值时，页面可能还没来得及更新本地未读标记
+      if (!info.readMap[info.idx] && info.current && !info.current.Problem && !info.current.noWatch
+        && info.duration > info.threshold + 0.05) {
+        info.readMap[info.idx] = true;
+      }
+      if (document.visibilityState && document.visibilityState !== "visible") {
+        state.status = "页面不在前台，暂停 PPT 翻页";
+        return true;
+      }
+      // 上一次翻页没有生效：补一次 Swiper 内置翻页
+      if (info.idx === yktPpt.pendingFrom && Date.now() - yktPpt.pendingAt > 1500 && !yktPpt.pendingFallback) {
+        yktPpt.pendingFallback = true;
+        if (info.vm && info.vm.pptSwiper && typeof info.vm.pptSwiper.slideNext === "function") {
+          try { info.vm.pptSwiper.slideNext(); } catch (e) {}
+        }
+      }
+      if (info.idx !== yktPpt.pendingFrom) {
+        yktPpt.pendingFrom = -1;
+        yktPpt.pendingFallback = false;
+      }
+      const allRead = info.readMap.every(Boolean);
+      if (allRead) {
+        if (!yktPpt.hadUnread) {
+          state.status = "PPT 各页都已看完";
+          return true;
+        }
+        if (!yktPpt.finishedAt) {
+          yktPpt.finishedAt = Date.now();
+          log(`雨课堂：PPT 共 ${info.total} 页已看完，正在确认完成`);
+        }
+        if (Date.now() - yktPpt.finishedAt < 700) {
+          state.status = "PPT 已翻完，正在确认完成";
+          return true;
+        }
+        if (!settings.autoNext) {
+          state.status = "PPT 已翻完（自动翻页已关闭）";
+          return true;
+        }
+        if (!yktPptSessionGet("xs-ykt-continue")) {
+          yktPptSessionSet("xs-ykt-continue", JSON.stringify({
+            at: Date.now(),
+            logUrl: yktPptLogUrl(info.classroomId)
+          }));
+        }
+        if (!yktPpt.lastCloseClickAt || Date.now() - yktPpt.lastCloseClickAt > 5000) {
+          yktPpt.lastCloseClickAt = Date.now();
+          const btn = document.querySelector(".ppt-return");
+          try {
+            if (btn) btn.click();
+            else if (info.vm && typeof info.vm.handleClose === "function") info.vm.handleClose();
+          } catch (e) {
+          }
+          state.status = "PPT 已看完，正在确认完成";
+        }
+        if (Date.now() - yktPpt.finishedAt > 18000 && (!yktPpt.lastWarnAt || Date.now() - yktPpt.lastWarnAt > 20000)) {
+          yktPpt.lastWarnAt = Date.now();
+          log("雨课堂：平台还没有确认 PPT 完成，继续等待（可手动点一次「返回」）", "warning");
+        }
+        return true;
+      }
+      const currentRead = !!info.readMap[info.idx];
+      if (!currentRead) {
+        const cur = info.current;
+        if (cur && cur.Problem) {
+          state.status = `第 ${info.idx + 1} 页是习题，请手动作答后自动继续`;
+          if (!yktPpt.lastWarnAt || Date.now() - yktPpt.lastWarnAt > 60000) {
+            yktPpt.lastWarnAt = Date.now();
+            log(`雨课堂：第 ${info.idx + 1} 页是习题页，需要手动作答后才能继续翻页`, "warning");
+          }
+          return true;
+        }
+        if (cur && cur.noWatch) {
+          state.status = `第 ${info.idx + 1} 页需要手动播放视频，播完后自动继续`;
+          if (Date.now() - yktPpt.arrivedAt > 8000 && (!yktPpt.lastWarnAt || Date.now() - yktPpt.lastWarnAt > 60000)) {
+            yktPpt.lastWarnAt = Date.now();
+            log(`雨课堂：第 ${info.idx + 1} 页是视频/特殊页，暂时没有自动记上，可手动处理`, "warning");
+          }
+          return true;
+        }
+        state.status = `PPT：正在观看第 ${info.idx + 1} / ${info.total} 页`;
+        if (Date.now() - yktPpt.lastTurnAt > 15000 && (!yktPpt.lastWarnAt || Date.now() - yktPpt.lastWarnAt > 30000)) {
+          yktPpt.lastWarnAt = Date.now();
+          log(`雨课堂：第 ${info.idx + 1} 页还没有记上进度，继续等待（页面需保持在前台）`, "warning");
+        }
+        return true;
+      }
+      // 当前页已读：往后翻；到最后一张后若前面还有漏掉的未读页，跳回去补
+      const firstUnread = info.readMap.indexOf(false);
+      if (firstUnread < 0) return true;
+      if (Date.now() - yktPpt.lastTurnAt < 350) return true;
+      if (firstUnread > info.idx) {
+        const target = info.idx + 1 < info.total ? info.idx + 1 : firstUnread;
+        if (target === info.idx + 1) yktPptNextPage(info);
+        else yktPptNextPage(info, target);
+      } else {
+        yktPptNextPage(info, firstUnread);
+      }
+      yktPpt.lastTurnAt = Date.now();
+      yktPpt.pendingFrom = info.idx;
+      yktPpt.pendingAt = Date.now();
+      yktPpt.pendingFallback = false;
+      state.status = "PPT：正在自动翻页";
+      return true;
+    };
     const tick = async (profile) => {
       if (!state.running) return;
       // 上一轮卡在慢请求上时不要一直占着锁，超过 15 秒就放开重来
@@ -31232,6 +32971,11 @@ const XS_EXT = (() => {
           }
         }
         if (handleQuizPopup(profile)) return;
+
+        // 雨课堂 PPT 课件页：逐页计时观看、自动翻页、完成后回未完成列表续看
+        if (profile.id === "ykt") {
+          if (yktPptTick(settings)) return;
+        }
         // 酷学院：视频播完由平台自己切下一个素材；文档按前台学习时长倒计时
         if (isCoolcollegeWatch(profile)) {
           await coolcollegeTick(profile, settings);
@@ -31240,6 +32984,11 @@ const XS_EXT = (() => {
         // 网梯：目录 + 视频/文档/图文，切节点走左侧目录
         if (isWebtrnWatch(profile)) {
           await webtrnTick(profile, settings);
+          return;
+        }
+        // 浙江在线开放课程：章节树 + learningmonitor 进度上报，按顺序补齐未完成章节
+        if (isZjoocWatch(profile)) {
+          await zjoocTick(profile, settings);
           return;
         }
         // 医学类继续教育：平台按时长记进度，只能 1 倍速，切课逻辑各家不同
@@ -31904,6 +33653,10 @@ const XS_EXT = (() => {
         open: (item) => { try { return xtzxOpen(item); } catch (e) { return false; } },
         markDone: (id) => { try { xtzxWatch.localDone[id] = true; } catch (e) {} }
       },
+      // U 校园答题提交完后由答题模块调用：按 下一题按钮 → 下一个顶部标签 → 下一节目录 的顺序推进
+      uschoolNext: (reason) => {
+        try { return uschoolContentNext(readWatchSettings(), reason || "答题完成", true); } catch (e) { return false; }
+      },
       autoStart: () => {
       const profile = xsWatchProfileFor(location.hostname);
       if (!profile) return false;
@@ -32140,6 +33893,62 @@ const XS_EXT = (() => {
         blanks: ["textarea"],
         captcha: ""
       },
+      // 浙江在线开放课程共享平台（zjooc.cn）单题作答页（.../singleQuestion/do/:paperId）：
+      // 一屏一题，题头 .left_container > .question_title > p 写明「1、判断题 / 单选题 / 多选题」，
+      // 题干在内层 .question_title span，选项是 label.el-radio / label.el-checkbox，
+      // 选项字母在 .el-radio__label，选项内容在旁边的 .radio_content > div > p（不在 label 里），
+      // 判断题两个选项是「正确 / 错误」。答案点原生 input 即可写进 Vue 状态。
+      {
+        id: "zjooc-single",
+        domains: ["zjooc.cn"],
+        roots: [".center_container .left_container"],
+        title: [".question_content > div > .question_title span", ".question_content > div > .question_title"],
+        type: [".question_title > p"],
+        options: ["label.el-radio", "label.el-checkbox"],
+        optionText: [".el-radio__label", ".el-checkbox__label"],
+        optionTextFrom: (el) => {
+          try {
+            const label = el.querySelector(".el-radio__label, .el-checkbox__label");
+            const head = label ? TEXT(label) : "";
+            const parent = el.closest ? el.closest(".radio_content") : null;
+            const body = parent ? parent.querySelector("p") : null;
+            const text = body ? TEXT(body) : "";
+            if (text) return (head ? head + ". " : "") + text;
+          } catch (_) {}
+          return "";
+        },
+        blanks: ["input.el-input__inner", "textarea.el-textarea__inner"],
+        captcha: ""
+      },
+      // 浙江在线开放课程共享平台（zjooc.cn）：作业/测验/考试作答页是 Element UI 整卷，
+      // 一题一个 .questiono-item，题干在 .questiono-header 的 processing_img 里；
+      // 选项是 label.el-radio / label.el-checkbox，判断题只有「正确/错误」两个 radio。
+      // 页面不写题型，只能按控件判断：复选框=多选，两个对错选项=判断，
+      // 有输入框=填空，其余=单选。答案控件都是原生 input，点击即可写进 Vue 状态。
+      {
+        id: "zjooc",
+        domains: ["zjooc.cn"],
+        roots: [".common-question .questiono-item"],
+        title: [".questiono-header .processing_img", ".questiono-header h6"],
+        type: [],
+        typeFrom: (root) => {
+          try {
+            if (root.querySelector(".el-checkbox")) return "多选";
+            if (root.querySelector(".el-radio")) {
+              const texts = Array.from(root.querySelectorAll(".common_test_option"))
+                .map((el) => TEXT(el).replace(/^[A-Z][.、．]\s*/, "").trim());
+              if (texts.length === 2 && texts.every((text) => /^(正确|错误|对|错|是|否)$/.test(text))) return "判断";
+              return "单选";
+            }
+            if (root.querySelector("input, textarea")) return "填空";
+          } catch (_) {}
+          return "";
+        },
+        options: ["label.el-radio", "label.el-checkbox"],
+        optionText: [".el-radio__label", ".el-checkbox__label"],
+        blanks: ["input.el-input__inner", "textarea.el-textarea__inner"],
+        captcha: ""
+      },
       {
         id: "mooc",
         domains: ["icourse163.org"],
@@ -32225,6 +34034,29 @@ const XS_EXT = (() => {
         blanks: [".fillblank_input input"],
         captcha: ""
       },
+      // 网梯（webtrn）考试页：一页一个题型，题块 div.q_content（填空题是 q_content2），
+      // 题干 .divQuestionTitle（题型写在 data-q-type-name），选项 .q_option，
+      // 判断题就是两个 radio（正确/错误），填空题是 .fillblank_input 里的 text 输入框。
+      // 选项控件本身被页面隐藏（aria-hidden），只能按题块结构取，不能走通用可见性过滤。
+      {
+        id: "webtrn-exam",
+        domains: ["webtrn.cn"],
+        roots: [".exam_page .q_content", "#examPage .q_content"],
+        title: ['[name="fillblankTitle"]', ".q-title-text"],
+        type: [".divQuestionTitle"],
+        typeFrom: (root) => {
+          const el = root.querySelector(".divQuestionTitle[data-q-type-name]");
+          const name = el ? String(el.getAttribute("data-q-type-name") || "") : "";
+          if (/判断/.test(name)) return "判断";
+          if (/多选|多项/.test(name)) return "多选";
+          if (/单选/.test(name)) return "单选";
+          return "";
+        },
+        options: [".questionOptions .q_option"],
+        optionText: [],
+        blanks: [".fillblank_input input"],
+        captcha: ""
+      },
       // 智慧职教（新版，Element 风格）
       {
         id: "icve-b",
@@ -32304,31 +34136,39 @@ const XS_EXT = (() => {
         captcha: ""
       },
       {
-        // 举名教育考核页：一题一个 .itemTopic，题干 .title/.stem（可能带「（单选题）」字样，
-        // 识别时会被去掉），选项是 Element 的 label.el-radio / label.el-checkbox。
+        // 举名教育考核页：一题一个 .itemTopic，题干 .title 形如「1、（单选题）题干」，
+        // 选项是 Element 的 label.el-radio / label.el-checkbox（判断题是 radio 的对/错）。
         id: "juming",
         domains: ["jumingedu.com"],
         roots: [".itemTopic"],
         title: [".title", ".stem"],
+        titleClean: (title) => String(title || "")
+          .replace(/^\s*\d+\s*[、.．)）]\s*/, "")
+          .replace(/[（(]\s*(?:单选题|多选题|判断题)\s*[）)]/g, " ")
+          .replace(/\s+/g, " ").trim(),
         type: [],
-        typeFrom: (root) => /判断题/.test(TEXT(root)) ? "判断" : "",
+        typeFrom: (root) => {
+          const m = TEXT(root).match(/[（(]\s*(单选题|多选题|判断题)\s*[）)]/);
+          if (m) return m[1] === "判断题" ? "判断" : m[1] === "多选题" ? "多选" : "单选";
+          return /判断题/.test(TEXT(root)) ? "判断" : "";
+        },
         options: ["label.el-radio", "label.el-checkbox", "label"],
         optionText: [".el-radio__label", ".el-checkbox__label"],
         blanks: [],
         captcha: ""
       },
       {
-        // 河南省继续医学教育：考试页一屏一题，选项是 Element 的 radio/checkbox，
-        // 文字在 .el-radio__label / .el-checkbox__label。题块外层容器先不写死，
-        // 由通用识别按输入控件归组；页面结构对不上时异常上报会带回现场。
+        // 河南省继续医学教育考试页（#/remoteProject/examine/:id）：一屏一题，
+        // .w1200.answer 里依次是题头（单选题/多选题/判断题）、题干 .contentText 和
+        // Element Plus 的 label.el-radio / label.el-checkbox；判断题选项是 √ / ×。
         id: "henanyixue",
         domains: ["henanyixue.com"],
-        roots: [".el-radio-group", ".el-checkbox-group", ".subject-item", ".question-item", ".exam-question"],
-        title: [".subject-title", ".question-title", ".stem", ".title"],
-        type: [".subject-type", ".question-type"],
+        roots: [".w1200.answer", ".answer"],
+        title: [".contentText p", ".contentText"],
+        type: [".flexbtw p", ".subject-type", ".question-type"],
         options: ["label.el-radio", "label.el-checkbox"],
         optionText: [".el-radio__label", ".el-checkbox__label"],
-        blanks: ["textarea", 'input[type="text"]'],
+        blanks: [],
         captcha: ""
       }
     ];
@@ -32359,7 +34199,11 @@ const XS_EXT = (() => {
         const options = [];
         Array.from(root.querySelectorAll(profile.options.join(","))).forEach((el, index) => {
           const input = el.querySelector('input[type="radio"], input[type="checkbox"]');
-          let text = pickText(el, profile.optionText);
+          let text = "";
+          if (typeof profile.optionTextFrom === "function") {
+            try { text = String(profile.optionTextFrom(el) || ""); } catch (_) { text = ""; }
+          }
+          if (!text) text = pickText(el, profile.optionText);
           // 判断题接口常把选项值设成 true / false，没有文字时用对错兜底
           if (!text && input && (input.value === "true" || input.value === "false")) {
             text = input.value === "true" ? "对" : "错";
@@ -32442,6 +34286,13 @@ const XS_EXT = (() => {
             }
           } catch (_) {}
         }
+        let title = (pickText(root, profile.title) || TEXT(root)).replace(/\s+/g, " ").slice(0, 300);
+        if (typeof profile.titleClean === "function") {
+          try {
+            const cleaned = profile.titleClean(title);
+            if (cleaned) title = String(cleaned).slice(0, 300);
+          } catch (_) {}
+        }
         blocks.push({
           el: root,
           kind: options.length ? "choice" : "input",
@@ -32449,7 +34300,7 @@ const XS_EXT = (() => {
           options,
           controls: options.map((o) => o.input).filter(Boolean),
           inputs: blanks,
-          title: (pickText(root, profile.title) || TEXT(root)).replace(/\s+/g, " ").slice(0, 300)
+          title
         });
       }
       return blocks;
@@ -32698,6 +34549,8 @@ const XS_EXT = (() => {
 
     const isAnswered = (block) => {
       if (!block) return false;
+      // U 校园排序匹配题：选项始终有显示，不能按「有没有文字」判断，要看组件里是否真的保存了作答
+      if (block.uschool && block.uschool.kind === "sequence") return uschoolSequenceAnswered(block);
       if (block.kind === "input") {
         return block.inputs.some((input) => {
           // 富文本区没有 .value，读 innerText
@@ -32938,10 +34791,21 @@ const XS_EXT = (() => {
         return /(^|\.)91huayi\.com$|(^|\.)jumingedu\.com$|(^|\.)henanyixue\.com$/i.test(location.hostname);
       } catch (_) { return false; }
     };
+    // 网梯考试页：试卷容器和题目都只在 examflow_index 页面出现，
+    // 学习页/目录页不算，避免把答题面板挂到刷课页上。
+    const isWebtrnExamHost = () => {
+      try {
+        return /(^|\.)webtrn\.cn$/i.test(location.hostname || "")
+          && /\/exam\/examflow_index\.action/i.test(String(location.pathname || ""));
+      } catch (_) { return false; }
+    };
     const isStoreQuizPage = () => isOuchnHost() || isUschoolQuizPage() || isUlearningQuizPage()
       || isMoocQuizPage() || isYktQuizPage() || isYktAiQuizPage() || isYktAiExercisePage()
       || isMsktQuizPage() || isIcveAiQuizPage() || zjyHost() || isIcveSpocJobPage()
-      || coolcollegeHost() || isMedQuizHost();
+      || coolcollegeHost() || isMedQuizHost() || isWebtrnExamHost()
+      // 浙江在线开放课程：单题/整卷作答页也同步到共享答题面板（超星那套题目结果界面）
+      || (/(^|\.)zjooc\.cn$/i.test(location.hostname || "")
+        && /\/(singleQuestion\/do\/|(?:homework|test|exam)\/(?:do|redo)\/)/.test(String(location.pathname || "")));
     const syncStoreItem = (index, patch) => {
       if (!isStoreQuizPage()) return;
       const store = useQuestionStore();
@@ -32965,9 +34829,17 @@ const XS_EXT = (() => {
         });
         return picked;
       }
-      // U 校园：单选题是点击式选项，判断题/填空题/段落匹配是输入框
+      // U 校园：单选题是点击式选项，判断题/填空题/段落匹配是输入框，排序匹配题读右侧字母顺序
       if (block && block.uschool) {
-        if (block.uschool.kind === "choice") {
+        if (block.uschool.kind === "sequence") {
+          try {
+            Array.from((block.el || document).querySelectorAll(".sequence-reply-view-item-text")).forEach((el) => {
+              const text = uschoolTextOf(el);
+              const m = text.match(/^([A-Za-z])(?![A-Za-z])/);
+              if (m) picked.push(m[1].toUpperCase());
+            });
+          } catch (_) {}
+        } else if (block.uschool.kind === "choice") {
           (block.options || []).forEach((opt) => {
             if (/(^|[\s-])(active|selected|checked|is-checked|choose|chosen)([\s-]|$)/i.test(String((opt.el && opt.el.className) || ""))) {
               picked.push(opt.letter || stripLetter(opt.text));
@@ -33111,9 +34983,13 @@ const XS_EXT = (() => {
       title: block.title || "",
       optionsText: (block.options || []).map((opt) => stripLetter(opt.text)),
       // 题型要如实告诉后端：判断题按单选发出去，模型容易当普通单选题答
-      type: block.kind === "input"
-        ? (block.type === "简答" ? "简答题" : block.type === "判断题" ? "判断题" : block.type === "选词填空" ? "选词填空" : "填空题")
-        : (block.type === "多选" ? "多选题" : block.type === "判断" ? "判断题" : "单选题"),
+      type: block.type === "排序题"
+        ? "排序题"
+        : block.type === "匹配题" && block.kind !== "input"
+          ? "匹配题"
+          : block.kind === "input"
+            ? (block.type === "简答" ? "简答题" : block.type === "判断题" ? "判断题" : block.type === "选词填空" ? "选词填空" : "填空题")
+            : (block.type === "多选" ? "多选题" : block.type === "判断" ? "判断题" : "单选题"),
       // 阅读类大题的材料单独放 context：题目本身照样进题库匹配，材料只给模型当题面
       context: block.context || "",
       refer: location.href
@@ -34467,6 +36343,12 @@ const XS_EXT = (() => {
     const isUschoolHost = () => {
       try { return /(^|\.)unipus\.cn$/i.test(location.hostname); } catch (_) { return false; }
     };
+    const uschoolManualTaskPresent = (root) => {
+      try {
+        const scope = root || document;
+        return !!scope.querySelector(".abs-discussion, .discussion-view, .question-multi-file-upload, .question-video-dub-pc, .question-u-listen-speak-singlechoice-pc, .question-word-dictation, .question-state-record-pc, .question-role-play");
+      } catch (_) { return false; }
+    };
     // 课件页（ucontent.unipus.cn）的练习也是同一套 question-abs 组件，只是没有 /homework/ 路径
     const isUschoolCoursewarePage = () => {
       try {
@@ -34479,7 +36361,9 @@ const XS_EXT = (() => {
       try {
         if (!isUschoolHost()) return false;
         if (!/\/homework\//.test(location.pathname) && !isUschoolCoursewarePage()) return false;
-        return !!document.querySelector(".question-abs-question .question-common-abs-reply, .question-abs-question .question-material-banked-cloze-scoop");
+        // 讨论/上传附件/配音这类要公开发帖或录音的题，不归自动答题处理
+        if (uschoolManualTaskPresent(document)) return false;
+        return !!document.querySelector(".question-abs-question .question-common-abs-reply, .question-abs-question .question-material-banked-cloze-scoop, .question-abs-question .question-sequence, .question-abs-question .question-common-abs-choice");
       } catch (_) { return false; }
     };
     // 课件视频/音频大多带 .vtt 字幕，平台播放时用 XHR 拉取。这里记下地址，
@@ -34524,8 +36408,15 @@ const XS_EXT = (() => {
       .trim();
     const uschoolTranscript = async () => {
       let url = "";
+      // 新版视听说课件的字幕全文直接放在题目 React 数据里（contents[].text 是 WEBVTT），
+      // 比拦 XHR 拿 .vtt 更稳，页面没点过播放也能拿到
+      try {
+        const direct = uschoolFiberTranscript();
+        if (direct && direct.text) return uschoolVttText(direct.text);
+        if (direct && direct.url) url = direct.url;
+      } catch (_) {}
       const now = Date.now();
-      for (let i = uschoolVttLog.length - 1; i >= 0; i -= 1) {
+      for (let i = uschoolVttLog.length - 1; i >= 0 && !url; i -= 1) {
         if (now - uschoolVttLog[i].at < 30 * 60 * 1000) { url = uschoolVttLog[i].url; break; }
       }
       if (!url) return "";
@@ -34565,6 +36456,114 @@ const XS_EXT = (() => {
       }
       return null;
     };
+    // 从题目组件的 React 数据里拿完整题目对象（含 contents / userAnswer）
+    const uschoolQuestionObj = (el) => {
+      const target = el || document.querySelector(".question-abs-question");
+      const fiber = uschoolFiber(target);
+      for (const start of [fiber, fiber && fiber.alternate]) {
+        let node = start;
+        for (let i = 0; node && i < 30; i++, node = node.return) {
+          const props = node.memoizedProps;
+          if (props && props.question && typeof props.question === "object") return props.question;
+        }
+      }
+      return null;
+    };
+    // 递归找题目数据里的 WEBVTT 全文或字幕地址（最多 4 层，跳过无关大字段）
+    const uschoolFiberTranscript = () => {
+      const question = uschoolQuestionObj(document.querySelector(".question-abs-question"));
+      if (!question) return null;
+      const seen = [];
+      let vtt = "";
+      let url = "";
+      const visit = (value, depth) => {
+        if (vtt || !value || depth > 4) return;
+        if (typeof value === "string") {
+          const s = value.trim();
+          if (s.length > 20 && /WEBVTT/i.test(s)) { vtt = s; return; }
+          if (!url && s.length < 1200 && /\.vtt(\?|$)/i.test(s)) url = s;
+          return;
+        }
+        if (typeof value !== "object" || seen.indexOf(value) >= 0 || seen.length > 400) return;
+        seen.push(value);
+        if (Array.isArray(value)) {
+          value.slice(0, 60).forEach((item) => visit(item, depth + 1));
+          return;
+        }
+        ["text", "contents", "subtitles", "path", "url", "children"].forEach((key) => {
+          if (value[key] != null) visit(value[key], depth + 1);
+        });
+      };
+      visit(question, 0);
+      return (vtt || url) ? { text: vtt, url } : null;
+    };
+    // 排序匹配题（question-sequence）的 React 类组件实例：state.options 是当前顺序，updateAnswer 保存
+    const uschoolSequenceInstance = (el) => {
+      try {
+        const target = el || document.querySelector(".question-sequence");
+        const fiber = uschoolFiber(target);
+        if (!fiber) return null;
+        const isSeqInst = (inst) => !!(inst && typeof inst.updateAnswer === "function" && inst.state && Array.isArray(inst.state.options));
+        for (const start of [fiber, fiber && fiber.alternate]) {
+          let node = start;
+          for (let i = 0; node && i < 40; i++, node = node.return) {
+            if (node.stateNode && isSeqInst(node.stateNode)) return node.stateNode;
+          }
+        }
+        // 兜底：在子树里搜（限制步数，避免大页面卡住）
+        for (const start of [fiber, fiber && fiber.alternate]) {
+          const stack = [start];
+          let steps = 0;
+          while (stack.length && steps < 1200) {
+            const node = stack.pop();
+            steps += 1;
+            if (!node) continue;
+            if (node.stateNode && isSeqInst(node.stateNode)) return node.stateNode;
+            if (node.child) stack.push(node.child);
+            if (node.sibling) stack.push(node.sibling);
+          }
+        }
+      } catch (_) {}
+      return null;
+    };
+    // 排序题是否真的作答过：看组件 userAnswer.children 是否每项都有值，不能看页面上的默认排列
+    const uschoolSequenceAnswered = (block) => {
+      if (!block || !block.uschool) return false;
+      if (block.uschool.justFilled) return true;
+      try {
+        const inst = uschoolSequenceInstance(block.el);
+        const ua = inst && inst.props && inst.props.userAnswer;
+        const children = ua && ua.content && ua.content.children;
+        if (Array.isArray(children) && children.length) {
+          return children.every((c) => Array.isArray(c && c.value) && c.value.length > 0);
+        }
+      } catch (_) {}
+      return false;
+    };
+    const uschoolDirectionText = (section) => {
+      try {
+        const el = section && section.querySelector(".layout-direction-container .abs-direction, .abs-direction, .layout-direction-container");
+        return el ? uschoolTextOf(el).slice(0, 2500) : "";
+      } catch (_) { return ""; }
+    };
+    const uschoolTipsText = (section) => {
+      try {
+        if (!section) return "";
+        const parts = [];
+        Array.from(section.querySelectorAll(".qc-abs-word-tips .word-tips-wrap, .word-tips-wrap")).forEach((el) => {
+          const text = String(el.textContent || "").replace(/Your browser does not support the audio element\.?/gi, " ").replace(/\s+/g, " ").trim();
+          if (text && parts.indexOf(text) < 0) parts.push(text);
+        });
+        if (!parts.length) {
+          const all = section.querySelector(".qc-abs-word-tips");
+          if (all) {
+            const text = String(all.textContent || "").replace(/Your browser does not support the audio element\.?/gi, " ").replace(/\s+/g, " ").replace(/^Words\s*&\s*tips\s*/i, "").trim();
+            if (text) parts.push(text);
+          }
+        }
+        return parts.join(" | ").slice(0, 3000);
+      } catch (_) { return ""; }
+    };
     const uschoolTextOf = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
     // 题干里去掉题号和答题控件，只留文字
     const uschoolQuestionText = (el) => {
@@ -34576,8 +36575,21 @@ const XS_EXT = (() => {
     const uschoolBlocks = () => {
       const blocks = [];
       Array.from(document.querySelectorAll(".question-abs-question")).forEach((section) => {
+        if (uschoolManualTaskPresent(section)) return;
         const materialEl = section.querySelector(".question-common-abs-material");
-        const context = materialEl ? uschoolTextOf(materialEl).slice(0, 9000) : "";
+        const materialRaw = materialEl ? uschoolTextOf(materialEl).slice(0, 9000) : "";
+        const materialText = materialRaw
+          .replace(/\d{1,2}:\d{2}(?:\s*\/\s*\d{1,2}:\d{2})?\s*[\d.]+x\s*Words\s*&\s*tips/gi, " ")
+          .replace(/Your browser does not support the audio element\.?/gi, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+        const direction = uschoolDirectionText(section);
+        const tips = uschoolTipsText(section);
+        const contextParts = [];
+        if (direction) contextParts.push("题目要求：" + direction);
+        if (materialText) contextParts.push(materialText);
+        if (tips) contextParts.push("生词/提示：" + tips);
+        const context = contextParts.join("\n").slice(0, 9000);
         const cloze = section.querySelector(".question-material-banked-cloze-scoop");
         if (cloze) {
           const inputs = Array.from(cloze.querySelectorAll(".scoop-wrapper input"));
@@ -34595,12 +36607,17 @@ const XS_EXT = (() => {
           });
           const passage = uschoolTextOf(toMarkers);
           if (!inputs.length || !passage) return;
+          const clozeContext = [
+            direction ? "题目要求：" + direction : "",
+            words.length ? "词库：" + words.join(" / ") : "",
+            tips ? "生词/提示：" + tips : ""
+          ].filter(Boolean).join("\n");
           blocks.push({
             el: cloze,
             kind: "input",
             type: "选词填空",
             title: passage,
-            context: words.length ? "词库：" + words.join(" / ") : "",
+            context: clozeContext,
             options: words.map((word, index) => ({ el: null, input: null, letter: String.fromCharCode(65 + index), text: word })),
             controls: [],
             inputs,
@@ -34609,6 +36626,46 @@ const XS_EXT = (() => {
           return;
         }
         Array.from(section.querySelectorAll(".question-common-abs-reply")).forEach((reply) => {
+          // 排序匹配题（新视野视听说）：左列是题干，右列是带字母的匹配项，拖拽换顺序
+          const seqEl = (reply.matches && reply.matches(".question-sequence") ? reply : null)
+            || reply.querySelector(".question-sequence")
+            || (section.matches && section.matches(".question-sequence") ? section : null)
+            || section.querySelector(".question-sequence");
+          if (seqEl) {
+            const wrap = seqEl.querySelector(".sortable-list-wrapper, #sortableListWrapper") || seqEl;
+            const leftItems = Array.from(wrap.querySelectorAll(".sortable-list-question-no"))
+              .map((el) => uschoolTextOf(el).replace(/^\s*\d{1,2}\s*[.、．)）:：]\s*/, ""))
+              .filter(Boolean);
+            const optionMap = [];
+            Array.from(wrap.querySelectorAll(".sequence-reply-view-item-text")).forEach((el) => {
+              const raw = uschoolTextOf(el);
+              const m = raw.match(/^([A-Za-z])\s*[.、．)）:：]?\s*(.*)$/);
+              const letter = (m ? m[1] : "").toUpperCase() || String.fromCharCode(65 + optionMap.length);
+              const body = m && m[2] ? m[2].trim() : raw;
+              if (body && !optionMap.some((o) => o.letter === letter)) optionMap.push({ letter, text: body });
+            });
+            optionMap.sort((a, b) => a.letter.localeCompare(b.letter));
+            if (leftItems.length >= 2 && optionMap.length >= 2) {
+              const letters = optionMap.map((o) => o.letter);
+              const title = "请将左侧每一项与右侧对应内容匹配（共 " + leftItems.length + " 项）：\n"
+                + leftItems.map((t, i) => `${i + 1}. ${t}`).join("\n");
+              const seqContext = (context ? context + "\n" : "")
+                + `本题为排序匹配题：左侧共 ${leftItems.length} 项（1-${leftItems.length}），右侧选项为 ${letters.join("、")}。`
+                + `回答格式：只写选项字母，按左侧 1 到 ${leftItems.length} 的顺序给出（每行一个，或一行用逗号分隔，例如 B, C, A），不要解释。`;
+              blocks.push({
+                el: seqEl,
+                kind: "click",
+                type: "排序题",
+                title,
+                context: seqContext,
+                options: optionMap.map((o) => ({ el: null, input: null, letter: o.letter, text: o.text })),
+                controls: [],
+                inputs: [],
+                uschool: { kind: "sequence", letters, leftCount: leftItems.length }
+              });
+              return;
+            }
+          }
           // U 校园云作业（ucloud.unipus.cn /app/homework）：整段材料下面一列陈述句，
           // 每句一个空，填的是段落字母（A/B/C/D）。结构和课件里的段落匹配不同，单独处理。
           const scoopItems = Array.from(reply.querySelectorAll(".question-common-abs-scoop .item"));
@@ -34736,7 +36793,7 @@ const XS_EXT = (() => {
                 kind: "input",
                 type: "简答",
                 title,
-                context: context + "\n请用英文简洁回答（1-2 句），不要解释。",
+                context: context + "\n请直接给出最终答案，不要解释；若题目要求写单词或短语，只写答案本身。",
                 options: [],
                 controls: [],
                 inputs: [input],
@@ -34747,18 +36804,35 @@ const XS_EXT = (() => {
           }
           const optionWrap = reply.querySelector(".option-wrap");
           if (optionWrap) {
+            const multiple = !!((reply.closest && reply.closest(".multipleChoice"))
+              || (optionWrap.closest && optionWrap.closest(".multipleChoice"))
+              || (reply.querySelector && reply.querySelector(".multipleChoice")));
             const title = uschoolQuestionText(reply.querySelector(".ques-title") || reply);
-            const options = Array.from(optionWrap.querySelectorAll(".option")).map((opt) => ({
-              el: opt,
-              input: null,
-              letter: uschoolTextOf(opt.querySelector(".caption")),
-              text: uschoolTextOf(opt.querySelector(".content")) || uschoolTextOf(opt)
-            })).filter((opt) => opt.text);
+            const options = Array.from(optionWrap.querySelectorAll(".option")).map((opt, index) => {
+              const caption = uschoolTextOf(opt.querySelector(".caption"));
+              const capLetter = (caption.match(/[A-Za-z]/) || [""])[0].toUpperCase();
+              return {
+                el: opt,
+                input: null,
+                // 选项字母统一成单个大写字母，页面写成「A.」或没有 caption 时也能按字母匹配
+                letter: capLetter || String.fromCharCode(65 + index),
+                text: uschoolTextOf(opt.querySelector(".content")) || uschoolTextOf(opt)
+              };
+            }).filter((opt) => opt.text);
             if (options.length < 2 || !title) return;
+            const choiceContext = multiple
+              ? (context ? context + "\n" : "") + "本题为多选题：可能有多个正确选项，请选出所有正确选项，只写选项字母（多个用逗号分隔），不要解释。"
+              : context;
             blocks.push({
-              el: reply, kind: "click", type: "单选题", title,
-              context, options, controls: [], inputs: [],
-              uschool: { kind: "choice" }
+              el: reply,
+              kind: "click",
+              type: multiple ? "多选" : "单选题",
+              title,
+              context: choiceContext,
+              options,
+              controls: [],
+              inputs: [],
+              uschool: { kind: "choice", multiple }
             });
             return;
           }
@@ -34777,13 +36851,79 @@ const XS_EXT = (() => {
     };
     // 判断题页面只认 T/F（输入框 placeholder 就是 T）
     const uschoolJudgeValue = (value) => {
-      const text = String(value == null ? "" : value).trim();
+      const text = String(value == null ? "" : value).trim().replace(/[。.!！]+$/g, "");
       if (/^(t|true|对|正确|是|√)$/i.test(text)) return "T";
       if (/^(f|false|错|错误|不对|不正确|否|×|x)$/i.test(text)) return "F";
       if (/^对|^(?:正确|是)\b/.test(text)) return "T";
       if (/^错|^(?:不对|不正确|否)\b/.test(text)) return "F";
       return "";
     };
+    // 模型经常把推理过程一起返回（「解：...\n答案：xxx」），或在答案前后带引号/编号；
+    // 以前整段原样填进页面，既扣正确率也把日志弄得很乱。这里只保留最终答案。
+    const uschoolExtractFinalAnswer = (text) => {
+      let s = String(text == null ? "" : text).replace(/\r/g, "\n").trim();
+      s = s.replace(/^```[a-zA-Z]*\s*/, "").replace(/```$/, "").replace(/\*\*/g, "").trim();
+      const markRe = /(?:^|[\s。.;；\n])(?:最终答案|答案|answer)\s*[:：]\s*/gi;
+      let lastMark = null;
+      let mm;
+      while ((mm = markRe.exec(s))) lastMark = mm;
+      if (lastMark) {
+        const tail = s.slice(lastMark.index + lastMark[0].length).trim();
+        if (tail) s = tail;
+      }
+      s = s.replace(/^(?:答案|answer|解|解析|分析|explanation)\s*[:：]\s*/i, "").trim();
+      return s;
+    };
+    const uschoolStripNumberLabel = (line) => String(line == null ? "" : line)
+      .replace(/^\s*(?:[（(\[【]\s*\d{1,2}\s*[）)\]】]|第\s*\d{1,2}\s*(?:空|题)\s*[:：、.．]?|\d{1,2}\s*[.、．)）:：]|blank\s*\d{1,2}\s*[:：.．]?)\s*/i, "")
+      .replace(/^["'“”‘’]+|["'“”‘’]+$/g, "")
+      .trim();
+    const uschoolSplitNumbered = (text) => {
+      const re = /(?:[（(\[]\s*\d{1,2}\s*[）)\]]|第\s*\d{1,2}\s*(?:空|题)\s*[:：、.．]?|(?:^|[\s\n，,；;])\d{1,2}\s*[.、．)）:：](?!\d))\s*/g;
+      const marks = [];
+      let m;
+      while ((m = re.exec(text))) {
+        const numMatch = String(m[0]).match(/\d{1,2}/);
+        marks.push({ index: m.index, end: re.lastIndex, num: numMatch ? Number(numMatch[0]) : 0 });
+        if (re.lastIndex === m.index) re.lastIndex += 1;
+      }
+      if (marks.length < 2) return [];
+      // 编号必须从 1、2 连续开始，避免把带数字的普通句子误拆
+      if (marks[0].num !== 1 || marks[1].num !== 2) return [];
+      const parts = [];
+      marks.forEach((mk, i) => {
+        const next = i + 1 < marks.length ? marks[i + 1].index : text.length;
+        const piece = uschoolStripNumberLabel(text.slice(mk.end, next).trim());
+        if (piece) parts.push(piece);
+      });
+      return parts;
+    };
+    const uschoolSplitBlankValues = (raw, count) => {
+      let text = uschoolExtractFinalAnswer(raw).replace(/```[a-z]*\s*/gi, "").replace(/```/g, "").replace(/\*\*/g, "").trim();
+      if (!text) return [];
+      // 先按编号拆（「1. a 2. b ...」挤在一行时最准，且必须在去掉行首编号之前做）
+      const numberedWhole = uschoolSplitNumbered(text.replace(/\r?\n/g, " "));
+      if (numberedWhole.length >= count) return numberedWhole.slice(0, count);
+      let lines = text.split(/\r?\n/).map(uschoolStripNumberLabel).filter(Boolean);
+      if (lines.length >= count) return lines.slice(0, count);
+      if (lines.length === 1) {
+        const numbered = uschoolSplitNumbered(lines[0]);
+        if (numbered.length > lines.length) lines = numbered;
+      }
+      const splitBy = (arr, re) => {
+        const out = [];
+        arr.forEach((line) => String(line).split(re).map(uschoolStripNumberLabel).filter(Boolean).forEach((piece) => out.push(piece)));
+        return out;
+      };
+      let parts = splitBy(lines, /[;；,，、|→>]+/);
+      if (parts.length >= count) return parts.slice(0, count);
+      if (parts.length > lines.length) lines = parts;
+      parts = splitBy(lines, /[\s/]+/);
+      if (parts.length >= count) return parts.slice(0, count);
+      if (parts.length > lines.length) lines = parts;
+      return lines.slice(0, count);
+    };
+    const uschoolIsRefusal = (text) => /i\s+(?:do\s+not|don['’]t)\s+have\s+enough\s+information|not\s+enough\s+information\s+to\s+(?:determine|answer)|无法(?:确定|判断)|信息不足/i.test(String(text || ""));
     // 选词填空的答案可能给字母（A-O）也可能直接给单词，统一换成词库里的词
     const uschoolClozeWords = (answer, words, count) => {
       const bank = words || [];
@@ -34809,15 +36949,58 @@ const XS_EXT = (() => {
       if (list.length === 1) {
         const raw = String(list[0] == null ? "" : list[0]).trim();
         if (raw) {
-          const byLine = raw.split(/\r?\n/)
-            .map((line) => line.replace(/^\s*(?:[（(]?\d{1,2}[)）.、:：]|第\s*\d+\s*空)\s*/, "").trim())
-            .filter(Boolean);
-          list = byLine.length > 1
-            ? byLine
-            : raw.replace(/^\s*(?:[（(]?\d{1,2}[)）.、:：])\s*/, "").split(/[\s,;，；|]+/).filter(Boolean);
+          const cleaned = uschoolExtractFinalAnswer(raw).replace(/\*\*/g, "").trim();
+          let vals = uschoolSplitBlankValues(cleaned, count);
+          if (!vals.length) vals = cleaned.split(/[\s,;，；|]+/).filter(Boolean);
+          list = vals;
         }
+      } else {
+        list = list.map((item) => uschoolStripNumberLabel(uschoolExtractFinalAnswer(String(item == null ? "" : item)))).filter(Boolean);
       }
       return list.map(pickOne).filter(Boolean).slice(0, count);
+    };
+    // 选择题答案清洗：模型常返回「B.」「选项B」「答案是 C」或带标点的答案，统一成页面能匹配的形式
+    const uschoolNormalizeChoiceAnswer = (block, answer) => {
+      const list = (Array.isArray(answer) ? answer : [answer])
+        .map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)).trim())
+        .filter(Boolean);
+      return list.map((raw) => {
+        // 只有明确的「字母」「A.」「选B」「答案是 C」才转成选项字母；
+        // 普通句子（如 "A matter-of-fact tone."）开头也带 A，不能误当选项字母
+        const direct = raw.match(/^\s*(?:选|选项|答案(?:是|为)?)?\s*[:：]?\s*([A-Za-z])\s*(?:[.、．)）:：]|$)/)
+          || raw.match(/(?:答案|选项|answer)\s*(?:是|为|is)?\s*[:：]?\s*([A-Za-z])(?![A-Za-z])/i);
+        if (direct) {
+          const letter = direct[1].toUpperCase();
+          if (block.options.some((o) => String(o.letter).toUpperCase() === letter)) return letter;
+        }
+        return raw;
+      });
+    };
+    const uschoolPickChoice = (block, answer) => {
+      const normalized = uschoolNormalizeChoiceAnswer(block, answer);
+      let matched = pickOptions(block, normalized);
+      if (!matched.picked.length) {
+        const loose = (s) => String(s || "").toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, "");
+        const picked = [];
+        const unmatched = [];
+        normalized.forEach((raw) => {
+          const target = loose(raw);
+          if (!target) return;
+          const hits = block.options.filter((o) => {
+            const body = loose(o.text);
+            const stripped = loose(stripLetter(o.text));
+            return body === target || stripped === target || (target.length >= 2 && (body.includes(target) || (stripped.length >= 2 && target.includes(stripped))));
+          });
+          if (!hits.length) { unmatched.push(raw); return; }
+          const exact = hits.find((o) => loose(o.text) === target || loose(stripLetter(o.text)) === target);
+          picked.push(exact || hits.sort((x, y) => stripLetter(x.text).length - stripLetter(y.text).length)[0]);
+        });
+        matched = {
+          picked: picked.filter((value, index, arr) => arr.indexOf(value) === index),
+          unmatched: (matched.unmatched || []).concat(unmatched)
+        };
+      }
+      return matched;
     };
     const uschoolFillBlock = async (block, answer) => {
       if (!block || !block.uschool) return null;
@@ -34827,18 +37010,12 @@ const XS_EXT = (() => {
       if (meta.kind === "text") {
         const inputs = block.inputs || [];
         if (!inputs.length) return { ok: false, reason: "没有输入框" };
-        const splitAnswer = (raw, count) => {
-          const lines = String(raw).split(/\r?\n|；|;/)
-            .map((line) => line.replace(/^\s*(?:[（(]?\d{1,2}[)）.、:：]|第\s*\d+\s*空)\s*/, "").trim())
-            .filter(Boolean);
-          if (lines.length >= count) return lines.slice(0, count);
-          const pieces = String(raw).split(/[\s,，|]+/).filter(Boolean);
-          return pieces.length >= count ? pieces.slice(0, count) : lines;
-        };
+        // 去掉模型附带的「解：/答案：」等推理前缀，只保留最终答案
         let list = (Array.isArray(answer) ? answer : [answer])
-          .map((item) => String(item == null ? "" : item).trim())
+          .map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)))
           .filter(Boolean);
         if (!list.length) return { ok: false, reason: "答案为空" };
+        if (list.some(uschoolIsRefusal)) return { ok: false, reason: "AI 没给出确定答案，请手动核对" };
         let values = [];
         if (block.type === "匹配题") {
           // 模型有时只给 "L"，有时给 "L. 第四段"、"答案是 L"：从文本里挑出合法的段落字母
@@ -34855,10 +37032,12 @@ const XS_EXT = (() => {
           if (!values.length) return { ok: false, reason: "答案不是段落字母" };
           values = values.slice(0, inputs.length);
         } else if (block.type === "简答") {
-          values = [list.join(" ").replace(/\s+/g, " ").trim()];
+          values = [uschoolExtractFinalAnswer(list.join(" ")).replace(/\s+/g, " ").trim()];
         } else {
-          // 填空题：答案可能一行一个，也可能一句话里用空格隔开
-          if (list.length < inputs.length) list = splitAnswer(list.join(" "), inputs.length);
+          // 填空题：答案可能一行一个、编号挤在一行、或用逗号分隔；
+          // 以前只按简单分隔拆，模型返回「1. xx 2. yy」或一句推理时常常只拆出 1 个，整题填不上
+          if (list.length < inputs.length) list = uschoolSplitBlankValues(list.join("\n"), inputs.length);
+          else list = list.map(uschoolStripNumberLabel).filter(Boolean);
           values = list.slice(0, inputs.length);
           if (values.length < inputs.length) {
             return { ok: false, reason: `应填 ${inputs.length} 个空，只给了 ${values.length} 个答案` };
@@ -34877,6 +37056,8 @@ const XS_EXT = (() => {
             input.focus();
             input.dispatchEvent(new view.Event("input", { bubbles: true }));
             input.dispatchEvent(new view.Event("change", { bubbles: true }));
+            // 失焦会让页面再保存一次答案，避免刚填完就点提交时页面还没登记
+            try { input.blur(); } catch (_) {}
             wrote += 1;
           } catch (_) {}
         }
@@ -34893,7 +37074,7 @@ const XS_EXT = (() => {
       }
       // 判断题：React 受控输入框必须走组件的 onChange，直接改 value 页面状态不会变
       if (meta.kind === "judge") {
-        const list = Array.isArray(answer) ? answer : [answer];
+        const list = (Array.isArray(answer) ? answer : [answer]).map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item))).filter(Boolean);
         const value = uschoolJudgeValue(list[0]);
         if (!value) return { ok: false, reason: "答案不是判断题的 T/F" };
         const props = uschoolPropsWith(block.inputs[0], "onChange", 4);
@@ -34922,20 +37103,333 @@ const XS_EXT = (() => {
           reason: complete ? "" : got ? `词库只填上了 ${got}/${block.inputs.length} 个空` : "选词填空没写进去"
         };
       }
-      // 单选题：点页面的选项，点击后页面自己记录答案
-      const matched = pickOptions(block, answer);
+      // 排序匹配题：组件按 state.options 的排列生成答题顺序，改顺序后调 updateAnswer 保存
+      if (meta.kind === "sequence") {
+        const allowed = (block.options || []).map((o) => String(o.letter || "").toUpperCase()).filter(Boolean);
+        const allowedSet = {};
+        allowed.forEach((letter) => { allowedSet[letter] = true; });
+        const parseLetters = (rawAnswer) => {
+          const raws = (Array.isArray(rawAnswer) ? rawAnswer : [rawAnswer])
+            .map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)).replace(/```[a-z]*|```|\*\*/gi, "").trim())
+            .filter(Boolean);
+          if (!raws.length) return [];
+          const extractTokens = (text) => {
+            const tokens = [];
+            // 1) 编号答案：「1. B 2. C 3. A」或无空格「1.B2.C3.A」
+            const pairs = [];
+            const reNum = /(\d{1,2})\s*(?:项|题|空)?\s*[.、．)）:：\-]?\s*([A-Za-z])(?![A-Za-z])/g;
+            let mm;
+            while ((mm = reNum.exec(text))) {
+              const num = Number(mm[1]);
+              const letter = mm[2].toUpperCase();
+              if (num >= 1 && num <= allowed.length && allowedSet[letter]) pairs.push({ n: num, l: letter });
+              if (reNum.lastIndex === mm.index) reNum.lastIndex += 1;
+            }
+            const byNum = {};
+            pairs.forEach((p) => { if (!byNum[p.n]) byNum[p.n] = p.l; });
+            if (Object.keys(byNum).length >= allowed.length) {
+              for (let n = 1; n <= allowed.length; n += 1) if (byNum[n]) tokens.push(byNum[n]);
+              if (tokens.length === allowed.length) return tokens;
+            }
+            // 2) 单行字母串或逗号/空格分隔：「B, C, A」「BCA」
+            const cleaned = text
+              .replace(/^(?:答案|answer|排序|匹配)\s*(?:是|为|is)?\s*[:：]?\s*/i, "")
+              .replace(/[。.!！]+$/g, "")
+              .trim();
+            if (/^[A-Za-z](?:\s*[,，、;；/|→>\-\s]\s*[A-Za-z])+$/.test(cleaned)) {
+              const toks = cleaned.split(/[^A-Za-z]+/).filter(Boolean).map((ch) => ch.toUpperCase());
+              if (toks.every((ch) => allowedSet[ch])) return toks;
+            }
+            if (/^[A-Za-z]{2,}$/.test(cleaned)) {
+              const chars = cleaned.toUpperCase().split("");
+              if (chars.every((ch) => allowedSet[ch])) return chars;
+            }
+            // 3) 每行一项：取行首字母或行内合法字母
+            const lines = text.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
+            if (lines.length > 1) {
+              lines.forEach((line) => {
+                const head = line.match(/^(?:第?\s*\d{1,2}\s*(?:项|题|空)?\s*[.、．)）:：\-]?\s*)?([A-Za-z])(?![A-Za-z])/);
+                let letter = head && allowedSet[head[1].toUpperCase()] ? head[1].toUpperCase() : "";
+                if (!letter) {
+                  const any = (line.match(/[A-Za-z]/g) || []).map((ch) => ch.toUpperCase()).filter((ch) => allowedSet[ch]);
+                  if (any.length) letter = any[0];
+                }
+                if (letter) tokens.push(letter);
+              });
+              if (tokens.length >= allowed.length) return tokens;
+            }
+            // 4) 兜底：从整段文字里按出现顺序挑合法字母
+            return (cleaned.match(/[A-Za-z]/g) || []).map((ch) => ch.toUpperCase()).filter((ch) => allowedSet[ch]);
+          };
+          let letters = [];
+          for (const raw of raws) {
+            const got = extractTokens(raw);
+            if (got.length) { letters = got; break; }
+          }
+          if (letters.length < allowed.length && raws.length > 1) {
+            raws.forEach((raw) => {
+              extractTokens(raw).forEach((l) => { if (letters.indexOf(l) < 0) letters.push(l); });
+            });
+          }
+          const unique = [];
+          letters.forEach((letter) => {
+            if (allowedSet[letter] && unique.indexOf(letter) < 0) unique.push(letter);
+          });
+          return unique;
+        };
+        const desired = parseLetters(answer);
+        if (desired.length < allowed.length) {
+          return {
+            ok: false,
+            reason: `应给出 ${allowed.length} 个选项字母，只识别到 ${desired.length} 个`,
+            unmatched: desired
+          };
+        }
+        desired.length = allowed.length;
+        const inst = uschoolSequenceInstance(block.el);
+        if (!inst) return { ok: false, reason: "没找到排序题的答题组件" };
+        const pool = (inst.state.options || []).slice();
+        const byLetter = {};
+        pool.forEach((o) => {
+          const letter = String((o && (o.value || o.name)) || "").toUpperCase();
+          if (letter) byLetter[letter] = o;
+        });
+        const ordered = desired.map((letter) => byLetter[letter]).filter(Boolean);
+        if (ordered.length !== allowed.length) return { ok: false, reason: "选项字母和页面选项对不上" };
+        const letterOf = (o) => String((o && (o.value || o.name)) || "").toUpperCase();
+        const readDomOrder = () => {
+          try {
+            const seq = [];
+            Array.from((block.el || document).querySelectorAll(".sequence-reply-view-item-text")).forEach((el) => {
+              const text = uschoolTextOf(el);
+              const m = text.match(/^([A-Za-z])(?![A-Za-z])/);
+              if (m && allowedSet[m[1].toUpperCase()]) seq.push(m[1].toUpperCase());
+            });
+            return seq;
+          } catch (_) { return []; }
+        };
+        const current = (inst.state.options || []).map(letterOf);
+        if (current.join(",") !== desired.join(",")) {
+          await new Promise((resolve) => {
+            let settled = false;
+            const done = () => { if (!settled) { settled = true; resolve(); } };
+            try {
+              inst.setState({ options: ordered }, () => {
+                try { inst.updateAnswer(ordered); } catch (_) {}
+                done();
+              });
+              setTimeout(done, 1500);
+            } catch (_) { done(); }
+          });
+        } else {
+          try { inst.updateAnswer(ordered); } catch (_) {}
+        }
+        await sleep(0.35);
+        const stateOrder = (inst.state.options || []).map(letterOf);
+        const domOrder = readDomOrder();
+        const ok = stateOrder.join(",") === desired.join(",")
+          && (!domOrder.length || domOrder.join(",") === desired.join(","));
+        if (ok) meta.justFilled = true;
+        return {
+          ok,
+          filled: ok ? desired.length : 0,
+          want: desired.length,
+          letters: desired,
+          reason: ok ? "" : "排序题没有改成目标顺序"
+        };
+      }
+      // 单选题/多选题：点页面的选项，点击后页面自己记录答案
+      const nodeSelected = (node) => {
+        if (!node) return false;
+        try {
+          if (/(^|[\s_-])(active|selected|checked|is-checked|choose|chosen|checked-item|selected-item)([\s_-]|$)/i.test(String(node.className || ""))) return true;
+          if (node.getAttribute && (node.getAttribute("aria-checked") === "true" || node.getAttribute("aria-selected") === "true" || node.getAttribute("data-selected") === "true")) return true;
+          const input = node.querySelector && node.querySelector('input[type="radio"], input[type="checkbox"]');
+          if (input && input.checked) return true;
+        } catch (_) {}
+        return false;
+      };
+      const optSelected = (opt) => {
+        if (!opt || !opt.el) return false;
+        if (nodeSelected(opt.el)) return true;
+        try {
+          if (opt.el.querySelectorAll) {
+            for (const node of Array.from(opt.el.querySelectorAll("*"))) {
+              if (nodeSelected(node)) return true;
+            }
+          }
+        } catch (_) {}
+        return false;
+      };
+      if (meta.multiple) {
+        const expanded = [];
+        const allowedSet = {};
+        (block.options || []).forEach((o) => { allowedSet[String(o.letter || "").toUpperCase()] = true; });
+        (Array.isArray(answer) ? answer : [answer]).forEach((item) => {
+          const raw = uschoolExtractFinalAnswer(String(item == null ? "" : item)).replace(/\*\*/g, "").trim();
+          if (!raw) return;
+          const cleaned = raw
+            .replace(/^(?:答案|answer|选项)\s*(?:是|为|is)?\s*[:：]?\s*/i, "")
+            .replace(/[。.!！]+$/g, "")
+            .trim();
+          if (/^[A-Za-z]{2,}$/.test(cleaned) && cleaned.toUpperCase().split("").every((ch) => allowedSet[ch])) {
+            cleaned.toUpperCase().split("").forEach((ch) => expanded.push(ch));
+            return;
+          }
+          if (/^[A-Za-z]$/.test(cleaned)) {
+            // 单个字母只认页面真实存在的选项字母，避免 "Z" 被拿去误匹配选项正文里的字母 z
+            if (allowedSet[cleaned.toUpperCase()]) expanded.push(cleaned.toUpperCase());
+            return;
+          }
+          if (/^[A-Za-z](?:\s*[,，、;；/|&\s]\s*[A-Za-z])+$/.test(cleaned)) {
+            const toks = cleaned.split(/[^A-Za-z]+/).filter(Boolean).map((ch) => ch.toUpperCase());
+            if (toks.length && toks.every((ch) => allowedSet[ch])) {
+              toks.forEach((ch) => expanded.push(ch));
+              return;
+            }
+          }
+          expanded.push(raw);
+        });
+        const matched = uschoolPickChoice(block, expanded);
+        if (!matched.picked.length) return { ok: false, reason: "答案没匹配到任何选项", unmatched: matched.unmatched };
+        const picked = matched.picked.slice();
+        const want = {};
+        picked.forEach((o) => { want[String(o.letter || "").toUpperCase()] = true; });
+        // 先取消多余选中（手动重答或上次留下的勾）
+        for (const optItem of block.options) {
+          const letter = String(optItem.letter || "").toUpperCase();
+          if (want[letter] || !optSelected(optItem)) continue;
+          try { optItem.el.click(); } catch (_) {}
+          await sleep(0.16);
+          if (optSelected(optItem)) {
+            try {
+              const inner = optItem.el.querySelector && optItem.el.querySelector("label, .content, .caption");
+              if (inner) inner.click();
+            } catch (_) {}
+            await sleep(0.16);
+          }
+        }
+        // 再逐项选中目标答案
+        for (const optItem of picked) {
+          if (optSelected(optItem)) continue;
+          try { optItem.el.click(); } catch (_) {}
+          await sleep(0.18);
+          if (!optSelected(optItem)) {
+            try {
+              const inner = optItem.el.querySelector && optItem.el.querySelector("label, .content, .caption");
+              if (inner) inner.click();
+              else optItem.el.click();
+            } catch (_) {}
+            await sleep(0.2);
+          }
+        }
+        await sleep(0.2);
+        const selected = (block.options || []).filter(optSelected);
+        const gotWant = picked.filter(optSelected).length;
+        const extra = selected.filter((o) => !want[String(o.letter || "").toUpperCase()]);
+        const ok = gotWant === picked.length && !extra.length;
+        return {
+          ok,
+          filled: gotWant,
+          want: picked.length,
+          letters: picked.map((o) => o.letter),
+          reason: ok ? "" : (gotWant < picked.length ? "多选题有选项没点上" : "多选题有多余选项没取消"),
+          unmatched: matched.unmatched
+        };
+      }
+      const matched = uschoolPickChoice(block, answer);
       if (!matched.picked.length) return { ok: false, reason: "答案没匹配到任何选项", unmatched: matched.unmatched };
       const opt = matched.picked[0];
-      const isPicked = () => /(^|[\s-])(active|selected|checked|is-checked|choose|chosen)([\s-]|$)/i.test(String(opt.el.className || ""));
+      const isPicked = () => optSelected(opt);
       try { opt.el.click(); } catch (_) {}
-      await sleep(0.2);
+      await sleep(0.25);
       if (!isPicked()) {
-        try { opt.el.click(); } catch (_) {}
-        await sleep(0.2);
+        // 有些页面点击事件绑在内部文字/label 上，补点内部节点
+        try {
+          const inner = opt.el.querySelector && opt.el.querySelector('label, .content, .caption');
+          if (inner) inner.click();
+          else opt.el.click();
+        } catch (_) {}
+        await sleep(0.3);
+      }
+      if (!isPicked()) {
+        try {
+          const rect = opt.el.getBoundingClientRect();
+          const opts = {
+            bubbles: true,
+            cancelable: true,
+            view: window,
+            clientX: rect.left + rect.width / 2,
+            clientY: rect.top + rect.height / 2
+          };
+          opt.el.dispatchEvent(new MouseEvent("mousedown", opts));
+          opt.el.dispatchEvent(new MouseEvent("mouseup", opts));
+          opt.el.dispatchEvent(new MouseEvent("click", opts));
+        } catch (_) {}
+        await sleep(0.3);
       }
       return { ok: isPicked(), filled: 1, letters: [opt.letter], reason: isPicked() ? "" : "点了选项但页面没反应", unmatched: matched.unmatched };
     };
+    // U 校园底部操作条（#pc-foot）里的按钮是 <a class="btn">下一题</a>：
+    // 一页一题的整卷里，非最后一题显示「下一题/下一页」，最后一题才显示「提 交」。
+    // 禁用时带 _dis；页面上文字可能带空格（「提 交」），比较前先去掉空白。
+    const uschoolFootButton = (names) => {
+      const norm = (text) => String(text || "").replace(/\s+/g, "");
+      let list = [];
+      try { list = Array.from(document.querySelectorAll("#pc-foot a.btn, #pc-foot .btn, .question-common-course-page a.btn")); } catch (_) { list = []; }
+      return list.find((el) => {
+        try {
+          const cls = String(el.className || "");
+          if (/(^|\s)_dis(\s|$)/.test(cls) || /disabled/i.test(cls)) return false;
+          if (el.getAttribute("aria-disabled") === "true") return false;
+          const rect = el.getBoundingClientRect();
+          if (!rect || !rect.width || !rect.height) return false;
+          return names.indexOf(norm(el.innerText || el.textContent)) >= 0;
+        } catch (_) { return false; }
+      }) || null;
+    };
+    // 题目页指纹：换题/翻页时题干或地址会变，用来判断「下一题」有没有真的点动
+    const uschoolPageSig = () => {
+      try {
+        const body = Array.from(document.querySelectorAll(".question-abs-question"))
+          .map((el) => String(el.textContent || "").replace(/\s+/g, "").slice(0, 120)).join("|");
+        return location.href + "::" + body;
+      } catch (_) { return String(location.href || ""); }
+    };
     // U 校园「答完自动提交」：单独开关（默认关闭），整卷全部答出后才点页面提交
+    const uschoolFootText = () => {
+      try { return String((document.querySelector("#pc-foot") || {}).innerText || "").replace(/\s+/g, " ").trim(); } catch (_) { return ""; }
+    };
+    const uschoolVisibleConfirm = () => {
+      try {
+        const modals = Array.from(document.querySelectorAll(".system-info-cloud-modal, .ant-modal-confirm"));
+        for (let i = modals.length - 1; i >= 0; i -= 1) {
+          const modal = modals[i];
+          // 页面关闭弹窗后节点会留在 DOM 里做退场动画（ant-zoom-leave），不能再当成当前弹窗点
+          let leaving = false;
+          for (let p = modal, depth = 0; p && depth < 4; p = p.parentElement, depth += 1) {
+            const cls = String(p.className || "");
+            if (/ant-(?:zoom|fade)-leave/.test(cls)) { leaving = true; break; }
+            if (p.getAttribute && (p.getAttribute("aria-hidden") === "true" || p.style && (p.style.display === "none" || p.style.visibility === "hidden"))) { leaving = true; break; }
+          }
+          if (leaving) continue;
+          let rect;
+          try { rect = modal.getBoundingClientRect(); } catch (_) { continue; }
+          if (!rect || !rect.width || !rect.height) continue;
+          const text = String(modal.innerText || modal.textContent || "").replace(/\s+/g, " ").trim();
+          const buttons = Array.from(modal.querySelectorAll("button, a.btn, .btn"));
+          const visibleBtn = (b) => {
+            try { const r = b.getBoundingClientRect(); return !!r && r.width > 0 && r.height > 0; } catch (_) { return false; }
+          };
+          const btnText = (b) => String((b && (b.innerText || b.textContent)) || "").replace(/\s+/g, "");
+          const okBtn = buttons.find((b) => visibleBtn(b) && /^(确定|确认|确认提交|提交|交卷|继续提交|仍然提交)$/.test(btnText(b)));
+          if (!okBtn) continue;
+          const cancelBtn = buttons.find((b) => visibleBtn(b) && /^(取消|暂不|返回)$/.test(btnText(b)));
+          return { modal, text, okBtn, cancelBtn };
+        }
+      } catch (_) {}
+      return null;
+    };
     const uschoolAutoSubmitNow = async () => {
       try {
         const basic = useSettingStore().config.basicConfig;
@@ -34944,7 +37438,7 @@ const XS_EXT = (() => {
         if (!items.length) return false;
         const bad = items.filter((it) => it.status !== "done");
         if (bad.length) {
-          log(`U 校园：还有 ${bad.length} 题没答出来，暂不自动提交`, "warning");
+          log(`U 校园：还有 ${bad.length} 题没答出来，先停在本题，请手动处理后继续`, "warning");
           return false;
         }
         if (!basic.uschoolAutoSubmit || !basic.uschoolAutoSubmit.value) {
@@ -34959,18 +37453,47 @@ const XS_EXT = (() => {
         };
         const byText = (re, root) => Array.from((root || document).querySelectorAll("button, a, .btn, [role=button], div[class*=btn]"))
           .find((el) => visible(el) && re.test(String(el.innerText || el.textContent || "").replace(/\s+/g, "")));
-        const btn = byText(/^(提交|交卷|提交作业|提交答案)$/);
+        const btn = uschoolFootButton(["提交", "交卷", "提交作业", "提交答案"]) || byText(/^(提交|交卷|提交作业|提交答案)$/);
         if (!btn) {
-          log("U 校园：没找到页面上的提交按钮，请手动提交", "warning");
+          log("U 校园：没找到「提交」按钮（可能还没到最后一题），请手动继续", "warning");
           return false;
         }
+        const footBefore = uschoolFootText();
+        const hrefBefore = location.href;
         try { btn.click(); } catch (_) { return false; }
-        await sleep(1.2);
-        const modal = document.querySelector(".ant-modal, .ant-modal-wrap, [class*=modal], [class*=dialog]");
-        const confirm = byText(/^(确定|确认|确认提交|提交|交卷)$/, modal || document);
-        if (confirm && confirm !== btn) {
-          try { confirm.click(); } catch (_) {}
-          await sleep(0.8);
+        // 新版课件提交弹窗用系统的 .system-info-cloud-modal，等它出现再点确定
+        let confirmInfo = null;
+        for (let i = 0; i < 12; i += 1) {
+          await sleep(0.25);
+          confirmInfo = uschoolVisibleConfirm();
+          if (confirmInfo) break;
+        }
+        if (confirmInfo) {
+          if (/(还有|没有作答|未作答|未完成)/.test(confirmInfo.text) && /确认|提交|吗/.test(confirmInfo.text)) {
+            log("U 校园：页面提示还有题没有作答，已停止自动提交，请检查页面后再试", "warning");
+            try { if (confirmInfo.cancelBtn) confirmInfo.cancelBtn.click(); } catch (_) {}
+            return false;
+          }
+          try { confirmInfo.okBtn.click(); } catch (_) {}
+          await sleep(0.6);
+          const second = uschoolVisibleConfirm();
+          if (second && second.okBtn && second.text && second.text !== confirmInfo.text) {
+            if (/(还有|没有作答|未作答|未完成)/.test(second.text) && /确认|提交|吗/.test(second.text)) {
+              try { if (second.cancelBtn) second.cancelBtn.click(); } catch (_) {}
+              log("U 校园：页面提示还有题没有作答，已停止自动提交", "warning");
+              return false;
+            }
+            try { second.okBtn.click(); } catch (_) {}
+          }
+        }
+        let changed = false;
+        for (let i = 0; i < 18; i += 1) {
+          await sleep(0.4);
+          if (uschoolFootText() !== footBefore || location.href !== hrefBefore) { changed = true; break; }
+        }
+        if (!changed && !confirmInfo) {
+          log("U 校园：点了提交但页面没有变化，请手动确认是否提交成功", "warning");
+          return false;
         }
         log("U 校园：已自动点提交，请以页面显示的结果为准");
         return true;
@@ -34978,6 +37501,22 @@ const XS_EXT = (() => {
         log("U 校园：自动提交出错 " + String((e && e.message) || e).slice(0, 60), "warning");
         return false;
       }
+    };
+    // 一页一题的整卷：答完当前题后自动点「下一题/下一页」，翻到新题继续答；
+    // 最后一题没有「下一题」，只会出现「提 交」，由上面的自动提交处理。
+    const uschoolAdvanceNext = async () => {
+      const btn = uschoolFootButton(["下一题", "下一页", "下一步", "继续学习"]);
+      if (!btn) return false;
+      const before = uschoolPageSig();
+      try { btn.click(); } catch (_) { return false; }
+      log("U 校园：自动进入下一题");
+      // 等页面真的换题（题干或地址变化），最多 12 秒；换到视频/阅读页由对应逻辑接手
+      for (let i = 0; i < 24; i += 1) {
+        await sleep(0.5);
+        if (uschoolPageSig() !== before) return true;
+      }
+      log("U 校园：点了「下一题」但页面没有换，请手动进入下一节", "warning");
+      return false;
     };
     // 同一份作业只自动跑一轮，避免定时器反复重填
     let uschoolAutoKey = "";
@@ -35781,14 +38320,15 @@ const XS_EXT = (() => {
       const auto = !!(opts && opts.auto);
       if (state.running) return;
       // 雨课堂 AI 工作台练习页（/ai-workspace/lms-graph/.../exercise）走的是通用结构，
-      // 不在作业浮层（.container-problem）和自测页那两条专用流程里，加密字体没人还原：
-      // 题干和选项读出来是假字，模型只能瞎猜还白花额度（2026-12-10 用户 1974921265）。
-      // 这里在发题前统一还原一次；还原不了就不答，把现场报回后台。
+      // 题目挂在 /v2/web/iframe-exercise/... 这个 iframe 里，不在作业浮层（.container-problem）
+      // 和自测页那两条专用流程里，加密字体没人还原：题干和选项读出来是假字，模型只能瞎猜
+      // 还白花额度（2026-12-10 用户 1974921265、2026-12-13 用户 3178398135）。
+      // 这里在发题前把主文档和同源 iframe 都还原一遍；还原不了就不答，把现场报回后台。
       if (/(^|\.)yuketang\.cn$/i.test(location.hostname) && !isYktQuizPage() && !isYktAiQuizPage()) {
         try {
           const prep = await yktPrepareGenericPage();
           // 只认题目区里还没还原的加密字：页面别处（页脚、提示）解不出来不阻塞答题
-          if (prep.leftEncrypted > 0 || prep.styled.unresolved > 0) {
+          if (prep.leftEncrypted > 0 || prep.styled.unresolved > 0 || prep.examFontUnparsed > 0) {
             log(prep.fontsOk
               ? "雨课堂：题目文字是加密字体但没能还原（字库对不上），为避免拿乱码搜答案，本轮先跳过"
               : "雨课堂：题目文字是加密字体，还原组件没加载成功，请刷新页面再试", "warning");
@@ -35841,6 +38381,12 @@ const XS_EXT = (() => {
           const question = toQuestion(block);
           const res = await askAnswer(question);
           let answer = res && res.data && res.data.answer;
+          if (block.uschool && Array.isArray(answer)) {
+            const cleanedUschool = answer
+              .map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)))
+              .filter(Boolean);
+            if (cleanedUschool.length) answer = cleanedUschool;
+          }
           const candidates = (res && res.data && res.data.candidates) || [];
           let alreadyFilled = false;
           // 题库里有多道相似题：按「手动选择的处理」等用户点选或直接跳过，不拿空答案硬填
@@ -35898,7 +38444,8 @@ const XS_EXT = (() => {
               filled = { ok: rec.ok, filled: rec.got, want: rec.want, unmatched: rec.matched.unmatched, missing: 0, extraDropped: 0 };
             }
           }
-          const fromAI = !!(res && res.data && res.data.src === "ai");
+          // cache（不带 bank）来自 AI 缓存/后台任务池，也是模型答案，面板应显示成蓝色 AI 答案
+          const fromAI = !!(res && res.data && (res.data.src === "ai" || res.data.src === "cache"));
           if (filled.ok) {
             const notes = [];
             const problems = [];
@@ -35956,7 +38503,7 @@ const XS_EXT = (() => {
             try {
               const cur = useQuestionStore().questionList[index];
               const src = (cur && cur.answer && cur.answer.src) || "bank";
-              syncStoreItem(index, { answer: { code: src === "ai" ? 2 : 1, answer: answer.slice(), src, msg: "已补齐选项" } });
+              syncStoreItem(index, { answer: { code: (src === "ai" || src === "cache") ? 2 : 1, answer: answer.slice(), src, msg: "已补齐选项" } });
             } catch (_) {}
           }
         }
@@ -36659,7 +39206,7 @@ const XS_EXT = (() => {
     // 就能还原。参照表放在自己的服务器，按页面实际加载的字体文件现算映射。
     // 只填当前屏幕上这一题，不自动翻页、不自动交卷：雨课堂的保存/交卷接口还没验证过，
     // 翻页或交卷交给用户点，脚本只负责把题读懂、把答案点上。
-    const YKT_LOOKUP_URL = "https://xs.openget.cn/libs/ttf-ykt/table.json";
+    const YKT_LOOKUP_URL = "https://xs.openget.cn/libs/ttf-ykt/table.json?v=20261214e";
     const yktFontState = { lookup: null, lookupAt: 0, fonts: {}, tables: {}, built: {}, failed: {}, loading: null, loadingFonts: null };
     // 已经还原过的节点用 data 属性留个记号：按字体名再扫时跳过它和它的祖先，
     // 否则父元素会把已经变回真字的文字再当假字查一次表
@@ -36704,73 +39251,142 @@ const XS_EXT = (() => {
       })();
       try { return await yktFontState.loading; } finally { yktFontState.loading = null; }
     };
-    const yktStyleText = () => {
+    // AI 工作台练习页的题目在 /v2/web/iframe-exercise/... 这个 iframe 里，字体也是 iframe 自己的：
+    // 只读主文档会一份字体都找不到，题干照样是假字（2026-12-13 用户 3178398135）。
+    // 这里按文档分别取样式文本；@font-face 有时只存在于 CSSOM（JS 插入的样式表），
+    // 也要从 styleSheets 里读，否则按字体名找不到对应的字体文件。
+    const yktCssCache = new WeakMap();
+    const yktStyleText = (doc) => {
+      doc = doc || document;
       try {
-        return Array.from(document.querySelectorAll("style")).map((el) => el.textContent || "").join("\n");
-      } catch (_) {
-        return "";
-      }
+        const cached = yktCssCache.get(doc);
+        if (cached && Date.now() - cached.at < 5e3) return cached.text;
+      } catch (_) {}
+      let text = "";
+      try {
+        text = Array.from(doc.querySelectorAll("style")).map((el) => el.textContent || "").join("\n");
+      } catch (_) {}
+      try {
+        const parts = [text];
+        Array.from(doc.styleSheets || []).forEach((sheet) => {
+          try {
+            Array.from(sheet.cssRules || []).forEach((rule) => {
+              if (rule && rule.cssText) parts.push(rule.cssText);
+            });
+          } catch (_) {}
+        });
+        text = parts.join("\n");
+      } catch (_) {}
+      try { yktCssCache.set(doc, { at: Date.now(), text }); } catch (_) {}
+      return text;
     };
     // @font-face 里的「字体名 → 文件地址」：同一页出现两份加密字体时，
     // 只能靠元素实际用的字体名来选映射，按「命中数」猜会把整题解成另一道题的文字
-    const yktFontFaces = () => {
+    const yktFontFaces = (doc) => {
       const faces = [];
       try {
         const re = /@font-face\s*\{([^}]*)\}/gi;
-        const text = yktStyleText();
+        const text = yktStyleText(doc);
         let m;
         while ((m = re.exec(text))) {
           const body = m[1] || "";
           const family = ((body.match(/font-family\s*:\s*([^;]+)/i) || [])[1] || "").replace(/['"]/g, "").trim().toLowerCase();
-          const src = (body.match(/url\(\s*['"]?([^'")]+\.ttf[^'")]*)['"]?\s*\)/i) || [])[1] || "";
+          // typr 能解析 ttf/otf；woff/woff2 解不了，但也要记下字体名和地址，
+          // 好在题目用了这类字体时判断「有加密、但还原不了」，不能拿乱码去搜答案
+          const src = (body.match(/url\(\s*['"]?([^'")]+\.(?:ttf|otf|woff2?)[^'")]*)['"]?\s*\)/i) || [])[1] || "";
           if (!family || !src) continue;
           let url = src;
-          try { url = new URL(src, location.href).href; } catch (_) {}
+          try { url = new URL(src, (doc && doc.baseURI) || location.href).href; } catch (_) {}
           faces.push({ family, url });
         }
       } catch (_) {}
       return faces;
     };
-    const yktCollectFontUrls = () => {
+    const yktCollectFontUrls = (doc) => {
+      doc = doc || document;
       const urls = [];
       const add = (url) => {
         const text = String(url || "");
         if (!text || urls.indexOf(text) >= 0) return;
-        if (!/\.ttf(\?|#|$)/i.test(text)) return;
+        if (!/\.(?:ttf|otf|woff2?)(\?|#|$)/i.test(text)) return;
+        // MathJax 的数学字体是页面渲染公式用的，不是题目的加密字体。
+        // 以前它们按 .otf 排在同一优先级的前面，把每份文档的 6 个名额占满，
+        // exam_font_*.ttf 根本没被下载，题目就一直按乱码处理
+        // （2026-12-14 用户 3178398135 的字体诊断里一张加密字体都没加载）。
+        if (/\/mathjax\//i.test(text)) return;
         urls.push(text);
       };
       // 整卷接口 data.font 给的就是这份作业的加密字体，页面 @font-face 抓不到时靠它兜底
       try {
         const paperFont = yktPaperState.paper && yktPaperState.paper.font;
-        if (paperFont) add(paperFont);
+        if (paperFont && doc === document) add(paperFont);
       } catch (_) {}
       try {
-        const text = yktStyleText();
-        const re = /url\(\s*['"]?([^'")]+\.ttf[^'")]*)['"]?\s*\)/gi;
+        const text = yktStyleText(doc);
+        const re = /url\(\s*['"]?([^'")]+\.(?:ttf|otf|woff2?)[^'")]*)['"]?\s*\)/gi;
         let m;
         while ((m = re.exec(text))) {
-          try { add(new URL(m[1], location.href).href); } catch (_) {}
+          try { add(new URL(m[1], doc.baseURI || location.href).href); } catch (_) {}
         }
         if (!urls.length) {
-          (text.match(/https?:\/\/[^'")\s]+\.ttf[^'")\s]*/gi) || []).forEach(add);
+          (text.match(/https?:\/\/[^'")\s]+\.(?:ttf|otf|woff2?)[^'")\s]*/gi) || []).forEach(add);
         }
       } catch (_) {}
-      if (!urls.length) {
-        try {
-          performance.getEntriesByType("resource").forEach((entry) => {
-            add(entry && entry.name);
-          });
-        } catch (_) {}
+      // 样式里没有时再从网络记录里找；有也可能漏（字体是脚本动态插的），所以始终补一遍
+      try {
+        const win = doc.defaultView || window;
+        win.performance.getEntriesByType("resource").forEach((entry) => {
+          add(entry && entry.name);
+        });
+      } catch (_) {}
+      // 一个页面正常只会有一两份字体；多出来的多半是别的作业缓存，截断避免无谓请求。
+      // 加密字体（exam_font / fe_font）永远排最前，ttf/otf 次之，woff/woff2 最后。
+      const fontRank = (u) => (/exam_font_|fe_font\/|encrypt/i.test(u) ? 0 : (/\.(?:ttf|otf)(\?|#|$)/i.test(u) ? 1 : 2));
+      urls.sort((a, b) => fontRank(a) - fontRank(b));
+      return urls.slice(0, 6);
+    };
+    // 主文档 + 同源 iframe：雨课堂练习页的题目在 iframe 里，字体只在那份文档里声明
+    const yktDocList = () => {
+      try {
+        const docs = collectDocuments();
+        return docs && docs.length ? docs : [document];
+      } catch (_) {
+        return [document];
       }
-      // 一个页面正常只会有一两份字体；多出来的多半是别的作业缓存，截断避免无谓请求
-      return urls.slice(0, 4);
+    };
+    // 页面上确实加载了雨课堂的考试加密字体（exam_font_*.ttf/woff），但我们一份都解析不了：
+    // 说明题面是假字且没法还原，上层必须跳过，不能拿乱码去搜答案。
+    const yktExamFontUnparsedIn = (doc) => {
+      let hit = 0;
+      try {
+        const win = doc.defaultView || window;
+        const loadedNames = Object.keys(yktFontState.fonts).map((k) => k.toLowerCase());
+        win.performance.getEntriesByType("resource").forEach((entry) => {
+          const name = String((entry && entry.name) || "");
+          if (!/exam_font_[\w-]+\.(?:ttf|otf|woff2?|woff)/i.test(name)) return;
+          const base = (name.split("?")[0].split("/").pop() || "").toLowerCase();
+          if (!base) return;
+          if (!loadedNames.some((k) => k.indexOf(base) >= 0)) hit = 1;
+        });
+      } catch (_) {}
+      return hit;
     };
     const yktEnsureFonts = async () => {
       const lookup = await yktLoadLookup();
       if (!lookup) return false;
       if (yktFontState.loadingFonts) return yktFontState.loadingFonts;
-      const urls = yktCollectFontUrls().filter((url) => !yktFontState.fonts[url] && !yktFontState.failed[url]);
+      const urls = [];
+      yktDocList().forEach((doc) => {
+        yktCollectFontUrls(doc).forEach((url) => {
+          if (urls.indexOf(url) >= 0) return;
+          if (yktFontState.fonts[url] || yktFontState.failed[url]) return;
+          urls.push(url);
+        });
+      });
       if (!urls.length) return Object.keys(yktFontState.fonts).length > 0;
+      // 多个文档加起来可能不少字体；加密字体优先，ttf/otf 次之，最多取 8 份，免得一次下载太多
+      urls.sort((a, b) => (/exam_font_|fe_font\/|encrypt/i.test(a) ? 0 : (/\.(?:ttf|otf)(\?|#|$)/i.test(a) ? 1 : 2)) - (/exam_font_|fe_font\/|encrypt/i.test(b) ? 0 : (/\.(?:ttf|otf)(\?|#|$)/i.test(b) ? 1 : 2)));
+      if (urls.length > 8) urls.length = 8;
       yktFontState.loadingFonts = (async () => {
         for (const url of urls) {
           try {
@@ -36805,14 +39421,21 @@ const XS_EXT = (() => {
         } catch (_) {}
       });
     };
-    const yktDecodeVisible = () => {
+    const yktDecodeVisible = (doc) => {
+      doc = doc || document;
       let els = [];
-      try { els = Array.from(document.querySelectorAll(".xuetangx-com-encrypted-font")); } catch (_) {}
+      try { els = Array.from(doc.querySelectorAll(".xuetangx-com-encrypted-font")); } catch (_) {}
       // 只处理最内层节点：父节点和子节点都带这个类时，先解父会把子节点重复解一次
       els = els.filter((el) => !(el.querySelector && el.querySelector(".xuetangx-com-encrypted-font")));
       if (!els.length) return { total: 0, remaining: 0, decoded: 0 };
-      const urls = Object.keys(yktFontState.fonts);
+      let urls = Object.keys(yktFontState.fonts);
       if (!urls.length) return { total: els.length, remaining: els.length, decoded: 0 };
+      // 优先用这份文档自己加载的字体：同一窗口里翻过几题后，旧题的字体还留在内存里，
+      // 多份字体都对得上码位时容易解成另一道题的字
+      try {
+        const docUrls = yktCollectFontUrls(doc).filter((url) => yktFontState.fonts[url]);
+        if (docUrls.length) urls = docUrls;
+      } catch (_) {}
       const readText = (el) => {
         const parts = [];
         const walk = (node) => {
@@ -36830,12 +39453,13 @@ const XS_EXT = (() => {
       });
       const codes = Object.keys(codeSet).map(Number);
       urls.forEach((url) => yktBuildTable(url, codes));
-      const faces = yktFontFaces();
+      const faces = yktFontFaces(doc);
       const tables = urls.map((url) => ({ url, table: yktFontState.tables[url] })).filter((row) => row.table);
       let decoded = 0;
       els.forEach((el, index) => {
         const text = texts[index];
         let table = null;
+        let faceKnown = false;
         // 1) 先按元素实际使用的字体名找对应文件。同一页有两份加密字体时，
         //    按「命中数」猜不可靠：两份字体的码位表往往一样，解出来是另一道题的字。
         try {
@@ -36843,15 +39467,16 @@ const XS_EXT = (() => {
           if (family) {
             const face = faces.find((row) => row.family === family);
             if (face) {
+              faceKnown = true;
               const hit = tables.find((row) => row.url === face.url);
               if (hit) table = hit.table;
             }
           }
         } catch (_) {}
-        // 2) 页面上只有一份字体时直接用它
-        if (!table && tables.length === 1) table = tables[0].table;
+        // 2) 页面上只有一份字体时直接用它；字体名已知但文件没加载/解析不了时不能拿别的字体顶替
+        if (!table && !faceKnown && tables.length === 1) table = tables[0].table;
         // 3) 多份字体又对不上字体名：命中数必须唯一领先；打平说明分不清，宁可不答
-        if (!table && tables.length > 1) {
+        if (!table && !faceKnown && tables.length > 1) {
           let bestRows = [];
           let bestHits = 0;
           tables.forEach((row) => {
@@ -36904,7 +39529,7 @@ const XS_EXT = (() => {
       // 只有答题区里的加密字会影响读题；页面其他位置（课程名、页脚）解不出来不阻塞作答
       let remaining = 0;
       try {
-        const scope = document.querySelector(".container-problem") || document.body;
+        const scope = doc.querySelector(".container-problem") || doc.body;
         remaining = scope ? scope.querySelectorAll(".xuetangx-com-encrypted-font").length : 0;
       } catch (_) {}
       return { total: els.length, remaining, decoded };
@@ -36913,14 +39538,25 @@ const XS_EXT = (() => {
     // 按元素实际使用的字体把这类文字找出来，用同一套字表逐字还原；
     // 返回没解出来的汉字数量，由调用方决定是跳过还是照常发题。
     // （2026-12-10 雨课堂 AI 工作台练习页：题干和选项是假字，模型只能瞎猜）
-    const yktDecodeStyledIn = (scope) => {
-      if (!Object.keys(yktFontState.fonts).length) return { total: 0, decoded: 0, unresolved: 0 };
-      const faces = yktFontFaces();
+    const yktDecodeStyledIn = (scope, doc) => {
+      doc = doc || (scope && scope.ownerDocument) || document;
+      const faces = yktFontFaces(doc);
       const familyUrl = {};
       faces.forEach((row) => { if (row.family) familyUrl[row.family] = row.url; });
       let all = [];
-      try { all = Array.from((scope || document).querySelectorAll("*")); } catch (_) {}
+      try { all = Array.from((scope || doc).querySelectorAll("*")); } catch (_) {}
       if (all.length > 6000) all = all.slice(0, 6000);
+      // 字体对不上（woff/woff2 解析不了、文件加载失败）时，用了这个字体的汉字就是没还原的乱码。
+      // 以前没有可用字体时直接返回 0，上层以为题面干净，照样把假字发去搜答案（2026-12-13 用户 3178398135）。
+      let blocked = 0;
+      const hasOwnHan = (el) => {
+        try {
+          for (const node of el.childNodes || []) {
+            if (node.nodeType === 3 && /[㐀-鿿豈-﫿]/.test(String(node.nodeValue || ""))) return true;
+          }
+        } catch (_) {}
+        return false;
+      };
       const els = [];
       all.forEach((el) => {
         try {
@@ -36930,17 +39566,23 @@ const XS_EXT = (() => {
           if (el.querySelector && el.querySelector("[" + YKT_DECODED_MARK + "]")) return;
           const family = String(getComputedStyle(el).fontFamily || "").split(",")[0].replace(/['"]/g, "").trim().toLowerCase();
           const url = family && familyUrl[family];
-          if (url && yktFontState.fonts[url]) els.push(el);
+          if (!url) return;
+          if (yktFontState.fonts[url]) els.push(el);
+          else if (hasOwnHan(el)) blocked += 1;
         } catch (_) {}
       });
-      if (!els.length) return { total: 0, decoded: 0, unresolved: 0 };
+      if (!els.length) return { total: 0, decoded: 0, unresolved: blocked };
       // 命中元素太多说明整页都挂了加密字体，截断防止节点两两比对的耗时失控
       if (els.length > 400) els.length = 400;
       // 父元素和子元素都命中时只处理最内层：解父元素会连子元素的文字一起换掉，
       // 再解子元素就变成拿真字去查假字表，容易二次乱码和误报
       const leaves = els.filter((el) => !els.some((other) => other !== el && el.contains(other)));
-      if (!leaves.length) return { total: 0, decoded: 0, unresolved: 0 };
-      const urls = Object.keys(yktFontState.fonts);
+      if (!leaves.length) return { total: 0, decoded: 0, unresolved: blocked };
+      let urls = Object.keys(yktFontState.fonts);
+      try {
+        const docUrls = yktCollectFontUrls(doc).filter((url) => yktFontState.fonts[url]);
+        if (docUrls.length) urls = docUrls;
+      } catch (_) {}
       const readText = (el) => {
         const parts = [];
         const walk = (node) => {
@@ -36959,24 +39601,27 @@ const XS_EXT = (() => {
       const tables = urls.map((url) => ({ url, table: yktFontState.tables[url] })).filter((row) => row.table && Object.keys(row.table).length);
       if (!tables.length) {
         const han = texts.filter((text) => /[㐀-鿿豈-﫿]/.test(text)).length;
-        return { total: leaves.length, decoded: 0, unresolved: han };
+        return { total: leaves.length, decoded: 0, unresolved: han + blocked };
       }
       let decoded = 0;
-      let unresolved = 0;
+      let unresolved = blocked;
       leaves.forEach((el, index) => {
         const text = texts[index];
-        // 选表和 yktDecodeVisible 一致：先按元素字体名，单份字体直接用，多份时命中数必须唯一领先
+        // 选表和 yktDecodeVisible 一致：先按元素字体名，单份字体直接用，多份时命中数必须唯一领先。
+        // 字体名已知但文件没加载/解析不了时不能拿别的字体顶替，否则会解成另一道题的字。
         let table = null;
+        let faceKnown = false;
         try {
           const family = String((getComputedStyle(el).fontFamily || "")).split(",")[0].replace(/['"]/g, "").trim().toLowerCase();
           const face = faces.find((row) => row.family === family);
           if (face) {
+            faceKnown = true;
             const hit = tables.find((row) => row.url === face.url);
             if (hit) table = hit.table;
           }
         } catch (_) {}
-        if (!table && tables.length === 1) table = tables[0].table;
-        if (!table && tables.length > 1) {
+        if (!table && !faceKnown && tables.length === 1) table = tables[0].table;
+        if (!table && !faceKnown && tables.length > 1) {
           let bestRows = [];
           let bestHits = 0;
           tables.forEach((row) => {
@@ -37018,21 +39663,123 @@ const XS_EXT = (() => {
     };
     // 通用页面（雨课堂 AI 工作台练习页等）答题前的字体还原：同一时刻只跑一次，
     // 定时器和用户点击同时触发时共用同一个 Promise，避免重复解码同一批节点。
+    // 练习页的题目在 iframe 里，主文档和每个同源 iframe 都要分别还原。
     let yktPreparePending = null;
     const yktPrepareGenericPage = async () => {
       if (yktPreparePending) return yktPreparePending;
       yktPreparePending = (async () => {
+        const docs = yktDocList();
         const fontsOk = await yktEnsureFonts();
-        const decoded = yktDecodeVisible();
-        const styled = fontsOk ? yktDecodeStyledIn(document.body) : { total: 0, decoded: 0, unresolved: 0 };
+        const decoded = { total: 0, remaining: 0, decoded: 0 };
+        const styled = { total: 0, decoded: 0, unresolved: 0 };
         let leftEncrypted = 0;
-        try { leftEncrypted = document.body.querySelectorAll(".xuetangx-com-encrypted-font").length; } catch (_) {}
-        return { fontsOk, decoded, styled, leftEncrypted };
+        let examFontUnparsed = 0;
+        docs.forEach((doc) => {
+          try { examFontUnparsed = examFontUnparsed || yktExamFontUnparsedIn(doc); } catch (_) {}
+          try {
+            const d = yktDecodeVisible(doc);
+            decoded.total += d.total || 0;
+            decoded.remaining += d.remaining || 0;
+            decoded.decoded += d.decoded || 0;
+            leftEncrypted += d.remaining || 0;
+          } catch (_) {}
+          try {
+            // 只扫题目区：页面顶部的品牌字体、侧栏图标字体也会走 @font-face，
+            // 整页扫会把正常题目当成「字体对不上」而不答
+            let scope = doc.querySelector(".container-problem, .problem-common, .problem-common__main");
+            if (!scope) {
+              const risky = examFontUnparsed || (doc.querySelector && doc.querySelector(".xuetangx-com-encrypted-font"));
+              if (risky) scope = doc.body || doc.documentElement;
+            }
+            if (scope) {
+              const s = yktDecodeStyledIn(scope, doc);
+              styled.total += s.total || 0;
+              styled.decoded += s.decoded || 0;
+              styled.unresolved += s.unresolved || 0;
+            }
+          } catch (_) {}
+        });
+        return { fontsOk, decoded, styled, leftEncrypted, examFontUnparsed };
       })();
       try { return await yktPreparePending; } finally { yktPreparePending = null; }
     };
     // 字体没还原成功时把现场报回后台：后台能看到是字库对不上还是还原组件没加载，
     // 而不是只看到一个「答错」的结果（2026-12-10 用户要求这类要上报）。
+    // 字体还原失败时带一份现场诊断：字体文件地址、字体名、加密节点的字体名，
+    // 以及用每个字体算出来的前几个字形 hash 有没有命中查表。这样后台能直接判断
+    // 是字体文件没加载、还是字重/字形换了导致查表对不上，不用再来回猜。
+    const yktFontDiagDetail = () => {
+      const out = {
+        lookup: !!yktFontState.lookup,
+        lookup_size: yktFontState.lookup ? Object.keys(yktFontState.lookup).length : 0,
+        paper_font: "",
+        fonts: [],
+        failed: Object.keys(yktFontState.failed || {}),
+        faces: [],
+        samples: [],
+        exam_fonts: []
+      };
+      try {
+        const pf = yktPaperState.paper && yktPaperState.paper.font;
+        out.paper_font = String(Array.isArray(pf) ? pf[0] : (pf || "")).slice(0, 300);
+      } catch (_) {}
+      Object.keys(yktFontState.fonts || {}).forEach((url) => {
+        let fam = "";
+        try { fam = yktFontState.fonts[url].getFamilyName() || ""; } catch (_) {}
+        out.fonts.push({ url: String(url).slice(-120), family: String(fam).slice(0, 40) });
+      });
+      yktDocList().forEach((doc, di) => {
+        try {
+          let href = "";
+          try { href = String((doc.location && doc.location.href) || ""); } catch (_) {}
+          const faces = yktFontFaces(doc);
+          out.faces.push({
+            doc: di,
+            href: href.slice(0, 140),
+            list: faces.map((f) => ({ family: f.family, url: String(f.url).slice(-120), loaded: !!yktFontState.fonts[f.url] }))
+          });
+          let els = [];
+          try { els = Array.from(doc.querySelectorAll(".xuetangx-com-encrypted-font")); } catch (_) {}
+          els.slice(0, 4).forEach((el) => {
+            let fam = "";
+            try { fam = String(getComputedStyle(el).fontFamily || ""); } catch (_) {}
+            const text = String(el.textContent || "");
+            const codes = [];
+            for (const ch of text) { codes.push(ch.codePointAt(0)); if (codes.length >= 6) break; }
+            const row = {
+              doc: di,
+              family: fam.split(",")[0].replace(/['"]/g, "").trim().slice(0, 40),
+              text: text.slice(0, 10),
+              tries: []
+            };
+            Object.keys(yktFontState.fonts || {}).slice(0, 6).forEach((url) => {
+              const font = yktFontState.fonts[url];
+              let hits = 0;
+              const hashes = [];
+              try {
+                codes.forEach((code) => {
+                  const g = font.codeToGlyph(code);
+                  if (!g) return;
+                  const h = md5(JSON.stringify(font.glyphToPath(g))).slice(24);
+                  if (hashes.length < 3) hashes.push(h);
+                  if (yktFontState.lookup && yktFontState.lookup[h] !== undefined) hits += 1;
+                });
+              } catch (_) {}
+              row.tries.push({ url: String(url).slice(-60), hits: hits, hashes: hashes });
+            });
+            out.samples.push(row);
+          });
+          try {
+            const win = doc.defaultView || window;
+            win.performance.getEntriesByType("resource").forEach((entry) => {
+              const name = String((entry && entry.name) || "");
+              if (/exam_font_/i.test(name) && out.exam_fonts.indexOf(name) < 0) out.exam_fonts.push(name.slice(-120));
+            });
+          } catch (_) {}
+        } catch (_) {}
+      });
+      try { return JSON.stringify(out).slice(0, 18000); } catch (_) { return ""; }
+    };
     const yktFontIssueReported = {};
     const yktReportFontIssue = (fontsOk, decoded, styled) => {
       try {
@@ -37057,6 +39804,7 @@ const XS_EXT = (() => {
             remaining: (decoded && decoded.remaining) || 0,
             styled_nodes: (styled && styled.total) || 0,
             styled_unresolved: (styled && styled.unresolved) || 0,
+            font_diag_detail: yktFontDiagDetail(),
             snippet: dom
           },
           nodes: []
@@ -37402,33 +40150,120 @@ const XS_EXT = (() => {
         return null;
       }
     };
+    // 弹窗可能在主文档，也可能在题目 iframe 里（练习页/新版作业页）：
+    // 只查 document 找不到「刚刚答完的习题还没有提交」的确认框，自动答题会卡住。
     const yktVisibleDialog = (selector) => {
       try {
-        const list = Array.from(document.querySelectorAll(selector));
-        return list.find((el) => {
-          if (!el) return false;
-          const wrap = (el.closest && el.closest(".el-dialog__wrapper")) || el;
-          return isShownControl(el) && isShownControl(wrap);
-        }) || null;
-      } catch (_) {
-        return null;
-      }
+        for (const doc of yktDocList()) {
+          let list = [];
+          try { list = Array.from(doc.querySelectorAll(selector)); } catch (_) { continue; }
+          const found = list.find((el) => {
+            if (!el) return false;
+            const wrap = (el.closest && el.closest(".el-dialog__wrapper")) || el;
+            return isShownControl(el) && isShownControl(wrap);
+          });
+          if (found) return found;
+        }
+      } catch (_) {}
+      return null;
     };
-    // 切题时平台可能弹「当前题还没保存，确定离开？」：只点它的主操作继续切题，
-    // 不碰填空题提交/整卷提交这两个弹窗。
-    const yktConfirmChangeGuard = () => {
-      const dlg = yktVisibleDialog(".homework-problem-change-guard-dialog");
-      if (!dlg) return false;
-      const btn = dlg.querySelector(".homework-problem-change-guard__primary-action");
-      if (!btn) return false;
-      try { btn.click(); } catch (_) {}
-      log("雨课堂：已确认切换题目");
-      return true;
+    const yktAutoSubmitOn = () => {
+      try {
+        const basic = useSettingStore().config.basicConfig;
+        return !!(basic.yktAutoSubmit && basic.yktAutoSubmit.value);
+      } catch (_) { return false; }
+    };
+    const yktAutoAnswerOn = () => {
+      try {
+        const basic = useSettingStore().config.basicConfig;
+        return !!(basic.autoAnswer && basic.autoAnswer.value);
+      } catch (_) { return false; }
+    };
+    const yktDialogClickable = (dlg, selector, textRe) => {
+      try {
+        if (selector) {
+          const pick = dlg.querySelector(selector);
+          if (pick && pick.isConnected && isShownControl(pick)) return pick;
+        }
+      } catch (_) {}
+      try {
+        const nodes = Array.from(dlg.querySelectorAll(".rain-btn, button, [role='button'], a, .el-button"));
+        return nodes.find((el) => {
+          if (!el || !el.isConnected || !isShownControl(el)) return false;
+          const cls = String(el.className || "");
+          if (/disabled|is-disabled/.test(cls)) return false;
+          const text = TEXT(el).replace(/\s+/g, "");
+          return !!text && (!textRe || textRe.test(text));
+        }) || null;
+      } catch (_) { return null; }
+    };
+    const yktDialogState = { sig: "", at: 0, warnUrl: "" };
+    // 处理切题/提交确认弹窗：
+    //   自动提交开：点「帮我提交」，把当前题提交到平台并继续下一题；
+    //   自动提交关但自动答题开：点「先不用了」跳过提交继续切题，避免卡死；
+    //   自动答题关（手动模式）：不自动碰，交给用户自己选。
+    // 返回 true 表示页面上有该弹窗（已处理或正在处理），调用方本轮先停下等切题。
+    const yktHandleAutoDialog = () => {
+      try {
+        const autoSubmit = yktAutoSubmitOn();
+        const autoAnswer = yktAutoAnswerOn();
+        if (!autoSubmit && !autoAnswer) return false;
+        const guard = yktVisibleDialog(".homework-problem-change-guard-dialog");
+        if (guard) {
+          const sig = "change-guard:" + (autoSubmit ? "submit" : "skip");
+          const now = Date.now();
+          if (yktDialogState.sig === sig && now - yktDialogState.at < 1500) return true;
+          const btn = autoSubmit
+            ? yktDialogClickable(guard, ".homework-problem-change-guard__primary-action", /帮我提交|提交/)
+            : yktDialogClickable(guard, "", /先不用了|暂不提交|不提交/);
+          if (!btn) return true;
+          try { btn.click(); } catch (_) {}
+          yktDialogState.sig = sig;
+          yktDialogState.at = now;
+          if (autoSubmit) {
+            log("雨课堂：自动提交已开启，已点「帮我提交」提交当前题");
+          } else if (yktDialogState.warnUrl !== location.href) {
+            yktDialogState.warnUrl = location.href;
+            log("雨课堂：自动提交未开启，已点「先不用了」跳过提交并继续下一题；当前题答案未提交到平台，需要自动提交请" + settingJumpHtml("basicConfig.yktAutoSubmit", "", "点这里开启「雨课堂答完自动提交」"), "warning");
+          }
+          return true;
+        }
+        const batch = yktVisibleDialog(".homework-problem-batch-submit-dialog");
+        if (batch) {
+          if (!autoSubmit) return true;
+          const sig = "batch-submit";
+          const now = Date.now();
+          if (yktDialogState.sig === sig && now - yktDialogState.at < 1500) return true;
+          const btn = yktDialogClickable(batch, ".homework-problem-batch-submit__primary-action", /帮我提交|重新提交/);
+          if (!btn) return true;
+          try { btn.click(); } catch (_) {}
+          yktDialogState.sig = sig;
+          yktDialogState.at = now;
+          log("雨课堂：已点「帮我提交」批量提交已作答的题目");
+          return true;
+        }
+        const blank = yktVisibleDialog(".homework-problem-blank-submit-dialog");
+        if (blank) {
+          const sig = "blank-cancel";
+          const now = Date.now();
+          if (yktDialogState.sig === sig && now - yktDialogState.at < 1500) return true;
+          const btn = yktDialogClickable(blank, "", /取消/);
+          if (btn) {
+            try { btn.click(); } catch (_) {}
+            yktDialogState.sig = sig;
+            yktDialogState.at = now;
+            log("雨课堂：有填空还没填，未自动提交，已点「取消」", "warning");
+          }
+          return true;
+        }
+      } catch (_) {}
+      return false;
     };
     const yktState = { url: "", key: "", busy: false, warned: "", paperStarted: false, paperWaited: false };
     const yktTick = async () => {
       if (yktState.busy) return;
       if (state.running || state.scanning || state.pick) return;
+      if (yktHandleAutoDialog()) return;
       let basic = null;
       try { basic = useSettingStore().config.basicConfig; } catch (_) {}
       if (!basic || !basic.autoAnswer.value) return;
@@ -37504,22 +40339,22 @@ const XS_EXT = (() => {
           return;
         }
         const unanswered = blocks.filter((block) => !isAnswered(block));
-        if (!unanswered.length) {
-          log("雨课堂：当前题目已经答过了，点「下一题」继续，脚本会自动填下一题");
-          return;
-        }
-        try { useSettingStore().tabIndex = "2"; } catch (_) {}
         const progress = yktPaperProgress();
-        if (progress && progress.index) {
-          const total = progress.total || (yktPaperState.paper && yktPaperState.paper.problems.length) || 0;
-          log("雨课堂：正在作答第 " + progress.index + (total ? "/" + total : "") + " 题");
-        }
-        log("雨课堂：开始自动填写当前 " + unanswered.length + " 道题");
-        await start({ auto: true });
-        const left = scan(true).filter((block) => !isAnswered(block));
-        if (left.length) {
-          log("雨课堂：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后点「下一题」", "warning");
-          return;
+        if (unanswered.length) {
+          try { useSettingStore().tabIndex = "2"; } catch (_) {}
+          if (progress && progress.index) {
+            const total = progress.total || (yktPaperState.paper && yktPaperState.paper.problems.length) || 0;
+            log("雨课堂：正在作答第 " + progress.index + (total ? "/" + total : "") + " 题");
+          }
+          log("雨课堂：开始自动填写当前 " + unanswered.length + " 道题");
+          await start({ auto: true });
+          const left = scan(true).filter((block) => !isAnswered(block));
+          if (left.length) {
+            log("雨课堂：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后点「下一题」", "warning");
+            return;
+          }
+        } else {
+          log("雨课堂：当前题目已经答过，自动进入下一题");
         }
         // 当前题填好后自动翻页：点页面自己的「下一题」，不碰交卷；翻页后下一轮 tick 接着答
         const nextBtn = yktNextButton();
@@ -37542,19 +40377,15 @@ const XS_EXT = (() => {
           try { if (nextBtnNow && nextBtnNow.isConnected) nextBtnNow.click(); } catch (_) {}
         }
         let switched = false;
-        let guardClicked = false;
         for (let wait = 0; wait < 24; wait++) {
           await sleep(0.25);
           if (yktQuestionKey() !== filledKey) { switched = true; break; }
-          // 点了下一题后平台可能弹「当前题未保存，确定离开？」：确认它才能继续切题
-          if (!guardClicked && (wait === 4 || wait === 12)) guardClicked = yktConfirmChangeGuard();
+          // 点了下一题后平台可能弹「刚刚答完的习题还没有提交，需要提交吗？」：
+          // 按设置自动点「帮我提交」或「先不用了」继续切题
+          yktHandleAutoDialog();
         }
         if (!switched) {
-          if (yktVisibleDialog(".homework-problem-blank-submit-dialog")) {
-            log("雨课堂：页面弹出了填空题提交确认，请手动处理后再继续", "warning");
-          } else if (yktVisibleDialog(".homework-problem-batch-submit-dialog")) {
-            log("雨课堂：页面弹出了整卷提交确认，请手动处理后再继续", "warning");
-          } else {
+          if (!yktHandleAutoDialog()) {
             log("雨课堂：点「下一题」没有切走，请手动翻页", "warning");
           }
         }
@@ -37625,14 +40456,97 @@ const XS_EXT = (() => {
         yktAiState.busy = false;
       }
     };
-    // 雨课堂 AI 工作台练习页：一屏一题、左边答题卡切题。自动填当前题，不点提交、
-    // 不自动翻页，用户在答题卡上切题后脚本会接着答下一题。
+    // 雨课堂 AI 工作台练习页：一屏一题、左边答题卡切题。自动填当前题，填完自动点
+    // 题目 iframe 底部的「下一题」进入下一题；最后一题停住，不点提交。
     // 注意：这页切题时地址不变（node_id 是整份练习的 id，不是题号），
     // 只能按当前题面判断换没换题，所以每轮都扫一次；扫描本身也会把题目同步到面板。
     const yktExerciseState = { key: "", busy: false, empty: 0, warned: "" };
+    // 换题判断：题干 + 选项一起比。这页有些题题干解析出来偏短或带加密字，
+    // 单靠题干可能几道题看起来一样，加上选项文字就不会误判。
+    const yktExerciseBlocksKey = (list) => list.map((block) => [
+      String((block && block.title) || ""),
+      ((block && block.options) || []).map((opt) => String((opt && opt.text) || "")).join(",")
+    ].join("::")).join("|").replace(/\s+/g, "").slice(0, 300);
+    // 练习页的「下一题」在题目 iframe 的底部工具条里（.student-problem-footer__next），
+    // 主文档里没有；以前只查 document，等于永远找不到按钮，只能靠用户手动切题
+    // （2026-12-14 用户 3178398135）。
+    const yktExerciseNextButton = () => {
+      for (const doc of yktDocList()) {
+        try {
+          const nodes = Array.from(doc.querySelectorAll(
+            ".student-problem-footer__next button, .student-problem-footer__next .el-button, .student-problem-footer__next [role='button']"
+          ));
+          for (const btn of nodes) {
+            if (!btn || !btn.isConnected || !isShownControl(btn) || btn.disabled) continue;
+            if (/is-disabled|disabled/.test(String(btn.className || ""))) continue;
+            const text = (TEXT(btn) + " " + String(btn.getAttribute("aria-label") || "")).replace(/\s+/g, "");
+            if (!/下一题|下一小题|nextquestion/i.test(text)) continue;
+            return btn;
+          }
+        } catch (_) {}
+      }
+      // 练习页/AI 作业的底部样式不止一种：再按按钮文字精确找一遍，
+      // 只认「下一题/下一小题/Next」，避免点到「下一节」「下一章」
+      for (const doc of yktDocList()) {
+        try {
+          const nodes = Array.from(doc.querySelectorAll("button, [role='button'], a, .rain-btn, [class*='btn'], [class*='button'], [aria-label]"));
+          for (const el of nodes) {
+            if (!el || !el.isConnected || !isShownControl(el) || el.disabled) continue;
+            if (/is-disabled|disabled/.test(String(el.className || ""))) continue;
+            const text = (TEXT(el) + " " + String(el.getAttribute("aria-label") || "") + " " + String(el.getAttribute("title") || "")).replace(/\s+/g, "");
+            if (!/^(下一题|下一小题|next(question)?)$/i.test(text)) continue;
+            return el;
+          }
+        } catch (_) {}
+      }
+      return null;
+    };
+    // 底部工具条找不到时，退而点左侧题目列表里当前题的下一张卡
+    const yktExerciseNextCard = () => {
+      for (const doc of yktDocList()) {
+        try {
+          const cards = Array.from(doc.querySelectorAll(".left-problem-menu .problem-card"));
+          if (!cards.length) continue;
+          const idx = cards.findIndex((el) => /(^|\s)active(\s|$)/.test(String((el && el.className) || "")));
+          if (idx >= 0 && idx + 1 < cards.length) return cards[idx + 1];
+        } catch (_) {}
+      }
+      return null;
+    };
+    // 怎么都找不到「下一题」时，把页面里所有像切题的控件报回后台，
+    // 下次直接按真实 DOM 补选择器，不再靠猜（2026-12-14 练习页自动切题失败）。
+    const yktExerciseNavDiag = () => {
+      const out = { docs: [], footers: 0, next_like: [], cards: [], snippet: "" };
+      yktDocList().forEach((doc, di) => {
+        try {
+          let href = "";
+          try { href = String((doc.location && doc.location.href) || ""); } catch (_) {}
+          out.docs.push({ doc: di, href: href.slice(0, 140) });
+          out.footers += doc.querySelectorAll(".student-problem-footer").length;
+          Array.from(doc.querySelectorAll("button, [role='button'], a, [class*='btn'], [class*='button'], [aria-label]")).forEach((el) => {
+            if (out.next_like.length >= 20) return;
+            const text = (TEXT(el) + " " + String(el.getAttribute("aria-label") || "") + " " + String(el.getAttribute("title") || "")).replace(/\s+/g, "").slice(0, 40);
+            if (!/下一|next/i.test(text)) return;
+            out.next_like.push({ text: text, cls: String(el.className || "").slice(0, 80), tag: el.tagName, shown: isShownControl(el), disabled: !!el.disabled });
+          });
+          if (out.cards.length < 20) {
+            Array.from(doc.querySelectorAll("[class*='problem-card'], [class*='answer-sheet-item'], [class*='question-item'], [class*='problem-item']")).slice(0, 20).forEach((el) => {
+              out.cards.push({ doc: di, cls: String(el.className || "").slice(0, 80), text: TEXT(el).replace(/\s+/g, "").slice(0, 30) });
+            });
+          }
+          if (!out.snippet) {
+            const body = doc.body;
+            out.snippet = String((body && body.innerHTML) || "").replace(/\s+/g, " ").slice(0, 2600);
+          }
+        } catch (_) {}
+      });
+      return out;
+    };
+    const yktExerciseNavReported = {};
     const yktExerciseTick = async () => {
       if (yktExerciseState.busy) return;
       if (state.running || state.scanning || state.pick) return;
+      if (yktHandleAutoDialog()) return;
       const blocks = scan(true);
       if (!blocks.length) {
         // 切题的一瞬间题目区会被清空，连续为空 10 秒才提示，避免每换一题就报一次
@@ -37645,30 +40559,86 @@ const XS_EXT = (() => {
       }
       yktExerciseState.empty = 0;
       yktExerciseState.warned = "";
-      // 判断换没换题：题干 + 选项一起比。这页有些题题干解析出来偏短或带加密字，
-      // 单靠题干可能几道题看起来一样，加上选项文字就不会误判。
-      const key = blocks.map((block) => [
-        String((block && block.title) || ""),
-        ((block && block.options) || []).map((opt) => String((opt && opt.text) || "")).join(",")
-      ].join("::")).join("|").replace(/\s+/g, "").slice(0, 300);
-      // 同一道题只自动答一次，没搜到答案也不要每两秒反复调用模型
-      if (!key || yktExerciseState.key === key) return;
-      yktExerciseState.key = key;
       let basic = null;
       try { basic = useSettingStore().config.basicConfig; } catch (_) {}
       if (!basic || !basic.autoAnswer || !basic.autoAnswer.value) return;
+      const key = yktExerciseBlocksKey(blocks);
+      // 同一道题只自动答一次，没搜到答案也不要每两秒反复调用模型
+      if (!key || yktExerciseState.key === key) return;
+      yktExerciseState.key = key;
       const unanswered = blocks.filter((block) => !isAnswered(block));
-      if (!unanswered.length) return;
       yktExerciseState.busy = true;
       try {
-        try { useSettingStore().tabIndex = "2"; } catch (_) {}
-        log("雨课堂练习页：开始自动填写当前题目");
-        await start({ auto: true });
-        const left = scan(true).filter((block) => !isAnswered(block));
-        if (left.length) {
-          log("雨课堂练习页：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后保存", "warning");
+        if (unanswered.length) {
+          try { useSettingStore().tabIndex = "2"; } catch (_) {}
+          log("雨课堂练习页：开始自动填写当前题目");
+          await start({ auto: true });
+          const left = scan(true).filter((block) => !isAnswered(block));
+          if (left.length) {
+            log("雨课堂练习页：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后保存", "warning");
+            return;
+          }
         } else {
-          log("雨课堂练习页：答案已填好，请核对后保存或提交，在左边切到下一题脚本会自动接着答");
+          log("雨课堂练习页：当前题目已经答过，自动进入下一题");
+        }
+        // 当前题填好后自动进入下一题。留 1 秒给用户核对：这期间用户自己切了题就
+        // 不再点；用户不动，才由脚本点「下一题」。
+        log("雨课堂练习页：答案已填好，准备进入下一题");
+        // 作答后平台可能短暂重绘题目区：先等 scan 能重新读到题。判断用户有没有
+        // 手动切题，看「当前题是不是还没作答」——切走的话下一题是未答的。
+        // 以前直接拿扫描结果比一次，重绘瞬间读到空就静默放弃，按钮永远不点
+        // （2026-12-14 用户反馈）。
+        let stable = [];
+        for (let i = 0; i < 12; i++) {
+          stable = scan(true);
+          if (stable.length) break;
+          await sleep(0.25);
+        }
+        if (stable.length && stable.some((block) => !isAnswered(block))) return;
+        // 按钮也可能随重绘重新挂载，给它 3 秒；找不到再退回左侧题号
+        let target = null;
+        let fromButton = false;
+        for (let i = 0; i < 12; i++) {
+          const btn = yktExerciseNextButton();
+          if (btn) { target = btn; fromButton = true; break; }
+          const card = yktExerciseNextCard();
+          if (card) { target = card; break; }
+          await sleep(0.25);
+        }
+        if (!target) {
+          log("雨课堂练习页：答案已填好，但没找到「下一题」按钮或下一题入口，当前可能是最后一题", "warning");
+          try {
+            const navKey = String(location.pathname || "") + "|" + String(location.search || "");
+            if (!yktExerciseNavReported[navKey]) {
+              yktExerciseNavReported[navKey] = 1;
+              reportPageIssue({
+                page_type: "ykt-ai",
+                stage: "parse",
+                reason_code: "ykt_exercise_next_missing",
+                selector: ".student-problem-footer__next / 下一题",
+                expected: "练习页填好当前题后能自动进入下一题",
+                found: yktExerciseNavDiag(),
+                nodes: []
+              });
+            }
+          } catch (_) {}
+          return;
+        }
+        try { target.click(); } catch (_) {}
+        log(fromButton ? "雨课堂练习页：答案已填好，自动进入下一题" : "雨课堂练习页：没找到「下一题」按钮，已按左侧题号切到下一题");
+        let switched = false;
+        for (let wait = 0; wait < 32; wait++) {
+          await sleep(0.25);
+          const now = scan(true);
+          if (now.length && yktExerciseBlocksKey(now) !== key) { switched = true; break; }
+          // 平台可能弹「刚刚答完的习题还没有提交，需要提交吗？」（在题目 iframe 里）：
+          // 按设置自动点「帮我提交」或「先不用了」继续切题
+          yktHandleAutoDialog();
+        }
+        if (!switched) {
+          if (!yktHandleAutoDialog()) {
+            log("雨课堂练习页：点了「下一题」但没切走，请手动选择下一题", "warning");
+          }
         }
       } catch (e) {
         log("雨课堂练习页自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
@@ -37719,10 +40689,149 @@ const XS_EXT = (() => {
       }
     };
 
+    // ===== 网梯（webtrn）考试页自动作答 =====
+    // 试卷是整页分页渲染：一页一个题型（单选/判断/填空），题目 div.q_content，
+    // 选项控件被页面隐藏（aria-hidden），只能按题块结构解析，交给 webtrn-exam 档案。
+    // 每填完一页先保存，再按答题卡里「未答」的题号跳到对应页继续，直到整卷填完；
+    // 默认只填不交卷，设置里同时开「自动答题」「自动交卷」才会点交卷并确认。
+    const isWebtrnExamPage = () => {
+      try {
+        return isWebtrnExamHost() && !!document.querySelector(".exam_page .q_content");
+      } catch (e) { return false; }
+    };
+    const webtrnNextBtn = () => {
+      const btn = document.querySelector("#paperFooter .paging_next");
+      if (!btn) return null;
+      try {
+        const st = getComputedStyle(btn);
+        if (st.display === "none" || st.visibility === "hidden") return null;
+      } catch (e) {}
+      return btn;
+    };
+    const webtrnSaveCurrent = () => {
+      try {
+        const uw = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
+        if (typeof uw.saveCurrentAnswer === "function") uw.saveCurrentAnswer();
+      } catch (e) {}
+    };
+    const webtrnPageSeq = () => {
+      try {
+        const uw = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
+        const seq = Number(uw.examCache && uw.examCache.getCurrentPageSeq && uw.examCache.getCurrentPageSeq());
+        return seq || 0;
+      } catch (e) { return 0; }
+    };
+    const webtrnPendingItems = () => {
+      try {
+        return Array.from(document.querySelectorAll("#paperSheet .sheet_nums li"))
+          .filter((li) => !li.classList.contains("done"));
+      } catch (e) { return []; }
+    };
+    const webtrnItemPageSeq = (li) => {
+      const m = /goToQuestion\(\s*(\d+)/.exec(String(li.getAttribute("onclick") || ""));
+      return m ? Number(m[1]) : 0;
+    };
+    const webtrnExam = { url: "", pageSig: "", busy: false, submitAt: 0, done: false };
+    const webtrnExamTick = async () => {
+      if (!isWebtrnExamPage()) return;
+      if (webtrnExam.busy || state.running || state.scanning || state.pick) return;
+      let basic = null;
+      try { basic = useSettingStore().config.basicConfig; } catch (e) {}
+      if (!basic || !basic.autoAnswer || !basic.autoAnswer.value) return;
+      const url = location.href;
+      if (webtrnExam.url !== url) {
+        webtrnExam.url = url;
+        webtrnExam.pageSig = "";
+        webtrnExam.submitAt = 0;
+        webtrnExam.done = false;
+      }
+      if (webtrnExam.done) return;
+      const blocks = scan(true);
+      if (!blocks.length) return;
+      const sig = blocks.map((block) => String((block && block.el && block.el.id) || "")).join(",").slice(0, 200);
+      if (webtrnExam.pageSig === sig) return;
+      webtrnExam.busy = true;
+      try {
+        try { useSettingStore().tabIndex = "2"; } catch (e) {}
+        log("网梯考试：检测到试卷页，开始自动填答案");
+        await start({ auto: true });
+        const left = registry.filter((block, index) => !blockOkay(block, index)).length;
+        if (!document.querySelector("#paperSheet .sheet_nums li")) {
+          // 没有答题卡的旧模板：按「下一页」顺序翻
+          const next = webtrnNextBtn();
+          if (next) {
+            webtrnExam.pageSig = sig;
+            if (left) log(`网梯考试：本页还有 ${left} 道题没填上，先翻到下一页继续`, "warning");
+            await new Promise((resolve) => setTimeout(resolve, 600));
+            try { next.click(); } catch (e) {}
+            return;
+          }
+          webtrnExam.done = true;
+          webtrnSaveCurrent();
+          if (left) {
+            log(`网梯考试：还有 ${left} 道题没填上，请手动处理后交卷`, "warning");
+            return;
+          }
+        } else {
+          // 有答题卡：按「未答」题号跨页跳。这样从任何一页进来（比如刷新后
+          // 恢复在第 3 页）都能把整卷剩余题目填完，不会只往前翻。
+          webtrnExam.pageSig = sig;
+          webtrnSaveCurrent();
+          const curSeq = webtrnPageSeq();
+          // 平台保存是异步的，答题卡上的「已答」状态会稍后刷新；
+          // 本页确实有没填上的题时就不用等，直接去别的页。
+          if (!left) {
+            for (let i = 0; i < 12; i++) {
+              await new Promise((resolve) => setTimeout(resolve, 250));
+              if (!webtrnPendingItems().some((li) => webtrnItemPageSeq(li) === curSeq)) break;
+            }
+          }
+          const rest = webtrnPendingItems();
+          const other = rest.find((li) => webtrnItemPageSeq(li) && webtrnItemPageSeq(li) !== curSeq);
+          if (other) {
+            log(`网梯考试：本页已填好，接着答第 ${webtrnItemPageSeq(other)} 页的题`);
+            try { other.click(); } catch (e) {}
+            return;
+          }
+          webtrnExam.done = true;
+          if (left || rest.length) {
+            log(`网梯考试：还有 ${Math.max(left, rest.length)} 道题没填上，请手动处理后交卷`, "warning");
+            return;
+          }
+        }
+        let submitOn = false;
+        try { submitOn = !!useSettingStore().config.examConfig.autoSubmit.value; } catch (e) {}
+        if (!submitOn) {
+          log("网梯考试：答案已填好，请核对后手动交卷（需要自动交卷请在设置里开启）");
+          return;
+        }
+        if (Date.now() - webtrnExam.submitAt < 5000) return;
+        webtrnExam.submitAt = Date.now();
+        const submitBtn = document.getElementById("submitPaper");
+        if (!submitBtn) return;
+        log("网梯考试：答案已填好，正在交卷");
+        try { submitBtn.click(); } catch (e) {}
+        setTimeout(() => {
+          try {
+            const win = document.getElementById("submitConfirmWin");
+            if (!win) return;
+            const st = getComputedStyle(win);
+            if (st.display === "none" || st.visibility === "hidden") return;
+            const ok = win.querySelector(".win_btn1");
+            if (ok) { ok.click(); log("网梯考试：已确认交卷"); }
+          } catch (e) {}
+        }, 1800);
+      } catch (e) {
+        log("网梯考试自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+      } finally {
+        webtrnExam.busy = false;
+      }
+    };
+
     // ===== 医学类继续教育考试（华医网 / 举名教育 / 河南继续医学教育）=====
     // 三家都走超星同款面板。华医、举名是整卷页面；河南是一屏一题，填完再点「下一题」。
     // 默认只填不交卷，用户在设置里打开「自动交卷」才会点交卷并确认弹窗。
-    const medQuiz = { busy: false, liveKey: "", fillKey: "", submitAt: 0, submitted: false, confirmAt: 0, startAt: 0 };
+    const medQuiz = { busy: false, liveKey: "", fillKey: "", submitAt: 0, submitted: false, confirmAt: 0, startAt: 0, promptKey: "", promptFails: 0 };
     const medQuizHost = () => {
       try {
         const host = location.hostname || "";
@@ -37736,7 +40845,7 @@ const XS_EXT = (() => {
       const path = String(location.pathname || "");
       const hash = String(location.hash || "");
       if (which === "huayi") return /^\/pages\/exam\.aspx$/i.test(path);
-      if (which === "juming") return /\/medicalAssess/i.test(path);
+      if (which === "juming") return /\/(?:medicalAssess|pharmacistAssess|ztAssess|ztPractice|assessment)(?:\/|$)/i.test(path);
       if (which === "henanyixue") return /\/remoteProject\/examine\//.test(hash);
       return false;
     };
@@ -37818,6 +40927,91 @@ const XS_EXT = (() => {
       if (!btn) return false;
       try { btn.click(); return true; } catch (e) { return false; }
     };
+    // 河南多选题答错后平台会弹 Element Plus 的「答题提示」确认框：
+    // 「请您认真检查并核对！ 参考答案：A,B,C,D」+「修改 / 下一题」。
+    // 之前脚本会继续扫描同一题并反复点页面上的「下一题」，弹窗就停不下来。
+    // 这里识别该弹窗，读出平台给的参考答案，点「修改」后把选项改成参考答案再继续；
+    // 实在读不出或改不上时才点弹窗里的确认按钮放过本题，确保不会卡在弹窗上。
+    const medQuizWrongPrompt = () => {
+      const boxes = Array.from(document.querySelectorAll(".el-message-box,.el-dialog,.layui-layer,[role=dialog],[role=alertdialog],.modal,.dialog,.popup"))
+        .filter(medQuizVis);
+      for (const box of boxes) {
+        const text = String(box.innerText || "");
+        if (!/请您认真检查并核对|答题提示/.test(text) || !/参考答案[：:]/.test(text)) continue;
+        const refMatch = text.match(/参考答案[：:]\s*([A-Ka-k](?:\s*[,，、;；\/\s]?\s*[A-Ka-k])*)/);
+        const letters = refMatch
+          ? Array.from(new Set((refMatch[1].match(/[A-Ka-k]/g) || []).map((ch) => ch.toUpperCase())))
+          : [];
+        const buttons = Array.from(box.querySelectorAll("button,.el-button,[role=button],a,input[type=button],input[type=submit]"))
+          .filter(medQuizVis);
+        const cancel = buttons.find((el) => /^(修改|知道了)$/.test(medQuizText(el))) || null;
+        const confirm = buttons.find((el) => /^(下一题|继续交卷)$/.test(medQuizText(el))) || null;
+        if (!confirm && !cancel) continue;
+        return { box, letters, cancel, confirm, confirmText: confirm ? medQuizText(confirm) : "" };
+      }
+      return null;
+    };
+    const medQuizWrongPromptKey = (prompt) => {
+      let qTitle = "";
+      try { qTitle = String((document.querySelector(".w1200.answer .contentText") || {}).innerText || "").slice(0, 80); } catch (e) {}
+      return (prompt.letters || []).join(",") + "|" + (prompt.confirmText || "") + "|" + qTitle;
+    };
+    const medQuizFixWrongPrompt = async (prompt) => {
+      if (!prompt) return false;
+      if (!medQuiz.promptFails && prompt.letters.length && prompt.cancel) {
+        const first = scan(true);
+        const block0 = first[0];
+        const valid = (block0 && block0.kind !== "input" && block0.controls && block0.controls.length)
+          ? prompt.letters.filter((letter) => (block0.options || []).some((opt) => String(opt.letter || "").toUpperCase() === letter))
+          : [];
+        if (valid.length === prompt.letters.length) {
+          try { prompt.cancel.click(); } catch (e) {}
+          await sleep(0.35);
+          const fresh = scan(true);
+          const block = fresh[0] || block0;
+          if (block && block.controls && block.controls.length) {
+            answerStore.set(0, valid);
+            let result = null;
+            try { result = await reconcileChoices(block, valid); } catch (e) {}
+            if (result && result.ok) {
+              const sig = fresh.map((b) => String((b && b.title) || "")).join("|").slice(0, 300);
+              medQuiz.fillKey = sig;
+              medQuiz.submitted = false;
+              medQuiz.submitAt = 0;
+              try { setItem(0, { status: "done", answer: valid.join(" "), msg: "已按平台参考答案修正" }); } catch (e) {}
+              try { syncStoreItem(0, { answer: { code: 1, answer: valid, src: "page", msg: "平台参考答案" } }); } catch (e) {}
+              log(`医学考试：已按平台参考答案修正本题（${valid.join(",")}）`);
+              state.status = `医学考试：已按参考答案修正为 ${valid.join(",")}，继续下一题`;
+              return true;
+            }
+          }
+          medQuiz.promptFails = 1;
+          medQuiz.fillKey = "";
+          if (prompt.confirmText === "下一题") {
+            if (medQuizNextQuestion()) state.status = "医学考试：参考答案未能自动选中，继续下一题";
+            return true;
+          }
+          return true;
+        }
+      }
+      // 读不出参考答案、已经失败过或没有修改按钮：按弹窗按钮继续，避免弹窗反复出现
+      if (prompt.confirmText === "继续交卷" && !medQuiz.submitted) {
+        if (prompt.cancel) {
+          try { prompt.cancel.click(); } catch (e) {}
+          state.status = "医学考试：请核对当前题目后再交卷";
+          return true;
+        }
+      }
+      if (prompt.confirm) {
+        try { prompt.confirm.click(); log("医学考试：已确认平台答题提示并继续"); } catch (e) {}
+        medQuiz.fillKey = "";
+        return true;
+      }
+      if (prompt.cancel) {
+        try { prompt.cancel.click(); } catch (e) {}
+      }
+      return true;
+    };
     const medQuizProgress = () => {
       const text = String((document.body && document.body.innerText) || "");
       const m = text.match(/(\d+)\s*\/\s*(\d+)/);
@@ -37835,6 +41029,39 @@ const XS_EXT = (() => {
         medQuiz.submitted = false;
         medQuiz.submitAt = 0;
         medQuiz.confirmAt = 0;
+      }
+      // 举名新考核「考核未通过」弹窗：提示用户点重新答题，别继续点提交
+      if (which === "juming") {
+        const failBox = Array.from(document.querySelectorAll(".el-message-box,.el-dialog,[role=dialog],[role=alertdialog],.modal,.dialog,.popup"))
+          .filter(medQuizVis)
+          .find((el) => /考核未通过|重新答题/.test(medQuizText(el)));
+        if (failBox) {
+          if (medQuiz.submitted) {
+            medQuiz.submitted = false;
+            medQuiz.fillKey = "";
+            log("举名教育：考核未通过，请点弹窗里的「重新答题」，脚本会重新作答", "warning");
+          }
+          state.status = "医学考试：考核未通过，请点弹窗里的「重新答题」后再自动作答";
+          return;
+        }
+      }
+      // 河南考试多选题答错会弹「答题提示」；必须在扫描前先处理，不能继续点页面上的「下一题」
+      if (which === "henanyixue") {
+        const prompt = medQuizWrongPrompt();
+        if (prompt) {
+          const promptKey = medQuizWrongPromptKey(prompt);
+          if (medQuiz.promptKey !== promptKey) {
+            medQuiz.promptKey = promptKey;
+            medQuiz.promptFails = 0;
+          }
+          medQuiz.busy = true;
+          try {
+            await medQuizFixWrongPrompt(prompt);
+          } finally {
+            medQuiz.busy = false;
+          }
+          return;
+        }
       }
       // 交卷后确认弹窗：出现就点确认，别重复点交卷
       if (medQuiz.submitted) {
@@ -37871,6 +41098,17 @@ const XS_EXT = (() => {
           if (!isLast && medQuizNextQuestion()) {
             state.status = "医学考试：本题已填，自动翻到下一题";
             medQuiz.fillKey = "";
+            // 多选题答错时平台马上弹「答题提示」，等弹窗出来立即处理，避免反复弹
+            await sleep(0.25);
+            const prompt = medQuizWrongPrompt();
+            if (prompt) {
+              const promptKey = medQuizWrongPromptKey(prompt);
+              if (medQuiz.promptKey !== promptKey) {
+                medQuiz.promptKey = promptKey;
+                medQuiz.promptFails = 0;
+              }
+              await medQuizFixWrongPrompt(prompt);
+            }
             return;
           }
         }
@@ -37886,7 +41124,389 @@ const XS_EXT = (() => {
       }
     };
 
+    // 浙江在线开放课程共享平台（zjooc.cn）：作业/测验/考试。
+    // 1) 列表页 /course/study/<课程>/homework：自动点「去作业 / 撤回重做」进入未交作业；
+    // 2) 单题作答页 /singleQuestion/do/<id>（paperStyle=1）：一屏一题，答完一题点「下一题」，
+    //    全部答完按「自动交卷」开关决定是否点「交卷」；
+    // 3) 整卷作答页 /homework|test|exam/do|redo/<id>：题目识别走 PROFILES 的 zjooc 档案，
+    //    进页面自动答一轮，提交按同一个开关。
+    const isZjoocHost = () => /(^|\.)zjooc\.cn$/i.test(location.hostname);
+    const isZjoocSingleQuestionPage = () => {
+      try {
+        if (!isZjoocHost()) return false;
+        if (!/\/singleQuestion\/do\//.test(String(location.pathname || ""))) return false;
+        return !!document.querySelector(".center_container .left_container .question_content > div");
+      } catch (_) { return false; }
+    };
+    const isZjoocFullQuizPage = () => {
+      try {
+        if (!isZjoocHost()) return false;
+        if (!/\/(homework|test|exam)\/(do|redo)\//.test(String(location.pathname || ""))) return false;
+        return !!document.querySelector(".common-question .questiono-item");
+      } catch (_) { return false; }
+    };
+    const isZjoocQuizPage = () => isZjoocSingleQuestionPage() || isZjoocFullQuizPage();
+    const isZjoocHomeworkListPage = () => {
+      try {
+        if (!isZjoocHost()) return false;
+        if (!/\/course\/study\/[^/]+\/homework\/?$/.test(String(location.pathname || ""))) return false;
+        return !!document.querySelector(".ucenter-homework .el-table");
+      } catch (_) { return false; }
+    };
+    const zjoocPagePaperId = () => {
+      const path = String(location.pathname || "");
+      const m = path.match(/\/singleQuestion\/do\/([^/?#]+)/)
+        || path.match(/\/(?:homework|test|exam)\/(?:do|redo)\/([^/?#]+)/);
+      return m ? m[1] : "";
+    };
+    const zjoocCurrentPaperTitle = () => {
+      try {
+        if (isZjoocSingleQuestionPage()) {
+          const p = document.querySelector(".center_container .top_title p") || document.querySelector(".top_title p");
+          return zjoocNormTitle(TEXT(p));
+        }
+        if (isZjoocFullQuizPage()) {
+          const h = document.querySelector(".common_look_title h6") || document.querySelector(".common_look_title");
+          return zjoocNormTitle(TEXT(h));
+        }
+      } catch (_) {}
+      return "";
+    };
+    const zjoocNormTitle = (s) => String(s || "").replace(/\s+/g, " ").trim();
+    // 作业列表是 Element UI 表格：主表每一行有作业名称，右侧固定列有对应「去作业 / 撤回重做」按钮，
+    // 不依赖页面 Vue 实例（油猴隔离环境里读不到 __vue__），只按 DOM 行顺序配对。
+    const zjoocListRows = () => {
+      try {
+        const table = document.querySelector(".ucenter-homework .el-table");
+        if (!table) return [];
+        const bodyWrap = table.querySelector(".el-table__body-wrapper tbody");
+        const mainRows = bodyWrap ? Array.from(bodyWrap.querySelectorAll("tr.el-table__row")) : [];
+        const fixedWrap = table.querySelector(".el-table__fixed-right .el-table__fixed-body-wrapper tbody")
+          || table.querySelector(".el-table__fixed-right .el-table__body-wrapper tbody");
+        const fixedRows = fixedWrap ? Array.from(fixedWrap.querySelectorAll("tr")) : [];
+        return mainRows.map((mainRow, index) => {
+          const cells = Array.from(mainRow.querySelectorAll("td"));
+          const title = zjoocNormTitle(TEXT(cells[0] || mainRow)).slice(0, 120);
+          const actionRow = fixedRows.length ? (fixedRows[index] || mainRow) : mainRow;
+          return { mainRow, actionRow, title };
+        });
+      } catch (_) { return []; }
+    };
+    const zjoocListAction = (row) => {
+      try {
+        const actionRow = row && row.actionRow;
+        if (!actionRow) return null;
+        const btns = Array.from(actionRow.querySelectorAll("button, .el-button"));
+        for (const el of btns) {
+          const text = TEXT(el).replace(/\s+/g, "");
+          if (/^(去作业|撤回重做)$/.test(text)) return { btn: el, text };
+        }
+        return null;
+      } catch (_) { return null; }
+    };
+    const zjoocList = {
+      lastCheckAt: 0,
+      pendingKey: "",
+      pendingAt: 0,
+      skip: {},
+      lastLogAt: 0
+    };
+    const zjoocListTick = () => {
+      if (!isZjoocHomeworkListPage()) return false;
+      const basic = useSettingStore().config.basicConfig;
+      state.media = "";
+      // 回到列表页说明上一份作业已经离开，重置单题/整卷的运行状态，方便再次进入同一份作业
+      if (zjoocSingle.pageUrl) {
+        zjoocSingle.pageUrl = "";
+        zjoocSingle.key = "";
+        zjoocSingle.failedKey = "";
+        zjoocSingle.failedAt = 0;
+        zjoocSingle.finished = false;
+        zjoocSingle.wrapCount = 0;
+        zjoocSingle.lastLogAt = 0;
+      }
+      zjoocAutoKey = "";
+      if (!basic.autoAnswer || !basic.autoAnswer.value) {
+        state.status = "作业列表：开启「自动答题」后自动进入未交作业";
+        return true;
+      }
+      if (basic.assistAnswer && !basic.assistAnswer.value) return true;
+      if (state.running || state.scanning || state.pick) return true;
+      const now = Date.now();
+      if (now - zjoocList.lastCheckAt < 1200) return true;
+      zjoocList.lastCheckAt = now;
+      const rows = zjoocListRows();
+      if (!rows.length) {
+        state.status = "作业列表加载中，稍等";
+        return true;
+      }
+      Object.keys(zjoocList.skip).forEach((title) => {
+        if (Number(zjoocList.skip[title]) <= now) delete zjoocList.skip[title];
+      });
+      let target = null;
+      for (const row of rows) {
+        const action = zjoocListAction(row);
+        if (!action) continue;
+        const key = zjoocNormTitle(row.title);
+        // 刚提交过的同一份作业短期内先跳过，避免列表还没刷新时重复点进去
+        if (key && Number(zjoocList.skip[key] || 0) > now) continue;
+        target = { row, action, key };
+        break;
+      }
+      if (!target) {
+        state.status = "作业列表：没有未交作业";
+        return true;
+      }
+      const rowKey = `${target.key}|${zjoocNormTitle(target.row.mainRow ? TEXT(target.row.mainRow) : "")}`;
+      if (zjoocList.pendingKey === rowKey && now - zjoocList.pendingAt < 8000) return true;
+      zjoocList.pendingKey = rowKey;
+      zjoocList.pendingAt = now;
+      const name = String(target.row.title || "作业").slice(0, 40);
+      state.status = `正在进入作业「${name}」`;
+      try { useSettingStore().tabIndex = "2"; } catch (_) {}
+      if (now - zjoocList.lastLogAt > 1500) {
+        zjoocList.lastLogAt = now;
+        log(`浙江在线开放课程：自动进入作业「${name}」`);
+      }
+      try { target.action.btn.click(); } catch (_) {}
+      return true;
+    };
+    let zjoocAutoKey = "";
+    let zjoocAutoBusy = false;
+    // 页面底部的「提交 / 交卷」会弹 Element 的「是否确认提交」，点确定后平台才真正交卷；
+    // 和别的平台一样按「考试设置 - 自动交卷」开关决定，默认只填不交
+    const zjoocSubmitNow = async () => {
+      try {
+        if (!useSettingStore().config.examConfig.autoSubmit.value) {
+          log("浙江在线开放课程：答案已填好，请核对后手动点「提交/交卷」（需要自动提交请在设置里开启）");
+          return false;
+        }
+        const single = isZjoocSingleQuestionPage();
+        const blocks = scan(true);
+        if (!blocks.length) return false;
+        if (single) {
+          if (!isAnswered(blocks[0])) {
+            log("浙江在线开放课程：当前题还没填完整，先不交卷，请手动处理后继续", "warning");
+            return false;
+          }
+          // 单题页的已做题数只在切题时更新：当前题答完但还没离开时，进度里少算这一题
+          const progressText = TEXT(document.querySelector(".right_container .index_card") || document.querySelector(".right_container"));
+          const pm = progressText.match(/(\d+)\s*\/\s*(\d+)/);
+          if (pm && Number(pm[1]) + 1 < Number(pm[2])) {
+            log(`浙江在线开放课程：还有题目没完成（进度 ${pm[1]}/${pm[2]}），先不交卷`, "warning");
+            return false;
+          }
+        } else {
+          const left = blocks.filter((block) => !isAnswered(block)).length;
+          if (left) {
+            log(`浙江在线开放课程：还有 ${left} 题没填完整，先不提交，请手动处理后继续`, "warning");
+            return false;
+          }
+        }
+        const btn = Array.from(document.querySelectorAll("button, .el-button"))
+          .find((el) => isVisibleEl(el) && /^(提交|交卷)$/.test(TEXT(el).replace(/\s+/g, "")));
+        if (!btn) {
+          log("浙江在线开放课程：没找到「提交/交卷」按钮，请手动提交", "warning");
+          return false;
+        }
+        btn.click();
+        await sleep(0.8);
+        const box = document.querySelector(".el-message-box");
+        const confirm = box && Array.from(box.querySelectorAll("button"))
+          .find((el) => /^(确定|确认|确定提交|确认提交)$/.test(TEXT(el).replace(/\s+/g, "")));
+        if (!confirm) {
+          log("浙江在线开放课程：点了「提交/交卷」但没出现确认框，请手动确认", "warning");
+          return false;
+        }
+        confirm.click();
+        await sleep(0.8);
+        const title = zjoocCurrentPaperTitle();
+        if (title) zjoocList.skip[zjoocNormTitle(title)] = Date.now() + 30000;
+        log("浙江在线开放课程：已自动点「提交/交卷」，请以页面显示的结果为准");
+        return true;
+      } catch (e) {
+        log("浙江在线开放课程：自动提交出错 " + String((e && e.message) || e).slice(0, 60), "warning");
+        return false;
+      }
+    };
+    const zjoocSingle = {
+      pageUrl: "",
+      key: "",
+      failedKey: "",
+      failedAt: 0,
+      finished: false,
+      wrapCount: 0,
+      lastTickAt: 0,
+      lastLogAt: 0,
+      busy: false
+    };
+    const zjoocSingleInfo = () => {
+      try {
+        const head = TEXT(document.querySelector(".center_container .left_container > .question_title > p"));
+        const stemEl = document.querySelector(".center_container .left_container .question_content > div > .question_title span")
+          || document.querySelector(".center_container .left_container .question_content > div > .question_title");
+        const stem = TEXT(stemEl);
+        const progress = TEXT(document.querySelector(".right_container .index_card .number_span"));
+        const index = TEXT(document.querySelector(".right_container .index_box li.show_select"));
+        return { head, stem, progress, index };
+      } catch (_) {
+        return { head: "", stem: "", progress: "", index: "" };
+      }
+    };
+    const zjoocSingleNextBtn = () => {
+      try {
+        return Array.from(document.querySelectorAll(".center_container .left_container .question_btn button"))
+          .find((el) => /^下一题$/.test(TEXT(el).replace(/\s+/g, ""))) || null;
+      } catch (_) { return null; }
+    };
+    const zjoocSingleTick = async () => {
+      if (!isZjoocSingleQuestionPage()) return false;
+      const basic = useSettingStore().config.basicConfig;
+      state.media = "作业作答";
+      if (!basic.autoAnswer || !basic.autoAnswer.value) {
+        state.status = "开启「自动答题」后自动逐题作答";
+        return true;
+      }
+      if (basic.assistAnswer && !basic.assistAnswer.value) return true;
+      if (state.running || state.scanning || state.pick) return true;
+      if (zjoocSingle.busy) return true;
+      const now = Date.now();
+      if (now - zjoocSingle.lastTickAt < 1200) return true;
+      zjoocSingle.lastTickAt = now;
+      if (zjoocSingle.pageUrl !== location.href) {
+        zjoocSingle.pageUrl = location.href;
+        zjoocSingle.key = "";
+        zjoocSingle.failedKey = "";
+        zjoocSingle.failedAt = 0;
+        zjoocSingle.finished = false;
+        zjoocSingle.wrapCount = 0;
+        zjoocSingle.lastLogAt = 0;
+      }
+      zjoocSingle.busy = true;
+      try {
+        const info = zjoocSingleInfo();
+        const key = `${info.index}|${info.head}|${info.stem.slice(0, 100)}`;
+        if (key !== zjoocSingle.key) {
+          zjoocSingle.key = key;
+          zjoocSingle.failedAt = 0;
+        }
+        if (info.progress) state.progress = `已做 ${info.progress}`;
+        const blocks = scan(true);
+        if (!blocks.length) {
+          state.status = "单题页没识别出当前题目，请刷新页面再试";
+          return true;
+        }
+        const block = blocks[0];
+        const answered = isAnswered(block);
+        const nextBtn = zjoocSingleNextBtn();
+        const isLast = !nextBtn || nextBtn.disabled || /is-disabled/.test(String(nextBtn.className || ""));
+        if (zjoocSingle.finished) {
+          state.status = "题目已全部作答，请核对后手动交卷";
+          return true;
+        }
+        if (!answered) {
+          if (zjoocSingle.failedKey === key && now - zjoocSingle.failedAt < 60000) {
+            state.status = "当前题没填上答案，请手动处理后继续";
+            return true;
+          }
+          state.status = `正在作答「${info.head || "当前题"}」`;
+          try { useSettingStore().tabIndex = "2"; } catch (_) {}
+          if (!zjoocSingle.lastLogAt) {
+            zjoocSingle.lastLogAt = now;
+            log("浙江在线开放课程：检测到作业作答页（单题模式），开始自动答题");
+          }
+          await start({ auto: true });
+          const after = scan(true);
+          if (!after.length || !isAnswered(after[0])) {
+            zjoocSingle.failedKey = key;
+            zjoocSingle.failedAt = Date.now();
+            state.status = "当前题没找到答案或没填上，请手动处理后继续";
+            log("浙江在线开放课程：当前题没填上答案，已停在这一题，请手动处理后继续", "warning");
+            return true;
+          }
+          await sleep(0.6);
+        }
+        if (!isLast) {
+          const nb = zjoocSingleNextBtn();
+          if (nb && !nb.disabled && !/is-disabled/.test(String(nb.className || ""))) {
+            state.status = `已填「${info.head || "当前题"}」，自动翻到下一题`;
+            nb.click();
+            await sleep(0.5);
+            return true;
+          }
+        }
+        // 到最后一题且已填：先看是否还有前面的题没做（比如从中间开始答）
+        const pm = String(info.progress || "").match(/(\d+)\s*\/\s*(\d+)/);
+        if (pm && Number(pm[1]) + 1 < Number(pm[2]) && zjoocSingle.wrapCount < 2) {
+          const firstTodo = Array.from(document.querySelectorAll(".right_container .index_box ul li"))
+            .find((li) => !li.classList.contains("show_doit") && !li.classList.contains("show_select"));
+          if (firstTodo) {
+            zjoocSingle.wrapCount += 1;
+            zjoocSingle.lastLogAt = now;
+            state.status = `自动跳到未答题（进度 ${pm[1]}/${pm[2]}）`;
+            firstTodo.click();
+            await sleep(0.5);
+            return true;
+          }
+        }
+        zjoocSingle.finished = true;
+        if (!useSettingStore().config.examConfig.autoSubmit.value) {
+          state.status = "题目已全部填好，请核对后手动点「交卷」";
+          log("浙江在线开放课程：已全部填好，请核对后手动点「交卷」（需要自动提交请在设置里开启）");
+          return true;
+        }
+        state.status = "全部题目已填好，正在自动交卷...";
+        await zjoocSubmitNow();
+        return true;
+      } catch (e) {
+        log("浙江在线开放课程单题自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+        return true;
+      } finally {
+        zjoocSingle.busy = false;
+      }
+    };
+    const zjoocFullTick = async () => {
+      if (zjoocAutoBusy) return;
+      const basic = useSettingStore().config.basicConfig;
+      if (!basic.autoAnswer || !basic.autoAnswer.value) return;
+      if (basic.assistAnswer && !basic.assistAnswer.value) return;
+      if (state.running || state.scanning || state.pick) return;
+      const key = location.href;
+      if (zjoocAutoKey === key) return;
+      zjoocAutoKey = key;
+      zjoocAutoBusy = true;
+      try {
+        const blocks = scan(true);
+        if (!blocks.length) return;
+        try { useSettingStore().tabIndex = "2"; } catch (_) {}
+        log("浙江在线开放课程：检测到作业/考试页面，开始自动答题");
+        await start({ auto: true });
+        await zjoocSubmitNow();
+      } catch (e) {
+        log("浙江在线开放课程自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+      } finally {
+        zjoocAutoBusy = false;
+      }
+    };
     const autoExamTick = async () => {
+      // 浙江在线开放课程（zjooc.cn）作业/测验/考试：单题页逐题作答、整卷页整卷作答、作业列表自动进入未交作业
+      if (isZjoocSingleQuestionPage()) {
+        await zjoocSingleTick();
+        return;
+      }
+      if (isZjoocFullQuizPage()) {
+        await zjoocFullTick();
+        return;
+      }
+      if (isZjoocHomeworkListPage()) {
+        zjoocListTick();
+        return;
+      }
+      // 网梯考试页：分页渲染，填完一页点「下一页」保存并继续
+      if (isWebtrnExamPage()) {
+        await webtrnExamTick();
+        return;
+      }
       // 医学类继续教育：华医/举名整卷作答，河南一屏一题逐题作答
       const medKind = medQuizHost();
       if (medKind) {
@@ -37908,14 +41528,40 @@ const XS_EXT = (() => {
         const key = location.href;
         if (uschoolAutoKey === key) return;
         uschoolAutoKey = key;
+        state.uschoolSubmitHinted = false;
         uschoolAutoBusy = true;
         try {
           const blocks = scan(true);
           if (!blocks.length) return;
+          const preAllDone = blocks.every((block) => isAnswered(block));
           try { useSettingStore().tabIndex = "2"; } catch (_) {}
           log("U 校园：检测到作业页面，开始自动答题");
           await start({ auto: true });
-          await uschoolAutoSubmitNow();
+          // 还有题没答出来：停在本题，不翻页也不提交；否则先看是不是最后一题（有「提 交」），
+          // 不是最后一题就自动点「下一题」继续答（用户反馈一页一题时脚本答完就卡住）
+          const left = (state.items || []).filter((it) => it.status !== "done").length;
+          if (uschoolFootButton(["下一题", "下一页", "下一步", "继续学习"])) {
+            if (left) log(`U 校园：还有 ${left} 题没答出来，先进入下一题，稍后可返回补答`, "warning", 4);
+            // 同一地址内的「下一页」不会再触发本段，先把 key 清掉；没点动就把 key 恢复，避免死循环
+            uschoolAutoKey = "";
+            const moved = await uschoolAdvanceNext();
+            if (!moved) uschoolAutoKey = key;
+          } else if (preAllDone && /提交时间/.test(uschoolFootText())) {
+            log("U 校园：本页答案已提交过，不重复提交");
+          } else {
+            const submitted = await uschoolAutoSubmitNow();
+            if (submitted) {
+              // 等平台保存成绩后，按「下一题 → 下一个顶部标签 → 下一节目录」继续推进
+              await sleep(1.5);
+              let moved = false;
+              try {
+                moved = (typeof xsWatch !== "undefined" && xsWatch && typeof xsWatch.uschoolNext === "function")
+                  ? xsWatch.uschoolNext("答题已提交")
+                  : false;
+              } catch (_) {}
+              if (!moved) log("U 校园：本题已提交，未自动切到下一节（可能已完成全部任务或关闭了自动切换章节）");
+            }
+          }
         } catch (e) {
           log("U 校园自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
         } finally {
@@ -38491,7 +42137,8 @@ const XS_EXT = (() => {
     },
     {
       // 网梯（webtrn）：继续教育学习页是 frameset，目录/内容页在 #mainCont 或 #mainContent 里；
-      // 视频、文档、图文、资料由 webtrnTick 自动学习；考试/作业节点需要本人完成。
+      // 视频、文档、图文、资料由 webtrnTick 自动学习；考试页（webtrn.cn 的 examflow_index）
+      // 由 webtrnExamTick 分页自动填答案，默认只填不交卷。
       key: "webtrn",
       name: "网梯",
       domains: ["webtrn.cn"],
@@ -38523,6 +42170,17 @@ const XS_EXT = (() => {
       key: "henanyixue",
       name: "河南继续医学教育",
       domains: ["henanyixue.com"],
+      routes: xsWatchRoutes,
+      showAi: true,
+      watchSite: true
+    },
+    {
+      // 浙江在线开放课程共享平台（zjooc.cn）：章节视频/图文进度由 xsWatch 的 zjoocTick
+      // 通过平台接口补齐；作业/测验/考试页由答题助手按 zjooc 题目档案自动填答案，
+      // 默认只填不交卷，设置里开「自动交卷」才提交。
+      key: "zjooc",
+      name: "浙江在线开放课程",
+      domains: ["zjooc.cn"],
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
@@ -38993,9 +42651,12 @@ const XS_EXT = (() => {
         xsQuiz.state.total;
         // 答题面板统一成超星那套「题目结果」界面（题号、题干、答案卡片）。
         // 判断依据不是平台名，而是「这个页面是否真的在往共享答题数据里写题目」：
-        // 国开、学堂在线、景德镇、U 校园、优学院、中国大学MOOC、雨课堂、云班课、
-        // 智慧职教AI、成都职培都会写；职教云（同属 icve 但走通用解析）不写，
-        // 不写时仍用通用简化列表，避免面板空白（2026-12-05 统一）。
+        // 只要 scan() 把这个页面算作共享答题页（国开、学堂在线、景德镇、U 校园、
+        // 优学院、中国大学MOOC、雨课堂、云班课、智慧职教、酷学院、医学考试、网梯考试等），
+        // 就一律用超星面板；不写共享数据时仍用通用简化列表，避免面板空白。
+        try {
+          if (xsQuiz.isStoreQuizPage && xsQuiz.isStoreQuizPage()) return xsQuiz.OuchnPanel;
+        } catch (e) {}
         const storePlatforms = ["ouchn", "xtzx", "jdz", "uschool", "ulearning", "mooc", "ykt", "mskt", "wlxy", "coolcollege"];
         if (storePlatforms.includes(key)) return xsQuiz.OuchnPanel;
         // 智慧职教整个平台（含职教云 zjy2/zyk、MOOC 学院考试页）都统一超星面板
@@ -42165,6 +45826,50 @@ const XS_EXT = (() => {
       }).observe(document.head, { childList: true });
     };
     Object.defineProperty(_unsafeWindow, ABC_LOADED_FLAG, { value: true, configurable: true, enumerable: false, writable: true });
+    // 新版“我的课程”课程主页（mycourse/stu）把章节目录放在 studentcourse 的 iframe 里，
+    // 顶层因为 document.domain 不一致读不到这个 iframe。这里在 iframe 内等目录加载完，
+    // 自动点开第一个还有待完成任务点的章节，省得用户手动点章节后脚本才启动。
+    try {
+      if (!isTopWindow && /(^|\.)chaoxing\.com$/i.test(location.hostname) && /\/mycourse\/studentcourse/.test(location.pathname)) {
+        (() => {
+          let stopped = false;
+          let attempts = 0;
+          const pickChapter = () => {
+            if (stopped) return;
+            attempts += 1;
+            if (document.readyState === "loading" && attempts < 40) return;
+            const items = Array.from(document.querySelectorAll(".chapter_item"));
+            const hasOldLink = items.some((item) => /toOld\s*\(/.test(item.getAttribute("onclick") || ""));
+            if (!hasOldLink) {
+              if (attempts >= 40) { stopped = true; clearInterval(timer); }
+              return;
+            }
+            const pending = items.find((item) => {
+              if (!/toOld\s*\(/.test(item.getAttribute("onclick") || "")) return false;
+              const yi = item.querySelector(".catalog_points_yi");
+              if (yi) {
+                const n = Number.parseInt(String(yi.textContent || "").trim(), 10);
+                if (!Number.isFinite(n) || n > 0) return true;
+              }
+              const tips = String((item.querySelector(".bntHoverTips") || {}).textContent || "");
+              if (/待完成|未完成/.test(tips)) {
+                const m = tips.match(/\d+/);
+                const n = m ? Number.parseInt(m[0], 10) : 1;
+                if (!Number.isFinite(n) || n > 0) return true;
+              }
+              return false;
+            });
+            stopped = true;
+            clearInterval(timer);
+            if (pending) {
+              try { pending.click(); } catch (_) {}
+            }
+          };
+          const timer = setInterval(pickChapter, 800);
+          setTimeout(pickChapter, 200);
+        })();
+      }
+    } catch (e) {}
     // 解除复制限制：越早跑越好，抢在页面脚本注册拦截器之前
     if (xsClipboardEnabled()) {
       startClipboardUnrestriction(document);
@@ -42241,11 +45946,13 @@ const XS_EXT = (() => {
         app.use(pinia$1);
         app.use(Antd);
         app.mount(appDiv);
-        // 国开：面板挂载后再兜底启动一次视频助手，避免路由逻辑漏触发；
-        // 刚挂载时设置可能还没读出来，没启动成功就隔一秒再试，最多约 20 秒。
-        // 只在新国开站点做这件事，其它平台保持原样。
+        // 国开/成都职业培训/青书：路由逻辑里没挂 xsWatch.autoStart（青书走接口直通路由表，
+        // 视频页原先一直不会自动开始，haha01 2026-12-15 反馈「进入视频后脚本不动」），
+        // 面板挂载后兜底启动一次视频助手；刚挂载时设置可能还没读出来，没启动成功就隔一秒再试，最多约 20 秒。
         try {
-          if (/(^|\.)(ouchn\.(cn|edu\.cn)|wlxy\.org\.cn)$/.test(location.hostname)) {
+          const kickWatchHost = /(^|\.)(ouchn\.(cn|edu\.cn)|wlxy\.org\.cn|qingshuxuetang\.com)$/.test(location.hostname);
+          const kickQuizHost = /(^|\.)(ouchn\.(cn|edu\.cn)|wlxy\.org\.cn)$/.test(location.hostname);
+          if (kickWatchHost) {
             let kickTries = 16;
             const kickAutoStart = () => {
               try {
@@ -42261,7 +45968,9 @@ const XS_EXT = (() => {
             };
             setTimeout(kickAutoStart, 0);
             // 国开/成都职业培训：考试页没有独立路由，面板挂载后把答题定时器也启动起来
-            try { xsQuiz.boot(); } catch (_) {}
+            if (kickQuizHost) {
+              try { xsQuiz.boot(); } catch (_) {}
+            }
             // 在设置里开关「视频助手」时立即生效，并在日志里说明
             const watchSwitch = useSettingStore().config.basicConfig.watchAssist;
             vue.watch(() => watchSwitch && watchSwitch.value, (enabled) => {
