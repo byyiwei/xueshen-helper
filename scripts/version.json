@@ -1,12 +1,12 @@
 {
     "xueshen-sc": {
-        "version": "6.3.4",
+        "version": "6.3.5",
         "download_url": "https://xs.openget.cn/scripts/xueshen-sc.user.js",
-        "changelog": "v6.3.4 U校园视听说新课件适配；新增浙江在线开放课程；学习通新版课程页与漏题修复；雨课堂PPT自动观看；答题与连接多项修复"
+        "changelog": "v6.3.5 学习通防移动鼠标暂停与任务容器修复；U校园课件修复；智慧树复合题与假图片误报修复；雨课堂下一节控件适配；优学院小测解析兜底"
     },
     "xueshen-gf": {
-        "version": "6.3.4",
+        "version": "6.3.5",
         "download_url": "https://xs.openget.cn/scripts/xueshen-gf.user.js",
-        "changelog": "v6.3.4 U校园视听说新课件适配；新增浙江在线开放课程；学习通新版课程页与漏题修复；雨课堂PPT自动观看；答题与连接多项修复"
+        "changelog": "v6.3.5 学习通防移动鼠标暂停与任务容器修复；U校园课件修复；智慧树复合题与假图片误报修复；雨课堂下一节控件适配；优学院小测解析兜底"
     }
 }
