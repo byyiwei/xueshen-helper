@@ -15439,18 +15439,20 @@ const text = String(doc.body.innerText || doc.body.textContent || "").trim();
 if (!text) {
 // 预习清单/讨论等非任务标签页本身没有文字，内容全在嵌套 iframe 里；
 // 不能一直当成「还在加载」，否则这类没有任务点的章节会反复重试卡住。
-const hasLoadedNested = nested.some((item) => {
+// 没有嵌套 iframe（如「导图聚焦」只有一张图片、正文为空）时更不能判成加载中，
+// 否则脚本会卡在「任务点内容还没有加载出来」停住不切标签（2026-12-18 第六章牙外伤）。
+const hasPendingNested = nested.some((item) => {
 const src = String(item.getAttribute("src") || item.src || "");
 if (!src || src === "about:blank" || src.startsWith("javascript:")) return false;
 if (cxIframeTaskHints.some((hint) => src.includes(hint))) return false;
 try {
 const nestedDoc = item.contentDocument;
-return !nestedDoc || nestedDoc.readyState === "complete";
+return !!nestedDoc && nestedDoc.readyState !== "complete";
 } catch (_) {
-return true;
+return false;
 }
 });
-if (!hasLoadedNested) return "loading";
+if (hasPendingNested) return "loading";
 }
 return "empty";
 } catch (_) {
