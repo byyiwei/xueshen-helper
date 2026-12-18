@@ -51680,6 +51680,8 @@ resetStyle.textContent = [
 ":host{all:initial!important;display:block!important}",
 ".no-select{-webkit-user-select:none!important;-moz-user-select:none!important;user-select:none!important}",
 "input{outline:none;border:none}",
+"input,textarea,select,[contenteditable='true']{-webkit-user-select:text!important;-moz-user-select:text!important;-ms-user-select:text!important;user-select:text!important;-webkit-touch-callout:default!important}",
+"@media (pointer:coarse){.login-bar input,.xs-setting-search input,.xs-key-input-row input,.ant-input,.ant-input-number-input,textarea,select{font-size:16px!important}}",
 "div{box-sizing:border-box}",
 "ul,ol{padding-inline-start:20px}",
 ".pin-btn{width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:pointer;font-size:14px;opacity:0.5;transition:all 0.2s;user-select:none}",
