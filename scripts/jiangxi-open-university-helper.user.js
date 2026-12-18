@@ -25,14 +25,7 @@
 
     /* ======================== 配置 ======================== */
     const CONFIG = {
-        defaultSpeed: 2,          // 默认倍速
-        autoPlay: true,           // 默认开启自动播放
-        autoMute: true,           // 默认静音播放（浏览器策略要求，播放后自动取消）
-        autoNext: true,           // 视频结束自动进入下一节
         retryInterval: 3000,      // 定期扫描兜底间隔(ms)
-        speedLockInterval: 1000,  // 倍速锁定间隔(ms)
-        playRetryMax: 10,         // 自动播放最大重试次数
-        playRetryDelay: 1000,     // 自动播放重试间隔(ms)
         quizInterval: 2000,       // 答题轮询间隔(ms)
         logMax: 200,              // 日志面板最大条数
         backendBase: 'https://xs.openget.cn',
@@ -42,16 +35,23 @@
     const STORE_KEY = 'jxrtvu-open-settings-v1';
     let store = {
         account: { username: '', token: '', scriptKey: '' },
-        tasks: { exam: true, quiz: true, video: true, examAutoSubmit: false },
-        speed: CONFIG.defaultSpeed,
-        autoPlay: CONFIG.autoPlay,
-        autoMute: CONFIG.autoMute,
-        autoNext: CONFIG.autoNext,
+        tasks: { exam: false, quiz: false, video: true },
+        mutePlayback: true,
     };
     function loadStore() {
         try {
             const raw = GM_getValue(STORE_KEY, '');
-            if (raw) store = Object.assign(store, JSON.parse(raw));
+            if (raw) {
+                const saved = JSON.parse(raw);
+                const tasks = saved && saved.tasks || {};
+                if (saved && saved.account) store.account = saved.account;
+                if (saved && typeof saved.mutePlayback === 'boolean') store.mutePlayback = saved.mutePlayback;
+                for (const key of Object.keys(store.tasks)) {
+                    if (typeof tasks[key] === 'boolean') store.tasks[key] = tasks[key];
+                }
+                // 不再载入或保留自动交卷和视频接管开关。
+                saveStore();
+            }
         } catch (e) { /* ignore */ }
     }
     function saveStore() {
@@ -61,11 +61,7 @@
     /* ======================== 状态 ======================== */
     let state = {
         currentVideo: null,
-        examStarted: false,
-        examAnswered: false,
     };
-
-    const SPEED_PRESETS = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 4, 8, 16];
 
     /* ======================== 日志 ======================== */
     const logStore = { list: [] };
@@ -169,6 +165,7 @@
         if (res.code !== 200 || !res.token) return { ok: false, msg: res.msg || '登录失败' };
         const keyRes = await backendRequest('/api/user/script-key', { token: res.token });
         if (keyRes.code === 200 && keyRes.script_key) {
+            stopTasks();
             store.account = { username, token: res.token, scriptKey: keyRes.script_key };
             saveStore();
             return { ok: true, msg: '登录成功并已同步密钥', scriptKey: keyRes.script_key };
@@ -203,367 +200,191 @@
         if (p.points_balance === null || p.points_balance === undefined) return '';
         return ` · 剩余 ${p.points_balance} 题`;
     }
-    function callAnswer(questionPayload, { u = '' } = {}) {
-        return new Promise((resolve) => {
-            const token = store.account.scriptKey || store.account.token || '';
-            const data = 'question=' + encodeURIComponent(JSON.stringify(questionPayload))
-                + '&u=' + encodeURIComponent(u)
-                + '&model_mode=auto'
-                + '&async=1';
-            const finish = (obj) => {
-                if (obj.code === 200 && obj.data) {
-                    // 同步权益信息（剩余题数 / 包月状态），无需额外请求
-                    if (obj.data.remainCount !== undefined || obj.data.profile) {
-                        const prof = obj.data.profile || {};
-                        const isActive = !!(prof.active_member !== undefined ? prof.active_member : store.account.profile && store.account.profile.active_member);
-                        store.account.profile = {
-                            points_balance: isActive ? null : Number(prof.points_balance !== undefined ? prof.points_balance : obj.data.remainCount),
-                            active_member: isActive,
-                            member_until: prof.member_until || (store.account.profile && store.account.profile.member_until) || '',
-                        };
-                        saveStore();
-                        if (loginStatusEl) updateLoginStatus();
-                    }
-                    resolve({ ok: true, data: obj.data, msg: obj.msg || (obj.data.bank ? '题库命中' : obj.data.cache ? '缓存命中' : 'AI回答') });
-                } else if (obj.code === 401) {
-                    resolve({ ok: false, msg: '登录态失效，请重新登录用户中心' });
-                } else {
-                    resolve({ ok: false, msg: obj.msg || '未命中' });
-                }
-            };
-            const poll = (taskId, tries) => {
-                setTimeout(() => {
-                    GM_xmlhttpRequest({
-                        url: CONFIG.backendBase + '/api/v1/cx/task?task_id=' + encodeURIComponent(taskId),
-                        method: 'GET',
-                        headers: { 'Authorization': token ? 'Bearer ' + token : '' },
-                        timeout: 15000,
-                        onload: (res) => {
-                            try {
-                                const obj = JSON.parse(res.responseText || '{}');
-                                if (obj.code === 202) { poll(taskId, tries + 1); return; }
-                                finish(obj);
-                            } catch (e) {
-                                resolve({ ok: false, msg: '后台任务响应解析失败' });
-                            }
-                        },
-                        onerror: () => {
-                            if (tries < 120) poll(taskId, tries + 1);
-                            else resolve({ ok: false, msg: '无法连接后端' });
-                        },
-                        ontimeout: () => {
-                            if (tries < 120) poll(taskId, tries + 1);
-                            else resolve({ ok: false, msg: '后台任务查询超时' });
-                        },
-                    });
-                }, Math.min(3000 + tries * 500, 10000));
-            };
-            GM_xmlhttpRequest({
-                url: CONFIG.backendBase + '/api/v1/cx?v=xs-5.0',
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
-                    'Authorization': token ? 'Bearer ' + token : '',
-                },
-                data,
-                timeout: 300000,
-                onload: (res) => {
-                    try {
-                        const obj = JSON.parse(res.responseText || '{}');
-                        if (obj.code === 202 && obj.data && obj.data.task_id) {
-                            poll(obj.data.task_id, 0);
-                            return;
-                        }
-                        finish(obj);
-                    } catch (e) {
-                        resolve({ ok: false, msg: '响应解析失败' });
-                    }
-                },
-                onerror: () => resolve({ ok: false, msg: '无法连接后端' }),
-                ontimeout: () => resolve({ ok: false, msg: '后端请求超时' }),
-            });
+    // 任务停止后拒绝任何后续请求或写入；同页本次加载不自动重跑。
+    const activeTasks = Object.create(null);
+    const attemptedPages = { exam: new Set(), quiz: new Set() };
+    let taskPageActive = true;
+    const STOPPED = '任务已停止';
+    const POLL_LIMIT = 20;
+    const POLL_WINDOW_MS = 120000;
+
+    function taskAllowed(task) {
+        return taskPageActive && !!task && store.tasks[task.kind] === true &&
+            task.account === store.account && task.url === location.href && !task.controller.signal.aborted;
+    }
+
+    function stopTask(kind) {
+        const task = activeTasks[kind];
+        if (task) task.controller.abort();
+    }
+
+    function stopTasks() {
+        stopTask('exam');
+        stopTask('quiz');
+    }
+
+    function runTaskOnce(kind, run) {
+        const pages = attemptedPages[kind];
+        const url = location.href;
+        const account = store.account;
+        if (!taskPageActive || !store.tasks[kind] || !account || !(account.scriptKey || account.token) ||
+            activeTasks.exam || activeTasks.quiz || pages.has(url) || pages.size >= 50) return;
+        pages.add(url);
+        const task = { kind, url, account, controller: new AbortController() };
+        activeTasks[kind] = task;
+        Promise.resolve().then(() => {
+            if (taskAllowed(task)) return run(task);
+        }).catch(() => {
+            if (taskAllowed(task)) log('任务中断，未自动重试');
+        }).finally(() => {
+            if (activeTasks[kind] === task) delete activeTasks[kind];
         });
+    }
+
+    function waitForTask(task, ms) {
+        return new Promise(resolve => {
+            if (!taskAllowed(task)) { resolve(false); return; }
+            const signal = task.controller.signal;
+            const finish = () => {
+                clearTimeout(timer);
+                signal.removeEventListener('abort', finish);
+                resolve(taskAllowed(task));
+            };
+            const timer = setTimeout(finish, ms);
+            signal.addEventListener('abort', finish, { once: true });
+        });
+    }
+
+    function taskRequest(task, options) {
+        return new Promise(resolve => {
+            if (!taskAllowed(task)) { resolve({ error: STOPPED }); return; }
+            const signal = task.controller.signal;
+            let handle, settled = false;
+            const finish = (value) => {
+                if (settled) return;
+                settled = true;
+                signal.removeEventListener('abort', stop);
+                resolve(taskAllowed(task) ? value : { error: STOPPED });
+            };
+            const stop = () => {
+                finish({ error: STOPPED });
+                try { handle?.abort(); } catch (e) { /* ignore */ }
+            };
+            signal.addEventListener('abort', stop, { once: true });
+            try {
+                handle = GM_xmlhttpRequest({
+                    ...options,
+                    onload: response => finish({ response }),
+                    onerror: () => finish({ error: '无法连接后端' }),
+                    ontimeout: () => finish({ error: '后台任务查询超时' }),
+                    onabort: () => finish({ error: STOPPED }),
+                });
+            } catch (e) { finish({ error: '无法连接后端' }); }
+        });
+    }
+
+    async function callAnswer(task, questionPayload, { u = '' } = {}) {
+        const token = task.account.scriptKey || task.account.token;
+        const authorization = { Authorization: 'Bearer ' + token };
+        const post = await taskRequest(task, {
+            url: CONFIG.backendBase + '/api/v1/cx?v=xs-5.0',
+            method: 'POST',
+            headers: { ...authorization, 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+            data: 'question=' + encodeURIComponent(JSON.stringify(questionPayload))
+                + '&u=' + encodeURIComponent(u) + '&model_mode=auto&async=1',
+            timeout: 300000,
+        });
+        if (post.error) return { ok: false, msg: post.error };
+        if (!taskAllowed(task)) return { ok: false, msg: STOPPED };
+
+        let obj;
+        try {
+            obj = JSON.parse(post.response.responseText || '{}');
+            if (obj.code === 202 && obj.data && obj.data.task_id) {
+                const taskId = encodeURIComponent(obj.data.task_id);
+                const deadline = Date.now() + POLL_WINDOW_MS;
+                for (let tries = 0; obj.code === 202 && tries < POLL_LIMIT; tries++) {
+                    const delay = Math.min(3000 + tries * 500, 10000);
+                    const remaining = deadline - Date.now();
+                    if (remaining <= delay) break;
+                    if (!await waitForTask(task, delay)) return { ok: false, msg: STOPPED };
+                    const timeout = Math.min(deadline - Date.now(), 15000);
+                    if (timeout <= 0) break;
+                    const poll = await taskRequest(task, {
+                        url: CONFIG.backendBase + '/api/v1/cx/task?task_id=' + taskId,
+                        method: 'GET',
+                        headers: authorization,
+                        timeout,
+                    });
+                    if (poll.error) return { ok: false, msg: poll.error };
+                    if (!taskAllowed(task)) return { ok: false, msg: STOPPED };
+                    obj = JSON.parse(poll.response.responseText || '{}');
+                }
+            }
+        } catch (e) { return { ok: false, msg: '后台任务响应解析失败' }; }
+        if (obj.code === 202) return { ok: false, msg: '后台任务等待超时，已停止查询' };
+        if (obj.code === 401) return { ok: false, msg: '登录态失效，请重新登录用户中心' };
+        if (obj.code !== 200 || !obj.data) return { ok: false, msg: obj.msg || '未命中' };
+        if (!taskAllowed(task)) return { ok: false, msg: STOPPED };
+        if (obj.data.remainCount !== undefined || obj.data.profile) {
+            const prof = obj.data.profile || {};
+            const old = task.account.profile || {};
+            const isActive = !!(prof.active_member !== undefined ? prof.active_member : old.active_member);
+            task.account.profile = {
+                points_balance: isActive ? null : Number(prof.points_balance !== undefined ? prof.points_balance : obj.data.remainCount),
+                active_member: isActive,
+                member_until: prof.member_until || old.member_until || '',
+            };
+            saveStore();
+            if (loginStatusEl) updateLoginStatus();
+        }
+        return { ok: true, data: obj.data, msg: obj.msg || (obj.data.bank ? '题库命中' : obj.data.cache ? '缓存命中' : 'AI回答') };
     }
 
     /* ======================== 图片转 base64 ======================== */
-    function downloadImageAsDataURL(url) {
-        return new Promise((resolve) => {
-            GM_xmlhttpRequest({
-                url,
-                method: 'GET',
-                responseType: 'arraybuffer',
-                timeout: 30000,
-                onload: (res) => {
-                    try {
-                        const bytes = new Uint8Array(res.response);
-                        let binary = '';
-                        const chunk = 0x8000;
-                        for (let i = 0; i < bytes.length; i += chunk) {
-                            binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
-                        }
-                        const type = (res.responseHeaders.match(/content-type:\s*([^\s;\r\n]+)/i) || [])[1] || 'image/jpeg';
-                        resolve('data:' + type + ';base64,' + btoa(binary));
-                    } catch (e) {
-                        resolve(null);
-                    }
-                },
-                onerror: () => resolve(null),
-                ontimeout: () => resolve(null),
-            });
-        });
-    }
-
-    /* ======================== 倍速控制 ======================== */
-    function applySpeed(video, rate) {
-        if (!video) return;
+    async function downloadImageAsDataURL(task, url) {
+        const item = await taskRequest(task, { url, method: 'GET', responseType: 'arraybuffer', timeout: 30000 });
+        if (item.error || !taskAllowed(task)) return null;
         try {
-            if (video.__rateHijacked) restorePlaybackRate(video);
-            video.playbackRate = rate;
-            video.defaultPlaybackRate = rate;
-        } catch (e) { /* ignore */ }
-        hijackPlaybackRate(video);
-        if (video.__vjsPlayer) {
-            try { video.__vjsPlayer.playbackRate(rate); } catch (e) { /* ignore */ }
-        }
-    }
-
-    let speedLockTimer = null;
-    function startSpeedLock(video) {
-        stopSpeedLock();
-        speedLockTimer = setInterval(() => {
-            if (!video || !state.currentVideo) return;
-            try {
-                if (video.__realRate !== store.speed) {
-                    video.__realRate = store.speed;
-                    video.defaultPlaybackRate = store.speed;
-                    try { video.playbackRate = store.speed; } catch (e) {}
-                }
-            } catch (e) { /* ignore */ }
-        }, CONFIG.speedLockInterval);
-    }
-    function stopSpeedLock() {
-        if (speedLockTimer) { clearInterval(speedLockTimer); speedLockTimer = null; }
-    }
-
-    function hijackPlaybackRate(video) {
-        if (video.__rateHijacked) return;
-        video.__rateHijacked = true;
-        video.__realRate = store.speed;
-        try {
-            const desc = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate');
-            Object.defineProperty(video, 'playbackRate', {
-                configurable: true,
-                get: function () { return video.__realRate; },
-                set: function (v) {
-                    const numV = Number(v);
-                    if (isNaN(numV)) return;
-                    if (numV !== store.speed) {
-                        log('🛡️ 网页想修改倍速，已保持为', store.speed + 'x');
-                        if (desc && desc.set) desc.set.call(video, store.speed);
-                        video.__realRate = store.speed;
-                        return;
-                    }
-                    if (desc && desc.set) desc.set.call(video, numV);
-                    video.__realRate = numV;
-                }
-            });
-        } catch (e) {
-            log('⚠️ 倍速锁定遇到小问题，已自动改用备用方式', e);
-        }
-    }
-
-    function restorePlaybackRate(video) {
-        if (!video.__rateHijacked) return;
-        try { delete video.playbackRate; } catch (e) { /* ignore */ }
-        video.__rateHijacked = false;
-    }
-
-    /* ======================== 拦截 pause ======================== */
-    function hijackPause(video) {
-        if (video.__pauseHijacked) return;
-        video.__pauseHijacked = true;
-        const originalPause = video.pause.bind(video);
-        video.__originalPause = originalPause;
-        video.pause = function () {
-            if (store.autoPlay && !video.ended && !video.__userPaused) {
-                log('🛡️ 网页想暂停视频，已拦截，继续播放');
-                return;
+            const res = item.response;
+            const bytes = new Uint8Array(res.response);
+            let binary = '';
+            const chunk = 0x8000;
+            for (let i = 0; i < bytes.length; i += chunk) {
+                binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
             }
-            return originalPause();
-        };
-        video.addEventListener('click', () => {
-            video.__userPaused = video.paused;
-        });
+            const type = (res.responseHeaders.match(/content-type:\s*([^\s;\r\n]+)/i) || [])[1] || 'image/jpeg';
+            return 'data:' + type + ';base64,' + btoa(binary);
+        } catch (e) { return null; }
     }
 
-    /* ======================== 自动播放 ======================== */
-    function autoPlayVideo(video, fromUserGesture) {
-        if (!video || !store.autoPlay) return;
-        let retryCount = 0;
-        const allowSound = fromUserGesture || store.autoMute === false;
-        function attemptPlay() {
-            if (!store.autoPlay || !video || video.ended) return;
-            if (retryCount >= CONFIG.playRetryMax) {
-                log('⚠️ 自动播放多次失败，请在页面上手动点击一次播放按钮');
-                statusEl && (statusEl.textContent = '请手动点击播放一次');
-                return;
-            }
-            retryCount++;
-            log(`▶️ 自动播放尝试 #${retryCount}（共 ${CONFIG.playRetryMax} 次）`);
-            if (!video.src && !video.currentSrc) {
-                log('⏳ 视频还在加载中，稍等一下...');
-                return;
-            }
-            video.muted = !allowSound;
-            video.volume = allowSound ? 1 : 0;
-            const doPlay = (target) => {
-                const p = target.play();
-                return p || Promise.reject(new Error('no promise'));
-            };
-            doPlay(video)
-                .then(() => {
-                    log('✅ 自动播放成功' + (allowSound ? '(带声)' : '(静音)'));
-                    setTimeout(() => {
-                        if (allowSound) { video.muted = false; video.volume = 1; }
-                    }, 500);
-                    applySpeed(video, store.speed);
-                    updateUI();
-                })
-                .catch((e) => {
-                    log(`❌ 浏览器阻止了自动播放，正在尝试其他方式...`);
-                    if (video.__vjsPlayer) {
-                        try {
-                            video.__vjsPlayer.play().then(() => {
-                                log('✅ 自动播放成功' + (allowSound ? '(带声)' : '(静音)'));
-                                applySpeed(video, store.speed);
-                                updateUI();
-                            }).catch(() => { fallbackMuted(); });
-                            return;
-                        } catch (err) { /* ignore */ }
-                    }
-                    fallbackMuted();
-                });
-            function fallbackMuted() {
-                if (!allowSound) { setTimeout(attemptPlay, CONFIG.playRetryDelay); return; }
-                video.muted = true;
-                video.volume = 0;
-                const p = (video.__vjsPlayer ? video.__vjsPlayer.play() : video.play());
-                if (p && p.then) {
-                    p.then(() => log('✅ 静音播放成功'))
-                     .catch(() => { log('静音播放也失败，等待用户交互后重试'); setTimeout(attemptPlay, CONFIG.playRetryDelay); });
-                } else {
-                    setTimeout(attemptPlay, CONFIG.playRetryDelay);
-                }
-            }
-        }
-        const events = ['loadedmetadata', 'loadeddata', 'canplay', 'canplaythrough', 'durationchange'];
-        const handler = (e) => {
-            if (store.autoPlay && video.paused) { log('▶️ 视频已就绪，自动开始播放'); attemptPlay(); }
-        };
-        events.forEach(evt => video.addEventListener(evt, handler));
-        attemptPlay();
-        const retryTimer = setInterval(() => {
-            if (video.ended || !store.autoPlay) { clearInterval(retryTimer); return; }
-            if (video.paused && video.readyState >= 2) { attemptPlay(); }
-            else if (!video.paused) { clearInterval(retryTimer); }
-        }, CONFIG.playRetryDelay);
-    }
+    let videoObserver = null;
+    let videoScanTimer = null;
+    let videoUiTimer = null;
+    let stopVideoRecord = null;
+    let videoRecord = null;
 
-    /* ======================== 绑定视频 ======================== */
-    function getVjsPlayer(video) {
-        try {
-            if (window.videojs) {
-                const id = (video.id || '').replace(/_html5_api$/, '');
-                if (window.videojs.getPlayer) {
-                    const p = window.videojs.getPlayer(id);
-                    if (p) return p;
-                }
-                const players = window.videojs.getAllPlayers ? window.videojs.getAllPlayers() : [];
-                for (const p of players) {
-                    try {
-                        if (p.tech_ && p.tech_.el && p.tech_.el() === video) return p;
-                        if (p.el && p.el() && p.el().contains(video)) return p;
-                    } catch (e) { /* ignore */ }
-                }
-            }
-        } catch (e) { /* ignore */ }
-        return null;
+    function unbindVideo() {
+        if (stopVideoRecord) stopVideoRecord();
+        stopVideoRecord = null;
+        videoRecord = null;
+        state.currentVideo = null;
     }
 
     function bindVideo(video) {
-        if (video.__bound) return;
-        video.__bound = true;
+        if (!store.tasks.video || video === state.currentVideo) return;
+        unbindVideo();
         state.currentVideo = video;
-        video.__vjsPlayer = getVjsPlayer(video);
-        video.__record = ensureRecord(video);
-        log('🎬 发现视频，开始接管', video.__vjsPlayer ? '' : '', `时长=${video.duration ? formatDuration(video.duration) : '未知'}`);
-        video.autoplay = true;
-        video.preload = 'auto';
-        hijackPause(video);
-        hijackPlaybackRate(video);
-        applySpeed(video, store.speed);
-        startSpeedLock(video);
-        if (store.autoPlay) autoPlayVideo(video);
-        video.addEventListener('pause', () => {
-            if (store.autoPlay && !video.ended && !video.__userPaused) {
-                log('🔄 视频被暂停了，马上自动恢复播放');
-                setTimeout(() => {
-                    if (store.autoPlay && !video.ended) {
-                        video.muted = true;
-                        video.play().catch(() => {});
-                    }
-                }, 800);
-            }
-        });
-        video.addEventListener('ended', () => {
-            log('🏁 视频播放结束');
-            if (video.__record) {
-                video.__record.done = true;
-                saveRecords();
-                renderRecordPanel();
-            }
-            if (store.autoNext) gotoNextCourseware();
-        });
-        video.addEventListener('ratechange', () => {
-            if (video.__realRate !== store.speed) {
-                log('🔁 网页改了播放速度，已自动改回', store.speed + 'x');
-                applySpeed(video, store.speed);
-            }
-        });
+        const onEnded = () => {
+            if (!store.tasks.video || state.currentVideo !== video || !videoRecord) return;
+            videoRecord.done = true;
+            saveRecords();
+            renderRecordPanel();
+            updateUI();
+        };
+        video.addEventListener('ended', onEnded);
+        stopVideoRecord = () => video.removeEventListener('ended', onEnded);
         updateUI();
-    }
-
-    /* ======================== 自动下一节 ======================== */
-    function gotoNextCourseware() {
-        log('🔜 视频播完了，正在自动进入下一节...');
-        const nextTexts = ['下一节', '下一个', '下一页', '下一章', 'next', 'Next', '继续学习'];
-        const allClickable = document.querySelectorAll('button, a, [role="button"], [class*="next"], [class*="Next"]');
-        for (const btn of allClickable) {
-            const text = (btn.textContent || '').trim();
-            if (text && nextTexts.some(t => text.includes(t))) {
-                log('📍 找到"下一节"按钮，自动点击:', text);
-                btn.click();
-                return;
-            }
-        }
-        const outlineItems = document.querySelectorAll(
-            '[class*="courseware"] li, [class*="chapter"] li, [class*="lesson"] li, [class*="catalog"] li, [class*="tree"] li, [class*="outline"] li, [class*="menu-item"], [class*="node"]'
-        );
-        let foundCurrent = false;
-        for (const item of outlineItems) {
-            if (foundCurrent) {
-                log('📍 从课程目录中点击下一项:', item.textContent?.trim()?.substring(0, 20));
-                item.click();
-                return;
-            }
-            if (item.classList.contains('active') || item.classList.contains('current') ||
-                item.getAttribute('aria-current') === 'page' ||
-                item.querySelector('.active, .current, [class*="active"], [class*="current"]')) {
-                foundCurrent = true;
-            }
-        }
-        log('⌨️ 没找到"下一节"按钮，尝试用键盘切换');
-        document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', keyCode: 39, bubbles: true }));
     }
 
     /* ======================== 考试自动答题 ======================== */
@@ -774,24 +595,20 @@
         return seg.slice(0, 24);
     }
 
-    async function answerExamQuestion(q, index) {
+    async function answerExamQuestion(task, q) {
         let payload = { question: q.stemText || q.title, type: q.type || (q.isJudge ? 'judge' : 'single') };
         if (q.opts.length) payload.options = q.opts.map(o => o.text);
         const dataURLs = [];
         for (const src of q.imgSrcs) {
-            const dataUrl = await downloadImageAsDataURL(src);
+            if (!taskAllowed(task)) return { ok: false, msg: STOPPED };
+            const dataUrl = await downloadImageAsDataURL(task, src);
             if (dataUrl) dataURLs.push(dataUrl);
         }
         if (dataURLs.length) payload.images = dataURLs;
         if (!q.stemText && !dataURLs.length) return { ok: false, msg: '题目为空' };
         log(`📝 [${q.num}题] 调后端获取答案...`);
-        let res = await callAnswer(payload, { u: store.account.username || '' });
-        if (!res.ok && /超时|无法连接|未命中|响应解析/.test(res.msg || '')) {
-            log(`⚠️ [${q.num}题] ${res.msg}，3秒后自动重试...`);
-            await new Promise(r => setTimeout(r, 3000));
-            res = await callAnswer(payload, { u: store.account.username || '' });
-            if (res.ok) log(`✅ [${q.num}题] 重试成功`);
-        }
+        const res = await callAnswer(task, payload, { u: task.account.username || '' });
+        if (!taskAllowed(task)) return { ok: false, msg: STOPPED };
         if (!res.ok) return res;
         return { ok: true, answer: res.data.answer, model: res.data.model, msg: res.msg || '' };
     }
@@ -843,7 +660,7 @@
         return Object.keys(map).length ? map : null;
     }
 
-    async function answerImagePages() {
+    async function answerImagePages(task) {
         const pages = extractImagePages();
         if (!pages.length) return false;
         log(`🖼️ 检测到整页图片型试卷，共 ${pages.length} 张整页图，开始识别...`);
@@ -851,7 +668,7 @@
         for (let i = 0; i < 10; i++) {
             items = getExamQuestions();
             if (items.length) break;
-            await new Promise(r => setTimeout(r, 1000));
+            if (!await waitForTask(task, 1000)) return;
         }
         if (!items.length) {
             log('⚠️ 图片已找到但题目选项未渲染');
@@ -862,7 +679,8 @@
         let filledCount = 0;
         for (let p = 0; p < pages.length; p++) {
             log(`🖼️ [第${p + 1}/${pages.length}张图] 下载并识别...`);
-            const dataUrl = await downloadImageAsDataURL(pages[p]);
+            if (!taskAllowed(task)) return;
+            const dataUrl = await downloadImageAsDataURL(task, pages[p]);
             if (!dataUrl) { log(`❌ 第${p + 1}张图下载失败`); continue; }
             const payload = {
                 question: '请识别这张试卷图片中的全部题目（题干、选项），并按题号逐题给出答案。只输出 JSON 数组，格式：[{"num":1,"answer":"A"},{"num":2,"answer":"B,C"},...]。判断题用"正确"或"错误"。不要输出其他任何内容。',
@@ -871,55 +689,55 @@
                 platform: 'jxrtvu-exam-image',
                 refer: location.href,
             };
-            const res = await callAnswer(payload, { u: store.account.username || '' });
+            const res = await callAnswer(task, payload, { u: task.account.username || '' });
+            if (!taskAllowed(task)) return;
             if (!res.ok) { log(`❌ 第${p + 1}张图识别失败: ${res.msg}`); continue; }
             const answers = parseImagePageAnswers(res.data.answer);
             if (!answers) { log(`⚠️ 第${p + 1}张图返回无法解析: ${String(res.data.answer).slice(0, 120)}`); continue; }
             const nums = Object.keys(answers).map(Number);
             log(`✅ 第${p + 1}张图识别出 ${nums.length} 题答案 (${res.msg})`);
             for (const num of nums) {
+                if (!taskAllowed(task)) return;
                 const q = byNum[num];
                 if (!q) { log(`⚠️ 题${num}未在页面中找到选项，跳过`); continue; }
                 const ok = fillExamAnswer(q, answers[num]);
                 if (ok) filledCount++;
                 log(`${ok ? '✅' : '⚠️'} [${num}题] ${ok ? '已填写' : '未能填写'} 答案=${formatAnswerForLog(answers[num]) || answers[num]}`);
-                await new Promise(r => setTimeout(r, 800));
+                if (!await waitForTask(task, 800)) return;
             }
-            await new Promise(r => setTimeout(r, 1500));
+            if (!await waitForTask(task, 1500)) return;
         }
         log(`🏁 整页图片答题完成，共填写 ${filledCount} 题`);
         return filledCount > 0;
     }
 
-    async function runExamAutoAnswer() {
-        if (state.examStarted) return;
-        state.examStarted = true;
+    async function runExamAutoAnswer(task) {
+        if (!taskAllowed(task)) return;
         log('📖 检测到考试页面，开始自动答题');
         if (extractImagePages().length) {
-            const ok = await answerImagePages();
-            state.examStarted = false;
-            if (ok && store.tasks.examAutoSubmit) {
-                setTimeout(() => { trySubmitExam(); }, 2000);
-            }
+            await answerImagePages(task);
+            if (!taskAllowed(task)) return;
+            log('请在原页面检查并手动交卷');
             return;
         }
         for (let i = 0; i < 10; i++) {
             const qs = getExamQuestions();
             if (qs.length >= 1) break;
-            await new Promise(r => setTimeout(r, 1000));
+            if (!await waitForTask(task, 1000)) return;
         }
         const questions = getExamQuestions();
         if (!questions.length) {
             log('⚠️ 未解析到题目，可能是整页图片型试卷，跳过');
-            state.examStarted = false;
             return;
         }
         log(`🔍 解析到 ${questions.length} 道题 (${questions[0].mode === 'A' ? '文本结构' : '图片结构'})`);
         for (let i = 0; i < questions.length; i++) {
+            if (!taskAllowed(task)) return;
             const q = questions[i];
             const answered = q.isJudge ? q.opts.some(o => o.checked) : q.opts.some(o => o.checked);
             if (answered) continue;
-            const res = await answerExamQuestion(q, i);
+            const res = await answerExamQuestion(task, q);
+            if (!taskAllowed(task)) return;
             if (!res.ok) {
                 log(`❌ [${q.num}题] 获取失败: ${res.msg}`);
                 continue;
@@ -928,39 +746,15 @@
             const ansShow = formatAnswerForLog(res.answer);
             const hit = res.msg && /命中/.test(res.msg) ? ` ${res.msg}` : '';
             log(`${ok ? '✅' : '⚠️'} [${q.num}题] ${ok ? '已填写' : '未能填写'} 答案=${ansShow || '?'}${hit}`);
-            await new Promise(r => setTimeout(r, 1500));
+            if (!await waitForTask(task, 1500)) return;
         }
-        state.examStarted = false;
-        log('🏁 考试自动答题完成');
-        if (store.tasks.examAutoSubmit) {
-            setTimeout(() => { trySubmitExam(); }, 2000);
-        }
-    }
-
-    function trySubmitExam() {
-        const links = document.querySelectorAll('a, button');
-        for (const el of links) {
-            const t = (el.textContent || '').trim();
-            if (t === '交卷') {
-                log('📤 自动点击交卷');
-                el.click();
-                setTimeout(() => {
-                    document.querySelectorAll('button').forEach(b => {
-                        const bt = (b.textContent || '').trim();
-                        if (bt === '交卷') b.click();
-                    });
-                }, 1000);
-                return;
-            }
-        }
+        log('本轮已结束，请在原页面检查并手动交卷');
     }
 
     function setupExamWatcher() {
         setInterval(() => {
             if (!store.tasks.exam) return;
-            if (isExamPage() && !state.examStarted) {
-                runExamAutoAnswer();
-            }
+            if (isExamPage()) runTaskOnce('exam', runExamAutoAnswer);
         }, 3000);
     }
 
@@ -988,11 +782,13 @@
         return questions;
     }
 
-    async function runWorkAutoAnswer() {
+    async function runWorkAutoAnswer(task) {
+        if (!taskAllowed(task)) return;
         const questions = extractWorkQuestions();
         if (!questions.length) return;
         log(`📝 检测到作业/测验 ${questions.length} 个题目容器`);
         for (let i = 0; i < questions.length; i++) {
+            if (!taskAllowed(task)) return;
             const q = questions[i];
             const opts = q.opts;
             if (!opts.length) continue;
@@ -1000,7 +796,8 @@
             if (already) continue;
             log(`📝 作业第${i + 1}题 调后端...`);
             const payload = { question: q.text.slice(0, 300), options: opts.map(o => o.text), type: 'single' };
-            const res = await callAnswer(payload, { u: store.account.username || '' });
+            const res = await callAnswer(task, payload, { u: task.account.username || '' });
+            if (!taskAllowed(task)) return;
             if (!res.ok) { log(`❌ 作业第${i + 1}题失败: ${res.msg}`); continue; }
             const answer = String(res.data.answer || '').trim();
             const letters = answer.match(/[A-E]/gi) || [];
@@ -1015,7 +812,7 @@
                 }
             });
             log(`${clicked ? '✅' : '⚠️'} 作业第${i + 1}题 已处理 (${res.msg})`);
-            await new Promise(r => setTimeout(r, 1500));
+            if (!await waitForTask(task, 1500)) return;
         }
     }
 
@@ -1023,7 +820,7 @@
         setInterval(() => {
             if (!store.tasks.quiz) return;
             if (/work|homework|quiz|test|作业|测验/.test(location.href)) {
-                runWorkAutoAnswer();
+                if (!isExamPage()) runTaskOnce('quiz', runWorkAutoAnswer);
             }
         }, 5000);
     }
@@ -1045,18 +842,16 @@
 
     function scanForVideos() {
         if (!store.tasks.video) return;
-        let videos = findVideosInShadow(document);
+        const videos = findVideosInShadow(document);
         document.querySelectorAll('iframe').forEach((iframe) => {
             try {
                 const iframeVideos = findVideosInShadow(iframe.contentDocument);
                 iframeVideos.forEach(v => { if (!videos.includes(v)) videos.push(v); });
             } catch (e) { /* 跨域 */ }
         });
-        if (videos.length > 0) {
-            videos.forEach(bindVideo);
-            if (!state.currentVideo || !document.contains(state.currentVideo)) {
-                state.currentVideo = videos[videos.length - 1];
-            }
+        if (videos.length && !videos.includes(state.currentVideo)) bindVideo(videos[0]);
+        if (!videos.length && state.currentVideo) {
+            unbindVideo();
             updateUI();
         }
     }
@@ -1067,12 +862,9 @@
         const check = () => {
             if (location.href !== lastUrl) {
                 lastUrl = location.href;
-                log('🔀 页面已切换，正在重新检测视频...');
-                state.currentVideo = null;
-                stopSpeedLock();
-                setTimeout(scanForVideos, 1500);
-                setTimeout(scanForVideos, 3000);
-                setTimeout(scanForVideos, 5000);
+                stopTasks();
+                unbindVideo();
+                scanForVideos();
             }
         };
         window.addEventListener('hashchange', check);
@@ -1089,60 +881,141 @@
         };
     }
 
-    /* ======================== MutationObserver ======================== */
-    function setupGlobalObserver() {
-        const observer = new MutationObserver((mutations) => {
+    function startVideoMonitoring() {
+        if (!store.tasks.video || videoObserver) return;
+        videoObserver = new MutationObserver((mutations) => {
+            if (!store.tasks.video) return;
+            if (mutations.some(m => [...m.addedNodes, ...m.removedNodes].some(n =>
+                n.nodeType === 1 && (n.tagName === 'VIDEO' || n.tagName === 'IFRAME' || n.querySelector?.('video,iframe'))))) {
+                scanForVideos();
+            }
+        });
+        videoObserver.observe(document.documentElement, { childList: true, subtree: true });
+        videoScanTimer = setInterval(scanForVideos, CONFIG.retryInterval);
+        videoUiTimer = setInterval(() => {
+            const video = state.currentVideo;
+            if (!store.tasks.video || !video) return;
+            if (!video.paused && !video.ended) {
+                if (!videoRecord) videoRecord = ensureRecord(video);
+                videoRecord.watched += 1;
+                videoRecord.lastSeen = Date.now();
+                saveRecords();
+            }
+            updateUI();
+        }, 1000);
+        scanForVideos();
+    }
+
+    function stopVideoMonitoring() {
+        if (videoObserver) videoObserver.disconnect();
+        videoObserver = null;
+        clearInterval(videoScanTimer);
+        clearInterval(videoUiTimer);
+        videoScanTimer = videoUiTimer = null;
+        unbindVideo();
+        updateUI();
+    }
+
+    /* ======================== 原生视频静音 ======================== */
+    const playbackMuteOwners = new Map();
+    let playbackMuteHandled = new WeakSet();
+    let playbackMuteObserver = null;
+    let playbackMuteActive = false;
+
+    function supportsPlaybackMute() {
+        return window.top === window;
+    }
+
+    function releasePlaybackMute(video, restore) {
+        const owner = playbackMuteOwners.get(video);
+        if (!owner) return;
+        playbackMuteOwners.delete(video);
+        video.removeEventListener('volumechange', owner.onVolumeChange);
+        if (!restore) return;
+        // 只还原本脚本设置的 muted，不重置用户的音量或播放状态。
+        playbackMuteHandled.delete(video);
+        if (video.muted) video.muted = false;
+    }
+
+    function mutePlayingVideo(video) {
+        if (!playbackMuteActive || !store.mutePlayback || video?.tagName !== 'VIDEO' ||
+            video.ownerDocument !== document || !video.isConnected || video.paused || video.ended ||
+            playbackMuteHandled.has(video) || !video.getClientRects().length) return;
+        const visibility = getComputedStyle(video).visibility;
+        if (visibility === 'hidden' || visibility === 'collapse') return;
+        playbackMuteHandled.add(video);
+        if (video.muted) return; // 本来就静音，不取得所有权。
+        const owner = { expectedMuteEvent: true, volume: video.volume };
+        owner.onVolumeChange = () => {
+            if (playbackMuteOwners.get(video) !== owner) return;
+            if (!video.muted) {
+                // 用户或播放器已经取消静音，不再强制恢复。
+                releasePlaybackMute(video, false);
+            } else if (video.volume !== owner.volume) {
+                // 用户调整音量不影响对 muted 的记录，也不回写音量。
+                owner.volume = video.volume;
+            } else if (owner.expectedMuteEvent) {
+                owner.expectedMuteEvent = false;
+            } else {
+                // 有额外的静音状态事件，不能假定仍拥有当前状态。
+                releasePlaybackMute(video, false);
+            }
+        };
+        playbackMuteOwners.set(video, owner);
+        video.addEventListener('volumechange', owner.onVolumeChange);
+        try { video.muted = true; }
+        catch (e) { releasePlaybackMute(video, false); }
+    }
+
+    function onNativeVideoPlay(event) {
+        mutePlayingVideo(event.target);
+    }
+
+    function startPlaybackMute() {
+        if (!store.mutePlayback || playbackMuteActive || !supportsPlaybackMute()) return;
+        playbackMuteActive = true;
+        document.addEventListener('play', onNativeVideoPlay, true);
+        playbackMuteObserver = new MutationObserver((mutations) => {
+            if (!playbackMuteActive || !store.mutePlayback) return;
             for (const mutation of mutations) {
-                for (const node of mutation.addedNodes) {
-                    if (node.nodeType !== 1) continue;
-                    if (node.tagName === 'VIDEO') {
-                        bindVideo(node);
-                    } else if (node.querySelector) {
-                        try {
-                            const vids = node.querySelectorAll('video');
-                            vids.forEach(v => { if (!v.__bound) bindVideo(v); });
-                        } catch (e) { /* ignore */ }
+                if (mutation.removedNodes.length) {
+                    for (const video of playbackMuteOwners.keys()) {
+                        if (!video.isConnected || video.ownerDocument !== document) releasePlaybackMute(video, true);
                     }
                 }
-            }
-        });
-        const start = () => {
-            observer.observe(document.documentElement, { childList: true, subtree: true });
-            log('✅ 视频自动检测已开启，持续监测页面变化');
-        };
-        if (document.documentElement) start();
-        else document.addEventListener('DOMContentLoaded', start);
-    }
-
-    /* ======================== Page Visibility ======================== */
-    function setupVisibilityHandler() {
-        document.addEventListener('visibilitychange', () => {
-            if (!document.hidden && store.autoPlay && state.currentVideo) {
-                if (state.currentVideo.paused && !state.currentVideo.ended) {
-                    log('🔄 回到页面了，恢复播放');
-                    state.currentVideo.__userPaused = false;
-                    state.currentVideo.muted = true;
-                    state.currentVideo.play().catch(() => {});
+                for (const node of mutation.addedNodes) {
+                    if (node.nodeType !== 1) continue;
+                    if (node.tagName === 'VIDEO') mutePlayingVideo(node);
+                    else node.querySelectorAll?.('video').forEach(mutePlayingVideo);
                 }
             }
         });
+        playbackMuteObserver.observe(document.documentElement, { childList: true, subtree: true });
+        document.querySelectorAll('video').forEach(mutePlayingVideo);
     }
 
-    /* ======================== 用户交互解锁 ======================== */
-    function setupUserInteractionUnlock() {
-        const unlock = () => {
-            if (store.autoPlay && state.currentVideo && state.currentVideo.paused) {
-                log('✅ 检测到你的操作，开始播放');
-                state.currentVideo.play().catch(() => {});
-            }
-        };
-        document.addEventListener('click', unlock, { once: false });
-        document.addEventListener('keydown', unlock, { once: false });
+    function stopPlaybackMute() {
+        if (!playbackMuteActive) return;
+        playbackMuteActive = false;
+        document.removeEventListener('play', onNativeVideoPlay, true);
+        playbackMuteObserver.disconnect();
+        playbackMuteObserver = null;
+        for (const video of playbackMuteOwners.keys()) releasePlaybackMute(video, true);
+    }
+
+    function onPlaybackMuteChange(event) {
+        if (!supportsPlaybackMute()) return;
+        const enabled = event.currentTarget.checked === true;
+        if (store.mutePlayback === enabled) return;
+        store.mutePlayback = enabled;
+        playbackMuteHandled = new WeakSet();
+        saveStore();
+        if (enabled) startPlaybackMute();
+        else stopPlaybackMute();
     }
 
     /* ======================== UI ======================== */
     let panelEl = null;
-    let speedDisplayEl = null;
     let statusEl = null;
     let homeTitleEl = null;
     let logListEl = null;
@@ -1247,18 +1120,9 @@
                 .olvh-section { margin-bottom: 10px; }
                 .olvh-section:last-child { margin-bottom: 0; }
                 .olvh-label { color: #666; font-size: 11px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center; }
-                .olvh-speed-value { font-weight: 700; color: #4CAF50; font-size: 14px; }
-                .olvh-speed-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
-                .olvh-speed-btn {
                     padding: 5px 0; border: 1px solid #ddd; background: #f9f9f9; border-radius: 4px;
                     cursor: pointer; text-align: center; font-size: 12px; color: #333; transition: all 0.15s;
                 }
-                .olvh-speed-btn:hover { background: #e8f5e9; border-color: #4CAF50; }
-                .olvh-speed-btn.active { background: #4CAF50; color: #fff; border-color: #4CAF50; font-weight: 600; }
-                .olvh-custom-speed { display: flex; gap: 4px; margin-top: 4px; }
-                .olvh-custom-speed input { flex: 1; padding: 4px 6px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; outline: none; width: 0; }
-                .olvh-custom-speed input:focus { border-color: #4CAF50; }
-                .olvh-custom-speed button { padding: 4px 10px; background: #4CAF50; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; }
                 .olvh-toggle-row { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; }
                 .olvh-toggle-row span { color: #555; }
                 .olvh-switch { position: relative; width: 36px; height: 20px; background: #ccc; border-radius: 10px; cursor: pointer; transition: background 0.2s; }
@@ -1270,11 +1134,9 @@
                 .olvh-status .dot.green { background: #4CAF50; }
                 .olvh-status .dot.gray { background: #ccc; }
                 .olvh-status .dot.red { background: #f44336; }
-                .olvh-force-btn {
                     width: 100%; padding: 6px; margin-top: 6px; background: #ff9800; color: #fff;
                     border: none; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: 600;
                 }
-                .olvh-force-btn:hover { background: #f57c00; }
                 .olvh-log-list { font-family: Consolas, Monaco, monospace; font-size: 11px; line-height: 1.6; color: #444; }
                 .olvh-log-item { padding: 2px 0; border-bottom: 1px dashed #f0f0f0; word-break: break-all; }
                 .olvh-log-item .t { color: #aaa; margin-right: 4px; }
@@ -1334,7 +1196,6 @@
                             <span class="dot gray" id="olvh-status-dot"></span>
                             <span id="olvh-status-text">等待检测视频...</span>
                         </div>
-                        <button class="olvh-force-btn" id="olvh-force-play">▶ 强制播放</button>
                     </div>
                 </div>
                 <div class="olvh-page" id="olvh-page-quiz">
@@ -1352,10 +1213,10 @@
                             </div>
                             <div class="olvh-task-desc">进入作业/测验页自动填写答案</div>
                             <div class="olvh-toggle-row">
-                                <span>🎬 视频自动处理</span>
+                                <span>🎬 视频状态与本地记录</span>
                                 <div class="olvh-switch ${store.tasks.video ? 'on' : ''}" id="olvh-task-video"></div>
                             </div>
-                            <div class="olvh-task-desc">自动播放、倍速、自动下一节</div>
+                            <div class="olvh-task-desc">只读取原播放器的状态，不更改播放、音量或进度</div>
                         </div>
                         <div class="olvh-hint">勾选的任务才会执行，未勾选则跳过。</div>
                     </div>
@@ -1374,42 +1235,19 @@
                 </div>
                 <div class="olvh-page" id="olvh-page-settings">
                     <div class="olvh-section">
-                        <div class="olvh-label">
-                            <span>视频倍数</span>
-                            <span class="olvh-speed-value" id="olvh-speed-display">${store.speed}x</span>
-                        </div>
-                        <div class="olvh-speed-grid" id="olvh-speed-grid">
-                            ${SPEED_PRESETS.map(s => `<div class="olvh-speed-btn ${s === store.speed ? 'active' : ''}" data-speed="${s}">${s}x</div>`).join('')}
-                        </div>
-                        <div class="olvh-custom-speed">
-                            <input type="number" id="olvh-custom-input" placeholder="自定义" min="0.1" max="16" step="0.1">
-                            <button id="olvh-custom-btn">设置</button>
-                        </div>
-                    </div>
-                    <div class="olvh-section">
-                        <div class="olvh-toggle-row">
-                            <span>自动播放</span>
-                            <div class="olvh-switch ${store.autoPlay ? 'on' : ''}" id="olvh-autoplay-switch"></div>
-                        </div>
-                        <div class="olvh-toggle-row">
+                        <div class="olvh-title-row">视频与学习</div>
+                        <label class="olvh-toggle-row" for="olvh-mute-playback">
                             <span>静音播放</span>
-                            <div class="olvh-switch ${store.autoMute ? 'on' : ''}" id="olvh-mute-switch"></div>
-                        </div>
-                        <div class="olvh-toggle-row">
-                            <span>自动下一节</span>
-                            <div class="olvh-switch ${store.autoNext ? 'on' : ''}" id="olvh-autonext-switch"></div>
-                        </div>
-                        <div class="olvh-toggle-row">
-                            <span>考试自动交卷</span>
-                            <div class="olvh-switch ${store.tasks.examAutoSubmit ? 'on' : ''}" id="olvh-autosubmit-switch"></div>
-                        </div>
+                            <input type="checkbox" id="olvh-mute-playback" aria-describedby="olvh-mute-playback-help" ${store.mutePlayback ? 'checked' : ''} ${supportsPlaybackMute() ? '' : 'disabled'}>
+                        </label>
+                        <div class="olvh-task-desc" id="olvh-mute-playback-help">只在你播放时静音，不会自动播放或切章；仅支持当前页面可访问的原生视频，不操作内嵌播放器。</div>
+                        <div class="olvh-hint">播放、音量与倍速请使用页面原播放器。脚本不会交卷，请自行检查后在原页面手动交卷。</div>
                     </div>
                 </div>
             </div>
         `;
         document.body.appendChild(panelEl);
 
-        speedDisplayEl = document.getElementById('olvh-speed-display');
         statusEl = document.getElementById('olvh-status-text');
         homeTitleEl = document.getElementById('olvh-home-title');
         logListEl = document.getElementById('olvh-log-list');
@@ -1434,22 +1272,6 @@
         document.querySelectorAll('.olvh-tab').forEach(tab => {
             tab.addEventListener('click', () => switchPage(tab.dataset.page));
         });
-
-        document.getElementById('olvh-speed-grid').addEventListener('click', (e) => {
-            const btn = e.target.closest('.olvh-speed-btn');
-            if (!btn) return;
-            setSpeed(parseFloat(btn.dataset.speed));
-        });
-
-        const customInput = document.getElementById('olvh-custom-input');
-        const customBtn = document.getElementById('olvh-custom-btn');
-        const applyCustom = () => {
-            const val = parseFloat(customInput.value);
-            if (val > 0 && val <= 16) setSpeed(val);
-            else { customInput.value = ''; customInput.placeholder = '0.1~16'; }
-        };
-        customBtn.addEventListener('click', applyCustom);
-        customInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') applyCustom(); });
 
         // 登录
         const loginBtn = document.getElementById('olvh-login-btn');
@@ -1477,6 +1299,7 @@
         loginBtn.addEventListener('click', doLogin);
         pwdInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') doLogin(); });
         document.getElementById('olvh-logout-btn').addEventListener('click', () => {
+            stopTasks();
             store.account = { username: '', token: '', scriptKey: '' };
             saveStore();
             document.getElementById('olvh-logout-btn').style.display = 'none';
@@ -1490,6 +1313,12 @@
             if (!el) return;
             el.addEventListener('click', () => {
                 store.tasks[key] = !store.tasks[key];
+                if (key === 'video') {
+                    if (store.tasks.video) startVideoMonitoring();
+                    else stopVideoMonitoring();
+                } else if (!store.tasks[key]) {
+                    stopTask(key);
+                }
                 el.classList.toggle('on', store.tasks[key]);
                 saveStore();
                 log(logText, store.tasks[key] ? '开启' : '关闭');
@@ -1497,40 +1326,8 @@
         };
         bindSwitch('olvh-task-exam', 'exam', '考试自动答题');
         bindSwitch('olvh-task-quiz', 'quiz', '作业/测验自动答题');
-        bindSwitch('olvh-task-video', 'video', '视频自动处理');
-
-        document.getElementById('olvh-autoplay-switch').addEventListener('click', function () {
-            store.autoPlay = !store.autoPlay;
-            saveStore();
-            this.classList.toggle('on', store.autoPlay);
-            if (store.autoPlay && state.currentVideo) {
-                state.currentVideo.__userPaused = false;
-                autoPlayVideo(state.currentVideo);
-            }
-            log('自动播放:', store.autoPlay);
-        });
-        document.getElementById('olvh-mute-switch').addEventListener('click', function () {
-            store.autoMute = !store.autoMute;
-            saveStore();
-            this.classList.toggle('on', store.autoMute);
-            if (state.currentVideo) {
-                state.currentVideo.muted = store.autoMute;
-                state.currentVideo.volume = store.autoMute ? 0 : 1;
-            }
-            log('静音播放:', store.autoMute);
-        });
-        document.getElementById('olvh-autonext-switch').addEventListener('click', function () {
-            store.autoNext = !store.autoNext;
-            saveStore();
-            this.classList.toggle('on', store.autoNext);
-            log('自动下一节:', store.autoNext);
-        });
-        document.getElementById('olvh-autosubmit-switch').addEventListener('click', function () {
-            store.tasks.examAutoSubmit = !store.tasks.examAutoSubmit;
-            saveStore();
-            this.classList.toggle('on', store.tasks.examAutoSubmit);
-            log('考试自动交卷:', store.tasks.examAutoSubmit);
-        });
+        bindSwitch('olvh-task-video', 'video', '视频状态与本地记录');
+        document.getElementById('olvh-mute-playback').addEventListener('change', onPlaybackMuteChange);
 
         document.getElementById('olvh-log-clear').addEventListener('click', () => {
             logStore.list = [];
@@ -1545,57 +1342,21 @@
             log('学习记录已清空');
         });
 
-        document.getElementById('olvh-force-play').addEventListener('click', () => {
-            log('手动触发强制播放');
-            if (state.currentVideo) {
-                const v = state.currentVideo;
-                v.__userPaused = false;
-                const wantSound = store.autoMute === false;
-                v.muted = !wantSound;
-                v.volume = wantSound ? 1 : 0;
-                const target = v.__vjsPlayer || v;
-                target.play().then(() => {
-                    log('✅ 强制播放成功' + (wantSound ? '(带声)' : '(静音)'));
-                    if (wantSound) setTimeout(() => { v.muted = false; v.volume = 1; }, 400);
-                }).catch(e => {
-                    v.muted = true; v.volume = 0;
-                    v.play().then(() => log('✅ 备用静音播放成功')).catch(err => log('强制播放失败:', err));
-                });
-                applySpeed(v, store.speed);
-            } else {
-                log('未检测到视频，重新扫描...');
-                scanForVideos();
-            }
-        });
-    }
-
-    function setSpeed(rate) {
-        store.speed = rate;
-        saveStore();
-        log('设置倍速:', rate);
-        if (state.currentVideo) {
-            applySpeed(state.currentVideo, rate);
-        }
-        updateUI();
     }
 
     function updateUI() {
         if (!panelEl) return;
-        if (speedDisplayEl) speedDisplayEl.textContent = store.speed + 'x';
-        document.querySelectorAll('.olvh-speed-btn').forEach(btn => {
-            btn.classList.toggle('active', parseFloat(btn.dataset.speed) === store.speed);
-        });
         if (statusEl) {
             const dot = document.getElementById('olvh-status-dot');
             if (state.currentVideo) {
                 const playing = !state.currentVideo.paused;
-                const rate = state.currentVideo.__realRate || store.speed;
+                const rate = state.currentVideo.playbackRate;
                 statusEl.textContent = playing
                     ? `播放中 · ${rate}x · ${Math.round(state.currentVideo.currentTime)}s`
                     : `已检测 · 暂停中 · ${rate}x`;
                 if (dot) dot.className = 'dot ' + (playing ? 'green' : 'red');
             } else {
-                statusEl.textContent = '等待检测视频...';
+                statusEl.textContent = store.tasks.video ? '等待检测视频...' : '视频状态与记录已关闭';
                 if (dot) dot.className = 'dot gray';
             }
         }
@@ -1606,19 +1367,6 @@
                 homeTitleEl.textContent = '尚未检测到视频';
             }
         }
-    }
-
-    function startUIRefresh() {
-        setInterval(() => {
-            if (state.currentVideo) {
-                if (!state.currentVideo.paused && !state.currentVideo.ended && state.currentVideo.__record) {
-                    state.currentVideo.__record.watched += 1;
-                    state.currentVideo.__record.lastSeen = Date.now();
-                    saveRecords();
-                }
-                updateUI();
-            }
-        }, 1000);
     }
 
     function makeDraggable() {
@@ -1650,29 +1398,28 @@
         loadRecords();
         log('江西开放大学-学习助手 v1.0.0 启动');
 
-        setupExamWatcher();
-        setupWorkWatcher();
-        setupGlobalObserver();
-
         const start = () => {
             createPanel();
             watchRouteChange();
-            setupVisibilityHandler();
-            setupUserInteractionUnlock();
-            startUIRefresh();
+            setupExamWatcher();
+            setupWorkWatcher();
+            startVideoMonitoring();
+            startPlaybackMute();
+            window.addEventListener('pagehide', () => {
+                taskPageActive = false;
+                stopTasks();
+                stopVideoMonitoring();
+                stopPlaybackMute();
+            });
+            window.addEventListener('pageshow', () => { taskPageActive = true; });
+            window.addEventListener('pageshow', startVideoMonitoring);
+            window.addEventListener('pageshow', startPlaybackMute);
 
             if (isExamPage()) {
                 log('📖 检测到考试页面');
-                if (store.tasks.exam) runExamAutoAnswer();
+                runTaskOnce('exam', runExamAutoAnswer);
             }
 
-            scanForVideos();
-            setTimeout(scanForVideos, 1500);
-            setTimeout(scanForVideos, 3000);
-            setTimeout(scanForVideos, 5000);
-            setTimeout(scanForVideos, 8000);
-
-            setInterval(scanForVideos, CONFIG.retryInterval);
         };
 
         if (document.body) start();

@@ -2,14 +2,14 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.3.5
+// @version      6.3.6
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
-// @keywords     超星学习通,知到智慧树,学习通,智慧树,免费刷课,自动答题,免费搜题,刷课脚本,网课助手,网课答案,油猴脚本,学神助手,chaoxing,zhihuishu,安全微伴,weiban,weiban.mycourse.cn,mycourse.cn,优学院,ulearning,ulearning.cn,酷学院,coolcollege,coolcollege.cn,pro.coolcollege.cn,网梯,webtrn,webtrn.cn,西安理工大学继续教育,xaut.windf.cn,windf.cn,华医网,华医,91huayi,91huayi.com,举名教育,举名,jumingedu,jumingedu.com,hwonline,hwonline.jumingedu.com,举名教育新版,河南继续医学教育,河南省继续医学教育,河南公需课,河南继续教育公需课,继续医学教育,henanyixue,henanyixue.com,yuancheng,yuancheng.henanyixue.com,公需课,浙江在线开放课程,浙江在线开放课程共享平台,zjooc,zjooc.cn,浙江省高等学校在线开放课程共享平台
-// @description  超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、景德镇 o-learn、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院、酷学院、网梯（西安理工大学继续教育 xaut.windf.cn）、华医网、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
-// @description:zh-CN 超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院（ulearning.cn）、酷学院（coolcollege.cn）、网梯（webtrn.cn，西安理工大学继续教育 xaut.windf.cn）、华医网（91huayi.com）、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
-// @description:en  XS Course Assistant: auto watch, auto answer and free question bank search for Chaoxing, Zhihuishu, U Campus, XuetangX, Webtrn (webtrn.cn), Huayi (91huayi.com), Juming Education (jumingedu.com / hwonline.jumingedu.com), Henan CME (henanyixue.com / yuancheng.henanyixue.com, incl. public courses), Zhejiang Online Open Course (zjooc.cn) and more.
+// @keywords     超星学习通,知到智慧树,学习通,智慧树,免费刷课,自动答题,免费搜题,刷课脚本,网课助手,网课答案,油猴脚本,学神助手,chaoxing,zhihuishu,安全微伴,weiban,weiban.mycourse.cn,mycourse.cn,优学院,ulearning,ulearning.cn,酷学院,coolcollege,coolcollege.cn,pro.coolcollege.cn,网梯,webtrn,webtrn.cn,西安理工大学继续教育,xaut.windf.cn,windf.cn,华医网,华医,91huayi,91huayi.com,举名教育,举名,jumingedu,jumingedu.com,hwonline,hwonline.jumingedu.com,举名教育新版,河南继续医学教育,河南省继续医学教育,河南公需课,河南继续教育公需课,继续医学教育,henanyixue,henanyixue.com,yuancheng,yuancheng.henanyixue.com,公需课,浙江在线开放课程,浙江在线开放课程共享平台,zjooc,zjooc.cn,浙江省高等学校在线开放课程共享平台,湖北继续教育,湖北省专业技术人员继续教育,湖北省专业技术人员继续教育平台,湖北专业技术人员继续教育平台,湖北公需课,湖北继续教育公需课,hubeizj,hubeizj.chinamde.cn,chinamde,chinamde.cn,chinamde.net.cn,hb12333,hbzsgx.hb12333.com,福建开放大学三明学院继续教育,三明学院继续教育,三明继续教育,福建专业技术人员继续教育,smjyxy,smjyxy.cn,px.smjyxy.cn,smzjpx.smjyxy.cn,鲁东大学继续教育,鲁东大学继续教育平台,鲁东继教,cjm.ludong.tv,ludong.tv,武汉科技大学继续教育,武汉科技大学继续教育平台,武汉科技大学继教,武科大继教,cjstudent.wust.edu.cn,wust.edu.cn,弘成,弘成科技,学起Plus,学起,弘成学起Plus,exam.chinaedu.net,chinaedu.net,sccchina.net,ludongcjcdn.sccchina.net,zhichenghz.com,mooc.zhichenghz.com,江苏工程职业技术学院,江苏工程职业技术学院继续教育学院,江苏工程继教,jsgccj,jsgccj.sccchina.net,www.jsgccj.sccchina.net,fjshare.chinaedu.net,rspcourse.chinaedu.net,呼伦贝尔继续教育,呼伦贝尔专业技术人员继续教育,呼伦贝尔市专业技术人员继续教育,呼伦贝尔公需课,hlbe.chinahrt.cn,chinahrt,chinahrt.cn,四川干部网络学院,四川干部网络学院网络培训平台,四川干部继续教育,四川继续教育,四川干部在线学习,scgb,scgb.gov.cn,web.scgb.gov.cn
+// @description  超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、景德镇 o-learn、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院、酷学院、网梯（西安理工大学继续教育 xaut.windf.cn）、华医网、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）、湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn / hbzsgx.hb12333.com，含公需课）、福建开放大学三明学院继续教育平台（px.smjyxy.cn）、鲁东大学继续教育平台（cjm.ludong.tv / 学起Plus）、武汉科技大学继续教育平台（cjstudent.wust.edu.cn / 学起Plus，视频在 mooc.zhichenghz.com）、弘成学起Plus 作业考试（exam.chinaedu.net）、江苏工程职业技术学院继续教育平台（www.jsgccj.sccchina.net / 学起Plus，视频含 mooc.zhichenghz.com 与 rspcourse.chinaedu.net）呼伦贝尔市专业技术人员继续教育平台（hlbe.chinahrt.cn / chinahrt.cn，含公需课）、四川干部网络学院（web.scgb.gov.cn）、｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
+// @description:zh-CN 超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院（ulearning.cn）、酷学院（coolcollege.cn）、网梯（webtrn.cn，西安理工大学继续教育 xaut.windf.cn）、华医网（91huayi.com）、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）、湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn / hbzsgx.hb12333.com，含公需课）、福建开放大学三明学院继续教育平台（px.smjyxy.cn）、鲁东大学继续教育平台（cjm.ludong.tv / 学起Plus）、武汉科技大学继续教育平台（cjstudent.wust.edu.cn / 学起Plus，视频在 mooc.zhichenghz.com）、弘成学起Plus 作业考试（exam.chinaedu.net）、江苏工程职业技术学院继续教育平台（www.jsgccj.sccchina.net / 学起Plus，视频含 mooc.zhichenghz.com 与 rspcourse.chinaedu.net）呼伦贝尔市专业技术人员继续教育平台（hlbe.chinahrt.cn / chinahrt.cn，含公需课）、四川干部网络学院（web.scgb.gov.cn）、｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
+// @description:en  XS Course Assistant: auto watch, auto answer and free question bank search for Chaoxing, Zhihuishu, U Campus, XuetangX, Webtrn (webtrn.cn), Huayi (91huayi.com), Juming Education (jumingedu.com / hwonline.jumingedu.com), Henan CME (henanyixue.com / yuancheng.henanyixue.com, incl. public courses), Zhejiang Online Open Course (zjooc.cn), Hubei Professional and Technical Personnel Continuing Education (hubeizj.chinamde.cn / hbzsgx.hb12333.com) Fujian Open University Sanming College Continuing Education (px.smjyxy.cn), Ludong University Continuing Education (cjm.ludong.tv), Wuhan University of Science and Technology Continuing Education (cjstudent.wust.edu.cn / mooc.zhichenghz.com) Hongcheng Xueqi Plus exams (exam.chinaedu.net) and Jiangsu Engineering Vocational Technology College Continuing Education (www.jsgccj.sccchina.net / mooc.zhichenghz.com / rspcourse.chinaedu.net), and Hulunbuir Professional and Technical Personnel Continuing Education Platform (hlbe.chinahrt.cn / chinahrt.cn), and Sichuan Cadre Online College (web.scgb.gov.cn).
 // @homepageURL  https://xs.openget.cn/
 // @supportURL   https://xs.openget.cn/user.html
 // @license      All Rights Reserved
@@ -17,6 +17,16 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.6 (2026-12-18)
+// @changelog    1. 新增呼伦贝尔市专业技术人员继续教育（hlbe.chinahrt.cn / chinahrt.cn）：视频自动静音播放、按设置倍速（最高 4 倍）、播完自动切章并跳过已完成，自动处理学习确认弹窗；考试自动填答案，默认只填不交卷
+// @changelog    2. 新增四川干部网络学院（web.scgb.gov.cn）：课程页视频固定 1 倍速按真实时长记学时、自动确认续播弹窗、学习行为异常弹窗提示、学时不足自动重播补足；手机端 H5 考试自动填答案，默认只填不交卷
+// @changelog    3. 新增鲁东大学、武汉科技大学、江苏工程职业技术学院继续教育：视频助手（倍速、续播、自动切下一节）与弘成学起Plus 作业考试自动填答案，默认只填不交卷
+// @changelog    4. 新增湖北省专业技术人员继续教育（hubeizj.chinamde.cn / hbzsgx.hb12333.com）：视频静音最高 2 倍速并锁定、播完自动切下一节、自动展开折叠章节；考试自动填答案，相似题人工选择，默认只填不交卷
+// @changelog    5. 新增福建开放大学三明学院继续教育（px.smjyxy.cn）：未完成任务点禁止倍速时自动按 1 倍速播放并提示，已完成章节按设置倍速；作业考试自动填答案，默认只填不交卷
+// @changelog    6. 学习通：思政类课程讨论/话题任务点（insertbbs）改为提示需手动回复并跳过，继续后面的章节；修复切章后视频不自动播放、老版多任务章节视频误判跳过、已完成视频回看弹题未跳过、页面被遮挡时计时被浏览器节流、多标签页互斥误报、切章回跳与停止保护
+// @changelog    7. 智慧树：适配直播回放页（lc.zhihuishu.com），自动播放并限制倍速不超过 1.8 倍；普通视频页按设置倍速播放并记录实际倍率
+// @changelog    8. 面板与设置：修复收起后小球不显示、展开后学习逻辑重复启动，修复设置开关、视频倍速与答题任务状态问题
+// @changelog    9. 安全加固：完善支付事务、反馈附件、调用日志与脚本边界校验，补充回归测试
 // @changelog    v6.3.5 (2026-12-16)
 // @changelog    1. 学习通：鼠标移出视频画面不再暂停、单标签页刷新不再误报其他标签页在学同一课程、任务容器识别更准
 // @changelog    2. U 校园：修复课件自动播放时提示函数未定义的问题
@@ -159,6 +169,15 @@
 // @match        *://*.jumingedu.com/*
 // @match        *://*.henanyixue.com/*
 // @match        *://*.zjooc.cn/*
+// @match        *://*.chinamde.cn/*
+// @match        *://*.chinamde.net.cn/*
+// @match        *://*.smjyxy.cn/*
+// @match        *://*.ludong.tv/*
+// @match        *://*.sccchina.net/*
+// @match        *://*.zhichenghz.com/*
+// @match        *://*.chinaedu.net/*
+// @match        *://hlbe.chinahrt.cn/*
+// @match        *://web.scgb.gov.cn/*
 // @require      https://xs.openget.cn/libs/vue/3.4.31/vue.global.prod.js
 // @require      https://xs.openget.cn/libs/vue-demi/0.14.7/index.iife.js
 // @require      data:application/javascript,window.Vue%3DVue%3B
@@ -186,6 +205,9 @@
 // @connect      qingshuxuetang.com
 // @connect      web2.superchutou.com
 // @connect      *.webtrn.cn
+// @connect      chinamde.cn
+// @connect      chinamde.net.cn
+// @connect      smjyxy.cn
 // @connect      127.0.0.1
 // @connect      localhost
 // @connect      yuketang.cn
@@ -194,6 +216,10 @@
 // @connect      api.cdwork.cn
 // @connect      aliyuncs.com
 // @connect      cldisk.com
+// @connect      hlbe.chinahrt.cn
+// @connect      chinahrt.cn
+// @connect      web.scgb.gov.cn
+// @connect      api.scgb.gov.cn
 // @connect      *
 // @grant        GM_getResourceText
 // @grant        GM_getValue
@@ -215,10 +241,229 @@
 // @tag          学神助手
 // ==/UserScript==
 
-(e=>{globalThis.__abcCSS=e})(' .theme-light{--t-bg:#f5f6f8;--t-surface:#fff;--t-surface2:#f0f2f5;--t-border:#e2e5ea;--t-border2:#d1d5db;--t-text:#1a1a2e;--t-text2:#4b5563;--t-text3:#6b7280;--t-primary:#2563eb;--t-primary-bg:#eff6ff;--t-primary-border:#bfdbfe;--t-primary-2:#1d4ed8;--t-accent:#1d4ed8;--t-success:#16a34a;--t-warning:#b45309;--t-danger:#dc2626;--t-info:#0891b2;--t-pink:#db2777;--t-shadow:rgba(0,0,0,.08);--t-shadow2:rgba(0,0,0,.04)}.theme-dark{--t-bg:#0d1117;--t-surface:#161b22;--t-surface2:#1c2330;--t-border:#30363d;--t-border2:#484f58;--t-text:#e6edf3;--t-text2:#9198a1;--t-text3:#6e7681;--t-primary:#3b82f6;--t-primary-bg:rgba(59,130,246,.1);--t-primary-border:rgba(59,130,246,.3);--t-primary-2:#2563eb;--t-accent:#2563eb;--t-success:#3fb950;--t-warning:#d29922;--t-danger:#f85149;--t-info:#22d3ee;--t-pink:#f472b6;--t-shadow:rgba(0,0,0,.3);--t-shadow2:rgba(0,0,0,.15)}.theme-graphite{--t-bg:#1c1c1e;--t-surface:#2c2c2e;--t-surface2:#3a3a3c;--t-border:#3d3d41;--t-border2:#545458;--t-text:#f2f2f7;--t-text2:#a1a1aa;--t-text3:#98989f;--t-primary:#0a84ff;--t-primary-bg:rgba(10,132,255,.16);--t-primary-border:rgba(10,132,255,.4);--t-primary-2:#0060df;--t-accent:#0060df;--t-success:#30d158;--t-warning:#ff9f0a;--t-danger:#ff453a;--t-info:#64d2ff;--t-pink:#ff375f;--t-shadow:rgba(0,0,0,.5);--t-shadow2:rgba(0,0,0,.3)}.theme-mist{--t-bg:#eef2f8;--t-surface:#ffffff;--t-surface2:#e7edf6;--t-border:#dbe3ee;--t-border2:#c7d2e0;--t-text:#1d2733;--t-text2:#4d5a6a;--t-text3:#64707f;--t-primary:#2f6fd0;--t-primary-bg:#e9f0fc;--t-primary-border:#c4daf6;--t-primary-2:#2459ab;--t-accent:#2459ab;--t-success:#1f9d55;--t-warning:#b26a00;--t-danger:#d02f2f;--t-info:#0f7f9e;--t-pink:#c73d7a;--t-shadow:rgba(23,42,71,.12);--t-shadow2:rgba(23,42,71,.06)}.theme-sand{--t-bg:#f6f2ea;--t-surface:#fffdf9;--t-surface2:#f2ebe0;--t-border:#e7ded0;--t-border2:#d8ccb9;--t-text:#2a251e;--t-text2:#5a5348;--t-text3:#7c7264;--t-primary:#a4632c;--t-primary-bg:#f7ede2;--t-primary-border:#e6cfb5;--t-primary-2:#8a4f1f;--t-accent:#8a4f1f;--t-success:#3f7d4e;--t-warning:#a86a00;--t-danger:#b23a2f;--t-info:#2f7f8a;--t-pink:#b04a6d;--t-shadow:rgba(74,58,36,.14);--t-shadow2:rgba(74,58,36,.07)}.theme-glass{--t-bg:rgba(248,249,251,.55);--t-surface:rgba(255,255,255,.55);--t-surface2:rgba(243,245,249,.6);--t-border:rgba(255,255,255,.6);--t-border2:rgba(0,0,0,.1);--t-text:#1d1d1f;--t-text2:#4b4b52;--t-text3:#6e6e75;--t-primary:#0071e3;--t-primary-bg:rgba(0,113,227,.1);--t-primary-border:rgba(0,113,227,.28);--t-primary-2:#0058b8;--t-accent:#0058b8;--t-success:#248a3d;--t-warning:#b45f00;--t-danger:#d70015;--t-info:#0a7ea4;--t-pink:#d6336c;--t-shadow:rgba(0,0,0,.16);--t-shadow2:rgba(0,0,0,.06)}.main-box.theme-graphite{border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06)}.main-box.theme-mist{border-radius:12px;box-shadow:0 14px 38px rgba(23,42,71,.12),0 0 0 1px rgba(255,255,255,.9)}.main-box.theme-sand{border-radius:12px;box-shadow:0 14px 38px rgba(74,58,36,.16),0 0 0 1px rgba(255,253,247,.9)}.main-box.theme-glass{position:relative;z-index:1;background:radial-gradient(130% 90% at 0% 0%,rgba(255,255,255,.6),rgba(255,255,255,0) 62%),linear-gradient(165deg,rgba(252,254,255,.52),rgba(236,243,252,.38));-webkit-backdrop-filter:blur(34px) saturate(190%);backdrop-filter:blur(34px) saturate(190%);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.2),0 0 0 1px rgba(255,255,255,.55),inset 0 1px 0 rgba(255,255,255,.85)}.main-box.theme-glass:hover{box-shadow:0 24px 60px rgba(0,0,0,.24),0 0 0 1px rgba(255,255,255,.7),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass .box-header{background:rgba(255,255,255,.34);border-bottom:1px solid rgba(255,255,255,.6);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .login-bar{background:rgba(255,255,255,.32)!important;border-bottom-color:rgba(255,255,255,.6)!important}.main-box.theme-glass .ant-tabs{background:rgba(238,244,255,.44)!important;border-right:1px solid rgba(255,255,255,.55)!important;-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .ant-tabs-tab{border-radius:8px!important}.main-box.theme-glass .ant-tabs-tab-active{background:rgba(0,113,227,.12)!important}.main-box.theme-glass .ant-tabs-tab-active:after{display:none}.theme-menu{position:absolute;top:38px;right:8px;z-index:100002;min-width:140px;padding:6px;border-radius:12px;background:var(--t-surface);border:1px solid var(--t-border);box-shadow:0 14px 36px var(--t-shadow);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}.theme-menu-title{padding:4px 10px 6px;font-size:11px;color:var(--t-text3);letter-spacing:.4px}.theme-menu-item{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;font-size:12px;color:var(--t-text);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}.theme-menu-item:hover{background:var(--t-primary-bg);color:var(--t-primary)}.theme-menu-item.active{background:var(--t-primary-bg);color:var(--t-primary);font-weight:600}.theme-menu-item .dot{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid var(--t-border2)}.theme-menu-item .dot-dark{background:#0d1117;border-color:rgba(255,255,255,.35)}.theme-menu-item .dot-light{background:#fff;border-color:rgba(0,0,0,.14)}.theme-menu-item .dot-glass{background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(170,200,240,.85))}.theme-menu-item .dot-graphite{background:#3c3c3e;border-color:#9a9aa0}.theme-menu-item .dot-mist{background:#dbe6f4;border-color:#c7d2e0}.theme-menu-item .dot-sand{background:#f3e7d3;border-color:#d8ccb9}.theme-glass .theme-menu{background:rgba(255,255,255,.72);border-color:rgba(255,255,255,.7);box-shadow:0 16px 40px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass.theme-glass-flat{background:linear-gradient(165deg,#f7faff,#e4edfa);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 16px 42px rgba(28,58,110,.18),0 0 0 1px rgba(255,255,255,.9),inset 0 1px 0 #fff}.main-box.theme-glass.theme-glass-flat .box-header{background:#eaf1fb;border-bottom-color:#dbe6f4}.main-box.theme-glass.theme-glass-flat .login-bar{background:#f0f5fd!important;border-bottom-color:#dbe6f4!important}.main-box.theme-glass.theme-glass-flat .ant-tabs{background:#e3ecf9!important;border-right-color:#dbe6f4!important;-webkit-backdrop-filter:none;backdrop-filter:none}.theme-glass.theme-glass-flat .theme-menu{background:#f8fbff;border-color:#e3ecf9}.glass-aura{position:absolute;inset:-10px;z-index:0;border-radius:22px;pointer-events:none;opacity:.85;filter:blur(26px);background:radial-gradient(56% 50% at 14% 6%,rgba(122,184,255,.4),rgba(122,184,255,0) 70%),radial-gradient(44% 42% at 92% 20%,rgba(168,150,255,.26),rgba(168,150,255,0) 72%),radial-gradient(58% 54% at 78% 98%,rgba(120,225,210,.3),rgba(120,225,210,0) 74%);animation:glassAuraDrift 18s ease-in-out infinite alternate}@keyframes glassAuraDrift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(0,-8px,0) scale(1.05)}}.theme-glass-flat .glass-aura{display:none}.log-wrap{font:13px "Segoe UI",system-ui,-apple-system,sans-serif}.log-wrap{display:flex;flex-direction:column;height:100%}.log-wrap .console{flex:none;height:340px;min-height:200px;max-height:min(340px,calc(100vh - 140px));width:100%;box-sizing:border-box;overflow-y:scroll;background:var(--t-surface2);padding:10px 12px;color:var(--t-text2);font-size:12px;border-radius:8px;border:1px solid var(--t-border)}.log-wrap .console>div{padding:3px 0;line-height:1.6}.log-wrap .console>div>span:first-child{color:var(--t-text3);font-variant-numeric:tabular-nums}.log-wrap .console>div>span:nth-child(2){font-size:11px;letter-spacing:.2px}.log-wrap .console div span{margin:0 3px}.log-wrap .console div span .module{background:var(--t-primary);color:#fff;padding:1px 5px;border-radius:3px;font-size:10px;font-weight:600;cursor:pointer}.log-wrap .console .log{color:var(--t-text2)}.log-wrap .console .warning{color:var(--t-warning);font-weight:600}.log-wrap .log-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}.log-wrap .log-filters{display:flex;gap:2px;padding:2px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.log-wrap .log-filter{height:26px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer;transition:background .15s,color .15s}.log-wrap .log-filter:hover{color:var(--t-text)}.log-wrap .log-filter.on{background:var(--t-surface);color:var(--t-text);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.log-wrap .log-clear{height:30px;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer}.log-wrap .log-clear:hover{color:var(--t-danger);border-color:var(--t-danger)}.log-wrap .log-body{position:relative;min-height:0}.log-wrap .log-jump{position:absolute;right:14px;bottom:14px;height:28px;padding:0 12px;border:1px solid var(--t-primary-border);border-radius:999px;background:var(--t-surface);color:var(--t-primary);font-size:11px;font-weight:600;cursor:pointer;box-shadow:0 4px 12px var(--t-shadow);align-items:center;gap:4px}.home-wrap[data-v-137ea562]{font:14px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text)}.home-wrap a{color:var(--t-primary);text-decoration:none}.home-wrap a:hover{text-decoration:underline}.home-wrap ol li{line-height:26px;list-style-type:decimal;list-style-position:inside;color:var(--t-text2)}.home-wrap .tips ul li span{color:var(--t-warning)}.home-wrap .hero{padding:16px 14px;margin:8px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff;text-align:center}.home-wrap .hero .hero-title{font-size:18px;font-weight:700;margin-bottom:4px}.home-wrap .hero .hero-sub{font-size:12px;opacity:.85}.home-wrap .home-section{margin:8px;padding:12px 14px;background:var(--t-surface);border:1px solid var(--t-border);border-radius:8px}.home-wrap .home-section .section-title{font-size:13px;font-weight:700;color:var(--t-text);margin-bottom:8px;display:flex;align-items:center;gap:4px}.home-wrap .home-section ul{list-style:none;padding:0;margin:0}.home-wrap .home-section ul li{list-style:none;padding:4px 0;color:var(--t-text2);font-size:12px;line-height:1.6}.collapsible-section{cursor:pointer;user-select:none;transition:background .15s}.collapsible-section:hover{background:var(--t-surface2)}.collapsible-section .section-title{justify-content:space-between;gap:8px;margin-bottom:0}.collapse-icon{font-size:14px;color:var(--t-text3);font-weight:700;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:4px;background:var(--t-surface2);transition:all .15s}.collapsible-section:hover .collapse-icon{background:var(--t-primary-bg);color:var(--t-primary)}.home-card-btn{display:block;margin-top:8px;padding:10px 12px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff!important;text-align:center;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;transition:opacity .15s,transform .15s}.home-card-btn:hover{opacity:.9;transform:translateY(-1px);color:#fff!important}.home-wrap .login-box{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.home-wrap .login-box input{height:30px;width:140px;padding:0 8px;border:1px solid var(--t-border2);border-radius:4px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.home-wrap .login-box input:focus{border-color:var(--t-primary)}.home-wrap .login-box button{height:30px;padding:0 12px;border:none;border-radius:4px;font-size:12px;cursor:pointer;font-weight:500;transition:opacity .15s}.home-wrap .login-box button:hover{opacity:.85}.home-wrap .login-box .btn-primary{background:var(--t-primary);color:#fff}.home-wrap .login-box .btn-ghost{background:var(--t-surface2);color:var(--t-text2);border:1px solid var(--t-border2)}.home-wrap .login-box .btn-outline{background:transparent;color:var(--t-primary);border:1px solid var(--t-primary)}.home-wrap .login-meta{display:flex;gap:8px;align-items:center;margin-top:6px;color:var(--t-text3);font-size:11px;flex-wrap:wrap}.home-wrap .login-msg{margin-top:6px;font-size:12px}.answer-wrap .search-info{-webkit-user-select:none;user-select:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:6px;border:1px solid var(--t-border2);margin-right:4px;font-weight:600;font-size:11px;background:var(--t-surface2);color:var(--t-text3);flex-shrink:0}.answer-wrap .search-info.default{box-shadow:none}.answer-wrap .search-info.searching{box-shadow:0 0 6px 1px var(--t-primary-border);border-color:var(--t-primary);color:var(--t-primary);animation:pulse 1.2s ease infinite}.answer-wrap .search-info.success{color:#fff;border:0;background:var(--t-success)}.answer-wrap .search-info.ai-success{color:#fff;border:0;background:var(--t-accent)}.answer-wrap .search-info.warning{color:var(--t-warning);border:1px solid var(--t-warning)}.answer-wrap .answer-tips{font-size:12px;color:var(--t-text3)}.answer-wrap .answer-tips span{margin-right:4px}.answer-wrap .answer-tips .box-tips{display:flex;align-items:center}.answer-wrap .answer-tips .box-tips div{margin:0 4px 0 0!important}.answer-wrap .answer-tips .box-tips span{margin-right:8px}.answer-wrap .answer-list{flex-wrap:wrap;color:var(--t-text);display:flex}.answer-wrap .answer-list .search-info{cursor:pointer!important}.answer-wrap .answer-list div{margin:0 8px 8px 0!important;cursor:pointer!important}.answer-wrap .answer-detail{position:relative;max-height:200px;overflow-y:scroll;scroll-behavior:smooth}.answer-wrap .answer-detail .answer-item{margin-bottom:8px}.answer-wrap .answer-detail .answer-content{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary);font-size:13px}.answer-wrap .answer-detail .answer-content .module{padding:1px 4px;border-radius:3px;color:var(--t-text3);border:1px solid var(--t-border2);font-size:10px;cursor:pointer}.ant-tooltip,.ant-select-dropdown{z-index:99999!important}.config-wrap{min-width:420px!important;width:420px!important;max-width:480px;color:var(--t-text);font-size:13px;padding:10px 16px;box-sizing:border-box}.config-wrap .config{margin-bottom:14px;display:flex;align-items:flex-start;gap:12px;min-height:32px}.config-wrap .config .config-name{display:flex;align-items:flex-start;width:120px;flex-shrink:0;font-size:12px;color:var(--t-text2);line-height:1.5;padding-top:7px}.config-wrap .config .config-input{flex:1;display:flex;align-items:center;justify-content:flex-start;gap:6px;min-width:0;padding-top:2px}.config-wrap .config .config-input .ant-select{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input-number{width:100px!important}.config-wrap .config .config-input .ant-slider{flex:1;max-width:180px!important;margin:0 10px 0 0}.config-wrap .config-input .ant-input,.config-wrap .config-input .ant-input-affix-wrapper,.config-wrap .config-input .ant-input-number,.config-wrap .config-input .ant-select-selector{height:30px;box-sizing:border-box}.config-wrap .config-input .ant-input-number-input{height:28px}.config-wrap .buy-btn{background:var(--t-primary);padding:5px 12px;border-radius:4px;height:28px;color:#fff;cursor:pointer;font-weight:600;border:none;font-size:12px;white-space:nowrap}.config-wrap .buy-btn a{color:#fff}.config-wrap .switch-item{display:inline-flex!important;width:calc(50% - 6px)!important;margin-right:12px;margin-bottom:12px!important;vertical-align:top;box-sizing:border-box;gap:8px}.config-wrap .switch-item .config-name{flex:1;width:auto!important;padding-top:0;line-height:1.5;word-break:break-word}.config-wrap .switch-item .config-input{width:auto!important;flex:none;padding-top:0}.config-wrap .switch-item .ant-switch{margin-top:0!important}.config-wrap .switch-item:nth-of-type(2n){margin-right:0}.ant-message{z-index:999999!important}.online-search-wrap{color:var(--t-text);width:420px;box-sizing:border-box}.online-search-wrap .config{padding:8px 10px 4px;display:flex}.online-search-wrap .config .config-name{width:150px}.online-search-wrap .config .config-input{display:flex;justify-content:right;flex:1}.online-search-wrap .searth-input-wrap{padding:8px 10px 4px;display:flex}.online-search-wrap .searth-input-wrap .title{padding-top:5px}.online-search-wrap .searth-input-wrap .searth-input{margin-left:16px;flex:1}.online-search-wrap .search-btn{padding-right:10px;display:flex;justify-content:right}.online-search-wrap .result-list{margin-top:8px;max-height:calc(100vh - 200px);overflow:auto}.online-search-wrap .result-list .result-item{margin-bottom:10px}.online-search-wrap .result-list .result-item em{font-weight:600;color:var(--t-warning)}.online-search-wrap .result-list .result-answer{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary)}div{margin:0}.ai-wrapper{width:420px}.ai-message-role-avatar{margin:0}.ai-message-content{margin:0;padding:9px 11px;border-radius:8px;background:var(--t-surface2);font-size:14px;-webkit-user-select:text;user-select:text;word-break:break-word;border:1px solid var(--t-border);position:relative;transition:all .2s ease}.ai-message-content pre{white-space:pre-wrap;background:var(--t-bg);color:var(--t-text);padding:10px;border-radius:4px;border:1px solid var(--t-border);font-size:13px}.ai-message-container{display:flex;flex-direction:column;align-items:flex-start}.ai-message-container.user-message{align-items:flex-end}.ai-message-list{height:calc(100vh - 160px);max-height:360px;min-height:200px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}.ai-message-item{width:100%}.user-avatar{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-primary-bg);margin-bottom:4px;font-size:13px}.ai-input-wrapper{padding:8px;margin-top:8px;border-radius:6px;border:1px solid var(--t-border);display:flex;align-items:center;justify-content:center;background:var(--t-surface)}.ai-input-wrapper textarea{flex:1;height:46px;border:none;margin-right:8px;background:transparent;color:var(--t-text);resize:none;outline:none}.send-message-btn{display:flex;align-items:center;justify-content:center;height:34px;border-radius:4px;border:none;padding:0 12px;background:var(--t-primary);color:#fff;cursor:pointer!important;gap:4px;font-weight:600;font-size:13px}.send-message-btn:hover{opacity:.85}.loading-container{display:flex;align-items:center;justify-content:center;gap:4px}.record-wrap{padding-bottom:6px}.record-empty{padding:22px 8px;text-align:center;color:var(--t-text3);font-size:12px;box-sizing:border-box}.compact-tip{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;margin:2px 0 8px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px;font-size:12px;color:var(--t-text2);box-sizing:border-box}.compact-tip a{color:var(--t-primary);font-weight:600;text-decoration:none;white-space:nowrap}.compact-tip .buy-btn{height:24px;padding:3px 10px;font-size:11px}.setting-warn{font-size:11px;color:var(--t-text3);margin:0 0 12px;padding:0 2px}.quota-buy-bar{display:flex;align-items:center;justify-content:center;gap:6px;margin:0 0 10px;padding:8px 10px;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.25);border-radius:8px;color:#ef4444;font-size:12px;font-weight:600;text-decoration:none;box-sizing:border-box}.quota-buy-bar:hover{background:rgba(239,68,68,.14)}.record-tip{display:flex;align-items:center;justify-content:space-between;padding:0 8px 6px;color:var(--t-text3);font-size:11px}.record-filter{display:flex;gap:6px;padding:0 8px 8px;flex-wrap:wrap}.record-search-wrap{padding:0 8px 8px}.record-search{display:block;width:100%;box-sizing:border-box;padding:6px 10px;font-size:12px;color:var(--t-text);background:var(--t-surface);border:1px solid var(--t-border2);border-radius:6px;outline:none;transition:border-color .15s,box-shadow .15s}.record-search::placeholder{color:var(--t-text3)}.record-search:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.filter-btn{padding:4px 10px;color:var(--t-text2);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:6px;cursor:pointer;transition:all .15s ease;font-size:11px}.filter-btn:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.filter-btn.active{color:var(--t-primary);border-color:var(--t-primary);background:var(--t-primary-bg)}.record-list{display:flex;flex-direction:column;gap:8px;padding:0 8px 6px;max-height:min(460px,calc(100vh - 240px));overflow-y:auto}.clear-btn{color:var(--t-text2);border-color:var(--t-border);background:var(--t-surface2);border-radius:3px;font-size:12px}.clear-btn:hover,.clear-btn:focus{color:var(--t-danger);border-color:var(--t-danger);background:rgba(220,38,38,.06)}.record-item{padding:9px 11px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);transition:border-color .15s}.record-item:hover{border-color:var(--t-border2)}.record-row{display:flex;align-items:flex-start;line-height:20px;font-size:12px}.record-label{width:60px;flex-shrink:0;color:var(--t-primary);font-weight:600;font-size:11px}.record-value{flex:1;color:var(--t-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tab-content{flex:1!important;min-width:420px!important;width:420px!important;min-height:320px;max-width:480px;max-height:min(640px,calc(100vh - 96px));overflow-y:auto;padding:8px 12px;box-sizing:border-box}.ant-tabs-nav-operations{display:none!important}.box-content{min-width:300px;display:flex!important;flex-direction:row!important;gap:0!important}.separator{display:flex;align-items:center;padding:16px 0 10px;font-size:13px;font-weight:700;color:var(--t-text);border-top:1px solid var(--t-border);margin-top:6px}.separator:first-child{border-top:none;margin-top:0}.tips{padding:10px 12px;background:rgba(217,119,6,.06);border:1px solid rgba(217,119,6,.15);border-radius:8px;width:-webkit-fill-available;margin:4px 0 14px;line-height:22px;letter-spacing:.2px;color:var(--t-warning);font-size:12px;box-sizing:border-box}.theme-dark .tips,.theme-graphite .tips{background:rgba(255,159,10,.1);border-color:rgba(255,159,10,.26)}.theme-glass .tips{background:rgba(180,95,0,.07);border-color:rgba(180,95,0,.2)}.tips button{background:var(--t-warning)!important;border-color:var(--t-warning)!important;color:#fff!important}.tips a{color:var(--t-primary);text-decoration:underline}.backend-dropdown-overlay{z-index:100001!important}.ant-dropdown-menu{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;padding:4px 0!important}.ant-dropdown-menu-item{color:var(--t-text)!important;font-size:12px!important;padding:6px 12px!important}.ant-dropdown-menu-item:hover{background:var(--t-primary-bg)!important;color:var(--t-primary)!important}.ant-dropdown-menu-item-divider{background-color:var(--t-border)!important}.main-wrap{position:fixed;top:0;z-index:99999!important;user-select:none;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;pointer-events:auto}.message-container{margin-bottom:4px;position:absolute;bottom:100%;left:50%;width:100%;transform:translate(-50%);min-width:280px}.main-box{padding:0;font:13px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text);background:var(--t-bg);box-shadow:0 8px 32px var(--t-shadow),0 0 0 1px var(--t-border);border-radius:8px;letter-spacing:0;overflow:hidden;transition:box-shadow .2s;display:flex;flex-direction:column;max-height:calc(100vh - 60px)}.main-box:hover{box-shadow:0 12px 32px var(--t-shadow),0 0 0 1px var(--t-border2)}.main-box .box-header{display:flex;justify-content:space-between;align-items:center;height:36px;cursor:move;padding:0 10px;background:var(--t-surface);border-bottom:1px solid var(--t-border);flex-shrink:0}.main-box .box-header div{margin:0}.main-box .box-header .header-left{display:flex;align-items:center;gap:8px}.main-box .box-header .header-left .xs-brand-badge{width:22px;height:22px;border-radius:6px;background:#211539;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 2px 6px rgba(33,21,57,.25)}.main-box .box-header .header-left .xs-brand-badge img{width:16px;height:16px;object-fit:contain;display:block}.main-box .box-header .xs-ver-pill{font-size:10px;font-weight:600;line-height:1;padding:3px 6px;border-radius:999px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);letter-spacing:.2px}.config.xs-group-row.xs-textarea-row{display:block!important;padding:10px 0!important}.config.xs-group-row.xs-textarea-row>div:first-child{width:auto!important;font-size:12px!important;font-weight:600!important;color:var(--t-text2)!important;line-height:1.4!important;margin-bottom:6px}.xs-custom-bank{margin-top:12px;padding-top:13px;border-top:1px solid var(--t-border)}.xs-custom-bank-head{display:flex;align-items:center;gap:7px}.xs-custom-bank-title{font-size:12.5px;font-weight:700;color:var(--t-text)}.xs-custom-bank-tag{font-size:10px;line-height:1;padding:2px 6px;border-radius:999px;background:var(--t-surface2);border:1px solid var(--t-border);color:var(--t-text3)}.xs-custom-bank-desc{font-size:11px;line-height:1.5;color:var(--t-text3);margin:4px 0 2px}.xs-group-body .xs-custom-bank .config.xs-group-row{padding:8px 0!important}.xs-group-body .xs-custom-bank .config.switch-item{display:flex!important;width:100%!important;margin:0!important}.xs-group-body .xs-custom-bank .config .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-group-body .xs-custom-bank .config .config-input{flex:0 0 auto!important;padding-top:0!important}.main-box .box-header .script-info{-webkit-user-select:none!important;user-select:none!important;font-weight:700;color:var(--t-text);letter-spacing:0;font-size:13px;display:flex;align-items:center;gap:4px}.main-box .box-header .script-info:before{content:none}.main-box .box-header .backend-entry{text-decoration:none;color:var(--t-text2);padding:3px 8px;border-radius:4px;cursor:pointer;-webkit-user-select:none!important;user-select:none!important;transition:all .15s ease;font-size:11px;background:var(--t-surface2);border:1px solid var(--t-border)}.main-box .box-header .backend-entry.active,.main-box .box-header .backend-entry:hover{color:var(--t-primary);background:var(--t-primary-bg);border-color:var(--t-primary-border)}.main-box .box-header .theme-toggle{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .theme-toggle:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.main-box .box-header .shrink-btn{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .shrink-btn:hover{color:var(--t-danger);border-color:var(--t-danger)}.main-box .box-content{display:flex;flex:1;overflow:hidden;min-height:0}.main-box .box-content.mini{display:none}.mini-ball{position:relative;display:flex;align-items:center;gap:13px;height:64px;padding:0 30px 0 12px;border-radius:32px;background:linear-gradient(135deg,#0d0a17 0%,#16101f 20%,#1b1428 40%,#2b2050 60%,#1b1428 80%,#0d0a17 100%);background-size:400% 400%;box-shadow:0 10px 24px rgba(0,0,0,.55),0 0 0 1.5px rgba(124,92,220,.22),0 0 10px rgba(124,92,220,.16),0 0 18px rgba(91,64,160,.10),0 0 26px rgba(124,92,220,.07),inset 0 1px 2px rgba(255,255,255,.08);cursor:pointer;z-index:9999999;user-select:none;transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease;animation:miniBallGradient 5s ease infinite,miniBallGlow 2.5s ease-in-out infinite}.mini-ball:hover{transform:scale(1.1) translateY(-4px);box-shadow:0 16px 44px rgba(0,0,0,.65),0 0 0 3px rgba(59,130,246,.35),0 0 20px rgba(59,130,246,.25),0 0 40px rgba(37,99,235,.2),0 0 64px rgba(59,130,246,.15),inset 0 1px 2px rgba(255,255,255,.12)}.mini-ball:active{transform:scale(.94)}.mini-ball-icon{width:48px;height:48px;border-radius:13px;background:#211539;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:800;letter-spacing:1px;box-shadow:inset 0 1px 2px rgba(255,255,255,.14),0 0 18px rgba(124,92,220,.22);animation:miniBallIconPulse 2s ease-in-out infinite;gap:1px}.mini-ball-count{font-size:8px;font-weight:700;color:#60a5fa;text-shadow:0 0 6px rgba(167,139,250,.5);line-height:1}.mini-ball:hover .mini-ball-icon{animation:miniBallIconWiggle .5s ease}.mini-ball-body{display:flex;flex-direction:column;align-items:flex-start;gap:3px}.mini-ball-text{color:#fff;font-size:15px;font-weight:800;white-space:nowrap;text-shadow:0 1px 4px rgba(0,0,0,.3);animation:miniBallTextSlide .5s cubic-bezier(.22,1,.36,1)}.mini-ball-sub{color:rgba(255,255,255,.88);font-size:11px;font-weight:500;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.25);animation:miniBallTextSlide .5s .1s cubic-bezier(.22,1,.36,1) both}.mini-ball-shine{position:absolute;inset:0;border-radius:32px;overflow:hidden;pointer-events:none}.mini-ball-shine:before{content:"";position:absolute;top:0;left:-100%;width:80%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transform:skewX(-20deg);animation:miniBallShine 3.5s ease-in-out infinite}.mini-ball-glow{position:absolute;inset:12px;border-radius:20px;background:linear-gradient(135deg,#1a1a2e,#16325c,#1e4f8f,#2f6fb5);filter:blur(5px);opacity:.1;z-index:-1;animation:miniBallGlowRotate 10s linear infinite}.mini-ball-orbits{position:absolute;inset:0;border-radius:32px;overflow:hidden;pointer-events:none}.mini-ball-orbits i{position:absolute;width:6px;height:6px;border-radius:50%;background:#60a5fa;box-shadow:0 0 10px #60a5fa;opacity:.65}.mini-ball-orbits i:first-child{top:10px;right:20px;animation:miniBallOrbit1 2.5s linear infinite}.mini-ball-orbits i:last-child{bottom:10px;left:24px;animation:miniBallOrbit2 3s linear infinite}@keyframes miniBallGradient{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}@keyframes miniBallGlow{0%,100%{box-shadow:0 9px 22px rgba(0,0,0,.45),0 0 0 1.5px rgba(59,130,246,.18),0 0 10px rgba(59,130,246,.12),0 0 18px rgba(37,99,235,.09),0 0 26px rgba(59,130,246,.06),inset 0 1px 2px rgba(255,255,255,.06)}50%{box-shadow:0 10px 26px rgba(0,0,0,.5),0 0 0 1.5px rgba(59,130,246,.2),0 0 14px rgba(59,130,246,.16),0 0 24px rgba(59,130,246,.1),0 0 32px rgba(37,99,235,.08),inset 0 1px 2px rgba(255,255,255,.08)}}@keyframes miniBallGlowRotate{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes miniBallIconPulse{0%,100%{box-shadow:inset 0 1px 2px rgba(255,255,255,.15),0 0 0 0 rgba(59,130,246,.2)}50%{box-shadow:inset 0 1px 2px rgba(255,255,255,.15),0 0 0 14px rgba(59,130,246,0)}}@keyframes miniBallIconWiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}@keyframes miniBallTextSlide{0%{opacity:0;transform:translateX(-14px)}100%{opacity:1;transform:translateX(0)}}@keyframes miniBallShine{0%,100%{left:-100%}50%,70%{left:150%}}@keyframes miniBallOrbit1{0%{transform:translate(0,0) scale(1);opacity:.6}50%{transform:translate(-18px,14px) scale(.6);opacity:.2}100%{transform:translate(0,0) scale(1);opacity:.6}}@keyframes miniBallOrbit2{0%{transform:translate(0,0) scale(.6);opacity:.2}50%{transform:translate(14px,-12px) scale(1);opacity:.6}100%{transform:translate(0,0) scale(.6);opacity:.2}}.ant-btn{border-radius:6px!important;font-size:12px!important;transition:background-color .15s ease,border-color .15s ease,opacity .15s ease}.ant-btn-primary{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-btn-primary:hover{opacity:.85!important}.ant-input,.ant-input-affix-wrapper{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input:focus,.ant-input-affix-wrapper-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input:hover,.ant-input-affix-wrapper:hover{border-color:var(--t-border2)!important}.ant-input-number{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:4px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input-number-input{color:var(--t-text)!important;background:transparent!important}.ant-input-number-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input-number-handler-wrap{background:var(--t-surface2)!important;border-left-color:var(--t-border)!important}.ant-input-number-handler span{color:var(--t-text2)!important}.ant-select-selector{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important;min-height:30px!important}.config-wrap .ant-select{width:100%!important;max-width:220px}.ant-select-selection-item{color:var(--t-text)!important}.ant-select-arrow{color:var(--t-text3)!important}.ant-switch-checked{background:var(--t-primary)!important}.config-wrap .ant-switch{margin-top:2px}.ant-card{background:var(--t-surface)!important;border-color:var(--t-border)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-modal-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:6px!important}.ant-modal-header{background:var(--t-surface)!important;border-bottom:1px solid var(--t-border)!important}.ant-modal-title{color:var(--t-text)!important;font-size:14px!important}.ant-modal-close-icon{color:var(--t-text3)!important}.ant-modal-body{color:var(--t-text)!important}.ant-checkbox-checked .ant-checkbox-inner{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-radio-checked .ant-radio-inner{border-color:var(--t-primary)!important}.ant-radio-inner:after{background:var(--t-primary)!important}.ant-message-notice-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;color:var(--t-text)!important}.ant-tooltip-inner{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:3px!important;font-size:11px!important;color:var(--t-text)!important}.ant-alert{border-radius:6px!important;font-size:12px!important;margin-bottom:12px!important;padding:10px 12px!important}.ant-alert-message{color:var(--t-text)!important;line-height:1.8!important}.ant-alert .ant-btn-primary{background:var(--t-warning)!important;border-color:var(--t-warning)!important}.ant-tabs{display:flex!important;flex-direction:column!important;width:80px!important;flex-shrink:0;border-right:1px solid var(--t-border)!important;background:var(--t-surface)!important;margin:0!important;height:auto!important}.ant-tabs-nav{margin:0!important;width:80px!important;border:none!important}.ant-tabs-nav::before{border:none!important}.ant-tabs-nav-wrap{width:80px!important}.ant-tabs-nav-list{flex-direction:column!important;width:80px!important;gap:0!important}.ant-tabs-tab{padding:10px 4px!important;margin:0!important;justify-content:center!important;width:80px!important;font-size:12px!important;border:none!important;background:transparent!important;border-radius:0!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:12px!important;text-align:center!important;padding:0!important;color:var(--t-text)!important}.ant-tabs-tab:hover{background:var(--t-primary-bg)!important}.ant-tabs-tab-active{background:var(--t-primary-bg)!important;position:relative}.ant-tabs-tab-active:after{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--t-primary)}.ant-tabs-tab-active .ant-tabs-tab-btn{color:var(--t-primary)!important;font-weight:600!important}.ant-tabs-ink-bar{display:none!important}.ant-tabs-content-holder{display:none!important}.ant-tabs-content{display:none!important}.ant-tabs-top>.ant-tabs-nav::before{border:none!important}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}@keyframes floatPulse{0%,100%{box-shadow:0 4px 16px var(--t-shadow),0 0 0 1px rgba(255,255,255,.1)}50%{box-shadow:0 4px 24px var(--t-shadow),0 0 0 3px var(--t-primary-border)}}@keyframes floatRing{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}.main-box ::-webkit-scrollbar{width:6px;height:6px}.main-box ::-webkit-scrollbar-thumb{background:var(--t-border2);border-radius:3px}.main-box ::-webkit-scrollbar-thumb:hover{background:var(--t-text3)}.main-box ::-webkit-scrollbar-track{background:transparent}.main-box .console::-webkit-scrollbar{width:6px}.main-box button:focus-visible,.main-box [role=button]:focus-visible,.main-box a:focus-visible,.main-box input:focus-visible,.main-box textarea:focus-visible{outline:2px solid var(--t-primary);outline-offset:2px}@media (prefers-reduced-motion:reduce){.mini-ball,.mini-ball-icon,.mini-ball-text,.mini-ball-sub,.mini-ball-shine,.mini-ball-glow,.glass-aura,.answer-wrap .search-info.searching{animation:none!important}.main-box *,.mini-ball *{transition-duration:.01ms!important}}@media (max-width:560px){.main-box{max-width:calc(100vw - 12px)}.tab-content{min-width:0!important;width:auto!important;padding:8px!important}.config-wrap{min-width:0!important;width:auto!important;padding:6px 8px 6px 2px!important}.config-wrap .config{gap:8px;margin-bottom:12px}.config-wrap .config .config-name{width:74px!important;font-size:11px!important}.config-wrap .config .config-input{min-width:0}.config-wrap .config .config-input .ant-select,.config-wrap .config .config-input .ant-input{max-width:none!important}.config-wrap .config .config-input .ant-slider{max-width:none!important}.login-bar input{font-size:12px!important}.ant-tabs,.ant-tabs-nav,.ant-tabs-nav-wrap,.ant-tabs-nav-list{width:66px!important}.ant-tabs-tab{width:66px!important;padding:10px 2px!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:11px!important}}.xs-setting-body>div{border-top:1px solid var(--t-border)}.xs-setting-body>div:first-child{border-top:0}.xs-setting-body .config.xs-group-row{display:flex!important;align-items:center!important;width:100%!important;margin:0!important;padding:10px 0!important;min-height:0!important;gap:10px!important}.xs-setting-body .config.xs-group-row .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-setting-body .config.xs-group-row .config-input{flex:0 0 auto!important;justify-content:flex-end!important;padding-top:0!important}.xs-setting-body .config.xs-group-row .ant-switch{margin-top:0!important}.xs-setting-body .config.xs-group-row .config-input .ant-input,.xs-setting-body .config.xs-group-row .config-input .ant-select{width:150px!important;max-width:150px!important}.xs-setting-body .config.xs-group-row .config-input .ant-input-number{width:90px!important}.xs-setting-body .config.xs-group-row .config-input .ant-slider{width:140px!important;max-width:140px!important;margin:0!important}.xs-setting-search{display:flex;align-items:center;gap:6px;margin:10px 0}.xs-setting-search input{flex:1;min-width:0;height:32px;box-sizing:border-box;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.xs-setting-search input:focus{border-color:var(--t-primary-border);box-shadow:0 0 0 3px var(--t-primary-bg)}.xs-setting-search input::placeholder{color:var(--t-text3)}.xs-setting-search button{flex:none;height:32px;padding:0 9px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text2);font-size:11px;cursor:pointer;transition:border-color .15s,color .15s}.xs-setting-search button:hover{border-color:var(--t-primary-border);color:var(--t-primary)}.xs-setting-empty{padding:18px 0;text-align:center;font-size:12px;color:var(--t-text3)}.xs-key-panel{padding:10px 0 2px}.xs-key-status{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;min-width:0}.xs-key-status-main{display:flex;align-items:center;gap:6px;min-width:0}.xs-key-dot{width:6px;height:6px;border-radius:50%;background:var(--t-border2);flex:none}.xs-key-dot.on{background:var(--t-success);box-shadow:0 0 0 3px var(--t-success-bg,rgba(22,163,74,.12))}.xs-key-status-label{font-size:11px;color:var(--t-text3);flex:none}.xs-key-status-value{font-size:12px;font-weight:600;color:var(--t-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.xs-key-chip{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:999px;padding:3px 8px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}.xs-key-segment{display:flex;gap:2px;padding:2px;margin-bottom:9px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.xs-key-segment button{flex:1;height:30px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:12px;cursor:pointer;transition:background .15s,color .15s}.xs-key-segment button.on{background:var(--t-surface);color:var(--t-primary);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.xs-key-segment button:disabled{cursor:default;opacity:.6}.xs-key-line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 0;font-size:11.5px;color:var(--t-text3);min-height:22px}.xs-key-line b{font-weight:500;color:var(--t-text2)}.xs-key-actions{display:flex;gap:10px;flex:none}.xs-key-actions a{font-size:11px;text-decoration:none;cursor:pointer}.xs-key-token{margin:5px 0 2px;padding:7px 9px;border:1px solid var(--t-border);border-radius:6px;background:var(--t-surface2);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;line-height:1.5;color:var(--t-text3);word-break:break-all}.xs-key-input-row{display:flex;gap:8px;margin-top:8px}.xs-key-input-row input{flex:1;min-width:0;height:34px;padding:0 10px;border:1px solid var(--t-border2);border-radius:7px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none;transition:border-color .15s,box-shadow .15s}.xs-key-input-row input:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.xs-key-input-row button{height:34px;padding:0 14px;border:0;border-radius:7px;background:var(--t-primary);color:#fff;font-size:12px;font-weight:500;cursor:pointer;flex:none;white-space:nowrap}.xs-key-input-row button:disabled{background:var(--t-border);color:var(--t-text3);cursor:default}.xs-key-hint{margin-top:6px;font-size:11px;line-height:1.5}.xs-key-warn{margin-top:7px;padding:7px 9px;border:1px solid #f59e0b;border-radius:6px;background:rgba(245,158,11,.08);font-size:11px;line-height:1.5;color:var(--t-warning)}.xs-key-remain{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid var(--t-border);font-size:12px;color:var(--t-text2)}');
+(e=>{globalThis.__abcCSS=e})(' .theme-light{--t-bg:#f5f6f8;--t-surface:#fff;--t-surface2:#f0f2f5;--t-border:#e2e5ea;--t-border2:#d1d5db;--t-text:#1a1a2e;--t-text2:#4b5563;--t-text3:#6b7280;--t-primary:#2563eb;--t-primary-bg:#eff6ff;--t-primary-border:#bfdbfe;--t-primary-2:#1d4ed8;--t-accent:#1d4ed8;--t-success:#16a34a;--t-warning:#b45309;--t-danger:#dc2626;--t-info:#0891b2;--t-pink:#db2777;--t-shadow:rgba(0,0,0,.08);--t-shadow2:rgba(0,0,0,.04)}.theme-dark{--t-bg:#0d1117;--t-surface:#161b22;--t-surface2:#1c2330;--t-border:#30363d;--t-border2:#484f58;--t-text:#e6edf3;--t-text2:#9198a1;--t-text3:#6e7681;--t-primary:#3b82f6;--t-primary-bg:rgba(59,130,246,.1);--t-primary-border:rgba(59,130,246,.3);--t-primary-2:#2563eb;--t-accent:#2563eb;--t-success:#3fb950;--t-warning:#d29922;--t-danger:#f85149;--t-info:#22d3ee;--t-pink:#f472b6;--t-shadow:rgba(0,0,0,.3);--t-shadow2:rgba(0,0,0,.15)}.theme-graphite{--t-bg:#1c1c1e;--t-surface:#2c2c2e;--t-surface2:#3a3a3c;--t-border:#3d3d41;--t-border2:#545458;--t-text:#f2f2f7;--t-text2:#a1a1aa;--t-text3:#98989f;--t-primary:#0a84ff;--t-primary-bg:rgba(10,132,255,.16);--t-primary-border:rgba(10,132,255,.4);--t-primary-2:#0060df;--t-accent:#0060df;--t-success:#30d158;--t-warning:#ff9f0a;--t-danger:#ff453a;--t-info:#64d2ff;--t-pink:#ff375f;--t-shadow:rgba(0,0,0,.5);--t-shadow2:rgba(0,0,0,.3)}.theme-mist{--t-bg:#eef2f8;--t-surface:#ffffff;--t-surface2:#e7edf6;--t-border:#dbe3ee;--t-border2:#c7d2e0;--t-text:#1d2733;--t-text2:#4d5a6a;--t-text3:#64707f;--t-primary:#2f6fd0;--t-primary-bg:#e9f0fc;--t-primary-border:#c4daf6;--t-primary-2:#2459ab;--t-accent:#2459ab;--t-success:#1f9d55;--t-warning:#b26a00;--t-danger:#d02f2f;--t-info:#0f7f9e;--t-pink:#c73d7a;--t-shadow:rgba(23,42,71,.12);--t-shadow2:rgba(23,42,71,.06)}.theme-sand{--t-bg:#f6f2ea;--t-surface:#fffdf9;--t-surface2:#f2ebe0;--t-border:#e7ded0;--t-border2:#d8ccb9;--t-text:#2a251e;--t-text2:#5a5348;--t-text3:#7c7264;--t-primary:#a4632c;--t-primary-bg:#f7ede2;--t-primary-border:#e6cfb5;--t-primary-2:#8a4f1f;--t-accent:#8a4f1f;--t-success:#3f7d4e;--t-warning:#a86a00;--t-danger:#b23a2f;--t-info:#2f7f8a;--t-pink:#b04a6d;--t-shadow:rgba(74,58,36,.14);--t-shadow2:rgba(74,58,36,.07)}.theme-glass{--t-bg:rgba(248,249,251,.55);--t-surface:rgba(255,255,255,.55);--t-surface2:rgba(243,245,249,.6);--t-border:rgba(255,255,255,.6);--t-border2:rgba(0,0,0,.1);--t-text:#1d1d1f;--t-text2:#4b4b52;--t-text3:#6e6e75;--t-primary:#0071e3;--t-primary-bg:rgba(0,113,227,.1);--t-primary-border:rgba(0,113,227,.28);--t-primary-2:#0058b8;--t-accent:#0058b8;--t-success:#248a3d;--t-warning:#b45f00;--t-danger:#d70015;--t-info:#0a7ea4;--t-pink:#d6336c;--t-shadow:rgba(0,0,0,.16);--t-shadow2:rgba(0,0,0,.06)}.main-box.theme-graphite{border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06)}.main-box.theme-mist{border-radius:12px;box-shadow:0 14px 38px rgba(23,42,71,.12),0 0 0 1px rgba(255,255,255,.9)}.main-box.theme-sand{border-radius:12px;box-shadow:0 14px 38px rgba(74,58,36,.16),0 0 0 1px rgba(255,253,247,.9)}.main-box.theme-glass{position:relative;z-index:1;background:radial-gradient(130% 90% at 0% 0%,rgba(255,255,255,.6),rgba(255,255,255,0) 62%),linear-gradient(165deg,rgba(252,254,255,.52),rgba(236,243,252,.38));-webkit-backdrop-filter:blur(34px) saturate(190%);backdrop-filter:blur(34px) saturate(190%);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.2),0 0 0 1px rgba(255,255,255,.55),inset 0 1px 0 rgba(255,255,255,.85)}.main-box.theme-glass:hover{box-shadow:0 24px 60px rgba(0,0,0,.24),0 0 0 1px rgba(255,255,255,.7),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass .box-header{background:rgba(255,255,255,.34);border-bottom:1px solid rgba(255,255,255,.6);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .login-bar{background:rgba(255,255,255,.32)!important;border-bottom-color:rgba(255,255,255,.6)!important}.main-box.theme-glass .ant-tabs{background:rgba(238,244,255,.44)!important;border-right:1px solid rgba(255,255,255,.55)!important;-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .ant-tabs-tab{border-radius:8px!important}.main-box.theme-glass .ant-tabs-tab-active{background:rgba(0,113,227,.12)!important}.main-box.theme-glass .ant-tabs-tab-active:after{display:none}.theme-menu{position:absolute;top:38px;right:8px;z-index:100002;min-width:140px;padding:6px;border-radius:12px;background:var(--t-surface);border:1px solid var(--t-border);box-shadow:0 14px 36px var(--t-shadow);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}.theme-menu-title{padding:4px 10px 6px;font-size:11px;color:var(--t-text3);letter-spacing:.4px}.theme-menu-item{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;font-size:12px;color:var(--t-text);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}.theme-menu-item:hover{background:var(--t-primary-bg);color:var(--t-primary)}.theme-menu-item.active{background:var(--t-primary-bg);color:var(--t-primary);font-weight:600}.theme-menu-item .dot{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid var(--t-border2)}.theme-menu-item .dot-dark{background:#0d1117;border-color:rgba(255,255,255,.35)}.theme-menu-item .dot-light{background:#fff;border-color:rgba(0,0,0,.14)}.theme-menu-item .dot-glass{background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(170,200,240,.85))}.theme-menu-item .dot-graphite{background:#3c3c3e;border-color:#9a9aa0}.theme-menu-item .dot-mist{background:#dbe6f4;border-color:#c7d2e0}.theme-menu-item .dot-sand{background:#f3e7d3;border-color:#d8ccb9}.theme-glass .theme-menu{background:rgba(255,255,255,.72);border-color:rgba(255,255,255,.7);box-shadow:0 16px 40px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass.theme-glass-flat{background:linear-gradient(165deg,#f7faff,#e4edfa);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 16px 42px rgba(28,58,110,.18),0 0 0 1px rgba(255,255,255,.9),inset 0 1px 0 #fff}.main-box.theme-glass.theme-glass-flat .box-header{background:#eaf1fb;border-bottom-color:#dbe6f4}.main-box.theme-glass.theme-glass-flat .login-bar{background:#f0f5fd!important;border-bottom-color:#dbe6f4!important}.main-box.theme-glass.theme-glass-flat .ant-tabs{background:#e3ecf9!important;border-right-color:#dbe6f4!important;-webkit-backdrop-filter:none;backdrop-filter:none}.theme-glass.theme-glass-flat .theme-menu{background:#f8fbff;border-color:#e3ecf9}.glass-aura{position:absolute;inset:-10px;z-index:0;border-radius:22px;pointer-events:none;opacity:.85;filter:blur(26px);background:radial-gradient(56% 50% at 14% 6%,rgba(122,184,255,.4),rgba(122,184,255,0) 70%),radial-gradient(44% 42% at 92% 20%,rgba(168,150,255,.26),rgba(168,150,255,0) 72%),radial-gradient(58% 54% at 78% 98%,rgba(120,225,210,.3),rgba(120,225,210,0) 74%);animation:glassAuraDrift 18s ease-in-out infinite alternate}@keyframes glassAuraDrift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(0,-8px,0) scale(1.05)}}.theme-glass-flat .glass-aura{display:none}.log-wrap{font:13px "Segoe UI",system-ui,-apple-system,sans-serif}.log-wrap{display:flex;flex-direction:column;height:100%}.log-wrap .console{flex:none;height:340px;min-height:200px;max-height:min(340px,calc(100vh - 140px));width:100%;box-sizing:border-box;overflow-y:scroll;background:var(--t-surface2);padding:10px 12px;color:var(--t-text2);font-size:12px;border-radius:8px;border:1px solid var(--t-border)}.log-wrap .console>div{padding:3px 0;line-height:1.6}.log-wrap .console>div>span:first-child{color:var(--t-text3);font-variant-numeric:tabular-nums}.log-wrap .console>div>span:nth-child(2){font-size:11px;letter-spacing:.2px}.log-wrap .console div span{margin:0 3px}.log-wrap .console div span .module{background:var(--t-primary);color:#fff;padding:1px 5px;border-radius:3px;font-size:10px;font-weight:600;cursor:pointer}.log-wrap .console .log{color:var(--t-text2)}.log-wrap .console .warning{color:var(--t-warning);font-weight:600}.log-wrap .log-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}.log-wrap .log-filters{display:flex;gap:2px;padding:2px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.log-wrap .log-filter{height:26px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer;transition:background .15s,color .15s}.log-wrap .log-filter:hover{color:var(--t-text)}.log-wrap .log-filter.on{background:var(--t-surface);color:var(--t-text);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.log-wrap .log-clear{height:30px;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer}.log-wrap .log-clear:hover{color:var(--t-danger);border-color:var(--t-danger)}.log-wrap .log-body{position:relative;min-height:0}.log-wrap .log-jump{position:absolute;right:14px;bottom:14px;height:28px;padding:0 12px;border:1px solid var(--t-primary-border);border-radius:999px;background:var(--t-surface);color:var(--t-primary);font-size:11px;font-weight:600;cursor:pointer;box-shadow:0 4px 12px var(--t-shadow);align-items:center;gap:4px}.home-wrap[data-v-137ea562]{font:14px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text)}.home-wrap a{color:var(--t-primary);text-decoration:none}.home-wrap a:hover{text-decoration:underline}.home-wrap ol li{line-height:26px;list-style-type:decimal;list-style-position:inside;color:var(--t-text2)}.home-wrap .tips ul li span{color:var(--t-warning)}.home-wrap .hero{padding:16px 14px;margin:8px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff;text-align:center}.home-wrap .hero .hero-title{font-size:18px;font-weight:700;margin-bottom:4px}.home-wrap .hero .hero-sub{font-size:12px;opacity:.85}.home-wrap .home-section{margin:8px;padding:12px 14px;background:var(--t-surface);border:1px solid var(--t-border);border-radius:8px}.home-wrap .home-section .section-title{font-size:13px;font-weight:700;color:var(--t-text);margin-bottom:8px;display:flex;align-items:center;gap:4px}.home-wrap .home-section ul{list-style:none;padding:0;margin:0}.home-wrap .home-section ul li{list-style:none;padding:4px 0;color:var(--t-text2);font-size:12px;line-height:1.6}.collapsible-section{cursor:pointer;user-select:none;transition:background .15s}.collapsible-section:hover{background:var(--t-surface2)}.collapsible-section .section-title{justify-content:space-between;gap:8px;margin-bottom:0}.collapse-icon{font-size:14px;color:var(--t-text3);font-weight:700;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:4px;background:var(--t-surface2);transition:all .15s}.collapsible-section:hover .collapse-icon{background:var(--t-primary-bg);color:var(--t-primary)}.home-card-btn{display:block;margin-top:8px;padding:10px 12px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff!important;text-align:center;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;transition:opacity .15s,transform .15s}.home-card-btn:hover{opacity:.9;transform:translateY(-1px);color:#fff!important}.home-wrap .login-box{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.home-wrap .login-box input{height:30px;width:140px;padding:0 8px;border:1px solid var(--t-border2);border-radius:4px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.home-wrap .login-box input:focus{border-color:var(--t-primary)}.home-wrap .login-box button{height:30px;padding:0 12px;border:none;border-radius:4px;font-size:12px;cursor:pointer;font-weight:500;transition:opacity .15s}.home-wrap .login-box button:hover{opacity:.85}.home-wrap .login-box .btn-primary{background:var(--t-primary);color:#fff}.home-wrap .login-box .btn-ghost{background:var(--t-surface2);color:var(--t-text2);border:1px solid var(--t-border2)}.home-wrap .login-box .btn-outline{background:transparent;color:var(--t-primary);border:1px solid var(--t-primary)}.home-wrap .login-meta{display:flex;gap:8px;align-items:center;margin-top:6px;color:var(--t-text3);font-size:11px;flex-wrap:wrap}.home-wrap .login-msg{margin-top:6px;font-size:12px}.answer-wrap{--answer-bank:#15803d;--answer-ai:#1d4ed8}.answer-wrap .answer-source{display:block;font-size:12px;line-height:1.5;color:var(--t-text2);overflow-wrap:anywhere;margin-bottom:3px}.answer-wrap .search-info{-webkit-user-select:none;user-select:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:6px;border:1px solid var(--t-border2);margin-right:4px;font-weight:600;font-size:11px;background:var(--t-surface2);color:var(--t-text3);flex-shrink:0}.answer-wrap .search-info.default{box-shadow:none}.answer-wrap .search-info.page-answer{background:var(--t-text2);color:var(--t-surface);border:0}.answer-wrap .search-info.searching{box-shadow:0 0 6px 1px var(--t-primary-border);border-color:var(--t-primary);color:var(--t-primary);animation:pulse 1.2s ease infinite}.answer-wrap .search-info.success{color:#fff;border:0;background:var(--answer-bank)}.answer-wrap .search-info.ai-success{color:#fff;border:0;background:var(--answer-ai)}.answer-wrap .search-info.warning{color:var(--t-warning);border:1px solid var(--t-warning)}.answer-wrap .answer-tips{font-size:12px;color:var(--t-text3)}.answer-wrap .answer-tips span{margin-right:4px}.answer-wrap .answer-tips .box-tips{display:flex;align-items:center;flex-wrap:wrap;row-gap:4px}.answer-wrap .answer-tips .box-tips div{margin:0 4px 0 0!important}.answer-wrap .answer-tips .box-tips span{margin-right:8px}.answer-wrap .answer-list{flex-wrap:wrap;color:var(--t-text);display:flex}.answer-wrap .answer-list .search-info{cursor:pointer!important}.answer-wrap .answer-list div{margin:0 8px 8px 0!important;cursor:pointer!important}.answer-wrap .answer-detail{position:relative;max-height:200px;overflow-y:scroll;scroll-behavior:smooth}.answer-wrap .answer-detail .answer-item{margin-bottom:8px}.answer-wrap .answer-detail .answer-content{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary);font-size:13px}.answer-wrap .answer-detail .answer-content .module{padding:1px 4px;border-radius:3px;color:var(--t-text3);border:1px solid var(--t-border2);font-size:10px;cursor:pointer}.ant-tooltip,.ant-select-dropdown{z-index:99999!important}.config-wrap{min-width:420px!important;width:420px!important;max-width:480px;color:var(--t-text);font-size:13px;padding:10px 16px;box-sizing:border-box}.config-wrap .config{margin-bottom:14px;display:flex;align-items:flex-start;gap:12px;min-height:32px}.config-wrap .config .config-name{display:flex;align-items:flex-start;width:120px;flex-shrink:0;font-size:12px;color:var(--t-text2);line-height:1.5;padding-top:7px}.config-wrap .config .config-input{flex:1;display:flex;align-items:center;justify-content:flex-start;gap:6px;min-width:0;padding-top:2px}.config-wrap .config .config-input .ant-select{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input-number{width:100px!important}.config-wrap .config .config-input .ant-slider{flex:1;max-width:180px!important;margin:0 10px 0 0}.config-wrap .config-input .ant-input,.config-wrap .config-input .ant-input-affix-wrapper,.config-wrap .config-input .ant-input-number,.config-wrap .config-input .ant-select-selector{height:30px;box-sizing:border-box}.config-wrap .config-input .ant-input-number-input{height:28px}.config-wrap .buy-btn{background:var(--t-primary);padding:5px 12px;border-radius:4px;height:28px;color:#fff;cursor:pointer;font-weight:600;border:none;font-size:12px;white-space:nowrap}.config-wrap .buy-btn a{color:#fff}.config-wrap .switch-item{display:inline-flex!important;width:calc(50% - 6px)!important;margin-right:12px;margin-bottom:12px!important;vertical-align:top;box-sizing:border-box;gap:8px}.config-wrap .switch-item .config-name{flex:1;width:auto!important;padding-top:0;line-height:1.5;word-break:break-word}.config-wrap .switch-item .config-input{width:auto!important;flex:none;padding-top:0}.config-wrap .switch-item .ant-switch{margin-top:0!important}.config-wrap .switch-item:nth-of-type(2n){margin-right:0}.ant-message{z-index:999999!important}.online-search-wrap{color:var(--t-text);width:420px;box-sizing:border-box}.online-search-wrap .config{padding:8px 10px 4px;display:flex}.online-search-wrap .config .config-name{width:150px}.online-search-wrap .config .config-input{display:flex;justify-content:right;flex:1}.online-search-wrap .searth-input-wrap{padding:8px 10px 4px;display:flex}.online-search-wrap .searth-input-wrap .title{padding-top:5px}.online-search-wrap .searth-input-wrap .searth-input{margin-left:16px;flex:1}.online-search-wrap .search-btn{padding-right:10px;display:flex;justify-content:right}.online-search-wrap .result-list{margin-top:8px;max-height:calc(100vh - 200px);overflow:auto}.online-search-wrap .result-list .result-item{margin-bottom:10px}.online-search-wrap .result-list .result-item em{font-weight:600;color:var(--t-warning)}.online-search-wrap .result-list .result-answer{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary)}div{margin:0}.ai-wrapper{width:420px}.ai-message-role-avatar{margin:0}.ai-message-content{margin:0;padding:9px 11px;border-radius:8px;background:var(--t-surface2);font-size:14px;-webkit-user-select:text;user-select:text;word-break:break-word;border:1px solid var(--t-border);position:relative;transition:all .2s ease}.ai-message-content pre{white-space:pre-wrap;background:var(--t-bg);color:var(--t-text);padding:10px;border-radius:4px;border:1px solid var(--t-border);font-size:13px}.ai-message-container{display:flex;flex-direction:column;align-items:flex-start}.ai-message-container.user-message{align-items:flex-end}.ai-message-list{height:calc(100vh - 160px);max-height:360px;min-height:200px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}.ai-message-item{width:100%}.user-avatar{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-primary-bg);margin-bottom:4px;font-size:13px}.ai-input-wrapper{padding:8px;margin-top:8px;border-radius:6px;border:1px solid var(--t-border);display:flex;align-items:center;justify-content:center;background:var(--t-surface)}.ai-input-wrapper textarea{flex:1;height:46px;border:none;margin-right:8px;background:transparent;color:var(--t-text);resize:none;outline:none}.send-message-btn{display:flex;align-items:center;justify-content:center;height:34px;border-radius:4px;border:none;padding:0 12px;background:var(--t-primary);color:#fff;cursor:pointer!important;gap:4px;font-weight:600;font-size:13px}.send-message-btn:hover{opacity:.85}.loading-container{display:flex;align-items:center;justify-content:center;gap:4px}.record-wrap{padding-bottom:6px}.record-empty{padding:22px 8px;text-align:center;color:var(--t-text3);font-size:12px;box-sizing:border-box}.compact-tip{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;margin:2px 0 8px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px;font-size:12px;color:var(--t-text2);box-sizing:border-box}.compact-tip a{color:var(--t-primary);font-weight:600;text-decoration:none;white-space:nowrap}.compact-tip .buy-btn{height:24px;padding:3px 10px;font-size:11px}.setting-warn{font-size:11px;color:var(--t-text3);margin:0 0 12px;padding:0 2px}.quota-buy-bar{display:flex;align-items:center;justify-content:center;gap:6px;margin:0 0 10px;padding:8px 10px;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.25);border-radius:8px;color:#ef4444;font-size:12px;font-weight:600;text-decoration:none;box-sizing:border-box}.quota-buy-bar:hover{background:rgba(239,68,68,.14)}.record-tip{display:flex;align-items:center;justify-content:space-between;padding:0 8px 6px;color:var(--t-text3);font-size:11px}.record-filter{display:flex;gap:6px;padding:0 8px 8px;flex-wrap:wrap}.record-search-wrap{padding:0 8px 8px}.record-search{display:block;width:100%;box-sizing:border-box;padding:6px 10px;font-size:12px;color:var(--t-text);background:var(--t-surface);border:1px solid var(--t-border2);border-radius:6px;outline:none;transition:border-color .15s,box-shadow .15s}.record-search::placeholder{color:var(--t-text3)}.record-search:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.filter-btn{padding:4px 10px;color:var(--t-text2);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:6px;cursor:pointer;transition:all .15s ease;font-size:11px}.filter-btn:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.filter-btn.active{color:var(--t-primary);border-color:var(--t-primary);background:var(--t-primary-bg)}.record-list{display:flex;flex-direction:column;gap:8px;padding:0 8px 6px;max-height:min(460px,calc(100vh - 240px));overflow-y:auto}.clear-btn{color:var(--t-text2);border-color:var(--t-border);background:var(--t-surface2);border-radius:3px;font-size:12px}.clear-btn:hover,.clear-btn:focus{color:var(--t-danger);border-color:var(--t-danger);background:rgba(220,38,38,.06)}.record-item{padding:9px 11px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);transition:border-color .15s}.record-item:hover{border-color:var(--t-border2)}.record-row{display:flex;align-items:flex-start;line-height:20px;font-size:12px}.record-label{width:60px;flex-shrink:0;color:var(--t-primary);font-weight:600;font-size:11px}.record-value{flex:1;color:var(--t-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tab-content{flex:1!important;min-width:420px!important;width:420px!important;min-height:320px;max-width:480px;max-height:min(640px,calc(100vh - 96px));overflow-y:auto;padding:8px 12px;box-sizing:border-box}.ant-tabs-nav-operations{display:none!important}.box-content{min-width:300px;display:flex!important;flex-direction:row!important;gap:0!important}.separator{display:flex;align-items:center;padding:16px 0 10px;font-size:13px;font-weight:700;color:var(--t-text);border-top:1px solid var(--t-border);margin-top:6px}.separator:first-child{border-top:none;margin-top:0}.tips{padding:10px 12px;background:rgba(217,119,6,.06);border:1px solid rgba(217,119,6,.15);border-radius:8px;width:-webkit-fill-available;margin:4px 0 14px;line-height:22px;letter-spacing:.2px;color:var(--t-warning);font-size:12px;box-sizing:border-box}.theme-dark .tips,.theme-graphite .tips{background:rgba(255,159,10,.1);border-color:rgba(255,159,10,.26)}.theme-glass .tips{background:rgba(180,95,0,.07);border-color:rgba(180,95,0,.2)}.tips button{background:var(--t-warning)!important;border-color:var(--t-warning)!important;color:#fff!important}.tips a{color:var(--t-primary);text-decoration:underline}.backend-dropdown-overlay{z-index:100001!important}.ant-dropdown-menu{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;padding:4px 0!important}.ant-dropdown-menu-item{color:var(--t-text)!important;font-size:12px!important;padding:6px 12px!important}.ant-dropdown-menu-item:hover{background:var(--t-primary-bg)!important;color:var(--t-primary)!important}.ant-dropdown-menu-item-divider{background-color:var(--t-border)!important}.main-wrap{position:fixed;top:0;z-index:99999!important;user-select:none;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;pointer-events:auto}.message-container{margin-bottom:4px;position:absolute;bottom:100%;left:50%;width:100%;transform:translate(-50%);min-width:280px}.main-box{padding:0;font:13px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text);background:var(--t-bg);box-shadow:0 8px 32px var(--t-shadow),0 0 0 1px var(--t-border);border-radius:8px;letter-spacing:0;overflow:hidden;transition:box-shadow .2s;display:flex;flex-direction:column;max-height:calc(100vh - 60px)}.main-box:hover{box-shadow:0 12px 32px var(--t-shadow),0 0 0 1px var(--t-border2)}.main-box .box-header{display:flex;justify-content:space-between;align-items:center;height:36px;cursor:move;padding:0 10px;background:var(--t-surface);border-bottom:1px solid var(--t-border);flex-shrink:0}.main-box .box-header div{margin:0}.main-box .box-header .header-left{display:flex;align-items:center;gap:8px}.main-box .box-header .header-left .xs-brand-badge{width:22px;height:22px;border-radius:6px;background:#211539;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 2px 6px rgba(33,21,57,.25)}.main-box .box-header .header-left .xs-brand-badge img{width:16px;height:16px;object-fit:contain;display:block}.main-box .box-header .xs-ver-pill{font-size:10px;font-weight:600;line-height:1;padding:3px 6px;border-radius:999px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);letter-spacing:.2px}.config.xs-group-row.xs-textarea-row{display:block!important;padding:10px 0!important}.config.xs-group-row.xs-textarea-row>div:first-child{width:auto!important;font-size:12px!important;font-weight:600!important;color:var(--t-text2)!important;line-height:1.4!important;margin-bottom:6px}.xs-custom-bank{margin-top:12px;padding-top:13px;border-top:1px solid var(--t-border)}.xs-custom-bank-head{display:flex;align-items:center;gap:7px}.xs-custom-bank-title{font-size:12.5px;font-weight:700;color:var(--t-text)}.xs-custom-bank-tag{font-size:10px;line-height:1;padding:2px 6px;border-radius:999px;background:var(--t-surface2);border:1px solid var(--t-border);color:var(--t-text3)}.xs-custom-bank-desc{font-size:11px;line-height:1.5;color:var(--t-text3);margin:4px 0 2px}.xs-group-body .xs-custom-bank .config.xs-group-row{padding:8px 0!important}.xs-group-body .xs-custom-bank .config.switch-item{display:flex!important;width:100%!important;margin:0!important}.xs-group-body .xs-custom-bank .config .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-group-body .xs-custom-bank .config .config-input{flex:0 0 auto!important;padding-top:0!important}.main-box .box-header .script-info{-webkit-user-select:none!important;user-select:none!important;font-weight:700;color:var(--t-text);letter-spacing:0;font-size:13px;display:flex;align-items:center;gap:4px}.main-box .box-header .script-info:before{content:none}.main-box .box-header .backend-entry{text-decoration:none;color:var(--t-text2);padding:3px 8px;border-radius:4px;cursor:pointer;-webkit-user-select:none!important;user-select:none!important;transition:all .15s ease;font-size:11px;background:var(--t-surface2);border:1px solid var(--t-border)}.main-box .box-header .backend-entry.active,.main-box .box-header .backend-entry:hover{color:var(--t-primary);background:var(--t-primary-bg);border-color:var(--t-primary-border)}.main-box .box-header .theme-toggle{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .theme-toggle:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.main-box .box-header .shrink-btn{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .shrink-btn:hover{color:var(--t-danger);border-color:var(--t-danger)}.main-box .box-content{display:flex;flex:1;overflow:hidden;min-height:0}.main-box .box-content.mini{display:none}.mini-ball{position:relative;display:flex;align-items:center;gap:13px;height:64px;padding:0 30px 0 12px;border-radius:32px;background:linear-gradient(135deg,#0d0a17 0%,#16101f 20%,#1b1428 40%,#2b2050 60%,#1b1428 80%,#0d0a17 100%);background-size:400% 400%;box-shadow:0 10px 24px rgba(0,0,0,.55),0 0 0 1.5px rgba(124,92,220,.22),0 0 10px rgba(124,92,220,.16),0 0 18px rgba(91,64,160,.10),0 0 26px rgba(124,92,220,.07),inset 0 1px 2px rgba(255,255,255,.08);cursor:pointer;z-index:9999999;user-select:none;transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease;animation:miniBallGradient 5s ease infinite,miniBallGlow 2.5s ease-in-out infinite}.mini-ball:hover{transform:scale(1.1) translateY(-4px);box-shadow:0 16px 44px rgba(0,0,0,.65),0 0 0 3px rgba(59,130,246,.35),0 0 20px rgba(59,130,246,.25),0 0 40px rgba(37,99,235,.2),0 0 64px rgba(59,130,246,.15),inset 0 1px 2px rgba(255,255,255,.12)}.mini-ball:active{transform:scale(.94)}.mini-ball-icon{width:48px;height:48px;border-radius:13px;background:#211539;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:800;letter-spacing:1px;box-shadow:inset 0 1px 2px rgba(255,255,255,.14),0 0 18px rgba(124,92,220,.22);animation:miniBallIconPulse 2s ease-in-out infinite;gap:1px}.mini-ball-count{font-size:8px;font-weight:700;color:#60a5fa;text-shadow:0 0 6px rgba(167,139,250,.5);line-height:1}.mini-ball:hover .mini-ball-icon{animation:miniBallIconWiggle .5s ease}.mini-ball-body{display:flex;flex-direction:column;align-items:flex-start;gap:3px}.mini-ball-text{color:#fff;font-size:15px;font-weight:800;white-space:nowrap;text-shadow:0 1px 4px rgba(0,0,0,.3);animation:miniBallTextSlide .5s cubic-bezier(.22,1,.36,1)}.mini-ball-sub{color:rgba(255,255,255,.88);font-size:11px;font-weight:500;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.25);animation:miniBallTextSlide .5s .1s cubic-bezier(.22,1,.36,1) both}.mini-ball-shine{position:absolute;inset:0;border-radius:32px;overflow:hidden;pointer-events:none}.mini-ball-shine:before{content:"";position:absolute;top:0;left:-100%;width:80%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transform:skewX(-20deg);animation:miniBallShine 3.5s ease-in-out infinite}.mini-ball-glow{position:absolute;inset:12px;border-radius:20px;background:linear-gradient(135deg,#1a1a2e,#16325c,#1e4f8f,#2f6fb5);filter:blur(5px);opacity:.1;z-index:-1;animation:miniBallGlowRotate 10s linear infinite}.mini-ball-orbits{position:absolute;inset:0;border-radius:32px;overflow:hidden;pointer-events:none}.mini-ball-orbits i{position:absolute;width:6px;height:6px;border-radius:50%;background:#60a5fa;box-shadow:0 0 10px #60a5fa;opacity:.65}.mini-ball-orbits i:first-child{top:10px;right:20px;animation:miniBallOrbit1 2.5s linear infinite}.mini-ball-orbits i:last-child{bottom:10px;left:24px;animation:miniBallOrbit2 3s linear infinite}@keyframes miniBallGradient{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}@keyframes miniBallGlow{0%,100%{box-shadow:0 9px 22px rgba(0,0,0,.45),0 0 0 1.5px rgba(59,130,246,.18),0 0 10px rgba(59,130,246,.12),0 0 18px rgba(37,99,235,.09),0 0 26px rgba(59,130,246,.06),inset 0 1px 2px rgba(255,255,255,.06)}50%{box-shadow:0 10px 26px rgba(0,0,0,.5),0 0 0 1.5px rgba(59,130,246,.2),0 0 14px rgba(59,130,246,.16),0 0 24px rgba(59,130,246,.1),0 0 32px rgba(37,99,235,.08),inset 0 1px 2px rgba(255,255,255,.08)}}@keyframes miniBallGlowRotate{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes miniBallIconPulse{0%,100%{box-shadow:inset 0 1px 2px rgba(255,255,255,.15),0 0 0 0 rgba(59,130,246,.2)}50%{box-shadow:inset 0 1px 2px rgba(255,255,255,.15),0 0 0 14px rgba(59,130,246,0)}}@keyframes miniBallIconWiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}@keyframes miniBallTextSlide{0%{opacity:0;transform:translateX(-14px)}100%{opacity:1;transform:translateX(0)}}@keyframes miniBallShine{0%,100%{left:-100%}50%,70%{left:150%}}@keyframes miniBallOrbit1{0%{transform:translate(0,0) scale(1);opacity:.6}50%{transform:translate(-18px,14px) scale(.6);opacity:.2}100%{transform:translate(0,0) scale(1);opacity:.6}}@keyframes miniBallOrbit2{0%{transform:translate(0,0) scale(.6);opacity:.2}50%{transform:translate(14px,-12px) scale(1);opacity:.6}100%{transform:translate(0,0) scale(.6);opacity:.2}}.ant-btn{border-radius:6px!important;font-size:12px!important;transition:background-color .15s ease,border-color .15s ease,opacity .15s ease}.ant-btn-primary{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-btn-primary:hover{opacity:.85!important}.ant-input,.ant-input-affix-wrapper{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input:focus,.ant-input-affix-wrapper-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input:hover,.ant-input-affix-wrapper:hover{border-color:var(--t-border2)!important}.ant-input-number{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:4px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input-number-input{color:var(--t-text)!important;background:transparent!important}.ant-input-number-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input-number-handler-wrap{background:var(--t-surface2)!important;border-left-color:var(--t-border)!important}.ant-input-number-handler span{color:var(--t-text2)!important}.ant-select-selector{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important;min-height:30px!important}.config-wrap .ant-select{width:100%!important;max-width:220px}.ant-select-selection-item{color:var(--t-text)!important}.ant-select-arrow{color:var(--t-text3)!important}.ant-switch-checked{background:var(--t-primary)!important}.config-wrap .ant-switch{margin-top:2px}.ant-card{background:var(--t-surface)!important;border-color:var(--t-border)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-modal-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:6px!important}.ant-modal-header{background:var(--t-surface)!important;border-bottom:1px solid var(--t-border)!important}.ant-modal-title{color:var(--t-text)!important;font-size:14px!important}.ant-modal-close-icon{color:var(--t-text3)!important}.ant-modal-body{color:var(--t-text)!important}.ant-checkbox-checked .ant-checkbox-inner{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-radio-checked .ant-radio-inner{border-color:var(--t-primary)!important}.ant-radio-inner:after{background:var(--t-primary)!important}.ant-message-notice-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;color:var(--t-text)!important}.ant-tooltip-inner{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:3px!important;font-size:11px!important;color:var(--t-text)!important}.ant-alert{border-radius:6px!important;font-size:12px!important;margin-bottom:12px!important;padding:10px 12px!important}.ant-alert-message{color:var(--t-text)!important;line-height:1.8!important}.ant-alert .ant-btn-primary{background:var(--t-warning)!important;border-color:var(--t-warning)!important}.ant-tabs{display:flex!important;flex-direction:column!important;width:80px!important;flex-shrink:0;border-right:1px solid var(--t-border)!important;background:var(--t-surface)!important;margin:0!important;height:auto!important}.ant-tabs-nav{margin:0!important;width:80px!important;border:none!important}.ant-tabs-nav::before{border:none!important}.ant-tabs-nav-wrap{width:80px!important}.ant-tabs-nav-list{flex-direction:column!important;width:80px!important;gap:0!important}.ant-tabs-tab{padding:10px 4px!important;margin:0!important;justify-content:center!important;width:80px!important;font-size:12px!important;border:none!important;background:transparent!important;border-radius:0!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:12px!important;text-align:center!important;padding:0!important;color:var(--t-text)!important}.ant-tabs-tab:hover{background:var(--t-primary-bg)!important}.ant-tabs-tab-active{background:var(--t-primary-bg)!important;position:relative}.ant-tabs-tab-active:after{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--t-primary)}.ant-tabs-tab-active .ant-tabs-tab-btn{color:var(--t-primary)!important;font-weight:600!important}.ant-tabs-ink-bar{display:none!important}.ant-tabs-content-holder{display:none!important}.ant-tabs-content{display:none!important}.ant-tabs-top>.ant-tabs-nav::before{border:none!important}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}@keyframes floatPulse{0%,100%{box-shadow:0 4px 16px var(--t-shadow),0 0 0 1px rgba(255,255,255,.1)}50%{box-shadow:0 4px 24px var(--t-shadow),0 0 0 3px var(--t-primary-border)}}@keyframes floatRing{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}.main-box ::-webkit-scrollbar{width:6px;height:6px}.main-box ::-webkit-scrollbar-thumb{background:var(--t-border2);border-radius:3px}.main-box ::-webkit-scrollbar-thumb:hover{background:var(--t-text3)}.main-box ::-webkit-scrollbar-track{background:transparent}.main-box .console::-webkit-scrollbar{width:6px}.main-box button:focus-visible,.main-box [role=button]:focus-visible,.main-box a:focus-visible,.main-box input:focus-visible,.main-box textarea:focus-visible{outline:2px solid var(--t-primary);outline-offset:2px}@media (prefers-reduced-motion:reduce){.mini-ball,.mini-ball-icon,.mini-ball-text,.mini-ball-sub,.mini-ball-shine,.mini-ball-glow,.glass-aura,.answer-wrap .search-info.searching{animation:none!important}.main-box *,.mini-ball *{transition-duration:.01ms!important}}@media (max-width:560px){.main-box{max-width:calc(100vw - 12px)}.tab-content{min-width:0!important;width:auto!important;padding:8px!important}.config-wrap{min-width:0!important;width:auto!important;padding:6px 8px 6px 2px!important}.config-wrap .config{gap:8px;margin-bottom:12px}.config-wrap .config .config-name{width:74px!important;font-size:11px!important}.config-wrap .config .config-input{min-width:0}.config-wrap .config .config-input .ant-select,.config-wrap .config .config-input .ant-input{max-width:none!important}.config-wrap .config .config-input .ant-slider{max-width:none!important}.login-bar input{font-size:12px!important}.ant-tabs,.ant-tabs-nav,.ant-tabs-nav-wrap,.ant-tabs-nav-list{width:66px!important}.ant-tabs-tab{width:66px!important;padding:10px 2px!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:11px!important}}.xs-setting-body>div{border-top:1px solid var(--t-border)}.xs-setting-body>div:first-child{border-top:0}.xs-setting-body .config.xs-group-row{display:flex!important;align-items:center!important;width:100%!important;margin:0!important;padding:10px 0!important;min-height:0!important;gap:10px!important}.xs-setting-body .config.xs-group-row .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-setting-body .config.xs-group-row .config-input{flex:0 0 auto!important;justify-content:flex-end!important;padding-top:0!important}.xs-setting-body .config.xs-group-row .ant-switch{margin-top:0!important}.xs-setting-body .config.xs-group-row .config-input .ant-input,.xs-setting-body .config.xs-group-row .config-input .ant-select{width:150px!important;max-width:150px!important}.xs-setting-body .config.xs-group-row .config-input .ant-input-number{width:90px!important}.xs-setting-body .config.xs-group-row .config-input .ant-slider{width:140px!important;max-width:140px!important;margin:0!important}.xs-setting-search{display:flex;align-items:center;gap:6px;margin:10px 0}.xs-setting-search input{flex:1;min-width:0;height:32px;box-sizing:border-box;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.xs-setting-search input:focus{border-color:var(--t-primary-border);box-shadow:0 0 0 3px var(--t-primary-bg)}.xs-setting-search input::placeholder{color:var(--t-text3)}.xs-setting-search button{flex:none;height:32px;padding:0 9px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text2);font-size:11px;cursor:pointer;transition:border-color .15s,color .15s}.xs-setting-search button:hover{border-color:var(--t-primary-border);color:var(--t-primary)}.xs-setting-empty{padding:18px 0;text-align:center;font-size:12px;color:var(--t-text3)}.xs-key-panel{padding:10px 0 2px}.xs-key-status{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;min-width:0}.xs-key-status-main{display:flex;align-items:center;gap:6px;min-width:0}.xs-key-dot{width:6px;height:6px;border-radius:50%;background:var(--t-border2);flex:none}.xs-key-dot.on{background:var(--t-success);box-shadow:0 0 0 3px var(--t-success-bg,rgba(22,163,74,.12))}.xs-key-status-label{font-size:11px;color:var(--t-text3);flex:none}.xs-key-status-value{font-size:12px;font-weight:600;color:var(--t-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.xs-key-chip{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:999px;padding:3px 8px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}.xs-key-segment{display:flex;gap:2px;padding:2px;margin-bottom:9px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.xs-key-segment button{flex:1;height:30px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:12px;cursor:pointer;transition:background .15s,color .15s}.xs-key-segment button.on{background:var(--t-surface);color:var(--t-primary);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.xs-key-segment button:disabled{cursor:default;opacity:.6}.xs-key-line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 0;font-size:11.5px;color:var(--t-text3);min-height:22px}.xs-key-line b{font-weight:500;color:var(--t-text2)}.xs-key-actions{display:flex;gap:10px;flex:none}.xs-key-actions a{font-size:11px;text-decoration:none;cursor:pointer}.xs-key-token{margin:5px 0 2px;padding:7px 9px;border:1px solid var(--t-border);border-radius:6px;background:var(--t-surface2);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;line-height:1.5;color:var(--t-text3);word-break:break-all}.xs-key-input-row{display:flex;gap:8px;margin-top:8px}.xs-key-input-row input{flex:1;min-width:0;height:34px;padding:0 10px;border:1px solid var(--t-border2);border-radius:7px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none;transition:border-color .15s,box-shadow .15s}.xs-key-input-row input:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.xs-key-input-row button{height:34px;padding:0 14px;border:0;border-radius:7px;background:var(--t-primary);color:#fff;font-size:12px;font-weight:500;cursor:pointer;flex:none;white-space:nowrap}.xs-key-input-row button:disabled{background:var(--t-border);color:var(--t-text3);cursor:default}.xs-key-hint{margin-top:6px;font-size:11px;line-height:1.5}.xs-key-warn{margin-top:7px;padding:7px 9px;border:1px solid #f59e0b;border-radius:6px;background:rgba(245,158,11,.08);font-size:11px;line-height:1.5;color:var(--t-warning)}.xs-key-remain{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid var(--t-border);font-size:12px;color:var(--t-text2)}');
 
 (function (vue, Antd, pinia, marked, rxjs, md5, DOMPurify) {
   'use strict';
+
+  // 元数据的宽泛匹配仅决定是否注入；实际启动只接受同一份明确的平台域名表。
+  const PANEL_PLATFORM_HOSTS = Object.freeze({
+    cx: Object.freeze(["chaoxing.com", "xueyinonline.com", "hnsyu.net", "qutjxjy.cn", "ynny.cn", "hnvist.cn", "fjlecb.cn", "gdhkmooc.com", "cugbonline.cn", "zjelib.cn", "cqrspx.cn", "neauce.com", "zhihui-yun.com", "cqie.cn", "ccqmxx.com", "jxgmxy.com", "sslibrary.com", "smjyxy.cn"]),
+    zhs: Object.freeze(["zhihuishu.com", "polymas.com"]),
+    jdz: Object.freeze(["o-learn.cn"]),
+    qs: Object.freeze(["qingshuxuetang.com"]),
+    ct: Object.freeze(["web2.superchutou.com"]),
+    ykt: Object.freeze(["yuketang.cn"]),
+    mskt: Object.freeze(["mosoteach.cn"]),
+    icve: Object.freeze(["icve.com.cn"]),
+    ouchn: Object.freeze(["ouchn.cn", "ouchn.edu.cn"]),
+    mooc: Object.freeze(["icourse163.org"]),
+    uschool: Object.freeze(["unipus.cn"]),
+    xtzx: Object.freeze(["xuetangx.com"]),
+    ytccr: Object.freeze(["ytccr.com"]),
+    sdzj: Object.freeze(["treewises.com"]),
+    xczx: Object.freeze(["swufe-online.com"]),
+    wlxy: Object.freeze(["wlxy.org.cn"]),
+    ulearning: Object.freeze(["ulearning.cn"]),
+    weiban: Object.freeze(["weiban.mycourse.cn", "mcwk.mycourse.cn"]),
+    coolcollege: Object.freeze(["coolcollege.cn"]),
+    webtrn: Object.freeze(["webtrn.cn"]),
+    huayi: Object.freeze(["91huayi.com"]),
+    juming: Object.freeze(["jumingedu.com"]),
+    henanyixue: Object.freeze(["henanyixue.com"]),
+    zjooc: Object.freeze(["zjooc.cn"]),
+    hubeizj: Object.freeze(["chinamde.cn", "chinamde.net.cn"]),
+    ludong: Object.freeze(["ludong.tv", "ludongcjcdn.sccchina.net"]),
+    wust: Object.freeze(["cjstudent.wust.edu.cn", "mooc.zhichenghz.com"]),
+    hongcheng: Object.freeze(["exam.chinaedu.net"]),
+    jsgccj: Object.freeze(["www.jsgccj.sccchina.net", "fjshare.chinaedu.net", "rspcourse.chinaedu.net"]),
+    chinahrt: Object.freeze(["hlbe.chinahrt.cn"]),
+    scgb: Object.freeze(["web.scgb.gov.cn"]),
+  });
+  const panelHostMatches = (hostname, suffix) => {
+    const host = String(hostname || "").toLowerCase().replace(/\.$/, "");
+    return host === suffix || host.endsWith("." + suffix);
+  };
+  const isDeclaredPanelHost = (hostname) => Object.values(PANEL_PLATFORM_HOSTS).some((domains) => domains.some((suffix) => panelHostMatches(hostname, suffix)));
+  if (!isDeclaredPanelHost(window.location.hostname)) return;
+
+  // 页面被别的窗口挡住（没有最小化）/ 切到后台时，浏览器会把 setTimeout/setInterval
+  // 节流得很厉害（隐藏几分钟后甚至每分钟只跑一次），脚本的答题、切章、等提交就会像卡住不动，
+  // 把窗口放回最上层又立刻继续。Web Worker 里的定时器不受这种页面可见性节流影响，
+  // 所以脚本自己的定时器统一交给 Worker 计时；只在顶层页面启用，Worker 不可用时自动退回原生定时器。
+  const __xsTimers = (() => {
+    const nSetTimeout = window.setTimeout.bind(window);
+    const nClearTimeout = window.clearTimeout.bind(window);
+    const nSetInterval = window.setInterval.bind(window);
+    const nClearInterval = window.clearInterval.bind(window);
+    const nativeTimers = {
+      setTimeout: nSetTimeout,
+      clearTimeout: nClearTimeout,
+      setInterval: nSetInterval,
+      clearInterval: nClearInterval
+    };
+    let isTop = false;
+    try { isTop = window === window.top; } catch (_) { isTop = false; }
+    if (!isTop || typeof Worker !== "function" || typeof Blob !== "function" || typeof URL === "undefined" || typeof URL.createObjectURL !== "function") {
+      return nativeTimers;
+    }
+    let seq = 0;
+    const records = new Map();
+    let worker = null;
+    let workerReady = false;
+    let workerFailed = false;
+    let blobUrl = "";
+    const invoke = (rec) => {
+      if (!rec.repeat) records.delete(rec.id);
+      try {
+        if (typeof rec.fn === "function") rec.fn.apply(window, rec.args);
+        else if (typeof rec.fn === "string") (0, eval)(rec.fn);
+      } catch (err) {
+        console.error("[xs] timer callback failed", err);
+      }
+    };
+    const armNative = (rec, delay) => {
+      rec.mode = "native";
+      if (rec.repeat) {
+        rec.nativeHandle = nSetInterval(() => invoke(rec), Math.max(0, delay));
+      } else {
+        rec.nativeHandle = nSetTimeout(() => invoke(rec), Math.max(0, delay));
+      }
+    };
+    const fallbackToNative = () => {
+      if (workerFailed) return;
+      workerFailed = true;
+      try { if (worker) worker.terminate(); } catch (_) {}
+      if (worker) worker.onmessage = null;
+      worker = null;
+      if (blobUrl) {
+        try { URL.revokeObjectURL(blobUrl); } catch (_) {}
+        blobUrl = "";
+      }
+      const now = Date.now();
+      records.forEach((rec) => {
+        if (rec.mode === "native") return;
+        const remain = rec.repeat ? rec.delay : Math.max(0, rec.delay - (now - rec.createdAt));
+        armNative(rec, remain);
+      });
+    };
+    const startWorker = () => {
+      try {
+        const src = [
+          "const timers = new Map();",
+          "self.onmessage = (e) => {",
+          "  const d = e.data || {};",
+          "  if (d.type === 'ping') { self.postMessage({ type: 'pong' }); return; }",
+          "  if (d.type === 'clear') {",
+          "    const stop = timers.get(d.id);",
+          "    if (stop) { stop(); timers.delete(d.id); }",
+          "    return;",
+          "  }",
+          "  if (d.type === 'set') {",
+          "    const id = d.id, delay = Math.max(1, Number(d.delay) || 0);",
+          "    if (d.repeat) {",
+          "      const h = setInterval(() => self.postMessage({ type: 'tick', id }), delay);",
+          "      timers.set(id, () => clearInterval(h));",
+          "    } else {",
+          "      const h = setTimeout(() => { timers.delete(id); self.postMessage({ type: 'tick', id }); }, delay);",
+          "      timers.set(id, () => clearTimeout(h));",
+          "    }",
+          "  }",
+          "};"
+        ].join("\n");
+        blobUrl = URL.createObjectURL(new Blob([src], { type: "text/javascript" }));
+        worker = new Worker(blobUrl);
+      } catch (_) {
+        fallbackToNative();
+        return false;
+      }
+      worker.onmessage = (ev) => {
+        const data = ev && ev.data || {};
+        if (data.type === "pong") {
+          if (!workerReady && !workerFailed) {
+            workerReady = true;
+            const now = Date.now();
+            records.forEach((rec) => {
+              if (rec.mode !== "native") return;
+              try {
+                if (rec.repeat) nClearInterval(rec.nativeHandle);
+                else nClearTimeout(rec.nativeHandle);
+              } catch (_) {}
+              rec.nativeHandle = null;
+              rec.mode = "worker";
+              const delay = rec.repeat ? rec.delay : Math.max(0, rec.delay - (now - rec.createdAt));
+              try { worker.postMessage({ type: "set", id: rec.id, delay, repeat: rec.repeat }); } catch (_) {}
+            });
+          }
+          return;
+        }
+        if (data.type === "tick") {
+          const rec = records.get(data.id);
+          if (rec) invoke(rec);
+        }
+      };
+      worker.onerror = () => fallbackToNative();
+      try {
+        worker.postMessage({ type: "ping" });
+      } catch (_) {
+        fallbackToNative();
+        return false;
+      }
+      // Worker 被站点 CSP 拦截时部分浏览器不触发 error 事件，用短定时兜底退回原生实现
+      nSetTimeout(() => { if (!workerReady && !workerFailed) fallbackToNative(); }, 1200);
+      return true;
+    };
+    const schedule = (fn, delay, args, repeat) => {
+      const ms = Math.max(0, Number(delay) || 0);
+      const rec = {
+        id: ++seq,
+        fn,
+        args,
+        delay: ms,
+        repeat: !!repeat,
+        createdAt: Date.now(),
+        mode: "",
+        nativeHandle: null
+      };
+      records.set(rec.id, rec);
+      if (worker && !workerFailed) {
+        rec.mode = "worker";
+        try {
+          worker.postMessage({ type: "set", id: rec.id, delay: ms, repeat: rec.repeat });
+        } catch (_) {
+          rec.mode = "pending";
+          fallbackToNative();
+        }
+      } else {
+        armNative(rec, ms);
+      }
+      return rec.id;
+    };
+    const cancel = (id) => {
+      const rec = records.get(id);
+      if (!rec) return;
+      records.delete(id);
+      try {
+        if (rec.mode === "worker" && worker) {
+          worker.postMessage({ type: "clear", id });
+        } else if (rec.mode === "native" && rec.nativeHandle != null) {
+          if (rec.repeat) nClearInterval(rec.nativeHandle);
+          else nClearTimeout(rec.nativeHandle);
+        }
+      } catch (_) {}
+    };
+    startWorker();
+    return {
+      setTimeout: (fn, delay, ...args) => schedule(fn, delay, args, false),
+      clearTimeout: (id) => cancel(id),
+      setInterval: (fn, delay, ...args) => schedule(fn, delay, args, true),
+      clearInterval: (id) => cancel(id)
+    };
+  })();
+  const setTimeout = __xsTimers.setTimeout;
+  const clearTimeout = __xsTimers.clearTimeout;
+  const setInterval = __xsTimers.setInterval;
+  const clearInterval = __xsTimers.clearInterval;
 
   var __defProp = Object.defineProperty;
   var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
@@ -1617,7 +1862,7 @@
     try {
       const store = useSettingStore();
       store.config.basicConfig.answerMode.value = "questionBankAndAI";
-      GM_setValue("setting", JSON.stringify(store.$state || store));
+      persistSettingState(store);
     } catch (_) {}
     if (!xsBankHintBox) return;
     const body = xsBankHintBox.querySelector("[data-xs-bank-body]");
@@ -1739,7 +1984,26 @@
     const hashBuf = await crypto.subtle.digest("SHA-256", encoder.encode(text || ""));
     return Array.from(new Uint8Array(hashBuf)).map((b) => b.toString(16).padStart(2, "0")).join("");
   };
+  let sessionLogin = null;
+  let loginGeneration = 0;
+  let lastSettingSnapshot = null;
+  const retiredPanelFields = new Set([
+    "basicConfig.forceClipboard", "basicConfig.autoSubmit", "examConfig.autoSubmit",
+    "basicConfig.moocAutoSubmit", "basicConfig.uschoolAutoSubmit", "basicConfig.ulAutoSubmit", "basicConfig.yktAutoSubmit"
+  ]);
+  const startSettingSnapshot = (setting) => {
+    for (const path of retiredPanelFields) {
+      const [section, key] = path.split(".");
+      const field = setting.config?.[section]?.[key];
+      if (field && typeof field === "object") Object.defineProperty(field, "value", {
+        enumerable: true, configurable: false, get: () => false, set: () => {}
+      });
+    }
+    lastSettingSnapshot = JSON.parse(JSON.stringify(setting));
+    return setting;
+  };
   const getRememberedLogin = () => {
+    if (sessionLogin) return { ...sessionLogin };
     try {
       return JSON.parse(_GM_getValue("localBackendLogin") || "{}") || {};
     } catch (_) {
@@ -1761,6 +2025,12 @@
     return setting.keyVault;
   };
   const getKeySource = (setting) => setting.userInfo && setting.userInfo.keySource === "manual" ? "manual" : "account";
+  // 手动密钥仍生效时，用户中心账号也可能独立切换。两种身份边界都撤销面板内存状态。
+  const panelAccountWatchSources = (setting) => [
+    () => setting.config.basicConfig.token.value,
+    () => getKeySource(setting),
+    () => setting.keyVault?.accountToken || ""
+  ];
   const setActiveKeySource = (setting, source) => {
     const vault = ensureKeyVault(setting);
     const next = source === "manual" ? "manual" : "account";
@@ -1786,11 +2056,13 @@
     }
     return { ok: false, msg: res && res.msg || "密钥无效或已过期" };
   };
-  const syncLoginTokenToScriptKey = async (setting, loginToken) => {
+  const syncLoginTokenToScriptKey = async (setting, loginToken, generation = loginGeneration, remember = true) => {
     const keyRes = await localBackendJson("https://xs.openget.cn/api/user/script-key", null, loginToken);
+    if (generation !== loginGeneration) return { ok: false, cancelled: true };
     if (keyRes.code !== 200 || !keyRes.script_key) {
       return { ok: false, msg: keyRes.msg || "脚本密钥获取失败" };
     }
+    if (!(typeof remember === "function" ? remember() : remember)) sessionLogin = { token: loginToken, remember: false };
     const vault = ensureKeyVault(setting);
     vault.accountToken = keyRes.script_key;
     const accountName = keyRes.user && keyRes.user.username || "";
@@ -1802,16 +2074,15 @@
       setting.config.basicConfig.token.value = vault.accountToken;
     }
     try {
-      abcCloudApplying = true;
-      await fetchAndApplyAbcCloudConfig(setting, keyRes.script_key);
+      await fetchAndApplyAbcCloudConfig(setting, keyRes.script_key, generation);
     } catch (_) {
-    } finally {
-      abcCloudApplying = false;
     }
+    if (generation !== loginGeneration) return { ok: false, cancelled: true };
     const profileRes = await localBackendJson("https://xs.openget.cn/api/user/profile", null, keyRes.script_key);
+    if (generation !== loginGeneration) return { ok: false, cancelled: true };
     if (profileRes.code === 200 && profileRes.profile) {
       if (!accountName) setting.userInfo.accountName = profileRes.profile.username || setting.userInfo.accountName;
-      if (!manualActive) updateUserInfoFromProfile(profileRes.profile, setting, "account");
+      if (!manualActive) updateUserInfoFromProfile(profileRes.profile, setting, "account", keyRes.script_key);
     } else if (!manualActive) {
       setting.userInfo.remainCount = "密钥无效";
     }
@@ -1822,10 +2093,51 @@
       usedManual: manualActive
     };
   };
-  const persistSettingState = (setting) => {
+  const persistSettingState = (setting, clearAccount = false) => {
     try {
-      _GM_setValue("setting", JSON.stringify(setting.$state || setting));
+      const local = JSON.parse(JSON.stringify(setting.$state || setting));
+      const snapshot = lastSettingSnapshot;
+      if (sessionLogin) {
+        local.keyVault.accountToken = "";
+        local.userInfo.accountName = "";
+        if (getKeySource(local) === "account") {
+          local.config.basicConfig.token.value = "";
+          Object.assign(local.userInfo, { remainCount: 0, activeMember: false, memberUntil: "", pointsBalance: 0 });
+        }
+      }
+      let saved;
+      try { saved = JSON.parse(_GM_getValue("setting") || "null"); } catch (_) {}
+      const next = JSON.parse(JSON.stringify(local));
+      // 只写本页发生变化的字段，不能让旧标签页的拖动、日志更新等操作回滚其它页面的设置。
+      if (saved?.config && snapshot) {
+        const unchanged = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+        for (const key of Object.keys(next)) {
+          if (key === "config" || key === "userInfo" || key === "keyVault") continue;
+          if (key in saved && unchanged(local[key], snapshot[key])) next[key] = saved[key];
+        }
+        for (const section of ["keyVault", "userInfo"]) {
+          for (const key of Object.keys(next[section])) {
+            if (saved[section] && key in saved[section] && unchanged(local[section][key], snapshot[section]?.[key])) next[section][key] = saved[section][key];
+          }
+        }
+        for (const [section, group] of Object.entries(next.config)) {
+          for (const [key, entry] of Object.entries(group)) {
+            const old = saved.config[section]?.[key];
+            if (old && "value" in old && unchanged(entry.value, snapshot.config[section]?.[key]?.value)) entry.value = old.value;
+          }
+        }
+      }
+      if (clearAccount) {
+        next.keyVault.accountToken = "";
+        next.userInfo.accountName = "";
+        if (getKeySource(next) === "account") Object.assign(next.userInfo, { remainCount: 0, activeMember: false, memberUntil: "", pointsBalance: 0 });
+      }
+      next.config.basicConfig.token.value = getKeySource(next) === "manual" ? next.keyVault.manualToken : next.keyVault.accountToken;
+      _GM_setValue("setting", JSON.stringify(next));
+      lastSettingSnapshot = local;
+      return true;
     } catch (_) {
+      return false;
     }
   };
   // 自定义题库配置正常只有十几行。之前误粘整份题库数据会存进设置，
@@ -1851,7 +2163,7 @@
       config[section] = {};
       const group = setting.config && setting.config[section] || {};
       Object.keys(group).forEach((key) => {
-        if (key === "token") return;
+        if (key === "token" || (section === "basicConfig" && key === "mutePlayback")) return;
         if (group[key] && Object.prototype.hasOwnProperty.call(group[key], "value")) {
           config[section][key] = group[key].value;
         }
@@ -1867,7 +2179,7 @@
       const source = cloudConfig[section] || {};
       if (!group || !source) return;
       Object.keys(source).forEach((key) => {
-        if (key === "token") return;
+        if (key === "token" || retiredPanelFields.has(section + "." + key) || (section === "basicConfig" && (key === "autoRefresh" || key === "mutePlayback"))) return;
         if (group[key] && Object.prototype.hasOwnProperty.call(group[key], "value") && group[key].value !== source[key]) {
           group[key].value = source[key];
           changed = true;
@@ -1877,495 +2189,78 @@
     if (sanitizeCustomBankConfig(setting)) changed = true;
     return changed;
   };
-  const fetchAndApplyAbcCloudConfig = async (setting, token) => {
+  const fetchAndApplyAbcCloudConfig = async (setting, token, generation = loginGeneration) => {
     if (!token) return false;
+    const snapshot = JSON.stringify(serializeAbcCloudConfig(setting));
     const res = await localBackendJson("https://xs.openget.cn/api/user/settings", null, token);
+    if (generation !== loginGeneration || token !== (setting.keyVault?.accountToken || setting.config.basicConfig.token.value)) return false;
     if (res.code === 200 && res.settings && res.settings.abcConfig) {
-      const changed = applyAbcCloudConfig(setting, res.settings.abcConfig);
-      if (changed) persistSettingState(setting);
-      return changed;
+      // 请求期间用户刚改过设置：不要把远端旧配置覆盖到刚改的值上
+      if (JSON.stringify(serializeAbcCloudConfig(setting)) !== snapshot) return false;
+      abcCloudApplying = true;
+      try {
+        const changed = applyAbcCloudConfig(setting, res.settings.abcConfig);
+        if (changed) persistSettingState(setting);
+        return changed;
+      } finally { abcCloudApplying = false; }
     }
     return false;
   };
   let abcCloudSaveTimer = null;
   let abcCloudApplying = false;
-  const scheduleSaveAbcCloudConfig = (setting, token) => {
+  let pendingCloud = null;
+  let cloudWrites = Promise.resolve();
+  const scheduleSaveAbcCloudConfig = (setting, token, before, after) => {
     if (!token || abcCloudApplying) return;
     if (abcCloudSaveTimer) clearTimeout(abcCloudSaveTimer);
-    abcCloudSaveTimer = setTimeout(async () => {
-      const current = await localBackendJson("https://xs.openget.cn/api/user/settings", null, token);
-      const settings = current.code === 200 && current.settings && typeof current.settings === "object" ? current.settings : {};
-      settings.abcConfig = serializeAbcCloudConfig(setting);
-      await localBackendJson("https://xs.openget.cn/api/user/settings", { settings }, token);
+    const generation = loginGeneration;
+    if (!pendingCloud || pendingCloud.token !== token || pendingCloud.generation !== generation) {
+      pendingCloud = { token, generation, changes: {} };
+    }
+    const batch = pendingCloud;
+    for (const [section, group] of Object.entries(after)) {
+      for (const [key, value] of Object.entries(group)) {
+        if (JSON.stringify(value) !== JSON.stringify(before[section]?.[key])) (batch.changes[section] ||= {})[key] = value;
+      }
+    }
+    abcCloudSaveTimer = setTimeout(() => {
+      pendingCloud = null;
+      const valid = () => generation === loginGeneration && token === (setting.keyVault?.accountToken || setting.config.basicConfig.token.value);
+      cloudWrites = cloudWrites.then(async () => {
+        if (!valid()) return;
+        const current = await localBackendJson("https://xs.openget.cn/api/user/settings", null, token);
+        if (!valid()) return;
+        if (current.code !== 200) throw new Error("读取失败");
+        const settings = current.settings || {};
+        const config = settings.abcConfig || after;
+        for (const [section, group] of Object.entries(batch.changes)) Object.assign(config[section] ||= {}, group);
+        settings.abcConfig = config;
+        const result = await localBackendJson("https://xs.openget.cn/api/user/settings", { settings }, token);
+        if (result.code !== 200) throw new Error("写入失败");
+      }).catch(() => { if (valid()) useLogStore().insertLog("设置已保存到本机，云端同步失败", "warning"); });
     }, 800);
   };
-  let scriptLogQueue = [];
-  let scriptLogFlushTimer = null;
-  const plainLogText = (text) => {
-    const div = document.createElement("div");
-    div.innerHTML = String(text || "");
-    return (div.textContent || div.innerText || String(text || "")).slice(0, 4000);
-  };
-  const getScriptLogToken = () => {
-    try {
-      const setting = useSettingStore();
-      const scriptKey = setting.config && setting.config.basicConfig && setting.config.basicConfig.token && setting.config.basicConfig.token.value || "";
-      if (scriptKey) return scriptKey;
-      const remembered = getRememberedLogin();
-      if (remembered && remembered.token) return remembered.token;
-      return "";
-    } catch (_) {
-      try {
-        const remembered = getRememberedLogin();
-        if (remembered && remembered.token) return remembered.token;
-      } catch (e2) {}
-      // 面板没挂载时（比如超星答题 iframe）没有 pinia，读不到设置 store；
-      // 设置每次都落盘在 GM 的 "setting" 里，直接读里面的脚本密钥。
-      try {
-        const saved = JSON.parse(_GM_getValue("setting") || "{}");
-        const savedToken = saved && saved.config && saved.config.basicConfig && saved.config.basicConfig.token && saved.config.basicConfig.token.value;
-        if (savedToken) return savedToken;
-      } catch (e3) {}
-      return "";
-    }
-  };
-  const flushScriptLogs = async () => {
-    const token = getScriptLogToken();
-    if (!token || !scriptLogQueue.length) return;
-    const logs = scriptLogQueue.splice(0, 80);
-    const res = await localBackendJson("https://xs.openget.cn/api/script-logs", { logs }, token);
-    if (!res || res.code !== 200) {
-      scriptLogQueue = logs.concat(scriptLogQueue).slice(-200);
-    }
-  };
-  const enqueueScriptLog = (logItem) => {
-    scriptLogQueue.push({
-      event_type: logItem.type === "warning" ? "warning" : "log",
-      level: logItem.type === "warning" ? "warning" : "info",
-      message: plainLogText(logItem.text),
-      page_url: location.href,
-      extra: {
-        tabIndex: logItem.tabIndex,
-        time: logItem.time,
-        script_version: getScriptInfo().version,
-        raw_html: String(logItem.text || "").slice(0, 1000)
-      },
-      timestamp: Date.now()
-    });
-    if (scriptLogQueue.length > 200) scriptLogQueue = scriptLogQueue.slice(-200);
-    if (scriptLogFlushTimer) clearTimeout(scriptLogFlushTimer);
-    scriptLogFlushTimer = setTimeout(flushScriptLogs, 1200);
-  };
-  // 一场答题一条小结。不进 scriptLogQueue：那条队列有 200 条上限、还等 1200ms debounce，
-  // 交卷后页面马上跳走，小结会被普通日志挤掉。这里单独直发。
-  const enqueueScriptEvent = (extra, opts = {}) => {
-    const token = getScriptLogToken();
-    if (!token) return Promise.resolve(false);
-    const item = {
-      event_type: opts.eventType || "answer_summary",
-      level: "info",
-      message: String(opts.message || "").slice(0, 4000),
-      // 页面异常只传路径，不带 cpi/enc 这些参数；答题小结仍用完整地址
-      page_url: opts.pageUrl || location.href,
-      extra: Object.assign({
-        time: getDateTime(),
-        script_version: getScriptInfo().version
-      }, extra || {}),
-      timestamp: Date.now()
-    };
-    return localBackendJson("https://xs.openget.cn/api/script-logs", { logs: [item] }, token).then(
-      (res) => Boolean(res && res.code === 200)
-    );
-  };
-  // ===== 页面结构快照 =====
-  // 识别不出页面、题目类型不认识、答案拿到了点不上、图片下不下来时上报。
-  // 只传结构摘要（选择器、计数、几个关键节点），绝不传整页 HTML；后端还会再钳一次。
-  const PAGE_ISSUE_DEDUP = /* @__PURE__ */ new Map();
-  const summarizeIssueNode = (el) => {
-    if (!el || !el.tagName) return null;
-    let path = "";
-    try {
-      const parts = [];
-      let node = el;
-      for (let depth = 0; node && node.nodeType === 1 && depth < 5; depth += 1) {
-        let seg = String(node.tagName || "").toLowerCase();
-        if (node.id) seg += "#" + node.id;
-        else if (typeof node.className === "string" && node.className.trim()) {
-          seg += "." + node.className.trim().split(/\s+/).slice(0, 3).join(".");
-        }
-        parts.unshift(seg);
-        node = node.parentElement;
-      }
-      path = parts.join(" > ");
-    } catch (_) {}
-    const clean = (s, n) => String(s == null ? "" : s).replace(/\s+/g, " ").trim().slice(0, n);
-    // 「返回的页面结构不清晰」时，光有 tag/class 只能猜：带上外层 HTML 片段、
-    // 一层子节点摘要、以及「像选项的节点」数量，后台才能一眼看出是换了 class
-    // 还是整块换成了别的容器。
-    // 2026-11-23：新版单元测试页断在 readComprehensionQu 正好看不到选项结构，
-    // 截断长度从 500 提到 4000（后端同步放宽），只传节点片段，仍不传整页。
-    let html = "", childTags = "", optionLike = 0;
-    try { html = clean(el.outerHTML, 4000); } catch (_) {}
-    try {
-      childTags = [...(el.children || [])].slice(0, 6).map((child) => {
-        const tag = String(child.tagName || "").toLowerCase();
-        const id = child.id ? "#" + child.id : "";
-        const cls = !id && typeof child.className === "string" && child.className.trim()
-          ? "." + child.className.trim().split(/\s+/).slice(0, 2).join(".")
-          : "";
-        return tag + id + cls;
-      }).join(" > ").slice(0, 200);
-    } catch (_) {}
-    try {
-      optionLike = el.querySelectorAll('li, [class*="before-after"], .answerBg, .stem_answer, [onclick*="addChoice"], [role="radio"], [role="checkbox"], input[type="radio"], input[type="checkbox"], textarea, [contenteditable="true"]').length;
-    } catch (_) {}
-    return {
-      tag: String(el.tagName || "").toLowerCase(),
-      id: String(el.id || ""),
-      classes: typeof el.className === "string" ? el.className : "",
-      text: clean(el.innerText || el.textContent || "", 160),
-      path,
-      html,
-      child_tags: childTags,
-      option_like: optionLike
-    };
-  };
+  // 日志仅在本页面显示；不采集或上传自动诊断、成绩、答题内容和页面数据。
+  const enqueueScriptEvent = () => Promise.resolve(false);
+
   const guessIssuePageType = (question) => {
     const wt = question && question.workType;
     if (wt) return wt === "zhs" ? "zhs-web" : "cx-" + wt;
     const host = location.hostname || "";
     if (/zhihuishu\.com$/i.test(host)) return "zhs-web";
-    if (/chaoxing\.com$/i.test(host)) return "cx-zy";
+    if (/chaoxing\.com$/i.test(host) || /(^|\.)smjyxy\.cn$/i.test(host)) return "cx-zy";
     // 优学院：之前没标注，图片/空题诊断被「unknown 不上报」挡掉了，后台看不到现场
     if (/(^|\.)ulearning\.cn$/i.test(host)) return "ulearning";
     // 安全微伴：之前没标注，题库/AI 和考试页的诊断会被「unknown 不上报」挡掉
     if (/(^|\.)(weiban|mcwk)\.mycourse\.cn$/i.test(host)) return "weiban";
     return "unknown";
   };
-  const reportPageIssue = (payload) => {
-    try {
-      if (!payload || (!payload.reason_code && !payload.stage)) return Promise.resolve(false);
-      const extra = Object.assign({
-        page_type: "unknown",
-        stage: "other",
-        reason_code: "",
-        selector: "",
-        expected: "",
-        found: {},
-        nodes: [],
-        page_title: String(document.title || "").slice(0, 80),
-        url_path: String(location.pathname || "").slice(0, 200)
-      }, payload || {});
-      extra.script_version = getScriptInfo().version;
-      // 「答案没匹配上选项」不是页面问题：题库/AI 回了一个页面里没有的写法，整卷会同一原因反复触发，
-      // 后台「页面异常」会被刷满（2026-11-27 清掉过一批）。这类失败在答题小结和本地日志里都有记录。
-      if (/^(answer_not_matched|answer_partial_match|answer_ambiguous|answer_invalid)$/.test(String(extra.reason_code || ""))) {
-        return Promise.resolve(false);
-      }
-      extra.nodes = (Array.isArray(extra.nodes) ? extra.nodes : [])
-        .slice(0, 6)
-        .map((n) => (n && n.nodeType === 1 ? summarizeIssueNode(n) : n))
-        .filter(Boolean);
-      // 页面级结构摘要：页面改版时后台最想知道的是「这些选择器现在还剩几个」。
-      // 比如 .answerBg 从 40 变 0、但 li 还有 40 个，就是换了容器而不是题目没渲染。
-      // 只放计数，字符串很短，和以前一样不传页面内容。
-      if (!extra.found || typeof extra.found !== "object") extra.found = {};
-      try {
-        const doc = document;
-        const cnt = (sel) => {
-          try { return doc.querySelectorAll(sel).length; } catch (_) { return 0; }
-        };
-        const pairs = [
-          [".TiMu", cnt(".TiMu")],
-          [".questionLi", cnt(".questionLi")],
-          [".answerBg", cnt(".answerBg")],
-          ["before-after", cnt('[class*="before-after"]')],
-          [".stem_answer", cnt(".stem_answer")],
-          ["addChoice", cnt('[onclick*="addChoice"]')],
-          ["li", cnt("li")],
-          ["input", cnt("input")],
-          ["textarea", cnt("textarea")],
-          ["iframe", cnt("iframe")],
-          ["role-opt", cnt('[role="radio"],[role="checkbox"]')],
-          // 优学院：页面改版时这几个计数最能看出是容器没了还是选项没了
-          ["question-wrapper", cnt(".question-wrapper")],
-          ["choice-item", cnt(".choice-item")],
-          ["btn-submit", cnt(".btn-submit")],
-          ["xs-question-id", cnt("[id^='question']")]
-        ].filter(([, n]) => n > 0);
-        if (pairs.length) extra.found.dom = pairs.map(([k, n]) => k + ":" + n).join(" ").slice(0, 200);
-        const bodyCls = String((document.body && document.body.className) || "").trim();
-        if (bodyCls) extra.found.body_cls = bodyCls.slice(0, 120);
-      } catch (_) {}
-      const sig = [extra.page_type, extra.stage, extra.reason_code, extra.selector, extra.signature || ""].join("|");
-      const now = Date.now();
-      if (now - (PAGE_ISSUE_DEDUP.get(sig) || 0) < 6e4) return Promise.resolve(false);
-      PAGE_ISSUE_DEDUP.set(sig, now);
-      if (PAGE_ISSUE_DEDUP.size > 80) {
-        for (const [key, at] of PAGE_ISSUE_DEDUP) {
-          if (now - at > 6e5) PAGE_ISSUE_DEDUP.delete(key);
-        }
-      }
-      return Promise.resolve(enqueueScriptEvent(extra, { eventType: "page_snapshot", pageUrl: extra.url_path }))
-        .catch(() => false);
-    } catch (_) {
-      return Promise.resolve(false);
-    }
-  };
-  // 图片类失败专门留一份可分析的现场：整页 HTML、题目节点 DOM、iframe 内容、
-  // 以及页面题目接口的原始返回。只在图片下载失败时发，不参与正常答题。
-  const clipDiagText = (value, limit) => String(value == null ? "" : value).slice(0, limit);
-  const collectImageDiagnosticPayload = (question, reason, info) => {
-    const infoObj = info || {};
-    const doc = document;
-    let pageHtml = "";
-    try { pageHtml = doc.documentElement ? doc.documentElement.outerHTML : ""; } catch (_) {}
-    let questionDom = "";
-    try { questionDom = (question && question.element && question.element.outerHTML) || ""; } catch (_) {}
-    const iframeHtml = [];
-    try {
-      Array.from(doc.querySelectorAll("iframe")).forEach((frame) => {
-        if (iframeHtml.length >= 3) return;
-        try {
-          const idoc = frame.contentDocument;
-          if (!idoc || !idoc.documentElement) return;
-          iframeHtml.push({
-            src: clipDiagText(frame.getAttribute("src") || frame.src || "", 300),
-            html: clipDiagText(idoc.documentElement.outerHTML, 50000)
-          });
-        } catch (_) {}
-      });
-    } catch (_) {}
-    const capture = [];
-    try {
-      const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
-      const readSamples = (win) => {
-        try { return win.__xsExamApiSamples || win.__xsQuestionApiSamples || []; } catch (_) { return []; }
-      };
-      let raw = readSamples(pageWin).slice();
-      try {
-        for (let fi = 0; fi < pageWin.frames.length; fi += 1) {
-          raw = raw.concat(readSamples(pageWin.frames[fi]));
-        }
-      } catch (_) {}
-      const seenUrls = new Set();
-      raw = raw.filter((row) => {
-        const url = String((row && row.url) || "");
-        if (!url || seenUrls.has(url)) return false;
-        seenUrls.add(url);
-        return true;
-      });
-      raw.slice(-5).forEach((item) => {
-        const body = clipDiagText(item && (item.body || item.sample), 8000);
-        if (!body) return;
-        capture.push({
-          url: clipDiagText(item.url || "", 200),
-          method: clipDiagText(item.method || "", 8),
-          req: clipDiagText(item.req || "", 2000),
-          sample: body,
-          schema: ""
-        });
-      });
-    } catch (_) {}
-    const domCount = (sel) => {
-      try { return doc.querySelectorAll(sel).length; } catch (_) { return 0; }
-    };
-    return {
-      page_type: guessIssuePageType(question),
-      stage: /empty_question/.test(String(reason || "")) ? "parse" : "image",
-      reason_code: reason || "image_download_failed",
-      selector: "题干/选项图片",
-      expected: "题目图片能正常下载并交给模型",
-      found: {
-        images: Number(infoObj.images || 0),
-        downloaded: Number(infoObj.downloaded || 0),
-        text_len: Number(infoObj.text_len || 0),
-        source: clipDiagText(infoObj.source || "", 40),
-        dom: "li:" + domCount("li") + " img:" + domCount("img") + " iframe:" + domCount("iframe"),
-        body_cls: clipDiagText((doc.body && doc.body.className) || "", 120),
-        image_sources: clipDiagText((infoObj.image_sources || []).join(" | "), 1200),
-        http_status: clipDiagText(infoObj.http_status || "", 1200),
-        error: clipDiagText(infoObj.error || "", 300)
-      },
-      nodes: question && question.element ? [question.element] : [],
-      page_html: clipDiagText(pageHtml, 120000),
-      question_dom: clipDiagText(questionDom, 30000),
-      iframe_html: iframeHtml,
-      capture
-    };
-  };
-  const reportImageDiagnostic = (question, reason, info) => {
-    try {
-      return reportPageIssue(collectImageDiagnosticPayload(question, reason, info));
-    } catch (_) {
-      return Promise.resolve(false);
-    }
-  };
-  // 填题失败现场：整页 HTML、题目 DOM、iframe、题目接口原文、控件与选项状态全部带回去。
-  // 只在上报填题失败时调用，正常答题不做额外采集。
-  const collectFillDiagnostic = (question) => {
-    try {
-      const doc = document;
-      const el = question && question.element;
-      const safePageUrl = (() => {
-        try {
-          const u = new URL(location.href);
-          ["token", "access_token", "refresh_token", "password", "passwd", "pwd", "code", "ticket"].forEach((k) => u.searchParams.delete(k));
-          return clipDiagText(u.href, 600);
-        } catch (_) {
-          return clipDiagText(location.href, 600);
-        }
-      })();
-      let pageHtml = "";
-      try { pageHtml = clipDiagText(doc.documentElement && doc.documentElement.outerHTML, 300000); } catch (_) {}
-      let questionDom = "";
-      try { questionDom = clipDiagText(el && el.outerHTML, 60000); } catch (_) {}
-      const iframeHtml = [];
-      try {
-        Array.from(doc.querySelectorAll("iframe")).forEach((frame) => {
-          if (iframeHtml.length >= 3) return;
-          try {
-            const idoc = frame.contentDocument;
-            if (!idoc || !idoc.documentElement) return;
-            iframeHtml.push({
-              src: clipDiagText(frame.getAttribute("src") || frame.src || "", 300),
-              html: clipDiagText(idoc.documentElement.outerHTML, 100000)
-            });
-          } catch (_) {}
-        });
-      } catch (_) {}
-      const readSamples = (win) => {
-        const out = [];
-        try { if (Array.isArray(win.__xsExamApiSamples)) out.push(...win.__xsExamApiSamples); } catch (_) {}
-        try { if (Array.isArray(win.__xsQuestionApiSamples)) out.push(...win.__xsQuestionApiSamples); } catch (_) {}
-        return out;
-      };
-      const apiSamples = [];
-      try {
-        const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
-        let raw = readSamples(pageWin);
-        try {
-          for (let fi = 0; fi < pageWin.frames.length; fi += 1) raw = raw.concat(readSamples(pageWin.frames[fi]));
-        } catch (_) {}
-        const seen = new Set();
-        raw = raw.filter((row) => {
-          const url = String((row && row.url) || "");
-          if (!url || seen.has(url)) return false;
-          seen.add(url);
-          return true;
-        });
-        raw.slice(-5).forEach((item) => {
-          const body = clipDiagText(item && (item.body || item.sample), 120000);
-          if (!body) return;
-          apiSamples.push({
-            url: clipDiagText(item.url || "", 300),
-            method: clipDiagText(item.method || "", 8),
-            req: clipDiagText(item.req || "", 4000),
-            sample: body,
-            schema: clipDiagText(item.schema || "", 5000)
-          });
-        });
-      } catch (_) {}
-      const controlRows = [];
-      const optionRows = [];
-      try {
-        const root = el || doc;
-        Array.from(root.querySelectorAll('input, textarea, select, [contenteditable="true"]')).slice(0, 60).forEach((node, index) => {
-          let cs = {};
-          try { cs = node.ownerDocument.defaultView.getComputedStyle(node); } catch (_) {}
-          let rect = "";
-          try {
-            const r = node.getBoundingClientRect();
-            rect = [r.x | 0, r.y | 0, r.width | 0, r.height | 0].join(",");
-          } catch (_) {}
-          controlRows.push({
-            index,
-            tag: String(node.tagName || "").toLowerCase(),
-            type: String(node.type || ""),
-            name: String(node.name || ""),
-            id: String(node.id || ""),
-            class: typeof node.className === "string" ? node.className : "",
-            value: clipDiagText(node.value, 300),
-            checked: !!node.checked,
-            disabled: !!node.disabled,
-            readOnly: !!node.readOnly,
-            display: String(cs.display || ""),
-            visibility: String(cs.visibility || ""),
-            rect,
-            html: clipDiagText(node.outerHTML, 2000)
-          });
-        });
-      } catch (_) {}
-      try {
-        const seenOpt = new Set();
-        const addOpt = (node) => {
-          if (!node || node.nodeType !== 1 || optionRows.length >= 60 || seenOpt.has(node)) return;
-          seenOpt.add(node);
-          optionRows.push({
-            index: optionRows.length,
-            tag: String(node.tagName || "").toLowerCase(),
-            class: typeof node.className === "string" ? node.className : "",
-            text: clipDiagText(node.innerText || node.textContent || "", 200),
-            role: String((node.getAttribute && node.getAttribute("role")) || ""),
-            onclick: clipDiagText((node.getAttribute && node.getAttribute("onclick")) || "", 300),
-            aria_checked: String((node.getAttribute && node.getAttribute("aria-checked")) || ""),
-            html: clipDiagText(node.outerHTML, 2000)
-          });
-        };
-        Object.values((question && question.options) || {}).forEach(addOpt);
-        const root = el || doc;
-        Array.from(root.querySelectorAll('li, [class*="option"], [class*="choice"], [role="radio"], [role="checkbox"], label')).forEach(addOpt);
-      } catch (_) {}
-      const counts = (sel) => {
-        try { return doc.querySelectorAll(sel).length; } catch (_) { return 0; }
-      };
-      return {
-        page_html: pageHtml,
-        question_dom: questionDom,
-        iframe_html: iframeHtml,
-        capture: apiSamples,
-        url_path: safePageUrl,
-        page_title: clipDiagText(doc.title || "", 200),
-        fill_diagnostic: {
-          generated_at: new Date().toISOString(),
-          page_url: safePageUrl,
-          page_title: clipDiagText(doc.title || "", 200),
-          ready_state: String(doc.readyState || ""),
-          viewport: window.innerWidth + "x" + window.innerHeight,
-          user_agent: clipDiagText(navigator.userAgent || "", 400),
-          question: {
-            type: String((question && question.type) || ""),
-            title: clipDiagText(question && question.title, 1000),
-            options_text: clipDiagText(((question && question.optionsText) || []).join(" | "), 4000),
-            answer: clipDiagText(((question && question.answer && question.answer.answer) || []).join(" | "), 1000),
-            answer_code: Number((question && question.answer && question.answer.code) || 0),
-            answer_msg: clipDiagText(question && question.answer && question.answer.msg, 500),
-            fill_reason: String((question && question.__xsFillReason) || ""),
-            html: questionDom
-          },
-          controls: controlRows,
-          options: optionRows,
-          dom_counts: {
-            li: counts("li"),
-            input: counts("input"),
-            textarea: counts("textarea"),
-            iframe: counts("iframe"),
-            option_role: counts('[role="radio"],[role="checkbox"]'),
-            add_choice: counts('[onclick*="addChoice"]'),
-            answer_bg: counts(".answerBg")
-          },
-          api_samples: apiSamples,
-          iframes: iframeHtml
-        }
-      };
-    } catch (_) {
-      return {};
-    }
-  };
+  const reportPageIssue = () => Promise.resolve(false);
+  const reportImageDiagnostic = () => Promise.resolve(false);
+  const collectFillDiagnostic = () => ({});
   // 答题逻辑分散在不同的闭包里，用全局桥接，调用点只写一行，拿不到也不报错
   try {
     window.__XSReportPageIssue = reportPageIssue;
-    window.__XSSummarizeIssueNode = summarizeIssueNode;
     window.__XSGuessIssuePageType = guessIssuePageType;
   } catch (_) {}
   // 「一卷一报」：本场共几题、几题真填上了、答案分别来自题库/缓存/模型、哪几题没填上。
@@ -2403,81 +2298,7 @@
     blank_partial: "部分空未填上"
   };
   const describeFillReason = (reason) => XS_FILL_REASON_TEXT[String(reason || "")] || "";
-  const buildAnswerSummary = async (platform, questions) => {
-    const list = Array.isArray(questions) ? questions : [];
-    let filled = 0;
-    let skippedQuota = 0;
-    const src = { bank: 0, cache: 0, ai: 0, unknown: 0 };
-    // 填上的题是靠什么确认的：state=读到选中标记、icon=只看到图标变化、skipped=本来就已选中
-    const verified = { state: 0, icon: 0, skipped: 0, unknown: 0 };
-    const unanswered = [];
-    for (const question of list) {
-      const ans = question && question.answer || {};
-      // code 1=题库直答、2=模型答，两者都代表填充后回读确认过；填不上时上面已改成 0
-      if (ans.code === 1 || ans.code === 2) {
-        filled += 1;
-        if (ans.src === "bank" || ans.src === "cache" || ans.src === "ai") src[ans.src] += 1;
-        else src.unknown += 1;
-        String(question && question.__xsVerifiedBy || "").split(",").forEach((mode) => {
-          if (Object.prototype.hasOwnProperty.call(verified, mode)) verified[mode] += 1;
-        });
-        continue;
-      }
-      // 余额不足：整题不进 total / unanswered
-      if (isQuotaFailReason(ans.msg) || Number(ans.code) === 402) {
-        skippedQuota += 1;
-        continue;
-      }
-      // code -1 = 该题型脚本还不支持：压根没去点，但它确实没填上。
-      // 留在卡点清单里，后台才拼得平「没填上」的数；否则填充率掉了一块却查不到原因。
-      // 指纹要逐题 await 一次 sha256：一场 200 题全卡住的整卷，不设上限就是答完再排 200 次哈希，
-      // 而后台只吃前 40 条，到量就停——total/filled 另有算法，不受这里影响。
-      if (unanswered.length >= ANSWER_SUMMARY_LIMIT) continue;
-      unanswered.push({
-        type: String(question && question.type || "").slice(0, 20),
-        // code 是排查用的原始状态：0=拿到了但点不上，-1004=题库没答案，其它=后端报错码
-        code: Number(ans.code) || 0,
-        // -1004 既可能是「题库没收录」也可能是「额度用尽/超时」，只有 msg 分得开
-        reason: String(ans.msg || describeFillReason(question && question.__xsFillReason) || (Number(ans.code) === 0 ? "答案拿到了但没点上去" : `code:${Number(ans.code) || 0}`)).slice(0, 80),
-        // 题干前 60 字：后台看到「这道题卡了 37 次」得能认出是哪道题，纯 hash 没人查得动
-        title: String(question && question.title || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 60),
-        // 客户端指纹，仅用于「同一道题反复点不上」的归类；与后端 bank_call_logs.question_hash
-        // 不是同一算法，不能拿来 join
-        hash: await sha256Text(createAnswerRecordCacheKey(question)).catch(() => "")
-      });
-    }
-    const total = list.length - skippedQuota;
-    let threshold = 0;
-    try {
-      threshold = Number(useSettingStore().config.basicConfig.accuracy.value) || 0;
-    } catch (_) {
-    }
-    return {
-      platform: String(platform || "unknown").slice(0, 20),
-      total,
-      filled,
-      unfilled: Math.max(0, total - filled),
-      src,
-      verified,
-      unanswered,
-      accuracy: Number((filled / Math.max(total, 1) * 100).toFixed(1)),
-      threshold,
-      score: null
-    };
-  };
-  // 不 await：答题刚结束就可能自动交卷，为一行日志把交卷卡住不值当。
-  const reportAnswerSummary = (platform, questions) => {
-    return buildAnswerSummary(platform, questions).then((summary) => {
-      // 整场都是余额不足时 total=0，不写库
-      if (!summary.total) return false;
-      return enqueueScriptEvent(summary, {
-        message: `[答题小结] ${summary.platform} 共${summary.total}题 填上${summary.filled}题`
-      });
-    }).catch((error) => {
-      console.warn("answer summary report failed", error);
-      return false;
-    });
-  };
+  const reportAnswerSummary = () => Promise.resolve(false);
   const formatDateTime = (dt) => {
     dt.getFullYear();
     dt.getMonth() + 1;
@@ -2509,7 +2330,6 @@
           tabIndex
         };
         this.logList.push(logItem);
-        enqueueScriptLog(logItem);
       }
     }
   });
@@ -2695,11 +2515,11 @@
   // 哪些平台有哪些能力：设置页按当前平台过滤，没这个功能的平台不显示对应设置
   // 有自动答题能力的平台：设置里的答题模式、匹配方式、搜题间隔、自动答题等对它们显示；
   // 绎通云、山东专技、西财在线目前只有视频助手，不放进来。
-  const ANSWER_PLATFORM_KEYS = ["cx", "zhs", "qs", "ct", "jdz", "ykt", "mskt", "icve", "ouchn", "mooc", "uschool", "xtzx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc"];
+  const ANSWER_PLATFORM_KEYS = ["cx", "zhs", "qs", "ct", "jdz", "ykt", "mskt", "icve", "ouchn", "mooc", "uschool", "xtzx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "hongcheng", "jsgccj", "chinahrt", "scgb"];
   // 国开考试拿不到答案对照，交卷前算不出正确率，也没有章节自动提交；
   // 这几项只给有完整作业/考试流程的平台显示
   const ANSWER_REPORT_KEYS = ["cx", "zhs", "qs", "ct", "jdz"];
-  const WATCH_PLATFORM_KEYS = ["ykt", "mskt", "icve", "ouchn", "qs", "mooc", "uschool", "xtzx", "ytccr", "sdzj", "xczx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc"];
+  const WATCH_PLATFORM_KEYS = ["ykt", "mskt", "icve", "ouchn", "qs", "mooc", "uschool", "xtzx", "ytccr", "sdzj", "xczx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "jsgccj", "chinahrt", "scgb"];
   // 自动切换页签时，别抢用户手动点开的页签（设置、搜题、记录、队列）
   const AUTO_TAB_KEYS = ["0", "1"];
   const autoSetTab = (settingStore, key) => {
@@ -2713,6 +2533,7 @@
       const defaultTop = typeof window !== "undefined" ? `${Math.round(window.innerHeight * 0.2)}px` : "120px";
       const defaultSetting = {
         tabIndex: "0",
+        refreshConsentVersion: 1,
         openSettingKey: "",
         openSettingNonce: 0,
         version: scriptInfo.version,
@@ -2798,7 +2619,7 @@
               ]
             },
             videoPlayrate: {
-              text: "视频倍速",
+              text: "期望播放倍速",
               value: 2,
               type: "input-number",
               min: 1,
@@ -2818,18 +2639,18 @@
               tips: "每题搜题间隔，不建议太低，避免服务器压力过大"
             },
             accuracy: {
-              text: "正确率",
+              text: "填写率阈值",
               platforms: ANSWER_REPORT_KEYS,
               value: 80,
               type: "slider",
-              tips: "作业、测验、考试满足设定的正确率才会提交，不满足自动保存,建议80%"
+              tips: "已填入答案的题目比例达到该值才会自动提交（不是平台判分后的正确率）；未达到会保留答案，建议80%"
             },
             autoSubmit: {
               text: "章节、作业自动提交",
               platforms: ANSWER_REPORT_KEYS,
               value: true,
               type: "switch",
-              tips: "（建议开启）开启后，满足正确率则自动提交作业、章节，手动答题时建议关闭此功能"
+              tips: "（建议开启）开启后，已填写比例达到阈值则自动提交作业、章节，手动答题时建议关闭此功能"
             },
             autoChangeChapter: {
               text: "自动切换章节",
@@ -2885,22 +2706,19 @@
               type: "switch",
               tips: "仅雨课堂。开启后作业/练习答完一题自动点弹窗「帮我提交」，把当前题提交给平台并自动进入下一题；关闭时自动点「先不用了」跳过提交（答案不会提交到平台）。提交后不可撤回，建议先确认答案"
             },
-            // 优学院、中国大学MOOC 的视频默认带声自动播放，很多课程一打开就外放；
-            // 勾选后统一静音，不用每节课手动点播放器里的喇叭图标。默认关闭，
-            // 听力类课程仍按原样出声。
-            ulVideoMute: {
-              text: "视频静音",
-              platforms: ["ulearning", "mooc"],
-              value: false,
+            // 新版共用偏好默认开启；只尊重新版已保存的明确选择。
+            mutePlayback: {
+              text: "静音播放",
+              value: true,
               type: "switch",
-              tips: "仅优学院、中国大学MOOC。勾选后学习页视频自动静音播放，切到下一节也会保持静音，不用每次手动点视频里的喇叭图标；关闭则恢复平台默认音量"
+              tips: "默认开启。仅静音可访问的原生视频，不会开始播放。当前视频已在播放时也生效；在播放器手动取消静音后，本段视频不再自动静音。跨域、隐藏或封闭播放器不生效。"
             },
             autoRefresh: {
               text: "定时刷新（防卡死）",
               platforms: ANSWER_PLATFORM_KEYS,
-              value: true,
+              value: false,
               type: "switch",
-              tips: "开启后每30分钟检查：前台空闲或视频持续30分钟无进展时刷新；正常播放、答题、后台时不刷新；关闭立即停止定时器"
+              tips: "默认关闭。开启后只在前台媒体持续30分钟没有进展、且页面没有可编辑内容时刷新；关闭停止检查。"
             },
             assistVideo: {
               text: "视频助手",
@@ -2934,7 +2752,7 @@
               text: "已完成任务自动跳过",
               value: true,
               type: "switch",
-              platforms: ["ouchn", "qs", "xtzx", "jdz", "uschool", "wlxy", "ulearning", "coolcollege", "webtrn"],
+              platforms: ["ouchn", "qs", "xtzx", "jdz", "uschool", "wlxy", "ulearning", "coolcollege", "webtrn", "hubeizj", "ludong", "wust", "jsgccj", "chinahrt", "scgb"],
               tips: "开启后，平台上已经完成的视频、课件不再重播，直接打开下一个没完成的任务；关闭则按顺序继续"
             },
             // 学堂在线：视频/音频由平台自己的心跳记进度，图文、PDF/Word/PPT 课件必须点「标记看完」才算任务点完成
@@ -3006,6 +2824,11 @@
         const localStore = JSON.parse(_GM_getValue("setting"));
         if (localStore) {
           const merged = deepMerge(defaultSetting, localStore);
+          const savedMutePlayback = localStore.config?.basicConfig?.mutePlayback?.value;
+          merged.config.basicConfig.mutePlayback = { ...defaultSetting.config.basicConfig.mutePlayback,
+            value: savedMutePlayback === undefined ? defaultSetting.config.basicConfig.mutePlayback.value : savedMutePlayback === true };
+          if (localStore.refreshConsentVersion !== 1 && merged.config?.basicConfig?.autoRefresh) merged.config.basicConfig.autoRefresh.value = false;
+          merged.refreshConsentVersion = 1;
           const vpConfig = merged.config && merged.config.basicConfig && merged.config.basicConfig.videoPlayrate;
           if (vpConfig) {
             vpConfig.type = "input-number";
@@ -3040,6 +2863,10 @@
               merged.userInfo.keySource = "manual";
             }
           }
+          if (rememberedLogin.remember === false && !rememberedLogin.token && merged.keyVault.accountToken) {
+            merged.keyVault.accountToken = "";
+            merged.userInfo.accountName = "";
+          }
           if (rememberedLogin && rememberedLogin.user && rememberedLogin.user.username && !merged.userInfo.accountName) {
             merged.userInfo.accountName = rememberedLogin.user.username;
           }
@@ -3049,12 +2876,12 @@
           if (merged.userInfo.keySource !== "manual") merged.userInfo.keySource = "account";
           merged.config.basicConfig.token.value = merged.userInfo.keySource === "manual" ? merged.keyVault.manualToken : merged.keyVault.accountToken;
           merged.version = scriptInfo.version;
-          return merged;
+          return startSettingSnapshot(merged);
         }
       } catch (error) {
         console.log("localStore error:", error);
       }
-      return defaultSetting;
+      return startSettingSnapshot(defaultSetting);
     }
   });
   const _export_sfc = (sfc, props) => {
@@ -3085,7 +2912,7 @@
       });
       const ads = vue.ref([]);
       const adIndex = vue.ref(0);
-      let adTimer = null;
+      let adTimer = null, adWarmTimer = null, homeDisposed = false;
       // 每 5 秒换一张；点了指示点重新计时，免得刚点完就被定时器带走
       const restartAdTimer = (n) => {
         if (adTimer) { clearInterval(adTimer); adTimer = null; }
@@ -3135,12 +2962,12 @@
         let list = [];
         try {
           const res = await localBackendJson("https://xs.openget.cn/api/ads");
-          if (res && res.code === 200 && Array.isArray(res.ads)) {
+          if (!homeDisposed && res && res.code === 200 && Array.isArray(res.ads)) {
             list = res.ads.filter((a) => a && a.image_url);
             ads.value = list;
           }
         } catch (_) {}
-        if (list.length < 2) return;
+        if (homeDisposed || list.length < 2) return;
         // 先把每张图预热进浏览器缓存再开轮播：否则切到第 2 张时它还没下完，看上去就是「不轮播」。
         // 4 秒兜底——图特别大时也不能让轮播一直不启动。
         const warm = list.map((a) => new Promise((done) => {
@@ -3150,10 +2977,14 @@
         }));
         Promise.race([
           Promise.all(warm),
-          new Promise((done) => setTimeout(done, 4000))
-        ]).then(() => restartAdTimer(ads.value.length));
+          new Promise((done) => { adWarmTimer = setTimeout(done, 4000); })
+        ]).then(() => {
+          clearTimeout(adWarmTimer);
+          adWarmTimer = null;
+          if (!homeDisposed) restartAdTimer(ads.value.length);
+        });
       });
-      vue.onUnmounted(() => { if (adTimer) clearInterval(adTimer); });
+      vue.onUnmounted(() => { homeDisposed = true; clearInterval(adTimer); clearTimeout(adWarmTimer); });
       return (_ctx, _cache) => {
         return vue.openBlock(), vue.createElementBlock("div", _hoisted_1$7, [
           announce.value ? (vue.openBlock(), vue.createElementBlock("div", {
@@ -3328,24 +3159,80 @@
       try { fn(questionNo); } catch (_) { }
     }
   };
+  // 来源与作答状态分开。部分平台用 code 2 表示待提交，不能据此推断是 AI。
+  const panelHtml = (value) => DOMPurify.sanitize(String(value ?? ""), {
+    ALLOWED_TAGS: ["img", "br", "sub", "sup", "b", "i", "em", "strong", "p", "span", "div", "table", "thead", "tbody", "tr", "td", "th", "ul", "ol", "li", "code", "pre", "u"],
+    ALLOWED_ATTR: ["src", "alt", "title", "colspan", "rowspan"], ALLOW_DATA_ATTR: false
+  });
+  const isModelSource = (src) => src === "ai" || src === "cache";
+  const answerOrigin = (data, fallback = "") => {
+    const src = data?.src || data?.source || fallback;
+    const model = isModelSource(src) ? String(data?.model || "").trim().slice(0, 120) : "";
+    return { src, model };
+  };
+  const panelAnswer = (data, answer = data.answer, fallback = "bank") => {
+    const origin = answerOrigin(data, fallback);
+    return { ...origin, code: isModelSource(origin.src) ? 2 : 1, answer };
+  };
+  const answerSourceLabels = {
+    bank: "题库答案", ai: "AI 答案", cache: "AI 缓存答案",
+    page: "页面已有答案", reference: "平台参考答案", retry: "重试选项"
+  };
+  const answerSourceText = (ans) => {
+    if (ans?.parts?.length) return ans.parts.map(answerSourceText).filter(Boolean).join(" / ");
+    const label = answerSourceLabels[ans?.src];
+    if (typeof label !== "string") return "";
+    return label + (isModelSource(ans.src) && ans.model ? ` · ${ans.model}` : "");
+  };
+  const panelFilled = (ans) => (ans?.code === 1 || ans?.code === 2) && !ans.issue && !ans.filling && !ans.searching && !ans.picking;
+  const answerPanelClass = (ans) => {
+    if (ans?.searching || ans?.picking || ans?.filling) return "searching";
+    if (!ans || (ans.code === -1 && !ans.issue && !ans.msg && !ans.answer?.length)) return "default";
+    if (!panelFilled(ans)) return "warning";
+    if (isModelSource(ans.src)) return "ai-success";
+    return ans.src === "bank" ? "success" : "page-answer";
+  };
+  const panelProgress = (list, current) => {
+    let filled = 0;
+    let details = Math.min(list.length, Math.max(0, Number(current) || 0));
+    list.forEach((item, i) => {
+      const ans = item?.answer;
+      if (panelFilled(ans)) filled++;
+      if (panelFilled(ans) || ans?.answer?.length || ans?.candidates?.length || ans?.msg || ans?.searching) details = Math.max(details, i + 1);
+    });
+    return { filled, details, rate: list.length ? `${Number((filled * 100 / list.length).toFixed(1))}%` : "—" };
+  };
+  const searchingAnswer = () => ({ code: -1, answer: [], searching: true, msg: "正在搜题…" });
   const applyPickedCandidate = async (index, candidate) => {
     const questionStore = useQuestionStore();
     const question = questionStore.questionList[index];
     const hook = getQuestionFillHook();
+    if (hook?.isCurrent && !hook.isCurrent(index)) return false;
     if (!question || !hook || !hook.questions || !hook.questions[index]) return false;
     const real = hook.questions[index];
     const answer = normalizeLocalBackendAnswers(candidate && candidate.answer, real.optionsText);
     if (!answer.length) return false;
-    real.answer = { code: 1, answer, src: "bank" };
-    question.answer = { code: 1, answer, src: "bank" };
-    const filled = await hook.fillQuestion(real, index);
+    const candidates = question.answer?.candidates;
+    const chosen = panelAnswer(candidate, answer);
+    // 回读确认前保持待选，不能在异步填写过程中提前显示成功。
+    if (question.answer?.picking || !candidates?.includes(candidate)) return false;
+    const pending = { ...chosen, code: 0, picking: true };
+    real.answer = pending;
+    question.answer = pending;
+    let filled = false;
+    try {
+      filled = await hook.fillQuestion(real, index);
+    } catch (error) {
+      useLogStore().insertLog(`第${index + 1}题选择候选失败：${error?.message || error}`, "warning");
+    }
     // 没点上去就别在面板里显示“已答”：候选答案和页面选项对不上时，之前会误标成 code 1。
     // 候选列表要保留，用户还能换一条再点。
-    if (!filled) {
-      const retry = { code: 0, answer, src: "bank", msg: "候选答案没点上去", candidates: question.answer && question.answer.candidates };
-      real.answer = Object.assign({}, retry);
-      question.answer = retry;
-    }
+    if (vue.toRaw(questionStore.questionList[index]) !== vue.toRaw(question)) return !!(filled && hook.refreshesPanel);
+    if (vue.toRaw(question.answer) !== pending || (hook.isCurrent && !hook.isCurrent(index))) return false;
+    const result = filled ? { ...chosen, picked: true }
+      : { code: 0, answer, src: "pick", msg: "候选答案没点上去", candidates };
+    real.answer = { ...result };
+    question.answer = result;
     questionStore.questionList = [...questionStore.questionList];
     return !!filled;
   };
@@ -3370,16 +3257,13 @@
   const _hoisted_2$5 = { class: "tips" };
   const _hoisted_3$4 = { class: "answer-tips" };
   const _hoisted_4$4 = { style: { "margin-bottom": "10px" } };
-  const _hoisted_5$4 = { key: 0 };
-  const _hoisted_6$4 = { key: 1 };
-  const _hoisted_7$4 = { key: 2 };
   const _hoisted_8$4 = {
     key: 0,
     style: { "text-align": "center", "padding": "18px 0", "color": "var(--t-text3)", "font-size": "12px" }
   };
   const _hoisted_9$4 = { key: 1 };
   const _hoisted_10$2 = { class: "answer-list" };
-  const _hoisted_11$2 = ["onClick"];
+  const _hoisted_11$2 = ["onClick", "title", "aria-label"];
   const _hoisted_12$2 = { key: 0 };
   const _hoisted_13$1 = ["innerHTML"];
   const _hoisted_14$1 = { class: "answer-content" };
@@ -3392,19 +3276,13 @@
     __name: "AutoAnswer",
     emits: ["changeTab"],
     setup(__props, { emit: __emit }) {
-      const codeMap = {
-        1: "success",
-        "-1": "default",
-        2: "ai-success"
-      };
       const questionStore = useQuestionStore();
       const selectedIndex = vue.ref(0);
       const answerDom = vue.ref(null);
       const setting = useSettingStore();
       const {
         questionList,
-        currentQuestionIndex: currentIndex,
-        accuracy
+        currentQuestionIndex: currentIndex
       } = pinia.storeToRefs(questionStore);
       const {
         userInfo
@@ -3417,9 +3295,11 @@
         const remain = String(setting.userInfo.remainCount || "");
         return !!setting.config.basicConfig.token.value && remain && !["密钥未配置", "密钥无效", "null"].includes(remain);
       });
+      // 当前题号与实际填好的数量分开。重扫或回看前一题时保留已答题的详情。
+      const progress = vue.computed(() => panelProgress(questionList.value, currentIndex.value));
       const quotaHit = vue.computed(() => questionList.value.some((q) => q.answer && isQuotaFailReason(q.answer.msg)));
       const checkAnswer = (index) => {
-        // 面板只渲染到当前题；点还没渲染出来的题号时不要强行取 DOM，
+        // 点还没渲染出来的题号时不要强行取 DOM，
         // 否则 dom 为 undefined，.offsetTop 抛错会让整个面板渲染中断（只能刷新重进）。
         try {
           if (!answerDom.value) return;
@@ -3431,12 +3311,6 @@
       };
       const pickCandidate = async (qIndex, candidate) => {
         const filled = await applyPickedCandidate(qIndex, candidate);
-        const q = questionList.value[qIndex];
-        if (q && q.answer) {
-          q.answer.picked = filled;
-          if (filled) q.answer.code = 1;
-        }
-        questionList.value = [...questionList.value];
         useLogStore().insertLog(filled ? `第${qIndex + 1}题已按你选中的候选题填入答案` : `第${qIndex + 1}题候选答案没点上去，请手动勾选`, filled ? undefined : "warning");
         if (filled) notifyManualPickResolved(qIndex + 1);
       };
@@ -3521,16 +3395,16 @@
               target: "_blank"
             }, "题数不足，点此购买套餐") : vue.createCommentVNode("", true),
             vue.createElementVNode("div", _hoisted_4$4, [
-              vue.createElementVNode("span", null, "答题进度：" + vue.toDisplayString(vue.unref(currentIndex)) + " / " + vue.toDisplayString(vue.unref(questionList).length), 1),
+              vue.createElementVNode("span", null, "已填写：" + vue.toDisplayString(progress.value.filled) + " / " + vue.toDisplayString(vue.unref(questionList).length), 1),
               _cache[5] || (_cache[5] = vue.createElementVNode("span", null, "｜", -1)),
               vue.createElementVNode("span", null, [
-                _cache[4] || (_cache[4] = vue.createTextVNode(" 准确率： ")),
-                vue.unref(questionList).length == 0 ? (vue.openBlock(), vue.createElementBlock("span", _hoisted_5$4, "未答题")) : vue.unref(accuracy) != -1 ? (vue.openBlock(), vue.createElementBlock("span", _hoisted_6$4, vue.toDisplayString(vue.unref(accuracy)) + "%", 1)) : (vue.openBlock(), vue.createElementBlock("span", _hoisted_7$4, /ouchn\.(cn|edu\.cn)$/i.test(location.hostname) ? "考试中" : "作业中.."))
+                _cache[4] || (_cache[4] = vue.createTextVNode(" 填写率： ")),
+                vue.createTextVNode(progress.value.rate, 1)
               ]),
               _cache[6] || (_cache[6] = vue.createElementVNode("span", null, "｜", -1)),
               vue.createElementVNode("span", null, "剩余次数：" + vue.toDisplayString(vue.unref(userInfo).remainCount), 1)
             ]),
-            _cache[7] || (_cache[7] = vue.createStaticVNode('<div class="box-tips"><div class="search-info searching"></div><span>搜索中</span><div class="search-info success"></div><span>题库答案</span><div class="search-info ai-success"></div><span>AI答案</span><div class="search-info warning"></div><span>异常</span></div>', 1))
+            _cache[7] || (_cache[7] = vue.createStaticVNode('<div class="box-tips"><div class="search-info searching"></div><span>处理中</span><div class="search-info success"></div><span>题库答案</span><div class="search-info ai-success"></div><span>AI 答案</span><div class="search-info page-answer"></div><span>其他</span><div class="search-info warning"></div><span>异常</span></div>', 1))
           ]),
           _cache[11] || (_cache[11] = vue.createElementVNode("div", {
             class: "separator",
@@ -3539,10 +3413,14 @@
           vue.unref(questionList).length == 0 ? (vue.openBlock(), vue.createElementBlock("div", _hoisted_8$4, "未检测到试题，开始自动答题后这里会展示搜到的答案")) : (vue.openBlock(), vue.createElementBlock("div", _hoisted_9$4, [
             vue.createElementVNode("div", _hoisted_10$2, [
               (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(vue.unref(questionList), (question, index) => {
-                var _a;
+                const status = answerPanelClass(question.answer);
+                const source = [answerSourceText(question.answer), question.answer?.msg].filter(Boolean).join(" · ")
+                  || (status === "searching" ? "处理中" : status === "warning" ? "请核对" : "待答");
                 return vue.openBlock(), vue.createElementBlock("div", {
                   onClick: ($event) => checkAnswer(index),
-                  class: vue.normalizeClass(`search-info ${index === vue.unref(currentIndex) ? "searching" : ""} ${codeMap[(_a = question.answer) == null ? void 0 : _a.code] || "warning"}`),
+                  title: source,
+                  "aria-label": `第 ${index + 1} 题${source ? "，" + source : ""}`,
+                  class: `search-info ${status}`,
                   key: index
                 }, vue.toDisplayString(index + 1), 11, _hoisted_11$2);
               }), 128))
@@ -3557,7 +3435,7 @@
               ref: answerDom,
               class: "answer-detail"
             }, [
-              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(vue.unref(currentIndex), (index) => {
+              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(progress.value.details, (index) => {
                 var _a, _b, _c, _d;
                 return vue.openBlock(), vue.createElementBlock("div", {
                   class: "answer-item",
@@ -3568,13 +3446,13 @@
                       vue.createElementVNode("span", null, vue.toDisplayString(index) + ".", 1),
                       vue.createElementVNode("div", {
                         style: { "display": "inline-block" },
-                        innerHTML: vue.unref(questionList)[index - 1].title
+                        innerHTML: panelHtml(vue.unref(questionList)[index - 1].title)
                       }, null, 8, _hoisted_13$1)
                     ]),
                     vue.createElementVNode("div", _hoisted_14$1, [
-                      _cache[8] || (_cache[8] = vue.createElementVNode("span", null, "答案：", -1)),
+                      vue.createElementVNode("span", { class: "answer-source" }, answerSourceText(vue.unref(questionList)[index - 1].answer) || "答案", 1),
                       vue.createElementVNode("div", {
-                        innerHTML: (_b = (_a = vue.unref(questionList)[index - 1].answer) == null ? void 0 : _a.answer) == null ? void 0 : _b.join(),
+                        innerHTML: panelHtml((_b = (_a = vue.unref(questionList)[index - 1].answer) == null ? void 0 : _a.answer) == null ? void 0 : _b.join()),
                         class: "answer-copyable",
                         title: "点击复制答案",
                         style: { "cursor": "pointer" },
@@ -3592,8 +3470,8 @@
                           style: { "margin-top": "6px", "padding": "6px 8px", "border": "1px solid var(--t-border)", "border-radius": "6px", "cursor": "pointer", "background": "var(--t-surface)" }
                         }, [
                           vue.createElementVNode("div", { style: { "font-weight": "600", "margin-bottom": "2px" } }, cand.source === "ai" ? "AI 参考答案" + (cand.model ? "（" + cand.model + "）" : "") : "候选" + (candIdx + 1) + "（相似度 " + vue.toDisplayString(cand.score) + "%）", 1),
-                          vue.createElementVNode("div", { innerHTML: cand.question }, null, 8, ["innerHTML"]),
-                          vue.createElementVNode("div", { innerHTML: "答案：" + vue.toDisplayString(cand.answer) }, null, 8, ["innerHTML"]),
+                          vue.createElementVNode("div", { innerHTML: panelHtml(cand.question) }, null, 8, ["innerHTML"]),
+                          vue.createElementVNode("div", { innerHTML: panelHtml("答案：" + vue.toDisplayString(cand.answer)) }, null, 8, ["innerHTML"]),
                           vue.createElementVNode("div", { style: { "color": "var(--t-primary)", "margin-top": "2px" } }, "点击填入本题", 1)
                         ], 8, ["onClick"]);
                       }), 128))
@@ -3619,6 +3497,8 @@
   const _hoisted_7$3 = { class: "config-name" };
   const _hoisted_8$3 = { class: "config-input" };
   const _hoisted_9$3 = { key: 5 };
+  // 快照仅属于当前面板、平台和登录状态，不跨刷新恢复。
+  const panelAutoSnapshots = new WeakMap();
   const _sfc_main$6 = {
     __name: "UserConfig",
     emits: ["autoRefreshPage"],
@@ -3786,7 +3666,7 @@
         setting.userInfo.keySource = "manual";
         setting.config.basicConfig.token.value = key;
         setting.userInfo.manualKeyAccount = check.profile.username || "";
-        updateUserInfoFromProfile(check.profile, setting, "manual");
+        updateUserInfoFromProfile(check.profile, setting, "manual", key);
         keyDraft.value = "";
         keyVisible.value = false;
         resetKeyDraftCheck();
@@ -3796,13 +3676,15 @@
       };
       const useManualKey = async () => {
         const vault = ensureKeyVault(setting);
-        if (!vault.manualToken) {
+        const checkedKey = vault.manualToken;
+        if (!checkedKey) {
           setKeyMsg("请先粘贴脚本密钥并点击“更新密钥”", false);
           return;
         }
         keyBusy.value = true;
         setKeyMsg("正在验证手动密钥...", true);
-        const check = await validateScriptKey(vault.manualToken);
+        const check = await validateScriptKey(checkedKey);
+        if (checkedKey !== vault.manualToken) { keyBusy.value = false; return; }
         if (!check.ok) {
           setKeyMsg("手动密钥不可用：" + check.msg, false);
           keyBusy.value = false;
@@ -3811,7 +3693,7 @@
         setting.userInfo.keySource = "manual";
         setting.config.basicConfig.token.value = vault.manualToken;
         setting.userInfo.manualKeyAccount = check.profile.username || setting.userInfo.manualKeyAccount;
-        updateUserInfoFromProfile(check.profile, setting, "manual");
+        updateUserInfoFromProfile(check.profile, setting, "manual", checkedKey);
         setKeyMsg("已切换为手动密钥", true);
         persistSettingState(setting);
         keyBusy.value = false;
@@ -3845,7 +3727,7 @@
         setting.userInfo.keySource = "account";
         setting.config.basicConfig.token.value = vault.accountToken;
         setting.userInfo.accountName = check.profile.username || setting.userInfo.accountName;
-        updateUserInfoFromProfile(check.profile, setting, "account");
+        updateUserInfoFromProfile(check.profile, setting, "account", token);
         setKeyMsg("已切换为登录账号密钥", true);
         persistSettingState(setting);
         keyBusy.value = false;
@@ -3858,10 +3740,12 @@
           setting.userInfo.keySource = "account";
           setting.config.basicConfig.token.value = vault.accountToken;
           if (vault.accountToken) {
-            const check = await validateScriptKey(vault.accountToken);
+            const checkedKey = vault.accountToken;
+            const check = await validateScriptKey(checkedKey);
+            if (checkedKey !== setting.config.basicConfig.token.value) return;
             if (check.ok) {
               setting.userInfo.accountName = check.profile.username || setting.userInfo.accountName;
-              updateUserInfoFromProfile(check.profile, setting, "account");
+              updateUserInfoFromProfile(check.profile, setting, "account", checkedKey);
             } else {
               setting.userInfo.remainCount = "密钥无效";
             }
@@ -3910,12 +3794,15 @@
       };
       // 设置字段与「分组.字段名」的对应关系；日志跳转时靠它找到控件并高亮
       const configKeys = /* @__PURE__ */ new WeakMap();
+      const viewOnlyStudyPanel = isOuchnEducationViewOnly(window.location.hostname);
+      const settingAllowedForPanel = (section, name) => !viewOnlyStudyPanel || (section === "basicConfig" && name === "mutePlayback");
       const settingGroups = vue.computed(() => {
         const platformKey = resolvePlatformKey();
         const isWatchPlatform = WATCH_PLATFORM_KEYS.includes(platformKey);
-        const examAllowed = !isWatchPlatform || ["ouchn", "xtzx", "jdz", "wlxy", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc"].includes(platformKey);
+        const examAllowed = !isWatchPlatform || ["ouchn", "xtzx", "jdz", "wlxy", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "jsgccj", "chinahrt", "scgb"].includes(platformKey);
         const fieldOf = (sectionName, name) => {
-          if (sectionName === "examConfig" && !examAllowed) return null;
+          if (!settingAllowedForPanel(sectionName, name)) return null;
+          if (retiredPanelFields.has(sectionName + "." + name) || (sectionName === "examConfig" && !examAllowed)) return null;
           const field = setting.config[sectionName] && setting.config[sectionName][name];
           if (!field || typeof field !== "object" || name === "token") return null;
           if (Array.isArray(field.platforms) && !field.platforms.includes(platformKey)) return null;
@@ -3955,7 +3842,7 @@
           ["basicConfig", "skipFinishedChapter"],
           ["basicConfig", "skipWatchDone"],
           ["basicConfig", "xtzxMarkDoc"],
-          ["basicConfig", "ulVideoMute"]
+          ["basicConfig", "mutePlayback"]
         ]);
         addGroup("submit", "提交与刷新", true, [
           ["basicConfig", "autoSubmit"],
@@ -3985,8 +3872,8 @@
         const others = [];
         ["basicConfig", "examConfig", "cxConfig"].forEach((sectionName) => {
           Object.entries(setting.config[sectionName] || {}).forEach(([name, field]) => {
-            if (!field || typeof field !== "object" || name === "token") return;
-            if (used[sectionName + "." + name]) return;
+            if (!settingAllowedForPanel(sectionName, name) || !field || typeof field !== "object" || name === "token") return;
+            if (used[sectionName + "." + name] || retiredPanelFields.has(sectionName + "." + name)) return;
             if (sectionName === "examConfig" && !examAllowed) return;
             if (Array.isArray(field.platforms) && !field.platforms.includes(platformKey)) return;
             configKeys.set(field, sectionName + "." + name);
@@ -4112,10 +3999,20 @@
       vue.watch(
         () => setting.config.basicConfig.videoPlayrate,
         (newVal) => {
-          const rate = newVal && newVal.value;
-          if (rate) {
-            applyVideoRateToPage(rate);
-            useLogStore().insertLog(`已更新视频倍速为 ${rate}x（无需刷新页面）`);
+          const rate = Number(newVal && newVal.value);
+          if (!Number.isFinite(rate) || rate <= 0) return;
+          const result = applyVideoRateToPage(rate);
+          if (!result.found) {
+            useLogStore().insertLog(`已保存期望倍速 ${rate}x；当前未读取到播放器，实际倍速以页面显示为准`);
+          } else if (result.applied && result.actual !== null) {
+            const actual = Number(result.actual);
+            if (result.limited && actual + 0.01 < rate) {
+              useLogStore().insertLog(`播放器读回 ${actual}x（期望 ${rate}x），以实际值为准`, "warning");
+            } else {
+              useLogStore().insertLog(`播放器当前读回 ${actual}x（期望 ${rate}x）`);
+            }
+          } else {
+            useLogStore().insertLog(`视频倍速已保存为 ${rate}x，但当前播放器未能应用，请刷新页面或稍后确认实际倍速`, "warning");
           }
         },
         {
@@ -4126,17 +4023,65 @@
       const formatter = (value) => {
         return `${value}%`;
       };
+      // 一键关闭所有自动操作：覆盖学习、答题、切换章节、刷新以及所有不可撤回的自动提交/交卷。
+      // 再次点击优先恢复关闭前的原组合；没有快照时只打开安全的自动操作，
+      // 绝不擅自打开自动提交/自动交卷这类不可撤回的开关。
+      const AUTO_ACTION_KEYS = [
+        ["basicConfig", "autoSubmit"],
+        ["examConfig", "autoSubmit"],
+        ["basicConfig", "autoAnswer"],
+        ["basicConfig", "autoChangeChapter"],
+        ["basicConfig", "skipFinishedChapter"],
+        ["basicConfig", "autoRefresh"],
+        ["basicConfig", "assistVideo"],
+        ["basicConfig", "assistAnswer"],
+        ["basicConfig", "watchAssist"],
+        ["basicConfig", "skipWatchDone"],
+        ["basicConfig", "masteryFull"],
+        ["basicConfig", "xtzxMarkDoc"],
+        ["basicConfig", "moocAutoSubmit"],
+        ["basicConfig", "uschoolAutoSubmit"],
+        ["basicConfig", "ulAutoSubmit"],
+        ["basicConfig", "yktAutoSubmit"]
+      ];
+      const AUTO_SUBMIT_KEYS = new Set([
+        "basicConfig.autoSubmit",
+        "examConfig.autoSubmit",
+        "basicConfig.moocAutoSubmit",
+        "basicConfig.uschoolAutoSubmit",
+        "basicConfig.ulAutoSubmit",
+        "basicConfig.yktAutoSubmit"
+      ]);
+      const autoFieldOf = (section, key) => {
+        try {
+          const group = setting.config && setting.config[section];
+          return group && group[key] && typeof group[key] === "object" ? group[key] : null;
+        } catch (_) {
+          return null;
+        }
+      };
       const closeAllAuto = () => {
-        const hasAnyEnabled = setting.config.basicConfig.autoSubmit.value || setting.config.basicConfig.autoChangeChapter.value || setting.config.basicConfig.skipFinishedChapter.value || setting.config.basicConfig.autoAnswer.value || setting.config.examConfig.autoSubmit.value || setting.config.basicConfig.autoRefresh.value || setting.config.basicConfig.watchAssist.value || setting.config.basicConfig.skipWatchDone.value;
-        const newState = !hasAnyEnabled;
-        setting.config.basicConfig.autoSubmit.value = newState;
-        setting.config.basicConfig.autoChangeChapter.value = newState;
-        setting.config.basicConfig.skipFinishedChapter.value = newState;
-        setting.config.basicConfig.autoAnswer.value = newState;
-        setting.config.examConfig.autoSubmit.value = newState;
-        setting.config.basicConfig.autoRefresh.value = newState;
-        setting.config.basicConfig.watchAssist.value = newState;
-        setting.config.basicConfig.skipWatchDone.value = newState;
+        if (viewOnlyStudyPanel) return;
+        const fields = AUTO_ACTION_KEYS.map(([section, key]) => ({ id: section + "." + key, field: autoFieldOf(section, key) })).filter((item) => item.field);
+        if (!fields.length) return;
+        const platform = resolvePlatformKey();
+        const token = setting.config.basicConfig.token.value;
+        if (fields.some((item) => item.field.value === true)) {
+          panelAutoSnapshots.set(setting, { platform, token, generation: loginGeneration, values: new Map(fields.map((item) => [item.id, item.field.value === true])) });
+          fields.forEach((item) => { item.field.value = false; });
+          useLogStore().insertLog("已关闭自动操作；恢复不会开启提交或交卷。");
+          return;
+        }
+        const snapshot = panelAutoSnapshots.get(setting);
+        panelAutoSnapshots.delete(setting);
+        if (!snapshot || snapshot.platform !== platform || snapshot.token !== token || snapshot.generation !== loginGeneration) {
+          useLogStore().insertLog("当前自动操作已关闭，没有可安全恢复的设置。");
+          return;
+        }
+        fields.forEach((item) => {
+          item.field.value = !AUTO_SUBMIT_KEYS.has(item.id) && snapshot.values.get(item.id) === true;
+        });
+        useLogStore().insertLog("已恢复原先开启的非提交设置；提交和交卷仍关闭。");
       };
       const renderGroupShell = (key, label, defOpen, content, forceOpen, hidden) => {
         const open = forceOpen || groupOpen(key, defOpen);
@@ -4166,6 +4111,8 @@
         ], 4);
       };
       const renderConfigRow = (config2, rowKey) => {
+        const muteField = config2 === setting.config.basicConfig.mutePlayback;
+        const muteAvailable = !muteField || supportsNativeMute(window.location.hostname);
         const _component_a_slider = vue.resolveComponent("a-slider");
         const _component_a_input_number = vue.resolveComponent("a-input-number");
         const _component_a_switch = vue.resolveComponent("a-switch");
@@ -4222,8 +4169,19 @@
               }, null, 8, ["value", "onChange", "min", "max", "precision", "step"]) : config2.type === "switch" ? vue.createVNode(_component_a_switch, {
                 key: 2,
                 size: "small",
-                checked: config2.value,
+                checked: muteField ? muteAvailable && config2.value === true : config2.value,
+                disabled: !muteAvailable,
+                "aria-label": muteField ? "静音播放" : void 0,
                 "onUpdate:checked": ($event) => {
+                  if (muteField) {
+                    if (!muteAvailable) return;
+                    config2.value = $event === true;
+                    if (!persistSettingState(setting)) {
+                      config2.value = false;
+                      useLogStore().insertLog("静音设置未能保存。本页保持关闭，重新打开后请核对开关。", "warning");
+                    }
+                    return;
+                  }
                   if (config2 === setting.config.basicConfig.customBankEnable && $event) {
                     // 点开关时先以输入框实际内容为准：粘贴事件没同步进组件时，
                     // 这里仍能拿到用户真正贴进去的配置，不会出现「明明贴了却打不开」。
@@ -4235,7 +4193,7 @@
                   }
                   config2.value = $event;
                 }
-              }, null, 8, ["checked", "onUpdate:checked"]) : config2.type === "input" ? vue.createVNode(_component_a_input, {
+              }, null, 8, ["checked", "disabled", "aria-label", "onUpdate:checked"]) : config2.type === "input" ? vue.createVNode(_component_a_input, {
                 key: 3,
                 value: config2.value,
                 "onUpdate:value": ($event) => config2.value = $event,
@@ -4251,7 +4209,9 @@
                 options: config2.options
               }, null, 8, ["value", "onUpdate:value", "options"]) : vue.createElementVNode("span", _hoisted_9$3, vue.toDisplayString(config2.value), 1)
             ])
-          ], 2)
+          ], 2),
+          muteField ? vue.createElementVNode("div", { style: { padding: "0 0 8px", fontSize: "11px", color: "var(--t-text3)" } },
+            muteAvailable ? config2.tips : "当前站点未明确支持，静音播放不可用。", 1) : vue.createCommentVNode("", true)
         ]);
       };
       return (_ctx, _cache) => {
@@ -4262,7 +4222,7 @@
         const _component_a_select = vue.resolveComponent("a-select");
         return vue.createElementVNode("div", { class: "config-wrap", ref_key: "configWrap", ref: configWrap }, [
           tokenReady.value ? vue.createCommentVNode("", true) : vue.createElementVNode("div", { class: "compact-tip" }, [
-            vue.createElementVNode("span", null, "配置密钥后可自动答题"),
+            vue.createElementVNode("span", null, viewOnlyStudyPanel ? "可登录通用账号，此站点不启动课程助手" : "配置密钥后可自动答题"),
             vue.createElementVNode("a", {
               href: buildUserCenterUrl(vue.unref(shopLink)),
               target: "_blank",
@@ -4272,18 +4232,19 @@
               }
             }, "登录用户中心获取密钥", 8, ["href", "onClick"])
           ]),
-          vue.createElementVNode("div", { class: "compact-tip" }, [
+          !viewOnlyStudyPanel ? vue.createElementVNode("div", { class: "compact-tip" }, [
             vue.createElementVNode("span", null, [
               _cache[2] || (_cache[2] = vue.createElementVNode("span", { style: { "color": "#ef4444" } }, "AI、在线搜题", -1)),
               _cache[3] || (_cache[3] = vue.createTextVNode(" 时建议 ")),
               _cache[4] || (_cache[4] = vue.createElementVNode("span", { style: { "color": "#ef4444" } }, "关闭所有自动操作", -1)),
               _cache[5] || (_cache[5] = vue.createTextVNode("，防止冲突"))
             ]),
-            vue.createElementVNode("span", {
+            vue.createElementVNode("button", {
+              type: "button",
               onClick: closeAllAuto,
               class: "buy-btn"
-            }, "一键关闭/开启")
-          ]),
+            }, "关闭 / 恢复自动操作")
+          ]) : vue.createCommentVNode("", true),
           _cache[6] || (_cache[6] = vue.createElementVNode("div", { class: "setting-warn" }, "视频中出现题目可以忽略，不影响学习进度", -1)),
           vue.createElementVNode("div", { class: "xs-setting-search" }, [
             vue.createElementVNode("input", {
@@ -4393,7 +4354,7 @@
               style: { color: remainDisplay.value.isMember ? "var(--t-primary)" : "var(--t-text)", textDecoration: "none", fontWeight: "500" }
             }, vue.toDisplayString(remainDisplay.value.value + (__billHref ? "" : "（需卡密激活）")), 9, ["style"])
           ]),
-          vue.createElementVNode("div", { class: "xs-custom-bank" }, [
+          !viewOnlyStudyPanel ? vue.createElementVNode("div", { class: "xs-custom-bank" }, [
             vue.createElementVNode("div", { class: "xs-custom-bank-head" }, [
               vue.createElementVNode("span", { class: "xs-custom-bank-title" }, "自定义题库"),
               vue.createElementVNode("span", { class: "xs-custom-bank-tag" }, "可选")
@@ -4415,7 +4376,7 @@
                 style: { fontSize: "11.5px", color: customBankEnabled.value ? "var(--t-success)" : "var(--t-text3)" }
               }, "当前：" + (customBankEnabled.value ? "已启用" : "未启用"))
             ])
-          ]),
+          ]) : vue.createCommentVNode("", true),
         ], groupSearching.value, groupSearching.value && !groupSearchShowsKey.value),
           vue.createVNode(vue.Fragment, null, visibleSettingGroups.value.map((group, groupIdx) => {
             return renderGroupShell(group.key, group.label, group.defOpen, group.configs.map((config2, configIdx) => {
@@ -4430,447 +4391,187 @@
       };
     }
   };
-  const sleep = (ms) => {
-    return new Promise((resolve) => setTimeout(resolve, ms * 1e3));
+  // 单位是秒（保留原有调用约定，避免把毫秒数直接传进来变成超长等待）
+  const sleep = (seconds) => {
+    return new Promise((resolve) => setTimeout(resolve, seconds * 1e3));
   };
-  const STORAGE_KEY = "answerRecords";
-const MAX_RECORDS = 200;
-  // 视频学习记录和答题记录放在同一个「记录」页：答题记录是主数据，
-  // 视频记录单独存一份，合并展示时按最近时间排序，最多留 100 条
-  const VIDEO_RECORDS_KEY = "videoRecords";
-  const MAX_VIDEO_RECORDS = 100;
-  const formatWatchedSeconds = (sec) => {
-    sec = Math.max(0, Math.floor(Number(sec) || 0));
-    const h = Math.floor(sec / 3600);
-    const m = Math.floor((sec % 3600) / 60);
-    const s = sec % 60;
-    return h ? `${h}时${m}分` : m ? `${m}分${s}秒` : `${s}秒`;
-  };
-  const loadVideoRecords = () => {
-    try {
-      const rows = JSON.parse(_GM_getValue(VIDEO_RECORDS_KEY) || "[]");
-      return Array.isArray(rows) ? rows.filter((r) => r && r.key) : [];
-    } catch (error) {
-      return [];
+  // 接口没有可用于持久隔离的非敏感账号 ID，因此记录只存在于已验证的页面会话。
+  // 不读取或删除旧版归属不明的记录、不用账号名或密钥作记录标识。
+
+  // 跨标签仅发送随机失效标记，不复制账号、凭据或设置。接收端不自动登录、也不写回。
+  const PANEL_ACCOUNT_SIGNAL_KEY = "xs-panel-account-revision-v1";
+  const createPanelAccountBoundary = (win, gm, invalidate) => {
+    const key = PANEL_ACCOUNT_SIGNAL_KEY;
+    const revision = (value) => typeof value === "string" && /^[a-f0-9]{32}$/.test(value) ? value : "";
+    let transport = null, previous = "", closed = false, stale = false;
+    const receive = (raw) => {
+      if (closed || stale) return;
+      const next = revision(raw);
+      if ((raw && !next) || next === previous) return;
+      stale = true;
+      invalidate("changed");
+    };
+    const bind = (candidate) => {
+      try {
+        previous = revision(candidate.read());
+        const dispose = candidate.listen(receive);
+        transport = { ...candidate, dispose };
+        receive(transport.read());
+      } catch (_) { try { transport?.dispose(); } catch (_) {} transport = null; }
+    };
+    if (gm?.get && gm?.set && gm?.add && gm?.remove) {
+      bind({
+        name: "gm",
+        read: () => gm.get(key, ""),
+        write: (value) => gm.set(key, value),
+        listen(callback) {
+          const id = gm.add(key, (_key, _old, value, remote) => { if (remote === true) callback(value); });
+          return () => gm.remove(id);
+        }
+      });
     }
-  };
-  const normalizeText = (value = "") => String(value).replace(/\s+/g, " ").trim();
-  const normalizeOptions = (options = []) => [...Array.isArray(options) ? options : []].map((item) => normalizeText(item)).filter(Boolean).sort();
-  const formatRequestTime = (timestamp) => {
-    const date = new Date(timestamp);
-    const pad3 = (value) => String(value).padStart(2, "0");
-    return `${date.getFullYear()}-${pad3(date.getMonth() + 1)}-${pad3(date.getDate())} ${pad3(date.getHours())}:${pad3(date.getMinutes())}:${pad3(date.getSeconds())}`;
-  };
-  const createAnswerRecordCacheKey = (question) => JSON.stringify({
-    title: normalizeText(question == null ? void 0 : question.title),
-    type: normalizeText(question == null ? void 0 : question.type),
-    optionsText: normalizeOptions(question == null ? void 0 : question.optionsText)
-  });
-  const loadRecords = () => {
-    try {
-      const records = JSON.parse(_GM_getValue(STORAGE_KEY) || "[]");
-      return Array.isArray(records) ? records : [];
-    } catch (error) {
-      console.log("load answer records error:", error);
-      return [];
+    if (!transport) {
+      try {
+        const storage = win.localStorage;
+        if (storage && typeof win.addEventListener === "function") bind({
+          name: "origin",
+          read: () => storage.getItem(key),
+          write: (value) => storage.setItem(key, value),
+          listen(callback) {
+            const onStorage = (event) => {
+              if (event.storageArea === storage && (event.key === key || event.key === null)) callback(event.newValue);
+            };
+            win.addEventListener("storage", onStorage);
+            return () => win.removeEventListener("storage", onStorage);
+          }
+        });
+      } catch (_) {}
     }
+    const sync = () => {
+      if (closed || stale || !transport) return;
+      try { receive(transport.read()); }
+      catch (_) { stale = true; invalidate("unavailable"); }
+    };
+    return {
+      sync,
+      get available() { return !!transport && !closed; },
+      get kind() { return transport?.name || "none"; },
+      publish() {
+        sync();
+        if (closed || stale || !transport) return false;
+        try {
+          const value = Array.from(win.crypto.getRandomValues(new Uint8Array(16)), (byte) => byte.toString(16).padStart(2, "0")).join("");
+          if (!revision(value) || value === previous) return false;
+          previous = value;
+          transport.write(value);
+          return true;
+        } catch (_) {
+          try { transport?.dispose(); } catch (_) {}
+          transport = null; stale = true; invalidate("unavailable"); return false;
+        }
+      },
+      dispose() { if (!closed) { closed = true; try { transport?.dispose(); } catch (_) {} } }
+    };
   };
+  let panelAccountSignal = null, panelRemoteSessionStale = false;
+  const panelAccountSessionIsCurrent = (stamp) => {
+    panelAccountSignal?.sync();
+    return !panelRemoteSessionStale && stamp === panelRecordScope.generation();
+  };
+  const createPanelRecordScope = (getPlatform, getView) => {
+    const provenance = new WeakMap();
+    let generation = 0, verified = false, viewGeneration = 0, observedView;
+    const syncView = () => {
+      const view = getView();
+      if (view !== observedView) { observedView = view; viewGeneration++; }
+      return viewGeneration;
+    };
+    const isCurrent = (lease) => !!lease && verified && lease.generation === generation &&
+      lease.platform === getPlatform() && lease.viewGeneration === syncView();
+    return {
+      generation: () => generation,
+      syncView,
+      revoke() { generation++; verified = false; },
+      verify(stamp, profile) {
+        if (stamp !== generation || !getPlatform() || profile?.is_banned || (typeof profile?.username !== "string" || !profile.username.trim())) return false;
+        verified = true;
+        return true;
+      },
+      capture() { const platform = getPlatform(); return verified && platform ? { generation, platform, viewGeneration: syncView() } : null; },
+      isCurrent,
+      markAnswer(lease, result) {
+        const list = result?.data?.answer;
+        if (Array.isArray(list)) {
+          // 若某来源复用同一个数组，不把它的旧归属改写成新会话。
+          const first = provenance.get(list);
+          const sameOwner = first && lease && first.generation === lease.generation && first.platform === lease.platform && first.viewGeneration === lease.viewGeneration;
+          if (!provenance.has(list)) provenance.set(list, isCurrent(lease) ? lease : null);
+          else if (!sameOwner) provenance.set(list, null);
+        }
+        return result;
+      },
+      forAnswer: (list) => Array.isArray(list) ? provenance.get(list) : null
+    };
+  };
+  const panelRecordScope = createPanelRecordScope(() => supportsNativeMute(location.hostname) ? resolvePlatformKey(location.hostname) : null, () => location.href);
+  const HISTORY_LEASE = Symbol("panel-record-lease");
+  let panelRecordId = 0;
+  const MAX_RECORDS = 200, MAX_VIDEO_RECORDS = 100;
+  const formatWatchedSeconds = (seconds) => {
+    const sec = Math.max(0, Math.floor(Number(seconds) || 0));
+    return Math.floor(sec / 60) + "分" + sec % 60 + "秒";
+  };
+  const formatRequestTime = (timestamp) => new Date(timestamp).toLocaleString();
   const useAnswerRecordStore = pinia.defineStore("answerRecord", {
-    state: () => ({
-      records: loadRecords(),
-      videoRecords: loadVideoRecords()
-    }),
+    state: () => ({ records: [], videoRecords: [], historyVerified: false }),
     getters: {
-      displayRecords: (state) => {
+      displayRecords(state) {
+        if (!state.historyVerified) return [];
         const videos = state.videoRecords.map((v) => ({
-          cacheKey: "video:" + v.key,
-          token: "景德镇 o-learn",
-          title: v.title || "视频学习",
-          requestTime: formatRequestTime(v.lastSeen),
-          timestamp: v.lastSeen,
-          answer: [v.done ? "已完成" : "学习中", "已学 " + formatWatchedSeconds(v.watched)],
-          type: "video",
-          optionsText: [],
-          workType: "jdz",
-          refer: v.key,
-          source: "video",
-          video: true
+          cacheKey: v.key, title: "本次视频记录", requestTime: formatRequestTime(v.lastSeen),
+          timestamp: v.lastSeen, answer: [v.done ? "已结束" : "播放记录", "已记录 " + formatWatchedSeconds(v.watched)],
+          sourceLabel: "当前平台", video: true
         }));
-        return [...state.records, ...videos].sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+        return [...state.records, ...videos].sort((a, b) => b.timestamp - a.timestamp);
       }
     },
     actions: {
-      persistRecords() {
-        _GM_setValue(STORAGE_KEY, JSON.stringify(this.records));
+      upsertVideoRecord({ key, watched, done, lastSeen }, lease) {
+        if (!this.historyVerified || !panelRecordScope.isCurrent(lease) || !/^video-\d+$/.test(String(key))) return;
+        const record = { key, watched: Math.max(0, Math.floor(Number(watched) || 0)), done: !!done, lastSeen: Number(lastSeen) || Date.now() };
+        this.videoRecords = [record, ...this.videoRecords.filter((v) => v.key !== key)].slice(0, MAX_VIDEO_RECORDS);
       },
-      persistVideoRecords() {
-        _GM_setValue(VIDEO_RECORDS_KEY, JSON.stringify(this.videoRecords));
-      },
-      upsertVideoRecord({ key, title, watched, done, lastSeen }) {
-        const cacheKey = String(key || "");
-        if (!cacheKey) return;
-        const record = {
-          key: cacheKey,
-          title: String(title || "视频学习"),
-          watched: Math.max(0, Math.floor(Number(watched) || 0)),
-          done: !!done,
-          lastSeen: Number(lastSeen) || Date.now()
-        };
-        const index = this.videoRecords.findIndex((item) => item.key === cacheKey);
-        if (index >= 0) this.videoRecords.splice(index, 1, Object.assign({}, this.videoRecords[index], record));
-        else this.videoRecords.unshift(record);
-        this.videoRecords = this.videoRecords
-          .sort((a, b) => (b.lastSeen || 0) - (a.lastSeen || 0))
-          .slice(0, MAX_VIDEO_RECORDS);
-        this.persistVideoRecords();
-      },
-      insertRecord({ question, answer, token, source, model }) {
+      insertRecord({ answer, source }) {
+        if (!this.historyVerified || !panelRecordScope.isCurrent(panelRecordScope.forAnswer(answer))) return;
         const timestamp = Date.now();
+        const inputSource = ["bank","ai","cache","page","reference"].includes(source) ? source : "";
         const record = {
-          cacheKey: createAnswerRecordCacheKey(question),
-          token: token || "",
-          title: (question == null ? void 0 : question.title) || "",
-          requestTime: formatRequestTime(timestamp),
-          timestamp,
-          answer: Array.isArray(answer) ? answer : [],
-          type: (question == null ? void 0 : question.type) || "",
-          optionsText: Array.isArray(question == null ? void 0 : question.optionsText) ? question.optionsText : [],
-          workType: (question == null ? void 0 : question.workType) || "",
-          refer: (question == null ? void 0 : question.refer) || "",
-          source: source || "accurate",
-          model: String(model || "")
+          cacheKey: "result-" + ++panelRecordId, timestamp, requestTime: formatRequestTime(timestamp),
+          title: "已取得返回结果", answer: ["不记录题目或答案内容"], source: inputSource
         };
-        this.records.unshift(record);
-        this.records = this.records.slice(0, MAX_RECORDS);
-        this.persistRecords();
+        this.records = [record, ...this.records].slice(0, MAX_RECORDS);
         return record;
       },
-      clearRecords() {
-        this.records = [];
-        this.videoRecords = [];
-        this.persistRecords();
-        this.persistVideoRecords();
-      }
+      clearRecords() { this.records = []; this.videoRecords = []; }
     }
   });
+  const confirmPanelHistory = (setting, profile, checkedKey, stamp = panelRecordScope.generation()) => {
+    if (!checkedKey || checkedKey !== setting?.config?.basicConfig?.token?.value) return;
+    if (!panelAccountSessionIsCurrent(stamp) || panelAccountSignal?.available === false) return;
+    if (profile?.is_banned === true) {
+      panelRecordScope.revoke();
+      try { const store = useAnswerRecordStore(); store.historyVerified = false; store.clearRecords(); } catch (_) {}
+      return;
+    }
+    if (panelRecordScope.verify(stamp, profile)) {
+      try { useAnswerRecordStore().historyVerified = true; } catch (_) {}
+    }
+  };
   const getApiBaseUrl = () => {
     return "https://xs.openget.cn";
   };
-  // 判分比对用：去空白/标点/字母序号后判断答案是否一致或互相包含
-  const normCompare = (a, b) => {
-    const clean = (s) => String(s || "").replace(/[\s　"“”'‘’·,，。:：、;；!！?？()（）[\]【】]/g, "")
-      .replace(/^[A-Ha-hＡ-Ｈａ-ｈ][.、．)）:：]\s*/, "").trim();
-    // 判断题不同页面写法不一样：对/正确/√/T 与 错/错误/×/F 统一后再比
-    const judgeNorm = (s) => {
-      if (/^(?:对|正确|√|✓|✔|true|t|yes|y)$/i.test(s)) return "正确";
-      if (/^(?:错|错误|×|✗|✘|false|f|no|n)$/i.test(s)) return "错误";
-      return s;
-    };
-    // 答案块文本里常混入「50.0分」「得分：2」这类得分文字，先清掉再比
-    const stripScore = (s) => s
-      .replace(/^(?:得分|本题得分)[:：]?\s*[\d.]+\s*分?/, "")
-      .replace(/[\d.]+\s*分$/, "")
-      .trim();
-    const x = judgeNorm(stripScore(clean(a).toLowerCase()));
-    const y = judgeNorm(stripScore(clean(b).toLowerCase()));
-    if (!x || !y) return false;
-    if (x === y) return true;
-    // 多选/字母答案：A,B 与 B,A 顺序不同也应算对，按字符集合比较
-    if (/^[a-z0-9]+$/.test(x) && /^[a-z0-9]+$/.test(y) && x.length <= 12 && y.length <= 12) {
-      const sx = [...new Set(x.split(""))].sort().join("");
-      const sy = [...new Set(y.split(""))].sort().join("");
-      if (sx === sy) return true;
-    }
-    return x.length >= 4 && y.length >= 4 && (x.includes(y) || y.includes(x));
-  };
-  // ===== 判分回传：交卷后平台显示的逐题对错，与本地答题记录配对，按来源/模型统计正确率 =====
-  // 答题小结（answer_summary）在交卷前上报，只有「填上了没」；判分只有交卷后在查看答案页/成绩页
-  // 才看得到。这里在交卷后采集逐题对错，用题干指纹（createAnswerRecordCacheKey）和答题记录里
-  // 的来源/模型配对，生成 answer_score 事件，后台按模型/来源/平台聚合正确率。
-  const SCORE_REPORT_DEDUP = /* @__PURE__ */ new Map();
-  const cxScoreQuestion = (element) => {
-    // 超星已批阅/查看答案页：.TiMu 保留题目结构，答案区是 .newAnswerBx/.myAnswerBx。
-    // 新版批阅页答案是分块放的：
-    //   .myAnswerBx > .myAnswer > .fl.answerCon ....... 我的答案
-    //   .answerScore > .CorrectOrNot > .marking_dui/cuo  对错标记；.scoreNum 得分
-    //   .correctAnswerBx > .correctAnswer > .fl.answerCon / p  正确答案（填空题是多个 p）
-    // 旧写法把整个 .newAnswerBx 的文本拼起来取「我的答案/正确答案」，得分「50.0分」会被
-    // 当成答案内容，导致明明答对也判错（后台出现整场 0% 正确率）。这里按块分别取内容，
-    // 并优先用对错标记。
-    try {
-      if (!element || !element.querySelector) return null;
-      const titleEl = element.querySelector(".qtContent, .Zy_TItle .clearfix, .Zy_TItle, .mark_name, .TiMu .title, .subjectTitle, [class*='stem']");
-      const title = String((titleEl || element).textContent || "")
-        .replace(/\s+/g, " ").trim().slice(0, 300);
-      if (!title) return null;
-      const cleanText = (s) => String(s || "").replace(/\s+/g, " ").trim();
-      const stripAnswerText = (s) => cleanText(s)
-        .replace(/^我的答案[:：]?\s*/, "")
-        .replace(/^正确答案[:：]?\s*/, "")
-        .replace(/\s*(?:得分|本题得分)[:：]?\s*[\d.]+\s*分?\s*$/, "")
-        .replace(/\s*[\d.]+\s*分\s*$/, "")
-        .replace(/\s*(?:正确答案|我的答案|答案解析)[:：]?[\s\S]*$/, "")
-        .trim();
-      let mine = "";
-      let right = "";
-      try {
-        const mineEl = element.querySelector(".myAnswer > .answerCon, .myAnswer .fl.answerCon, .myAnswer .answerCon");
-        if (mineEl) mine = stripAnswerText(mineEl.textContent);
-      } catch (_) {}
-      try {
-        const rightEl = element.querySelector(".correctAnswer > .answerCon, .correctAnswer .fl.answerCon, .correctAnswer .answerCon");
-        if (rightEl) right = stripAnswerText(rightEl.textContent);
-      } catch (_) {}
-      // 判断题/选择题没有 .answerCon 时退回整块答案区；填空多空题取整块文本
-      if (!mine) {
-        try {
-          const myBox = element.querySelector(".myAllAnswerBx, .myAnswerBx");
-          if (myBox) mine = stripAnswerText(myBox.textContent);
-        } catch (_) {}
-      }
-      if (!right) {
-        try {
-          const rightBox = element.querySelector(".correctAnswerBx, .correctAnswer");
-          if (rightBox) right = stripAnswerText(rightBox.textContent);
-        } catch (_) {}
-      }
-      // 更老的页面只有单个 .newAnswerBx 文本，按关键词切分（并清掉得分后缀）
-      if (!mine || !right) {
-        try {
-          const box = element.querySelector(".newAnswerBx");
-          const boxText = cleanText(box && box.textContent);
-          if (!mine) {
-            const mm = boxText.match(/我的答案[:：]?\s*([\s\S]*?)(?:正确答案|答案解析|得分|$)/);
-            if (mm) mine = stripAnswerText(mm[1]);
-          }
-          if (!right) {
-            const rm = boxText.match(/正确答案[:：]?\s*([\s\S]*?)(?:我的答案|答案解析|得分|$)/);
-            if (rm) right = stripAnswerText(rm[1]);
-          }
-        } catch (_) {}
-      }
-      // 对错标记：marking_dui=对，marking_cuo=错（填空多空只要有空没全对就算整题错）
-      let mark = null;
-      try {
-        const duiCount = element.querySelectorAll(".marking_dui").length;
-        const hasDui = duiCount > 0;
-        const hasCuo = !!element.querySelector(".marking_cuo");
-        const blankCount = element.querySelectorAll(".myAllAnswerBx > .myAnswerBx").length;
-        if (hasCuo) mark = 0;
-        else if (hasDui) mark = (blankCount > 1 && duiCount < blankCount) ? 0 : 1;
-      } catch (_) {}
-      // 得分（没有对错标记、也没有可比的文字答案时才用）
-      let score = null;
-      try {
-        const sn = element.querySelector(".answerScore .scoreNum");
-        if (sn) {
-          const s = String(sn.textContent || "").replace(/[^\d.-]/g, "");
-          if (s) score = Number(s);
-        }
-      } catch (_) {}
-      return { title, mine, right, score, mark };
-    } catch (_) {
-      return null;
-    }
-  };
-  const yktScoreQuestion = (element) => {
-    // 雨课堂成绩/解析页：题目区 .problem-common 结构，答案常带对错标记或正确答案文字。
-    // 结构不如超星确定，容错读：读不到不判。具体解析交给真实页面验证后迭代。
-    try {
-      if (!element || !element.querySelector) return null;
-      const title = String(element.textContent || "").replace(/\s+/g, " ").trim().slice(0, 300);
-      if (!title) return null;
-      let mine = "";
-      let right = "";
-      let score = null;
-      try {
-        const ansBox = element.querySelector("[class*='answer'], [class*='Answer']");
-        const t = String(ansBox ? ansBox.textContent : "").replace(/\s+/g, " ").trim();
-        const mm = t.match(/我的答案[:：]?\s*([\s\S]*?)(?:正确答案|答案解析|$)/);
-        if (mm) mine = mm[1].replace(/\s+/g, " ").trim();
-        const rm = t.match(/正确答案[:：]?\s*([\s\S]*?)(?:我的答案|答案解析|$)/);
-        if (rm) right = rm[1].replace(/\s+/g, " ").trim();
-      } catch (_) {}
-      return { title, mine, right, score };
-    } catch (_) {
-      return null;
-    }
-  };
-  const isCxScorePage = () => {
-    try {
-      // 超星有很多镜像域名（edu.cn / xueyinonline.com 等），用平台配置里的 cx 域名列表判断，
-      // 只认 chaoxing.com 会让镜像域名的判分永远采不到
-      const host = String(location.hostname || "").toLowerCase();
-      const cxCfg = platformConfigs.find((c) => c.key === "cx");
-      const onCx = !!cxCfg && cxCfg.domains.some((d) => host === d || host.endsWith("." + d));
-      if (!onCx) return false;
-      // 已批阅/查看答案页：.TiMu 里带答案块或得分
-      if (document.querySelector(".TiMu .newAnswerBx, .TiMu .myAnswerBx, .TiMu .answerScore .scoreNum")) return true;
-      // 宽松兜底：判分页改版后答案块类名可能变，只要 .TiMu 里写着「我的答案/正确答案」
-      // 就先按判分页处理；解析不出对错时会记一条日志，方便继续适配
-      const first = document.querySelector(".TiMu");
-      return !!first && /我的答案|正确答案/.test(String(first.textContent || ""));
-    } catch (_) {
-      return false;
-    }
-  };
-  const isYktScorePage = () => {
-    try {
-      if (!/(^|\.)yuketang\.cn$/i.test(location.hostname)) return false;
-      // 成绩/解析页：题目区还渲染着答案，且不在可作答状态（没有可点选项）。
-      // 不能把页面上的 button 当成「仍在作答」：成绩页常有「展开解析/返回」按钮，会漏判。
-      if (!document.querySelector(".problem-common, section.problem-common__main")) return false;
-      return !document.querySelector(".problem-common input[type='radio']:not([disabled]), .problem-common input[type='checkbox']:not([disabled]), section.problem-common__main input[type='radio']:not([disabled])");
-    } catch (_) {
-      return false;
-    }
-  };
-  const collectAndReportScore = async () => {
-    try {
-      const isCx = isCxScorePage();
-      const isYkt = isYktScorePage();
-      if (!isCx && !isYkt) return;
-      // 同一路径可能对应不同作业（workId 在查询串里），不能只按 pathname 去重
-      const pageKey = location.hostname + location.pathname + location.search;
-      if (SCORE_REPORT_DEDUP.has(pageKey)) return;
-      // 判分要等页面把答案渲染出来，留两次延迟探测
-      await sleep(1.5);
-      if (SCORE_REPORT_DEDUP.has(pageKey)) return;
-      let rows = [];
-      const scope = document;
-      let questions = isCx
-        ? Array.from(scope.querySelectorAll(".TiMu"))
-        : Array.from(scope.querySelectorAll(".problem-common, section.problem-common__main"));
-      // 雨课堂两个选择器可能互为嵌套，只保留最外层，避免同一题被采两次
-      if (!isCx && questions.length > 1) {
-        questions = questions.filter((el) => !questions.some((other) => other !== el && other.contains(el)));
-      }
-      if (!questions.length) return;
-      // 直接读本地答题记录：判分页可能在 iframe 里，那里没有挂载面板（pinia 未安装），
-      // 用 useAnswerRecordStore() 会抛错；答题记录每次保存都会落盘，读存储即可。
-      const records = (() => {
-        try { return loadRecords() || []; } catch (_) { return []; }
-      })();
-      for (const el of questions) {
-        const parsed = isCx ? cxScoreQuestion(el) : yktScoreQuestion(el);
-        if (!parsed || (!parsed.title)) continue;
-        // 对错优先级：页面明确的对错标记（marking_dui/cuo）> 我的答案与正确答案文字比对 > 得分
-        // （.scoreNum 有些页面显示的是本题满分，不能当成得分；文字也比不了时才退回得分）
-        let rightFlag = null;
-        if (parsed.mark === 1 || parsed.mark === 0) {
-          rightFlag = parsed.mark;
-        } else if (parsed.mine && parsed.right) {
-          rightFlag = normCompare(parsed.mine, parsed.right) ? 1 : 0;
-        } else if (parsed.score !== null) {
-          rightFlag = parsed.score > 0 ? 1 : 0;
-        }
-        if (rightFlag === null) continue;
-        // 配对答题记录里的来源/模型：保存时指纹含题型/选项，判分页拿不到，改成按题干归一化匹配
-        const parsedTitle = normalizeText(parsed.title);
-        let hit = null;
-        if (parsedTitle) {
-          for (const r of records) {
-            const rt = normalizeText(r && r.title);
-            if (!rt) continue;
-            if (rt === parsedTitle ||
-                (rt.length >= 6 && parsedTitle.length >= 6 &&
-                 (rt.includes(parsedTitle) || parsedTitle.includes(rt)))) {
-              hit = r;
-              break;
-            }
-          }
-        }
-        let src = "unknown";
-        let model = "";
-        if (hit) {
-          const hs = String(hit.source || "");
-          const hm = String(hit.model || "");
-          if (hs === "ai") {
-            src = "ai";
-            model = hm;
-          } else if (hs === "cache" && hm) {
-            // 后端 cache 是 AI 答案缓存，带模型名时仍算模型答的题
-            src = "ai";
-            model = hm;
-          } else if (hs === "bank" || hs === "cache") {
-            src = hs;
-          } else if (hs === "accurate") {
-            // 旧版本把后端返回的所有答案都记成 accurate，只能按题库算
-            src = "bank";
-          } else if (hm) {
-            src = "ai";
-            model = hm;
-          } else {
-            src = hs || "unknown";
-          }
-        }
-        // 有来源或模型才算进统计；纯页面已有答案/无法判断来源的不计
-        if (src === "unknown" && !model) continue;
-        // 题干指纹用 sha256；HTTP 镜像域名下 crypto.subtle 不可用时退化为轻量 hash（不含原文）
-        let keyHash = "";
-        try {
-          keyHash = await sha256Text(JSON.stringify({ title: parsedTitle }));
-        } catch (_) {
-          keyHash = "";
-        }
-        if (!keyHash) {
-          let h = 0;
-          for (let i = 0; i < parsedTitle.length; i += 1) h = (h * 31 + parsedTitle.charCodeAt(i)) | 0;
-          keyHash = "h" + (h >>> 0).toString(16) + "-" + parsedTitle.length.toString(16);
-        }
-        rows.push({
-          key: keyHash.slice(0, 64),
-          src,
-          model: String(model).slice(0, 60),
-          right: rightFlag
-        });
-        if (rows.length >= 60) break;
-      }
-      if (!rows.length) {
-        // 认出了判分页却一条都没配上：记一条日志方便排查（同一页只记一次），
-        // 常见原因是对错读不到、或本地没有这份作业的答题记录（换浏览器/新标签没答过）。
-        if (!SCORE_REPORT_DEDUP.has(pageKey + ":empty")) {
-          SCORE_REPORT_DEDUP.set(pageKey + ":empty", Date.now());
-          // 带上第一题的子节点类名，方便判断答案块是不是换了结构（只传类名，不传题目文字）
-          let sample = "";
-          try {
-            const first = questions[0];
-            if (first) sample = Array.from(first.children || []).slice(0, 8)
-              .map((node) => String(node.className || node.tagName || "").slice(0, 40)).join(" | ");
-          } catch (_) {}
-          await enqueueScriptEvent({
-            platform: isCx ? "cx-score" : "ykt-score",
-            stage: "match",
-            questions: questions.length,
-            records: records.length,
-            nodes: sample.slice(0, 400)
-          }, { eventType: "log", message: `[判分] 检测到判分页但没配上答题记录（题目 ${questions.length} 道，本地记录 ${records.length} 条）` });
-        }
-        return;
-      }
-      SCORE_REPORT_DEDUP.set(pageKey, Date.now());
-      if (SCORE_REPORT_DEDUP.size > 50) {
-        const now = Date.now();
-        for (const [k, at] of SCORE_REPORT_DEDUP) {
-          if (now - at > 6e5) SCORE_REPORT_DEDUP.delete(k);
-        }
-      }
-      const rightN = rows.filter((r) => r.right === 1).length;
-      await enqueueScriptEvent({
-        platform: isCx ? "cx-score" : "ykt-score",
-        total: rows.length,
-        right: rightN,
-        rate: Number((rightN / rows.length * 100).toFixed(1)),
-        items: rows
-      }, { eventType: "answer_score", message: `[判分] ${isCx ? "超星" : "雨课堂"} 共${rows.length}题 答对${rightN}题` });
-    } catch (_) {}
-  };
-  // 定时探测判分页：答题结束停在查看答案/成绩页时采集一次
-  let scoreTimer = null;
-  const startScoreWatcher = () => {
-    if (scoreTimer) return;
-    scoreTimer = setInterval(() => { void collectAndReportScore(); }, 3e3);
-  };
+  // 不启动自动成绩采集。
+  const startScoreWatcher = () => {};
   const LOCAL_BACKEND_ANSWER_URL = "https://xs.openget.cn/api/v1/cx";
   const LOCAL_BACKEND_SEARCH_URL = "https://xs.openget.cn/api/web/search";
   const TIMEOUT_ERROR_MSG$1 = "请求超时，请前往设置尝试切换节点..";
@@ -4896,7 +4597,8 @@ const MAX_RECORDS = 200;
     const keys = [
       "GPTJsSetting.token",
       "chaoxing.com:GPTJsSetting.token",
-      "mooc1.chaoxing.com:GPTJsSetting.token"
+      "mooc1.chaoxing.com:GPTJsSetting.token",
+      `${location.hostname}:GPTJsSetting.token`
     ];
     for (const key of keys) {
       try {
@@ -4911,7 +4613,7 @@ const MAX_RECORDS = 200;
       }
     }
     try {
-      const raw = localStorage.getItem("GPTJsSetting.userInfo") || localStorage.getItem("chaoxing.com:GPTJsSetting.userInfo");
+      const raw = localStorage.getItem("GPTJsSetting.userInfo") || localStorage.getItem(`${location.hostname}:GPTJsSetting.userInfo`) || localStorage.getItem("chaoxing.com:GPTJsSetting.userInfo");
       const obj = raw ? JSON.parse(raw) : null;
       if (obj && obj.token) return obj.token;
     } catch (_) {
@@ -5172,10 +4874,11 @@ const MAX_RECORDS = 200;
     if (profile.active_member) return "无限";
     return Number(profile.points_balance || profile.remaining || 0);
   };
-  const updateUserInfoFromProfile = (profile, settingArg, source) => {
+  const updateUserInfoFromProfile = (profile, settingArg, source, verifiedKey = "") => {
     try {
       const setting = settingArg || useSettingStore();
-      if (!profile) return;
+      if (!profile || (verifiedKey && verifiedKey !== setting.config.basicConfig.token.value)) return;
+      if (verifiedKey) confirmPanelHistory(setting, profile, verifiedKey);
       setting.userInfo.activeMember = !!profile.active_member;
       setting.userInfo.memberUntil = profile.member_until || "";
       setting.userInfo.pointsBalance = Number(profile.points_balance || 0);
@@ -5285,17 +4988,19 @@ const MAX_RECORDS = 200;
       return "wait";
     }
   };
-  // 等待用户在第 index 题上点选候选答案；返回选中的答案数组，超时返回 null
-  const waitForManualPick = (index) => new Promise((resolve) => {
+  // 等待用户在第 index 题上点选候选答案；返回带来源的选中记录，超时返回 null
+  const waitForManualPick = (index, active = () => true) => new Promise((resolve) => {
     const qs = useQuestionStore();
+    const original = vue.toRaw(qs.questionList[index]);
     const started = Date.now();
     const LIMIT = 10 * 60 * 1000;   // 最多等 10 分钟，避免挂死整个任务
     const timer = setInterval(() => {
       const q = (qs.questionList || [])[index];
+      if (!original || vue.toRaw(q) !== original || !active()) { clearInterval(timer); resolve(null); return; }
       const a = q && q.answer;
       if (a && a.picked && a.answer && a.answer.length) {
         clearInterval(timer);
-        resolve(a.answer);
+        resolve(a);
         return;
       }
       if (Date.now() - started > LIMIT) {
@@ -5309,7 +5014,7 @@ const MAX_RECORDS = 200;
     try {
       const qs = useQuestionStore();
       const list = (qs && qs.questionList) || [];
-      return list.some((q) => q && q.answer && q.answer.src === "pick" && !q.answer.picked);
+      return list.some((q) => q && q.answer && (q.answer.src === "pick" || q.answer.picking) && !q.answer.picked);
     } catch (_) {
       return false;
     }
@@ -5494,13 +5199,20 @@ const MAX_RECORDS = 200;
     }
   };
   const callLocalBackendAnswer = async (question, extra = {}) => {
+    let recordLease = extra && Object.prototype.hasOwnProperty.call(extra, HISTORY_LEASE) ? extra[HISTORY_LEASE] : panelRecordScope.capture();
+    const profileStamp = panelRecordScope.generation();
+    const accountStillCurrent = () => panelAccountSessionIsCurrent(profileStamp);
+    const accountChanged = () => handleError$1("账号状态已变更，已忽略旧会话请求");
+    if (!accountStillCurrent()) return accountChanged();
     // 自定义题库优先：未开启或未命中时静默走原来的官方题库/AI
     if (!(extra && extra.skipBank)) {
       const _customBankHit = await customBankAnswer(question);
-      if (_customBankHit) return _customBankHit;
+      if (!accountStillCurrent()) return accountChanged();
+      if (_customBankHit) return panelRecordScope.markAnswer(recordLease, _customBankHit);
     }
     const setting = useSettingStore();
     const token = setting.config.basicConfig.token.value || getLocalBackendToken() || "";
+    if (token !== setting.config.basicConfig.token.value) recordLease = null;
     // 提取题目中的图片并下载为 base64（DOM + 题干/选项 HTML，避免纯图题漏传）
     const images = [];
     const imageSources = [];
@@ -5667,8 +5379,10 @@ const MAX_RECORDS = 200;
       + "&async=1";
     const _interval = Number(extra && extra.interval);
     await sleep(Number.isFinite(_interval) && _interval >= 0 ? _interval : setting.config.basicConfig.reqIntervalTime.value);
+    if (!accountStillCurrent()) return accountChanged();
     const result = await new Promise((resolve) => {
       const finishTask = (obj, response) => {
+        if (!accountStillCurrent()) { resolve(accountChanged()); return; }
         if (obj.code === 200 && obj.data && (obj.data.answer || (obj.data.multimatch && obj.data.candidates && obj.data.candidates.length))) {
           const candidates = Array.isArray(obj.data.candidates) ? obj.data.candidates : [];
           resolve({
@@ -5683,7 +5397,9 @@ const MAX_RECORDS = 200;
             },
             msg: obj.data.multimatch ? (obj.msg || "题库中有多道相似题，请手动选择") : (obj.msg || (obj.data.bank ? "题库命中" : obj.data.cache ? "缓存命中" : "本地后端返回"))
           });
-          if (obj.data.profile) updateUserInfoFromProfile(obj.data.profile);
+          if (obj.data.profile && token && token === setting.config.basicConfig.token.value && profileStamp === panelRecordScope.generation()) {
+            updateUserInfoFromProfile(obj.data.profile);
+          }
         } else if (response.status === 401 || obj.code === 401) {
           resolve(handleError$1("本地后端未登录或登录态失效，请先登录用户中心"));
         } else {
@@ -5707,7 +5423,9 @@ const MAX_RECORDS = 200;
         }
       };
       const pollTask = (taskId, tries) => {
+        if (!accountStillCurrent()) { resolve(accountChanged()); return; }
         setTimeout(() => {
+          if (!accountStillCurrent()) { resolve(accountChanged()); return; }
           GM_xmlhttpRequest({
             url: LOCAL_BACKEND_ANSWER_URL + "/task?task_id=" + encodeURIComponent(taskId),
             method: "GET",
@@ -5764,25 +5482,26 @@ const MAX_RECORDS = 200;
         ontimeout: () => resolve(handleError$1("本地后端请求超时，请检查后端模型配置或稍后重试"))
       });
     });
+    if (!accountStillCurrent()) return accountChanged();
     if (result.code === -1006 && (extra.retryCount || 0) < 2) {
       await sleep(result.retryAfter + 1);
-      return callLocalBackendAnswer(question, { ...extra, retryCount: (extra.retryCount || 0) + 1 });
+      if (!accountStillCurrent()) return accountChanged();
+      return callLocalBackendAnswer(question, { ...extra, [HISTORY_LEASE]: recordLease, retryCount: (extra.retryCount || 0) + 1 });
     }
     // 这一轮所有模型恰好都慢/超时时，后端会返回「未找到答案」。失败模型此时已进冷却，
     // 隔几秒再请求一次通常能换到别的模型（实测同一道题重试后 17 秒成功）。
     if (result.code === -1004 && !(extra && extra.bankOnly) && !(extra.retryAiCount || 0)) {
-      await sleep(3e3);
-      return callLocalBackendAnswer(question, { ...extra, retryAiCount: 1 });
+      await sleep(3);
+      if (!accountStillCurrent()) return accountChanged();
+      return callLocalBackendAnswer(question, { ...extra, [HISTORY_LEASE]: recordLease, retryAiCount: 1 });
     }
-    return result;
+    return panelRecordScope.markAnswer(recordLease, result);
   };
   const saveAnswerRecord = ({ question, answer, source = "accurate", model = "" }) => {
-    const setting = useSettingStore();
     const answerRecordStore = useAnswerRecordStore();
     return answerRecordStore.insertRecord({
       question,
       answer,
-      token: setting.config.basicConfig.token.value,
       source,
       model
     });
@@ -5813,7 +5532,7 @@ const MAX_RECORDS = 200;
                 title: m.question || question,
                 options: JSON.stringify(m.options || []),
                 answer: JSON.stringify([m.answer || ""]),
-                type: String(m.type || "8")
+                type: String(m.type ?? "8")
               }));
               resolve({ code: 1, data: { items }, msg: obj.msg || "success" });
             } else if (response.status === 401 || obj.code === 401) {
@@ -5926,29 +5645,39 @@ const MAX_RECORDS = 200;
         };
       });
       const { fuzzySearchResult } = pinia.storeToRefs(questionStore);
+      let searchGeneration = 0;
+      const invalidateSearch = () => {
+        searchGeneration++;
+        isLoading.value = false;
+        errInfo.value = "";
+        questionStore.clearFuzzySearchResult();
+      };
+      vue.watch([searchText, ...panelAccountWatchSources(setting)], invalidateSearch, { flush: "sync" });
+      vue.onUnmounted(invalidateSearch);
       const fuzzySearch = async (e) => {
-        e.preventDefault();
-        if (!setting.config.basicConfig.token.value) {
-          messageApi.info("未配置密钥，请先前往“设置”模块填写密钥..");
-          return;
-        }
-        if (!searchText.value || isComposing.value) return;
-        if (searchText.value) {
-          errInfo.value = "";
-          questionStore.clearFuzzySearchResult();
-          isLoading.value = true;
-          const res = await fetchFuzzySearch(searchText.value);
-          isLoading.value = false;
-          if (res.code === 1) {
-            const {
-              data: { items }
-            } = res;
-            questionStore.fuzzySearchResult = items;
-          } else {
-            errInfo.value = res.msg;
-          }
-        } else {
-          messageApi.info("请输入题目..");
+        if (isComposing.value || e?.isComposing) return;
+        e?.preventDefault();
+        const token = setting.config.basicConfig.token.value;
+        const query = String(searchText.value || "").trim();
+        if (!token) { messageApi.info("未配置密钥，请先前往设置。"); return; }
+        if (!query) { messageApi.info("请输入题目。"); return; }
+        if (isLoading.value) return;
+        const accountStamp = panelRecordScope.generation();
+        if (!panelAccountSessionIsCurrent(accountStamp)) return;
+        const generation = ++searchGeneration;
+        errInfo.value = "";
+        questionStore.clearFuzzySearchResult();
+        isLoading.value = true;
+        const isCurrent = () => panelAccountSessionIsCurrent(accountStamp) && generation === searchGeneration && token === setting.config.basicConfig.token.value && query === String(searchText.value || "").trim();
+        try {
+          const res = await fetchFuzzySearch(query);
+          if (!isCurrent()) return;
+          if (res?.code === 1 && Array.isArray(res.data?.items)) questionStore.fuzzySearchResult = res.data.items;
+          else errInfo.value = String(res?.msg || "没有收到有效搜索结果。");
+        } catch (_) {
+          if (isCurrent()) errInfo.value = "搜索失败，请重试。";
+        } finally {
+          if (isCurrent()) isLoading.value = false;
         }
       };
       return (_ctx, _cache) => {
@@ -6000,6 +5729,7 @@ const MAX_RECORDS = 200;
           vue.createElementVNode("div", _hoisted_7$2, [
             vue.createVNode(_component_a_button, {
               onClick: fuzzySearch,
+              disabled: isLoading.value,
               style: { "width": "120px" },
               type: "primary",
               size: "small"
@@ -6011,7 +5741,7 @@ const MAX_RECORDS = 200;
             })
           ]),
           vue.createElementVNode("div", _hoisted_8$2, [
-            vue.createElementVNode("div", { innerHTML: errInfo.value }, null, 8, _hoisted_9$2),
+            vue.createElementVNode("div", { role: "status" }, errInfo.value, 1),
             errInfo.value && isQuotaFailReason(errInfo.value) && __billHref ? vue.createElementVNode("a", {
               class: "quota-buy-bar",
               href: buildUserCenterUrl(__billHref),  // FX-CH:quota-buy-search
@@ -6025,7 +5755,7 @@ const MAX_RECORDS = 200;
                 vue.createElementVNode("div", null, [
                   vue.createElementVNode("span", null, vue.toDisplayString(`${index + 1}.【${getTypeByCode.value(result.type)}】`), 1),
                   vue.createElementVNode("span", {
-                    innerHTML: result.title
+                    innerHTML: panelHtml(result.title)
                   }, null, 8, _hoisted_10$1)
                 ]),
                 vue.createElementVNode("div", null, [
@@ -6038,7 +5768,7 @@ const MAX_RECORDS = 200;
                 ]),
                 vue.createElementVNode("div", {
                   class: "result-answer",
-                  innerHTML: answerJoin.value(result.answer)
+                  innerHTML: panelHtml(answerJoin.value(result.answer))
                 }, null, 8, _hoisted_11$1)
               ]);
             }), 128)),
@@ -6075,7 +5805,7 @@ const MAX_RECORDS = 200;
     __name: "AnswerRecord",
     setup(__props) {
       const answerRecordStore = useAnswerRecordStore();
-      const { displayRecords } = pinia.storeToRefs(answerRecordStore);
+      const { displayRecords, historyVerified } = pinia.storeToRefs(answerRecordStore);
       const activeFilter = vue.ref("all");
       const keyword = vue.ref("");
       const filterOptions = [
@@ -6125,6 +5855,7 @@ const MAX_RECORDS = 200;
         const _component_a_button = vue.resolveComponent("a-button");
         return vue.openBlock(), vue.createElementBlock("div", _hoisted_1$2, [
           _cache[5] || (_cache[5] = vue.createElementVNode("div", { class: "separator" }, "▤ 记录", -1)),
+          vue.createElementVNode("p", { role: "status", style: "font-size:12px;color:var(--t-text2)" }, historyVerified.value ? "仅显示当前账号、当前平台的本页会话记录。旧版归属不明的历史保留但不显示，不记录题面或答案。" : panelAccountSignal?.available === false ? "此浏览器未提供安全的标签页同步，本页不显示历史记录。" : "当前账号尚未验证，记录暂不显示。旧版归属不明的历史保留但不显示。", 1),
           vue.createElementVNode("div", _hoisted_2$1, [
             vue.createElementVNode("span", null, vue.toDisplayString(keyword.value.trim() ? "找到 " + filteredRecords.value.length + " 条记录" : "最多保留 200 条答题、100 条视频记录，当前 " + filteredRecords.value.length + " 条"), 1),
             vue.createVNode(_component_a_button, {
@@ -6142,7 +5873,7 @@ const MAX_RECORDS = 200;
             vue.createElementVNode("input", {
               class: "record-search",
               value: keyword.value,
-              placeholder: "按题目关键词搜索",
+              placeholder: "按记录类型搜索",
               onInput: ($event) => keyword.value = $event.target.value
             }, null, 8, ["value"])
           ]),
@@ -6162,11 +5893,11 @@ const MAX_RECORDS = 200;
                 class: "record-item"
               }, [
                 vue.createElementVNode("div", _hoisted_6, [
-                  vue.createElementVNode("span", { class: "record-label" }, vue.toDisplayString(record.video ? "平台" : "密钥"), 1),
+                  vue.createElementVNode("span", { class: "record-label" }, vue.toDisplayString(record.video ? "平台" : "来源"), 1),
                   vue.createElementVNode("span", {
                     class: "record-value",
-                    title: record.token || "未配置"
-                  }, vue.toDisplayString(record.token || "未配置"), 9, _hoisted_7)
+                    title: (record.video ? record.sourceLabel : answerSourceText({ src: record.source })) || "未标注"
+                  }, vue.toDisplayString((record.video ? record.sourceLabel : answerSourceText({ src: record.source })) || "未标注"), 9, _hoisted_7)
                 ]),
                 vue.createElementVNode("div", _hoisted_8, [
                   vue.createElementVNode("span", { class: "record-label" }, vue.toDisplayString(record.video ? "视频" : "题目"), 1),
@@ -6191,7 +5922,7 @@ const MAX_RECORDS = 200;
                 ])
               ]);
             }), 128))
-          ])) : (vue.openBlock(), vue.createElementBlock("div", _hoisted_14, vue.toDisplayString(keyword.value.trim() ? "没有找到包含「" + keyword.value.trim() + "」的记录。" : " 当前筛选条件下暂无答题或视频学习记录。答题记录会在成功取到答案后自动写入；视频学习记录会在检测到视频后自动写入。 "), 1))
+          ])) : (vue.openBlock(), vue.createElementBlock("div", _hoisted_14, vue.toDisplayString(keyword.value.trim() ? "没有找到包含「" + keyword.value.trim() + "」的记录。" : "当前筛选下没有可显示的会话记录。"), 1))
         ]);
       };
     }
@@ -6236,14 +5967,16 @@ const MAX_RECORDS = 200;
     };
   };
   const getTokenInfo = async () => {
-    let token = "";
+    let token = "", setting;
+    const historyStamp = panelRecordScope.generation();
     try {
-      const setting = useSettingStore();
+      setting = useSettingStore();
       token = setting.config.basicConfig.token.value || getLocalBackendToken() || "";
     } catch (_) {
       token = getLocalBackendToken() || "";
     }
     const profile = await fetchLocalBackendProfile(token);
+    confirmPanelHistory(setting, profile, token, historyStamp);
     const remainCount = getProfileRemainingCount(profile);
     return {
       code: profile ? 1 : 10003,
@@ -6326,17 +6059,15 @@ const MAX_RECORDS = 200;
     doc.querySelectorAll("iframe").forEach(installFrame);
     doc.addEventListener("load", event => { if (event.target && event.target.tagName === "IFRAME") installFrame(event.target); }, true);
   };
+  const selectedTextSearchDocs = new WeakSet();
   const selectTextSearchLogic = async (iframeDocument, iframeWindow) => {
     const questionStore = useQuestionStore();
     const setting = useSettingStore();
-    if (/chaoxing\.com$/.test(location.hostname)) installCxCustomEditor(iframeDocument, setting);
-    _unsafeWindow.document.onselectstart = true;
-    _unsafeWindow.document.oncontextmenu = true;
-    _unsafeWindow.document.oncut = true;
-    _unsafeWindow.document.oncopy = true;
-    _unsafeWindow.document.onpaste = true;
-    const getSelectedText = () => {
-      if (!setting.config.searchConfig.searchBySelectedText.value) return;
+    if (/(^|\.)(chaoxing\.com|smjyxy\.cn)$/i.test(location.hostname)) installCxCustomEditor(iframeDocument, setting);
+    if (selectedTextSearchDocs.has(iframeDocument)) return;
+    selectedTextSearchDocs.add(iframeDocument);
+    const getSelectedText = (event) => {
+      if (setting.config.searchConfig.searchBySelectedText.value !== true || event?.target?.closest?.("input, textarea, [contenteditable], [data-xs-abc-app]")) return;
       let selectedText = "";
       if (iframeWindow.getSelection) {
         selectedText = iframeWindow.getSelection().toString();
@@ -11461,25 +11192,24 @@ const MAX_RECORDS = 200;
             }
             return loginFailStreak;
           };
-          for (const [index, question] of this.questions.entries()) {
+          for (const [index, rawQuestion] of this.questions.entries()) {
+            const question = vue.shallowReactive(rawQuestion);
             if (!this.setting.config.basicConfig.autoAnswer.value) break;
             // 面板按「已进行到第几题」显示并渲染到当前题：这里必须是 1 基。
             // 原来写 index（0 基），等待人工选相似题时当前题的候选根本不在面板里，
             // 点题号取不到 DOM，直接抛错把面板渲染打断（2026-12-12 用户 ngm）。
             this.questionStore.currentQuestionIndex = index + 1;
+            question.answer = searchingAnswer();
             if (mode !== "ai") {
               const answerData = mode === "questionBank" ? await getQuestionBankAnswer(question) : await getAccurateAnswer(question);
               if (noteAnswerLoginState(answerData) >= 3) {
                 this.log.insertLog("连续多题提示登录态失效，已停止自动答题；请重新登录用户中心后再试", "warning");
+                question.answer = { code: -1, answer: [], msg: "本轮已停止" };
                 break;
               }
-              if (!this.setting.config.basicConfig.autoAnswer.value) break;
+              if (!this.setting.config.basicConfig.autoAnswer.value) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
               if (answerData.code === 1) {
-                question.answer = {
-                  code: answerData.data.multimatch ? 0 : 1,
-                  answer: answerData.data.answer,
-                  src: answerData.data.src
-                };
+                question.answer = { ...panelAnswer(answerData.data), filling: true };
                 this.setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
                 // 「请提供音频及具体题目」这类占位语不是答案：不填、不存记录、不上报
                 if (isPlaceholderAnswer(Array.isArray(answerData.data.answer) ? answerData.data.answer.join("") : answerData.data.answer)) {
@@ -11488,9 +11218,23 @@ const MAX_RECORDS = 200;
                   continue;
                 }
                 if (answerData.data.multimatch) {
-                  // 手动选择模式：题库有多道相似题，先不填，等用户自己挑
-                  question.answer.msg = "存在多道相似题，请先手动选择后再填写";
-                  this.log.insertLog(`第${index + 1}题有${answerData.data.candidates.length}道相似题，已暂停自动作答，请去「题目结果」里手动选择`);
+                  // 手动选择模式：题库有多道相似题，候选必须挂到题目上，面板才能显示出来
+                  const candidates = Array.isArray(answerData.data.candidates) ? answerData.data.candidates : [];
+                  question.answer = { code: 0, answer: [], src: "pick", msg: "存在多道相似题，请先手动选择后再填写", candidates };
+                  if (getManualWaitMode() === "skip") {
+                    this.log.insertLog(`第${index + 1}题有${candidates.length}道相似题，已按设置跳过（本轮不自动提交）`, "warning", 6);
+                    continue;
+                  }
+                  this.log.insertLog(`第${index + 1}题有${candidates.length}道相似题，已暂停，等待你在「题目结果」里选择后继续…`, "warning", 8);
+                  const picked = await waitForManualPick(index, () => this.setting.config.basicConfig.autoAnswer.value);
+                  if (!this.setting.config.basicConfig.autoAnswer.value) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
+                  if (!picked) {
+                    this.log.insertLog(`第${index + 1}题等待选择超时，已跳过（本轮不自动提交）`, "warning", 6);
+                    continue;
+                  }
+                  question.answer = { ...picked };
+                  this.correctNum += 1;
+                  this.log.insertLog(`第${index + 1}题已按你的选择填入，继续答题`);
                   continue;
                 }
                 saveAnswerRecord({
@@ -11514,10 +11258,11 @@ const MAX_RECORDS = 200;
                   }
                 }
                 if (fillSuccess) {
+                  question.answer = { ...question.answer, filling: false };
                   this.correctNum += 1;
                   continue;
                 }
-                question.answer.code = 0;
+                question.answer = { ...question.answer, code: 0, filling: false };
                 question.answer.msg = describeFillReason(question.__xsFillReason) || "答案拿到了但没点上去";
                 reportFillFail(question);
                 // 题库答案填不上（常见于图片选项），改走模型
@@ -11530,20 +11275,17 @@ const MAX_RECORDS = 200;
                 continue;
               }
             }
+            if (mode === "questionBank" || !this.setting.config.basicConfig.autoAnswer.value) continue;
             if (this.AI_ALLOW_QUESTION_TYPE.includes(question.type)) {
               const answerData = await getAIAnswer(question);
               if (noteAnswerLoginState(answerData) >= 3) {
                 this.log.insertLog("连续多题提示登录态失效，已停止自动答题；请重新登录用户中心后再试", "warning");
+                question.answer = { code: -1, answer: [], msg: "本轮已停止" };
                 break;
               }
-              if (!this.setting.config.basicConfig.autoAnswer.value) break;
+              if (!this.setting.config.basicConfig.autoAnswer.value) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
               if (answerData.code === 1) {
-                question.answer = {
-                  code: 2,
-                  answer: answerData.data.answer,
-                  src: answerData.data.src || "ai",
-                  model: answerData.data.model || ""
-                };
+                question.answer = { ...panelAnswer(answerData.data, answerData.data.answer, "ai"), filling: true };
                 this.setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
                 // 同上：模型回的是「请提供音频/题目不完整」时不填，标成需人工
                 if (isPlaceholderAnswer(Array.isArray(answerData.data.answer) ? answerData.data.answer.join("") : answerData.data.answer)) {
@@ -11554,7 +11296,7 @@ const MAX_RECORDS = 200;
                 saveAnswerRecord({
                   question,
                   answer: answerData.data.answer,
-                  source: "ai",
+                  source: question.answer.src,
                   model: answerData.data.model || ""
                 });
                 let fillSuccess = this.fillQuestion(question);
@@ -11571,11 +11313,12 @@ const MAX_RECORDS = 200;
                   }
                 }
                 if (!fillSuccess) {
-                  question.answer.code = 0;
+                  question.answer = { ...question.answer, code: 0, filling: false };
                   question.answer.msg = describeFillReason(question.__xsFillReason) || "答案拿到了但没点上去";
                   reportFillFail(question);
                   continue;
                 }
+                question.answer = { ...question.answer, filling: false };
                 this.correctNum += 1;
               } else if (!(question.answer && question.answer.code === 0 && Array.isArray(question.answer.answer) && question.answer.answer.length)) {
                 // 前面已经「拿到答案但点不上」时，别被后续余额不足盖掉，否则统计会把填充问题算成欠费
@@ -13466,6 +13209,36 @@ const MAX_RECORDS = 200;
         }
         return filled;
       });
+      __publicField(this, "extractCxQuestionContext", (element, title, type) => {
+        try {
+          if (!element || typeof element.cloneNode !== "function") return "";
+          if (!["2", "4", "5", "6", "7", "9", "26"].includes(String(type || ""))) return "";
+          const clone = element.cloneNode(true);
+          // 只保留题面正文/材料，排除标题、已填答案、解析、按钮、表单控件、隐藏节点和重复结构
+          const removeSel = [
+            "script", "style", "noscript", "button", "input", "textarea", "select", "option",
+            ".answerBg", ".fontLabel", "h3", ".colorShallow", ".newZy_TItle", ".Zy_TItle",
+            ".mark_answer", ".myAnswerBx", ".newAnswerBx", ".answerScore", ".answer_p",
+            '[class*="analysis"]', '[class*="Analysis"]', '[class*="jiexi"]',
+            '[class*="mark_answer"]', '[class*="myAnswer"]', '[class*="newAnswer"]',
+            '[class*="answerSheet"]', '[aria-hidden="true"]', "[hidden]",
+            '[style*="display:none"]', '[style*="display: none"]', '[contenteditable="true"]'
+          ].join(",");
+          clone.querySelectorAll(removeSel).forEach((node) => {
+            try { node.remove(); } catch (_) {}
+          });
+          let text = String(clone.textContent || "").replace(/\u00a0/g, " ")
+            .replace(/[ \t]+/g, " ").replace(/\s*\n\s*/g, "\n")
+            .replace(/\n{2,}/g, "\n").trim();
+          const norm = (s) => String(s || "").replace(/\s+/g, "").trim();
+          const t = String(title || "").replace(/\s+/g, " ").trim();
+          if (t && text.startsWith(t)) text = text.slice(t.length).replace(/^[\s:：，,、.。]+/, "");
+          if (norm(text).length < 8 || norm(text) === norm(title)) return "";
+          return text.slice(0, 4000);
+        } catch (_) {
+          return "";
+        }
+      });
       __publicField(this, "addQuestions", (questionElements) => {
         questionElements.forEach((element) => {
           var _a, _b, _c, _d;
@@ -13624,6 +13397,7 @@ const MAX_RECORDS = 200;
             element,
             type: resolvedQuestionType,
             title: this.clean(questionTitle),
+            context: this.extractCxQuestionContext(element, this.removeHtml(questionTitle), resolvedQuestionType),
             optionsText: optionTexts,
             options: optionsObject,
             // 这些字段给「页面异常」上报用：超星这边以前没记，后台看到的选项数总是 0，分不出是没认出选项还是点不上
@@ -14073,7 +13847,9 @@ const MAX_RECORDS = 200;
       videoRateStates.set(video, state);
       ["loadedmetadata", "playing", "ratechange"].forEach(event => video.addEventListener(event, state.apply));
     }
-    state.rate = (video.__xsRateRestricted || video.__xsFinishingAtNormalRate) ? 1 : rate;
+    const maxRate = Number(video.__xsMaxPlaybackRate);
+    const limitedRate = Number.isFinite(maxRate) && maxRate >= 0.5 ? Math.min(rate, maxRate) : rate;
+    state.rate = (video.__xsRateRestricted || video.__xsFinishingAtNormalRate) ? 1 : limitedRate;
     try {
       Object.defineProperty(video, "playbackRate", {
         configurable: true,
@@ -14084,11 +13860,25 @@ const MAX_RECORDS = 200;
     state.apply();
     return state.descriptor.get.call(video) === state.rate;
   };
+  // 只更新当前脚本已经接管并登记过的播放器；不再给页面里所有 video/audio 强行挂钩，
+  // 否则会和平台自己的限速逻辑（例如学堂在线 2 倍、医学课程固定 1 倍）打架。
   const applyVideoRateToPage = (rate) => {
-    if (!Number.isFinite(Number(rate)) || Number(rate) < 0.5 || Number(rate) > 16) return;
+    const requested = Number(rate);
+    const summary = { found: 0, applied: 0, actual: null, limited: false, requested };
+    if (!Number.isFinite(requested) || requested < 0.5 || requested > 16) return summary;
     const applyOnDoc = (doc) => {
       if (!doc) return;
-      doc.querySelectorAll("video, audio").forEach(el => hookVedio(el, rate));
+      doc.querySelectorAll("video, audio").forEach((el) => {
+        if (!videoRateStates.has(el)) return;
+        summary.found += 1;
+        const ok = hookVedio(el, requested);
+        const actual = Number(el.playbackRate);
+        if (ok && Number.isFinite(actual)) {
+          summary.applied += 1;
+          summary.actual = actual;
+          if (actual + 0.01 < requested) summary.limited = true;
+        }
+      });
     };
     const collectFrames = (doc, depth) => {
       if (depth > 3 || !doc) return;
@@ -14104,14 +13894,16 @@ const MAX_RECORDS = 200;
     };
     applyOnDoc(document);
     collectFrames(document, 0);
+    return summary;
   };
   const refreshMediaSamples = new WeakMap();
-  const canRefreshStudyPage = (doc, seen = new Set()) => {
+  const canRefreshStudyPage = (doc, seen = new Set(), activity = { media: false }, isTop = true) => {
     if (!doc || doc.hidden || doc.visibilityState === "hidden" || seen.has(doc)) return false;
     seen.add(doc);
-    if (doc.querySelector(".TiMu, .questionLi, textarea, [contenteditable='true']")) return false;
+    if (doc.querySelector(".TiMu, .questionLi, form, input:not([type='hidden']), textarea, select, [contenteditable]:not([contenteditable='false'])")) return false;
     let allowed = true;
-    const media = [...doc.querySelectorAll("video, audio")];
+    const media = [...doc.querySelectorAll("video, audio")].filter((el) => !el.ended && !el.paused);
+    if (media.length) activity.media = true;
     for (const el of media) {
       const now = Date.now(), position = Number(el.currentTime), source = el.currentSrc || el.src;
       const previous = refreshMediaSamples.get(el);
@@ -14123,10 +13915,10 @@ const MAX_RECORDS = 200;
     const frames = [...doc.querySelectorAll("iframe")];
     if (!media.length && !frames.length && doc.querySelector(".ans-job:not(.ans-job-finished)")) return false;
     for (const frame of frames) {
-      try { if (!frame.contentDocument || !canRefreshStudyPage(frame.contentDocument, seen)) allowed = false; }
+      try { if (!frame.contentDocument || !canRefreshStudyPage(frame.contentDocument, seen, activity, false)) allowed = false; }
       catch (_) { allowed = false; }
     }
-    return allowed;
+    return allowed && (!isTop || activity.media);
   };
   const watchMediaRecovery = (media, { recover, checkComplete, onError, documents = [] }) => {
     let stopped = false, running = false;
@@ -14328,12 +14120,35 @@ const MAX_RECORDS = 200;
         if (el === doc.body || el === doc.documentElement) break;
         const cls = String(el.className || "");
         if (cls.includes("ans-job")) return el;
-        if (!iconBox && el.querySelector && el.querySelector(".ans-job-icon")) iconBox = el;
+        if (!iconBox && el.querySelector) {
+          const icon = el.querySelector(".ans-job-icon");
+          if (icon && !icon.closest(".ans-job, .ans-job-finished") && el.querySelectorAll("iframe").length === 1) iconBox = el;
+        }
       }
-      return iconBox || iframe.parentElement || null;
+      if (iconBox) return iconBox;
+      const parent = iframe.parentElement;
+      return parent?.querySelector(".ans-job-icon") ? null : parent || null;
     } catch (_) {
       return iframe.parentElement || null;
     }
+  };
+  // 旧版学习通页面一个章节里可以叠多个同类型任务点，ExtJS 自动生成的容器 id 会重复、
+  // 模块 iframe 的 src 也完全一样；真正的任务唯一标识在 iframe 的 jobid 属性 / data JSON 里。
+  const cxTaskIdentityOf = (iframe) => {
+    if (!iframe) return "";
+    try {
+      const attr = String(iframe.getAttribute("jobid") || iframe.getAttribute("workid") || iframe.getAttribute("objectid") || "").trim();
+      if (attr) return attr;
+      const dataRaw = String(iframe.getAttribute("data") || "");
+      if (dataRaw) {
+        try {
+          const data = JSON.parse(dataRaw);
+          const id = data && (data.jobid || data._jobid || data.objectid || data.mid);
+          if (id) return String(id);
+        } catch (_) {}
+      }
+    } catch (_) {}
+    return "";
   };
   // 任务点已完成：容器带 ans-job-finished，或任务点图标 aria-label 已标“已完成”
   const cxJobBoxFinished = (box) => {
@@ -14365,6 +14180,18 @@ const MAX_RECORDS = 200;
     if (!target) return null;
     if (target.tagName === "IFRAME") return cxJobBoxOf(target);
     return target;
+  };
+  // 学习通「讨论/话题」类任务点（insertbbs）：平台要求本人进入话题回复才算完成，
+  // 脚本不代替用户公开发帖；识别出来跳过并继续后面的任务，不能把它当成“任务点尚未就绪”卡住。
+  const isCxManualTaskIframe = (iframe) => {
+    try {
+      if (!iframe) return false;
+      const src = String(iframe.getAttribute("src") || iframe.src || "");
+      const module = String(iframe.getAttribute("module") || "");
+      return module === "insertbbs" || src.includes("modules/insertbbs") || src.includes("bbscircle/");
+    } catch (_) {
+      return false;
+    }
   };
 
   const JOB_CONFIRM_TIMEOUT = 20;
@@ -14474,6 +14301,18 @@ const MAX_RECORDS = 200;
   };
 
   const cxChapterLogic = () => {
+    // 超星学习页里嵌了几个同地址的隐藏辅助 iframe（reportFrame / popFrameId / voteIframe），
+    // 它们同样命中脚本路由；如果让它们也跑自动学习，会抢走多标签互斥锁，主页面反而停住不动。
+    try {
+      if (window !== window.top) {
+        const frameEl = window.frameElement;
+        if (frameEl) {
+          const rect = frameEl.getBoundingClientRect();
+          const frameId = String(frameEl.id || "");
+          if ((rect.width === 0 && rect.height === 0) || /^(reportFrame|popFrameId|voteIframe)$/.test(frameId)) return;
+        }
+      }
+    } catch (_) {}
     const log = useLogStore();
     const init = () => {
       const currentUrl = window.location.href;
@@ -14496,17 +14335,64 @@ const MAX_RECORDS = 200;
       }, 3e3);
     };
     // ===== 同一门课多标签页互斥：多个标签页同时跑同一章会重复作答、重复提交、互相抢跳 =====
-    // 用 localStorage 记录活跃标签页，编号最小的当主标签页，其它页暂停并提示，主标签页关掉后自动接手
+    // 优先用浏览器原生 Web Locks：锁跟着页面生命周期走，刷新/关闭由浏览器自动释放，
+    // 不会像 localStorage 心跳那样留下“幽灵标签页”，也不会把不同课程的两个标签页误判成同一门课。
+    // 浏览器不支持 Web Locks 时再退回 localStorage 心跳。
     const cxTabId = Math.random().toString(36).slice(2) + Date.now().toString(36);
-    const cxCourseStorageKey = (() => {
+    const cxCourseKey = (() => {
+      let cid = "";
       try {
         const u = new URL(location.href);
-        const cid = u.searchParams.get("courseId") || u.searchParams.get("courseid") || "";
-        return "xs-cx-tabs:" + (cid || (u.host + u.pathname));
+        cid = u.searchParams.get("courseId") || u.searchParams.get("courseid") || u.searchParams.get("courseID") || "";
+      } catch (_) {}
+      if (!cid) {
+        try {
+          const el = document.querySelector("#curCourseId");
+          if (el && el.value) cid = String(el.value);
+        } catch (_) {}
+      }
+      if (cid) return cid;
+      try {
+        const u2 = new URL(location.href);
+        return u2.host + u2.pathname;
       } catch (_) {
-        return "xs-cx-tabs:" + location.pathname;
+        return location.pathname;
       }
     })();
+    const cxCourseStorageKey = "xs-cx-tabs:" + cxCourseKey;
+    const cxLockName = "xs-cx-course-lock:" + cxCourseKey;
+    let cxIsLeader = false;
+    // pending：浏览器还在判定锁归属；leader：本页持有锁；follower：另一个标签页持有同一门课的锁
+    let cxLockState = "pending";
+    let cxFollowerWarnedAt = 0;
+    const cxWarnFollowerOnce = () => {
+      if (cxLockState !== "follower") return;
+      if (Date.now() - cxFollowerWarnedAt < 30000) return;
+      cxFollowerWarnedAt = Date.now();
+      log.insertLog(
+        "检测到另一个标签页也在学习同一门课程，本页已暂停自动作答和切章；请关闭多余的标签页（只留一个），关掉后本页会自动继续",
+        "warning",
+        4
+      );
+    };
+    const cxLeaderWaiters = [];
+    const cxWhenLeader = (fn) => {
+      if (cxIsLeader) {
+        try { fn(); } catch (_) {}
+        return;
+      }
+      cxLeaderWaiters.push(fn);
+    };
+    const cxBecomeLeader = (wasFollower) => {
+      cxLockState = "leader";
+      cxIsLeader = true;
+      if (wasFollower) log.insertLog("另一个标签页已关闭，本页继续自动学习");
+      const waiters = cxLeaderWaiters.splice(0);
+      waiters.forEach((fn) => { try { fn(); } catch (_) {} });
+      if (wasFollower && !waiters.length) {
+        setTimeout(() => { try { processIframeTask(); } catch (_) {} }, 0);
+      }
+    };
     const cxReadTabMap = () => {
       try {
         const raw = JSON.parse(localStorage.getItem(cxCourseStorageKey) || "{}");
@@ -14520,7 +14406,7 @@ const MAX_RECORDS = 200;
         return {};
       }
     };
-    const cxTabBeat = () => {
+    const cxFallbackBeat = () => {
       let leader = true;
       try {
         const map = cxReadTabMap();
@@ -14531,11 +14417,10 @@ const MAX_RECORDS = 200;
       } catch (_) {
         leader = true;
       }
-      cxIsLeader = leader;
+      cxLockState = leader ? "leader" : "follower";
       return leader;
     };
-    // 页面刷新/关闭时立刻注销本页心跳：否则刷新后新页面会读到旧页面残留的记录，
-    // 只有单个标签页也会误报「另一个标签页也在学习同一门课程」。
+    // 页面刷新/关闭时立刻注销本页心跳：否则刷新后新页面会读到旧页面残留的记录。
     const cxTabRelease = () => {
       try {
         const raw = JSON.parse(localStorage.getItem(cxCourseStorageKey) || "{}");
@@ -14550,20 +14435,43 @@ const MAX_RECORDS = 200;
         else localStorage.removeItem(cxCourseStorageKey);
       } catch (_) {}
     };
-    try {
-      window.addEventListener("pagehide", cxTabRelease);
-      window.addEventListener("beforeunload", cxTabRelease);
-    } catch (_) {}
-    let cxIsLeader = true;
-    let cxFollowerWarnedAt = 0;
-    const cxWarnFollowerOnce = () => {
-      if (Date.now() - cxFollowerWarnedAt < 30000) return;
-      cxFollowerWarnedAt = Date.now();
-      log.insertLog(
-        "检测到另一个标签页也在学习同一门课程，本页已暂停自动作答和切章；请关闭多余的标签页（只留一个），关掉后本页会自动继续",
-        "warning",
-        4
-      );
+    const cxHasWebLocks = !!(typeof navigator !== "undefined" && navigator.locks && typeof navigator.locks.request === "function");
+    if (!cxHasWebLocks) {
+      try {
+        window.addEventListener("pagehide", cxTabRelease);
+        window.addEventListener("beforeunload", cxTabRelease);
+      } catch (_) {}
+      const leader = cxFallbackBeat();
+      cxIsLeader = leader;
+      if (!leader) setTimeout(cxWarnFollowerOnce, 0);
+    } else {
+      const waitTimer = setTimeout(() => {
+        if (cxLockState === "pending") {
+          cxLockState = "follower";
+          cxWarnFollowerOnce();
+        }
+      }, 1200);
+      try {
+        navigator.locks.request(cxLockName, { mode: "exclusive" }, () => {
+          clearTimeout(waitTimer);
+          const wasFollower = cxLockState === "follower";
+          cxBecomeLeader(wasFollower);
+          // 一直持有锁到页面刷新/关闭，浏览器会自动释放并让下一个标签页接手
+          return new Promise(() => {});
+        }).catch(() => {
+          clearTimeout(waitTimer);
+          if (cxLockState !== "leader") cxBecomeLeader(cxLockState === "follower");
+        });
+      } catch (_) {
+        clearTimeout(waitTimer);
+        cxBecomeLeader(cxLockState === "follower");
+      }
+    }
+    const cxTabBeat = () => {
+      if (cxHasWebLocks) return cxIsLeader;
+      const leader = cxFallbackBeat();
+      cxIsLeader = leader;
+      return leader;
     };
     // ===== 超星人机验证/滑块弹层识别：只认可见、有验证文案和验证组件的弹层 =====
     const cxCaptchaVisible = (doc) => {
@@ -14627,7 +14535,6 @@ const MAX_RECORDS = 200;
       return false;
     };
     const processIframeTask = async () => {
-      var _a;
       if (!cxTabBeat()) {
         cxWarnFollowerOnce();
         return;
@@ -14638,8 +14545,10 @@ const MAX_RECORDS = 200;
         console.warn("No iframe found.");
         return;
       }
-      if (setting.config.basicConfig.autoChangeChapter.value && ((_a = setting.config.basicConfig.skipFinishedChapter) == null ? void 0 : _a.value) && isCurrentChapterFinishedByCatalog() && await changeToNextUnfinishedChapter()) {
-        return;
+      const initialId = currentWatchIframeTaskId;
+      if (setting.config.basicConfig.autoChangeChapter.value && setting.config.basicConfig.skipFinishedChapter?.value && isCurrentChapterFinishedByCatalog()) {
+        const enabled = () => initialId === currentWatchIframeTaskId && setting.config.basicConfig.autoChangeChapter.value && isCurrentChapterFinishedByCatalog();
+        if (await changeToNextUnfinishedChapter(enabled) || initialId !== currentWatchIframeTaskId) return;
       }
       // 新模板把章节资源拆成多个标签（学习指南/学习视频/学习课件...），
       // 真正装任务内容的是 #iframe（knowledge/cards）。以前只给 document 里第一个 iframe
@@ -14692,7 +14601,11 @@ const MAX_RECORDS = 200;
       if (src.includes("knowledge/cards")) return false;
       if (cxIframeTaskHints.some((hint) => src.includes(hint))) return true;
       const box = cxJobBoxOf(iframe);
-      return !!(box && box.querySelector(".ans-job-icon"));
+      if (!box) return false;
+      // 部分任务模块（如预习清单/讨论）的 iframe 地址不在常见模块列表里，
+      // 但外层容器带 ans-job / ans-job-finished；不认出来就会在「等待加载」里反复超时。
+      if (String(box.className || "").includes("ans-job")) return true;
+      return !!box.querySelector(".ans-job-icon");
     };
     const cxIframeSrcLabel = (src) => {
       try {
@@ -14852,7 +14765,7 @@ const MAX_RECORDS = 200;
             }
             if (accuracy < Number(setting.config.basicConfig.accuracy.value)) {
               log.insertLog(
-                `正确率小于${setting.config.basicConfig.accuracy.value}%，已暂存；如需调整，${settingJumpHtml("basicConfig.accuracy", "", "点这里设置正确率阈值")}`,
+                `已填写比例${accuracy}%低于阈值${setting.config.basicConfig.accuracy.value}%，已停止自动提交；答案仍在页面上，未确认保存，如需调整${settingJumpHtml("basicConfig.accuracy", "", "点这里设置填写率阈值")}`,
                 "warning",
                 4
               );
@@ -14863,8 +14776,9 @@ const MAX_RECORDS = 200;
               log.insertLog("检测到人机验证且尚未完成，已暂停自动提交并停止跳转；完成验证后请刷新页面重试", "warning", 8);
               return { done: false };
             }
+            if (!setting.config.basicConfig.autoSubmit.value || !setting.config.basicConfig.autoAnswer.value || hasPendingManualPick()) return { done: false };
             log.insertLog(
-              `正确率大于${setting.config.basicConfig.accuracy.value}%，提交中...`
+              `已填写比例${accuracy}%达到阈值${setting.config.basicConfig.accuracy.value}%，提交中...`
             );
             const submitCall = await cxWindowCall(iframe, iframeDocument, iframeWindow, "btnBlueSubmit");
             if (!submitCall.ok) {
@@ -14924,7 +14838,7 @@ const MAX_RECORDS = 200;
             return { done: false };
           } else {
             log.insertLog(
-              settingJumpHtml("basicConfig.autoSubmit", "自动提交未开启，答案已暂存；", "去开启自动提交"),
+              settingJumpHtml("basicConfig.autoSubmit", "自动提交未开启，未自动交卷；答案已填入页面，请自行检查并提交；", "去开启自动提交"),
               "warning",
               4
             );
@@ -14938,11 +14852,89 @@ const MAX_RECORDS = 200;
     };
     const setupInterceptor = () => {
       let currentUrl = window.location.href;
-      setInterval(() => {
-        if (currentUrl !== window.location.href) {
-          currentUrl = window.location.href;
-          processIframeTask();
+      const readChapterSignals = () => {
+        try {
+          const { topDocument } = getTopLearningContext();
+          const curEl = topDocument.querySelector("#curChapterId");
+          const curId = curEl ? String(curEl.value || "").trim() : "";
+          const active = topDocument.querySelector(".posCatalog_active");
+          const activeId = active ? String(active.id || "").replace(/^cur/i, "") : "";
+          let urlChapterId = "";
+          try { urlChapterId = new URL(window.location.href).searchParams.get("chapterId") || ""; } catch (_) {}
+          let frameChapterId = "";
+          try {
+            const frame = topDocument.querySelector("#iframe") || topDocument.querySelector("iframe[src*='knowledge/cards']");
+            if (frame) {
+              const fu = new URL(String(frame.src || ""), location.href);
+              frameChapterId = fu.searchParams.get("knowledgeid") || fu.searchParams.get("knowledgeId") || "";
+            }
+          } catch (_) {}
+          return { curId, activeId, urlChapterId, frameChapterId };
+        } catch (_) {
+          return { curId: "", activeId: "", urlChapterId: "", frameChapterId: "" };
         }
+      };
+      const findCardFrameForChapter = (chapterId) => {
+        try {
+          const frames = Array.from(document.querySelectorAll("#iframe, iframe[src*='knowledge/cards']"));
+          if (!frames.length) return null;
+          if (!chapterId) return frames[0];
+          for (const frame of frames) {
+            const src = String(frame.src || "");
+            if (!src) continue;
+            try {
+              const u = new URL(src, location.href);
+              const kid = u.searchParams.get("knowledgeid") || u.searchParams.get("knowledgeId") || u.searchParams.get("chapterId") || "";
+              if (kid && String(kid) === String(chapterId)) return frame;
+            } catch (_) {
+              if (src.includes(String(chapterId))) return frame;
+            }
+          }
+        } catch (_) {}
+        return null;
+      };
+      let lastChapter = readChapterSignals();
+      let pendingSwitch = null;
+      let lastStartedChapter = "";
+      let lastStartedAt = 0;
+      const startChapterTask = (target) => {
+        const now = Date.now();
+        if (target && target === lastStartedChapter && now - lastStartedAt < 8000) return;
+        lastStartedChapter = target;
+        lastStartedAt = now;
+        processIframeTask();
+      };
+      setInterval(() => {
+        const url = window.location.href;
+        const signals = readChapterSignals();
+        const urlChanged = url !== currentUrl;
+        const curChanged = !!signals.curId && !!lastChapter.curId && signals.curId !== lastChapter.curId;
+        const activeChanged = !!signals.activeId && !!lastChapter.activeId && signals.activeId !== lastChapter.activeId;
+        const urlChapterChanged = !!signals.urlChapterId && !!lastChapter.urlChapterId && signals.urlChapterId !== lastChapter.urlChapterId;
+        const frameChapterChanged = !!signals.frameChapterId && !!lastChapter.frameChapterId && signals.frameChapterId !== lastChapter.frameChapterId;
+        currentUrl = url;
+        lastChapter = signals;
+        let changedTarget = "";
+        if (curChanged) changedTarget = signals.curId;
+        else if (urlChapterChanged) changedTarget = signals.urlChapterId;
+        else if (frameChapterChanged) changedTarget = signals.frameChapterId;
+        else if (activeChanged) changedTarget = signals.activeId;
+        // 目录点击/“下一节”很多是 AJAX 局部刷新：地址栏可能不变、#iframe 会被重新挂载，
+        // 旧 iframe 的 load 监听随之失效，脚本就停在上一章不再播放视频（haha01 反馈）。
+        // 这里同时盯住章节标识和 URL；等新章节的内容 iframe 真正挂载后再重新开始任务。
+        if (changedTarget) {
+          pendingSwitch = { target: changedTarget, since: Date.now(), triggered: false };
+        } else if (urlChanged && !pendingSwitch) {
+          pendingSwitch = { target: signals.curId || signals.urlChapterId || signals.activeId, since: Date.now(), triggered: false };
+        }
+        if (!pendingSwitch) return;
+        const matched = !!findCardFrameForChapter(pendingSwitch.target);
+        const timedOut = Date.now() - pendingSwitch.since >= 4000;
+        if ((matched || timedOut) && !pendingSwitch.triggered) {
+          pendingSwitch.triggered = true;
+          startChapterTask(pendingSwitch.target);
+        }
+        if (matched || timedOut) pendingSwitch = null;
       }, 2e3);
     };
     const getTopLearningContext = () => {
@@ -14967,11 +14959,13 @@ const MAX_RECORDS = 200;
     // 提交后以页面最终状态为准：仍能看到题目就说明平台没接收，不能点完就当成功。
     const cxWorkStillShowsQuestions = (doc) => {
       try {
-        const text = String((doc.documentElement && doc.documentElement.innerText) || "");
+        if (!doc || !doc.documentElement) return true;
+        const text = String(doc.documentElement.innerText || "");
         if (/已完成|待批阅|已提交|提交成功/.test(text)) return false;
         return !!doc.querySelector(".TiMu, .questionLi");
       } catch (_) {
-        return false;
+        // 读不到文档时无法确认提交结果，按「仍未确认」处理，绝不能当成提交成功
+        return true;
       }
     };
     // 提交前检查还有没有空题：AI 没拿到答案的简答题、点击没生效的选择题都要拦住，
@@ -15022,8 +15016,10 @@ const MAX_RECORDS = 200;
       return !!at && Date.now() - at < SUBMITTED_COOLDOWN_MS;
     };
     const getChapterIdFromTeacherAjax = (element) => {
-      var _a, _b;
-      return ((_b = (_a = element == null ? void 0 : element.getAttribute("onclick")) == null ? void 0 : _a.match(/\('(.*)','(.*)','(.*)'\)/)) == null ? void 0 : _b[3]) || "";
+
+      const action = element?.getAttribute("onclick") || "";
+      const match = action.match(/getTeacherAjax\s*\(\s*["']?\d+["']?\s*,\s*["']?\d+["']?\s*,\s*["']?(\d+)["']?\s*[,)]/);
+      return match?.[1] || action.match(/\('(.*)','(.*)','(.*)'\)/)?.[3] || "";
     };
     const getChapterName = (chapterInfo) => {
       var _a, _b, _c, _d, _e, _f, _g;
@@ -15039,17 +15035,24 @@ const MAX_RECORDS = 200;
       if (!container) return null;
       if (container.querySelector(".icon_Completed")) return true;
       const count = parseUnfinishCount(container);
-      return count === null ? null : count === 0;
+      if (count !== null) return count === 0;
+      // 新版目录里有些章节没有 jobUnfinishCount，只显示橙色任务点数字；
+      // 数字为 0 表示没有要完成的任务点（部分章节卡片本身是空页），不能再当成「读取不到」反复回访
+      try {
+        const badges = Array.from(container.querySelectorAll(".orangeNew, .catalog_points_yi"));
+        for (const badge of badges) {
+          const text = String((badge && (badge.textContent || badge.value)) || "").trim();
+          if (/^\d+$/.test(text)) return Number.parseInt(text, 10) === 0;
+        }
+      } catch (_) {}
+      return null;
     };
     const isChapterFinished = (chapter) => chapter.finished === true;
     const isChapterPending = (chapter) => chapter.finished === false;
     const isCurrentChapterFinishedByCatalog = () => {
       const { topDocument } = getTopLearningContext();
-      let activeChapter = topDocument.querySelector(".posCatalog_active");
-      if (!activeChapter) {
-        const id = currentChapterId();
-        activeChapter = (id && topDocument.getElementById("cur" + id)) || topDocument.querySelector(".menulist-menu-title.cur-list-li");
-      }
+      const id = currentChapterId();
+      const activeChapter = (id && topDocument.getElementById("cur" + id)) || topDocument.querySelector(".posCatalog_active, .menulist-menu-title.cur-list-li");
       if (!activeChapter) return false;
       return resolveChapterFinished(activeChapter) === true;
     };
@@ -15060,6 +15063,7 @@ const MAX_RECORDS = 200;
       return tabs[tabs.length - 1].classList.contains("active");
     };
     const isInFinalChapter = () => {
+      if (isCxCatalogFiltered()) return false;
       const { topDocument } = getTopLearningContext();
       const chapterNodes = Array.from(topDocument.querySelectorAll(".posCatalog_select:not(.firstLayer)"));
       if (chapterNodes.length > 0) {
@@ -15090,14 +15094,27 @@ const MAX_RECORDS = 200;
       chapterEnterCounter.set(chapterId, count);
       return false;
     };
+    // 目录搜索框有关键词时，目录只渲染匹配到的章节（当前章节可能根本不在 DOM 里），
+    // 不能拿这份残缺目录判断「最后一章/下一个未完成章节」，否则会乱跳或卡住；此时改走按顺序切章。
+    const isCxCatalogFiltered = () => {
+      try {
+        const { topDocument } = getTopLearningContext();
+        const input = topDocument.querySelector("#searchChapterListByName");
+        return !!(input && String(input.value || "").trim());
+      } catch (_) {
+        return false;
+      }
+    };
     const getChapterInfos = (topDocument) => {
+      if (isCxCatalogFiltered()) return [];
       return Array.from(topDocument.querySelectorAll('[onclick^="getTeacherAjax"]')).map((element) => ({
         element,
         chapterId: getChapterIdFromTeacherAjax(element),
-        finished: resolveChapterFinished(element.parentElement)
+        finished: resolveChapterFinished(element.closest(".posCatalog_select, .menulist-menu-title") || element.parentElement)
       })).filter((chapter) => chapter.chapterId);
     };
     const waitForChapterInfos = async (timeout = 10) => {
+      if (isCxCatalogFiltered()) return { chapters: [], stable: true };
       const { topDocument } = getTopLearningContext();
       const deadline = Date.now() + timeout * 1e3;
       let lastCount = -1;
@@ -15111,19 +15128,122 @@ const MAX_RECORDS = 200;
       }
       return { chapters: getChapterInfos(topDocument), stable: false };
     };
+    // 目录计数可能晚于视频和标签页更新。短时间内不反复回访同一章，也不把它标成完成。
+    const recentlyVisited = new Map();
+    // 目录显示「还有未完成任务点」，但点进去所有标签/内容帧都是空页、没有任何实际任务点（如超星部分
+    // 只有目录占位的幽灵章节）：记进本次会话的跳过名单，避免跳走后又按目录未完成反复找回、无限循环。
+    const CX_GHOST_KEY_PREFIX = "xs-cx-ghost-chapters:";
+    const cxGhostStorageKey = () => {
+      try {
+        return CX_GHOST_KEY_PREFIX + (typeof cxCourseKey !== "undefined" ? cxCourseKey : location.host + location.pathname);
+      } catch (_) {
+        return CX_GHOST_KEY_PREFIX + "default";
+      }
+    };
+    const cxGhostState = { loaded: false, map: {} };
+    const cxLoadGhostChapters = () => {
+      if (cxGhostState.loaded) return;
+      cxGhostState.loaded = true;
+      try {
+        const raw = JSON.parse(sessionStorage.getItem(cxGhostStorageKey()) || "{}");
+        const now = Date.now();
+        Object.keys(raw || {}).forEach((id) => {
+          if (now - Number(raw[id] || 0) < 12 * 3600e3) cxGhostState.map[String(id)] = Number(raw[id]);
+        });
+      } catch (_) {}
+    };
+    const isGhostChapter = (chapterId) => {
+      if (!chapterId) return false;
+      cxLoadGhostChapters();
+      return !!cxGhostState.map[String(chapterId)];
+    };
+    const markGhostChapter = (chapterId, chapterName) => {
+      if (!chapterId) return;
+      cxLoadGhostChapters();
+      const key = String(chapterId);
+      if (cxGhostState.map[key]) return;
+      cxGhostState.map[key] = Date.now();
+      try { sessionStorage.setItem(cxGhostStorageKey(), JSON.stringify(cxGhostState.map)); } catch (_) {}
+      log.insertLog(
+        `章节「${chapterName || key}」内容为空、没有实际任务点，但目录仍标记未完成，本次学习先跳过它，避免反复跳转卡住；如平台要求完成请手动打开该章节`,
+        "warning",
+        8
+      );
+    };
+    // 含讨论/话题任务点的章节：平台要求本人回复，脚本跳过自动处理后，本次会话不再按目录未完成反复找回它。
+    const CX_MANUAL_KEY_PREFIX = "xs-cx-manual-chapters:";
+    const cxManualStorageKey = () => {
+      try {
+        return CX_MANUAL_KEY_PREFIX + (typeof cxCourseKey !== "undefined" ? cxCourseKey : location.host + location.pathname);
+      } catch (_) {
+        return CX_MANUAL_KEY_PREFIX + "default";
+      }
+    };
+    const cxManualState = { loaded: false, map: {} };
+    const cxLoadManualChapters = () => {
+      if (cxManualState.loaded) return;
+      cxManualState.loaded = true;
+      try {
+        const raw = JSON.parse(sessionStorage.getItem(cxManualStorageKey()) || "{}");
+        const now = Date.now();
+        Object.keys(raw || {}).forEach((id) => {
+          if (now - Number(raw[id] || 0) < 12 * 3600e3) cxManualState.map[String(id)] = Number(raw[id]);
+        });
+      } catch (_) {}
+    };
+    const isManualChapter = (chapterId) => {
+      if (!chapterId) return false;
+      cxLoadManualChapters();
+      return !!cxManualState.map[String(chapterId)];
+    };
+    const markManualChapter = (chapterId, chapterName) => {
+      if (!chapterId) return;
+      cxLoadManualChapters();
+      const key = String(chapterId);
+      if (cxManualState.map[key]) return;
+      cxManualState.map[key] = Date.now();
+      try { sessionStorage.setItem(cxManualStorageKey(), JSON.stringify(cxManualState.map)); } catch (_) {}
+      log.insertLog(
+        `章节「${chapterName || key}」有讨论/话题任务点，需要手动回复，已跳过自动处理并继续后面的内容`,
+        "warning",
+        8
+      );
+    };
+    const cxActiveChapterUnfinishCount = () => {
+      try {
+        const { topDocument } = getTopLearningContext();
+        const id = currentChapterId();
+        const active = (id && topDocument.getElementById("cur" + id)) || topDocument.querySelector(".posCatalog_active, .menulist-menu-title.cur-list-li");
+        if (!active) return 0;
+        const count = parseUnfinishCount(active);
+        return count == null ? 0 : count;
+      } catch (_) { return 0; }
+    };
+    const rememberLastTab = () => {
+      const id = currentChapterId();
+      if (!id || !isInFinalTab()) return;
+      const now = Date.now();
+      for (const [key, at] of recentlyVisited) if (now - at >= 120000) recentlyVisited.delete(key);
+      recentlyVisited.set(id, now);
+    };
     const findNextUnfinishedChapter = async () => {
       var _a;
       const { topDocument } = getTopLearningContext();
       const { chapters, stable } = await waitForChapterInfos();
-      if (!chapters.length) return { hasCatalog: false, chapter: null, allFinished: false };
+      if (!chapters.length) return { hasCatalog: false, chapter: null, allFinished: false, manualPending: 0 };
       const currentChapterId = ((_a = topDocument.querySelector("#curChapterId")) == null ? void 0 : _a.value) || "";
       const currentIndex = chapters.findIndex((chapter) => chapter.chapterId === currentChapterId);
       const orderedChapters = currentIndex >= 0 ? [...chapters.slice(currentIndex + 1), ...chapters.slice(0, currentIndex)] : chapters;
+      const pending = orderedChapters.filter((c) => c.chapterId !== currentChapterId && isChapterPending(c) &&
+        !isRecentlySubmitted(c.chapterId) && !isGhostChapter(c.chapterId) && !isManualChapter(c.chapterId));
+      const chapter = pending.find((c) => !recentlyVisited.has(c.chapterId) || Date.now() - recentlyVisited.get(c.chapterId) >= 120000);
+      const manualPending = chapters.filter((c) => c.chapterId !== currentChapterId && isChapterPending(c) && isManualChapter(c.chapterId)).length;
       return {
         hasCatalog: true,
-        // 刚提交过（冷却期内）的章节不再算「待处理」，避免跳走后又被找回来重复处理同一个测验
-        chapter: orderedChapters.find((c) => isChapterPending(c) && !isRecentlySubmitted(c.chapterId)) || null,
-        allFinished: stable && !hasLockedChapters() && chapters.every((c) => isChapterFinished(c) || isRecentlySubmitted(c.chapterId))
+        chapter,
+        waitingCatalog: !chapter && pending.length > 0,
+        manualPending,
+        allFinished: stable && !hasLockedChapters() && chapters.every((c) => isChapterFinished(c) || isGhostChapter(c.chapterId) || isManualChapter(c.chapterId))
       };
     };
     const jumpToChapter = async (chapterInfo) => {
@@ -15143,16 +15263,31 @@ const MAX_RECORDS = 200;
       (_c = topDocument.querySelector(".posCatalog_active")) == null ? void 0 : _c.scrollIntoView({ behavior: "smooth", block: "center" });
       return true;
     };
-    const changeToNextUnfinishedChapter = async () => {
+    const changeToNextUnfinishedChapter = async (enabled = () => setting.config.basicConfig.autoChangeChapter.value) => {
       var _a;
       if (!((_a = setting.config.basicConfig.skipFinishedChapter) == null ? void 0 : _a.value)) return false;
-      const { hasCatalog, chapter, allFinished } = await findNextUnfinishedChapter();
+      const from = currentChapterId();
+      const active = () => enabled() && from === currentChapterId() && setting.config.basicConfig.skipFinishedChapter?.value && !cxQuizBusy && !hasPendingManualPick();
+      let result = await findNextUnfinishedChapter();
+      if (!active()) return false;
+      if (result.waitingCatalog) {
+        // 目录有时比播放器晚几秒更新，只再核对一次。
+        await sleep(2);
+        if (!active()) return false;
+        result = await findNextUnfinishedChapter();
+        if (!active()) return false;
+      }
+      const { hasCatalog, chapter, allFinished, waitingCatalog, manualPending } = result;
+      if (waitingCatalog) {
+        log.insertLog("剩余章节刚刚已访问，目录仍显示未完成，已暂停重复跳转，请核对目录任务点", "warning", 8);
+        return true;
+      }
       if (!hasCatalog) {
         log.insertLog("未读取到章节任务点数据，已改用普通章节切换", "warning");
         return false;
       }
       if (allFinished) {
-        log.insertLog("全部章节任务点已完成");
+        log.insertLog(manualPending ? "可自动处理的任务点已全部完成，还有讨论/话题任务点需要手动回复" : "全部章节任务点已完成");
         return true;
       }
       if (!chapter) {
@@ -15166,7 +15301,8 @@ const MAX_RECORDS = 200;
       return jumpToChapter(chapter);
     };
     const changeToNextChapter = async (documentElement, isCurrent = () => true) => {
-      const enabled = () => setting.config.basicConfig.autoChangeChapter.value && isCurrent();
+      const from = currentChapterId();
+      const enabled = () => setting.config.basicConfig.autoChangeChapter.value && isCurrent() && from === currentChapterId() && cxQuizBusy === 0;
       if (!enabled()) return false;
       // 测验正在解析/作答/提交：这一步不能跳走，否则没答完的测验会被后续任务链带过去
       if (cxQuizBusy > 0) return false;
@@ -15178,26 +15314,28 @@ const MAX_RECORDS = 200;
         log.insertLog("已多次重复进入当前章节，可能存在需要手动完成的章节测试，请手动完成后再继续。", "warning", 4);
         return false;
       }
-      if (isInFinalTab() && isCurrentChapterFinishedByCatalog() && await changeToNextUnfinishedChapter()) {
+      rememberLastTab();
+      if (isInFinalTab() && isCurrentChapterFinishedByCatalog() && await changeToNextUnfinishedChapter(enabled)) {
         return true;
       }
+      if (!enabled() || hasPendingManualPick()) return false;
       if (isInFinalTab() && isInFinalChapter()) {
-        const { hasCatalog, allFinished } = await findNextUnfinishedChapter();
+        const { hasCatalog, allFinished, manualPending } = await findNextUnfinishedChapter();
+        if (!enabled() || hasPendingManualPick()) return false;
         if (hasCatalog) {
           if (allFinished) {
-            log.insertLog("全部章节任务点已完成");
+            log.insertLog(manualPending ? "可自动处理的任务点已全部完成，还有讨论/话题任务点需要手动回复" : "全部章节任务点已完成");
           } else if (hasLockedChapters()) {
             log.insertLog("仍有未解锁的章节，请完成当前章节的任务点后继续", "warning", 4);
-          } else if (await changeToNextUnfinishedChapter()) {
-            log.insertLog("已到最后一章，已自动跳转到未完成的章节");
-          } else {
+          } else if (!(await changeToNextUnfinishedChapter(enabled))) {
+            if (!enabled() || hasPendingManualPick()) return false;
             log.insertLog("已到最后一章，但仍有章节未完成，请手动切换到未完成的章节", "warning", 4);
           }
           return true;
         }
       }
       await sleep(setting.config.basicConfig.reqIntervalTime.value);
-      if (!enabled()) return false;
+      if (!enabled() || hasPendingManualPick()) return false;
       const { topWindow, topDocument } = getTopLearningContext();
       const course = topDocument.querySelector("#curCourseId"), chapter = topDocument.querySelector("#curChapterId"), clazz = topDocument.querySelector("#curClazzId");
       if (topWindow.PCount && typeof topWindow.PCount.next === "function" && course && chapter && clazz) {
@@ -15211,6 +15349,7 @@ const MAX_RECORDS = 200;
             } catch (_) {}
           } catch (_) {}
           await sleep(0.2);
+          if (!enabled() || hasPendingManualPick()) return false;
           topWindow.PCount.next(String(topDocument.querySelectorAll("#prev_tab .prev_ul li").length), chapter.value, course.value, clazz.value, "");
           return true;
         } catch (error) { console.warn("PCount.next failed", error); }
@@ -15223,7 +15362,8 @@ const MAX_RECORDS = 200;
         }
       }
       // 普通下一章找不到时，再尝试目录跳未完成章
-      if (await changeToNextUnfinishedChapter()) return true;
+      if (await changeToNextUnfinishedChapter(enabled)) return true;
+      if (!enabled() || hasPendingManualPick()) return false;
       log.insertLog("未找到可用下一章入口，请检查是否已到最后一章或章节尚未解锁", "warning", 4);
       return false;
     };
@@ -15232,9 +15372,10 @@ const MAX_RECORDS = 200;
     const advancePendingChapter = async () => {
       if (advancingChapter || !pendingChapterAdvance || !setting.config.basicConfig.autoChangeChapter.value) return;
       const pending = pendingChapterAdvance;
+      if (!pending.current()) { pendingChapterAdvance = null; return; }
       advancingChapter = true;
       try {
-        if (await changeToNextChapter(pending.root, () => pending.id === currentWatchIframeTaskId)) {
+        if (await changeToNextChapter(pending.root, pending.current)) {
           if (pendingChapterAdvance === pending) pendingChapterAdvance = null;
         }
       } finally { advancingChapter = false; }
@@ -15291,9 +15432,29 @@ const MAX_RECORDS = 200;
         let doc = null;
         try { doc = frame.contentDocument; } catch (_) { return "loading"; }
         if (!doc || doc.readyState !== "complete" || !doc.body) return "loading";
-        if (doc.querySelector(".ans-job, .ans-job-icon, .ans-attach-ct, .ans-attach-online, .TiMu, .questionLi")) return "task";
+        if (doc.querySelector(".ans-job, .ans-job-icon, .TiMu, .questionLi")) return "task";
+        const nested = Array.from(doc.querySelectorAll("iframe"));
+        // 非任务讨论（只有 .ans-attach-ct 外壳、没有任务点图标）不能当成任务点，否则会一直等它“加载出来”
+        if (nested.some((item) => {
+          try { return isCxTaskIframe(item); } catch (_) { return false; }
+        })) return "task";
         const text = String(doc.body.innerText || doc.body.textContent || "").trim();
-        if (!text) return "loading";
+        if (!text) {
+          // 预习清单/讨论等非任务标签页本身没有文字，内容全在嵌套 iframe 里；
+          // 不能一直当成「还在加载」，否则这类没有任务点的章节会反复重试卡住。
+          const hasLoadedNested = nested.some((item) => {
+            const src = String(item.getAttribute("src") || item.src || "");
+            if (!src || src === "about:blank" || src.startsWith("javascript:")) return false;
+            if (cxIframeTaskHints.some((hint) => src.includes(hint))) return false;
+            try {
+              const nestedDoc = item.contentDocument;
+              return !nestedDoc || nestedDoc.readyState === "complete";
+            } catch (_) {
+              return true;
+            }
+          });
+          if (!hasLoadedNested) return "loading";
+        }
         return "empty";
       } catch (_) {
         return "loading";
@@ -15305,9 +15466,30 @@ const MAX_RECORDS = 200;
         return active ? String(active.textContent || "").trim() : "";
       } catch (_) { return ""; }
     };
-    let cxWaitTaskFrameRetries = 0;
-    const watchIframe = (documentElement) => {
+    const pendingCxBoxes = (frames, results) => {
+      const pending = new Set();
+      const confirmed = new Set();
+      frames.forEach((frame, i) => {
+        if (!frame.isConnected) return;
+        if (isCxManualTaskIframe(frame)) return;
+        const box = cxJobBoxOf(frame);
+        if (results[i] === TASK_RESULT.finished) confirmed.add(box);
+        else if (cxJobBoxUnfinished(box)) pending.add(box);
+      });
+      for (const box of confirmed) pending.delete(box);
+      return pending;
+    };
+    const watchIframe = (documentElement, loadRetries = 0, pendingRetries = 0) => {
       const thisTaskId = ++currentWatchIframeTaskId;
+      // 首次扫描时目录可能还没渲染，首次拿到章节和标签后再锁定本轮范围。
+      let chapter = currentChapterId(), tab = cxActiveTabLabel();
+      const current = () => {
+        if (thisTaskId !== currentWatchIframeTaskId) return false;
+        const id = currentChapterId(), label = cxActiveTabLabel();
+        if (!chapter) chapter = id;
+        if (!tab) tab = label;
+        return chapter === id && tab === label;
+      };
       pendingChapterAdvance = null;
       (async () => {
         // 页面刚打开时任务点 iframe 还没加载好，以前拿到空列表就直接按「已处理完毕」切下一章
@@ -15315,6 +15497,7 @@ const MAX_RECORDS = 200;
         let allIframes = [];
         let sawTaskFrame = false;
         let emptySince = 0;
+        let noMarkerSince = 0;
         const waitDeadline = Date.now() + 12000;
         while (true) {
           allIframes = await collectCxIframes(documentElement);
@@ -15323,7 +15506,15 @@ const MAX_RECORDS = 200;
           });
           if (sawTaskFrame) break;
           const markers = cxPageHasTaskMarkers();
-          if (!markers) break;
+          if (!markers) {
+            // 章节刚切换/AJAX 刷新时 DOM 可能还没挂完，给一点缓冲再判断空页，
+            // 否则会瞬间按「已处理完毕」把整章跳过去。
+            if (!noMarkerSince) noMarkerSince = Date.now();
+            if (Date.now() - noMarkerSince >= 2500) break;
+            if (Date.now() >= waitDeadline || thisTaskId !== currentWatchIframeTaskId) break;
+            await sleep(0.5);
+            continue;
+          }
           if (cxContentFrameState() === "empty") {
             if (!emptySince) emptySince = Date.now();
             if (Date.now() - emptySince >= 2000) break;
@@ -15333,7 +15524,7 @@ const MAX_RECORDS = 200;
           if (Date.now() >= waitDeadline || thisTaskId !== currentWatchIframeTaskId) break;
           await sleep(0.8);
         }
-        if (thisTaskId !== currentWatchIframeTaskId) return;
+        if (!current()) return;
         if (!cxTabBeat()) {
           cxWarnFollowerOnce();
           return;
@@ -15342,10 +15533,13 @@ const MAX_RECORDS = 200;
           // 当前标签本身没有任务点（如「学习指南」「实践训练」），直接切到下一个标签/章节
           if (cxContentFrameState() === "empty") {
             const tabLabel = cxActiveTabLabel();
-            log.insertLog(`当前标签${tabLabel ? `「${tabLabel}」` : ""}没有任务点，继续下一个任务`);
+            log.insertLog(`当前标签${tabLabel ? `「${tabLabel}」` : ""}没有任务点`);
+            if (isInFinalTab() && cxActiveChapterUnfinishCount() > 0 && !isManualChapter(currentChapterId())) {
+              markGhostChapter(currentChapterId(), documentElement.querySelector(".posCatalog_select.posCatalog_active > .posCatalog_name")?.innerText);
+            }
+            pendingChapterAdvance = { root: documentElement, current };
             if (setting.config.basicConfig.autoChangeChapter.value) {
-              pendingChapterAdvance = null;
-              await changeToNextChapter(documentElement, () => thisTaskId === currentWatchIframeTaskId);
+              await advancePendingChapter();
             } else {
               log.insertLog(
                 settingJumpHtml("basicConfig.autoChangeChapter", "自动切换章节未开启；如需继续，", "点这里开启「自动切换章节」"),
@@ -15355,22 +15549,22 @@ const MAX_RECORDS = 200;
             }
             return;
           }
-          cxWaitTaskFrameRetries += 1;
-          if (cxWaitTaskFrameRetries <= 5) {
+          if (loadRetries < 5) {
             log.insertLog("任务点内容还没有加载出来，已暂停自动跳转，稍后自动重试", "warning", 4);
             setTimeout(() => {
-              if (thisTaskId === currentWatchIframeTaskId) watchIframe(documentElement);
+              if (current()) watchIframe(documentElement, loadRetries + 1, pendingRetries);
             }, 3000);
           } else {
             log.insertLog("任务点长时间没有加载出来，已停止自动跳转，请刷新页面后重试", "warning", 8);
           }
           return;
         }
-        cxWaitTaskFrameRetries = 0;
+
         const frames = allIframes.length ? allIframes : await collectCxIframes(documentElement);
+        try { scanCxVideoQuizGuards(); } catch (_) {}
         const taskResults = [];
         rxjs.from(frames).pipe(
-          concatMap((iframe) => processIframe(iframe).catch((error) => {
+          concatMap((iframe) => !current() ? Promise.resolve(TASK_RESULT.skipped) : processIframe(iframe).catch((error) => {
             console.warn("[cx] 任务点处理异常。", error);
             log.insertLog(`当前任务点处理异常：${error && (error.message || String(error)) || "未知错误"}`, "warning");
             return TASK_RESULT.unconfirmed;
@@ -15385,9 +15579,9 @@ const MAX_RECORDS = 200;
             var _a, _b;
             const chapterName = ((_a = documentElement.querySelector(
               ".posCatalog_select.posCatalog_active>.posCatalog_name"
-            )) == null ? void 0 : _a.innerText) || "未知章节";
+            )) == null ? void 0 : _a.innerText) || ((_a = documentElement.querySelector(".prev_title, .chapter_title")) == null ? void 0 : _a.innerText.trim()) || "未知章节";
             const currentTaskName = ((_b = document.querySelector(".prev_ul > li.active .spanText")) == null ? void 0 : _b.textContent.trim()) || "";
-            if (thisTaskId !== currentWatchIframeTaskId) return;
+            if (!current()) return;
             if (!cxTabBeat()) {
               cxWarnFollowerOnce();
               return;
@@ -15400,23 +15594,43 @@ const MAX_RECORDS = 200;
               );
               return;
             }
-            // 有些任务点（常见是 PDF/PPT 外壳）会被当成“非任务 iframe”直接算 skipped，
-            // 任务点还挂着未完成，脚本却当整章处理完跳走（用户反馈“还是会跳题”）。
-            // 只要页面上还有未完成任务点，而这一轮没有任何任务点真正完成，就不能自动跳章。
-            if (!taskResults.includes(TASK_RESULT.finished)) {
-              const pendingBoxes = Array.from(new Set(
-                frames.map((frame) => cxJobBoxOf(frame)).filter(cxJobBoxUnfinished)
-              ));
-              if (pendingBoxes.length) {
-                log.insertLog(
-                  `还有${pendingBoxes.length}个任务点没有确认完成，已停止自动跳转，请刷新页面或手动完成后继续`,
-                  "warning",
-                  8
-                );
+            // 每个任务框分别核对。某一项完成不能抵消另一项未确认。
+            const pendingBoxes = pendingCxBoxes(frames, taskResults);
+            // 播放期间页面可能追加课件。重新读取，避免漏掉第一轮快照之外的任务。
+            const knownFrames = new Set(frames);
+            const latest = await collectCxIframes(documentElement);
+            if (!current() || !cxTabBeat()) return;
+            for (const frame of latest) {
+              if (knownFrames.has(frame) || !frame.isConnected) continue;
+              if (isCxManualTaskIframe(frame)) continue;
+              const box = cxJobBoxOf(frame);
+              if (cxJobBoxUnfinished(box)) pendingBoxes.add(box);
+            }
+            const manualFrames = Array.from(new Set(frames.concat(latest))).filter((frame) => {
+              try {
+                return frame.isConnected && isCxManualTaskIframe(frame) && cxJobBoxUnfinished(cxJobBoxOf(frame));
+              } catch (_) {
+                return false;
+              }
+            });
+            if (manualFrames.length) markManualChapter(currentChapterId(), chapterName);
+            if (pendingBoxes.size) {
+              if (pendingRetries < 3) {
+                if (!pendingRetries) log.insertLog("任务点尚未就绪，正在重新读取本节内容");
+                await sleep(2);
+                if (current() && cxTabBeat()) watchIframe(documentElement, 0, pendingRetries + 1);
                 return;
               }
+              log.insertLog(`还有${pendingBoxes.size}个任务点没有确认完成，已停止自动跳转，请刷新页面或手动完成后继续`, "warning", 8);
+              return;
             }
             log.insertLog(`任务点 ${chapterName}-${currentTaskName} 已处理完毕`);
+            const hadTaskFrame = frames.some((frame) => {
+              try { return isCxTaskIframe(frame); } catch (_) { return false; }
+            });
+            if (!hadTaskFrame && isInFinalTab() && cxContentFrameState() === "empty" && cxActiveChapterUnfinishCount() > 0 && !isManualChapter(currentChapterId())) {
+              markGhostChapter(currentChapterId(), chapterName);
+            }
             // 刚提交了测验：先等平台把本章标记完成（最多 20 秒）再跳转，
             // 避免跳走后又被「未完成章节」找回来重复答题、重复提交
             if (isRecentlySubmitted(currentChapterId())) {
@@ -15433,7 +15647,8 @@ const MAX_RECORDS = 200;
               log.insertLog("人机验证仍未完成，已停止自动跳转", "warning", 8);
               return;
             }
-            pendingChapterAdvance = { root: documentElement, id: thisTaskId };
+            if (!current()) return;
+            pendingChapterAdvance = { root: documentElement, current };
             if (setting.config.basicConfig.autoChangeChapter.value) {
               await advancePendingChapter();
             } else {
@@ -15455,17 +15670,20 @@ const MAX_RECORDS = 200;
         log.insertLog("另一个标签页已关闭，本页继续自动学习");
         processIframeTask();
       }
+      try { scanCxVideoQuizGuards(); } catch (_) {}
     }, 2000);
-    try {
-      window.addEventListener("pagehide", () => {
-        try {
-          const map = cxReadTabMap();
-          delete map[cxTabId];
-          if (Object.keys(map).length) localStorage.setItem(cxCourseStorageKey, JSON.stringify(map));
-          else localStorage.removeItem(cxCourseStorageKey);
-        } catch (_) {}
-      });
-    } catch (_) {}
+    if (!cxHasWebLocks) {
+      try {
+        window.addEventListener("pagehide", () => {
+          try {
+            const map = cxReadTabMap();
+            delete map[cxTabId];
+            if (Object.keys(map).length) localStorage.setItem(cxCourseStorageKey, JSON.stringify(map));
+            else localStorage.removeItem(cxCourseStorageKey);
+          } catch (_) {}
+        });
+      } catch (_) {}
+    }
     const logDocumentDiagnostics = (iframeWindow) => {
       var _a;
       try {
@@ -15508,8 +15726,10 @@ const MAX_RECORDS = 200;
       if (panView && panView.contentWindow) {
         try {
           const pptWindow = panView.contentWindow;
-          const waitReady = () => new Promise((resolve) => {
+          const waitReady = () => new Promise((resolve, reject) => {
+            const deadline = Date.now() + 20000;
             const tick = () => {
+              if (Date.now() >= deadline) return reject(new Error("文档加载超时"));
               if (pptWindow.document && pptWindow.document.readyState === "complete") resolve();
               else setTimeout(tick, 100);
             };
@@ -15569,37 +15789,134 @@ const MAX_RECORDS = 200;
     };
 
     const setupVideoQuizHandler = (iframeDocument) => {
+      if (!iframeDocument) return null;
+      if (iframeDocument.__xsCxVideoQuizGuard) return iframeDocument.__xsCxVideoQuizGuard;
+      const isVisible = (el) => {
+        if (!el || !el.isConnected) return false;
+        try {
+          const win = iframeDocument.defaultView;
+          if (!win) return false;
+          const style = win.getComputedStyle(el);
+          if (style.display === "none" || style.visibility === "hidden" || Number(style.opacity) === 0) return false;
+          return el.getClientRects().length > 0;
+        } catch (_) {
+          return false;
+        }
+      };
+      const hideQuiz = () => {
+        try {
+          const quizContainer = iframeDocument.querySelector(".ans-timelineobjects");
+          if (quizContainer) {
+            quizContainer.style.display = "none";
+            quizContainer.style.visibility = "hidden";
+          }
+          const quizBg = iframeDocument.querySelector(".ans-timelineobjectsbg");
+          if (quizBg) {
+            quizBg.style.display = "none";
+            quizBg.style.visibility = "hidden";
+          }
+        } catch (_) {}
+      };
+      const resumeVideo = () => {
+        try {
+          const video = iframeDocument.querySelector("video");
+          if (video && video.paused && !video.ended) {
+            const played = video.play();
+            if (played && played.catch) played.catch(() => {});
+          }
+        } catch (_) {}
+      };
       const intervalId = setInterval(() => {
-        const quizContainer = iframeDocument.querySelector(".ans-timelineobjects");
-        if (!quizContainer || quizContainer.offsetParent === null) return;
-        const submitBtn = iframeDocument.querySelector("#videoquiz-submit");
-        if (!submitBtn || submitBtn.style.display === "none" || submitBtn.offsetParent === null) return;
-        quizContainer.style.display = "none";
-        const quizBg = iframeDocument.querySelector(".ans-timelineobjectsbg");
-        if (quizBg) quizBg.style.display = "none";
-        log.insertLog("检测到视频弹题，已跳过。");
-        const video = iframeDocument.querySelector("video");
-        if (video) video.play();
-      }, 2e3);
+        try {
+          if (!iframeDocument.defaultView || !iframeDocument.documentElement || !iframeDocument.documentElement.isConnected) {
+            clearInterval(intervalId);
+            iframeDocument.__xsCxVideoQuizGuard = null;
+            return;
+          }
+          const quizBox = iframeDocument.querySelector(".ans-videoquiz");
+          const submitBtn = iframeDocument.querySelector("#videoquiz-submit");
+          const continueBtn = iframeDocument.querySelector("#videoquiz-continue");
+          if (!quizBox && !submitBtn && !continueBtn) return;
+          const quizElement = quizBox || submitBtn || continueBtn;
+          const active = isVisible(quizBox) || (submitBtn && submitBtn.style.display !== "none" && isVisible(submitBtn)) || isVisible(continueBtn);
+          if (quizElement.__xsCxVideoQuizSkipped) {
+            // 平台重新显示同一个弹题时（播放进度回退/重播），只重新隐藏并续播，不重复写日志
+            if (active) {
+              hideQuiz();
+              resumeVideo();
+            }
+            return;
+          }
+          if (!active) return;
+          quizElement.__xsCxVideoQuizSkipped = true;
+          hideQuiz();
+          log.insertLog("检测到视频弹题，已跳过。");
+          resumeVideo();
+        } catch (_) {}
+      }, 1500);
+      iframeDocument.__xsCxVideoQuizGuard = intervalId;
       return intervalId;
+    };
+    // 已完成的视频任务 script 不再接管播放，但用户手动回看时平台仍可能弹出视频弹题。
+    // 定时扫描页面里所有视频文档，给它们都装上同一套弹题跳过监听。
+    const scanCxVideoQuizGuards = () => {
+      const seen = /* @__PURE__ */ new Set();
+      const visit = (doc, depth) => {
+        if (!doc || seen.has(doc) || depth > 5) return;
+        seen.add(doc);
+        let frames = [];
+        try { frames = Array.from(doc.querySelectorAll("iframe")); } catch (_) {}
+        for (const frame of frames) {
+          let src = "";
+          let idoc = null;
+          try { src = String(frame.getAttribute("src") || frame.src || ""); } catch (_) {}
+          try { idoc = frame.contentDocument; } catch (_) {}
+          if (!idoc) continue;
+          if (src.includes("modules/video") && !src.includes("subtitle-bridge")) {
+            try { setupVideoQuizHandler(idoc); } catch (_) {}
+          }
+          visit(idoc, depth + 1);
+        }
+      };
+      visit(document, 0);
     };
     const isVideoPlaybackRateDisabled = (iframeDocument) => {
       const control = iframeDocument.querySelector(".vjs-playback-rate");
-      // 菜单可能尚未渲染，缺菜单不等于平台明确禁止倍速。
-      return !!(control && (control.getAttribute("aria-disabled") === "true" || control.classList.contains("vjs-disabled")));
+      if (!control) return false;
+      if (control.getAttribute("aria-disabled") === "true" || control.classList.contains("vjs-disabled") || control.querySelector("button[aria-disabled='true'], .vjs-disabled")) return true;
+      // 超星继续教育部分课程：未完成任务点前教师关闭倍速，平台把倍速文字置灰并重置回 1 倍速。
+      const valueEl = iframeDocument.querySelector(".vjs-playback-rate-value");
+      if (valueEl) {
+        const inlineOpacity = valueEl.style && valueEl.style.opacity;
+        if (inlineOpacity !== "" && Number(inlineOpacity) < 0.9) return true;
+      }
+      return false;
     };
     const processMedia = async (mediaType, iframeDocument, iframe) => {
       return new Promise((resolve) => {
         const taskContainer = iframe && cxJobBoxOf(iframe);
         const iframeWindow = iframe && iframe.contentWindow;
-        const userRate = setting.config.basicConfig.videoPlayrate.value;
-        const isRateDisabled = mediaType === "video" && isVideoPlaybackRateDisabled(iframeDocument);
-        const finalRate = isRateDisabled ? 1 : userRate;
+        const initialUserRate = Number(setting.config.basicConfig.videoPlayrate.value) || 1;
+        let isRateDisabled = false;
+        let rateProbePending = false;
+        // 超星继教平台按任务点限制倍速：未完成时播放器把「倍速」文字置灰、菜单没有提速选项。
+        // 控件要等视频开始加载元数据后才画完整，先探测：明确禁止/允许就定下来，看不出来就先用 1 倍速起播，
+        // 等 playing 时再确认，避免一上来锁 2 倍被平台暂停。
+        const probeVideoRateControl = () => {
+          const rateCtrl = iframeDocument.querySelector(".vjs-playback-rate");
+          const rateVal = iframeDocument.querySelector(".vjs-playback-rate-value");
+          const rateDimmed = !!(rateVal && rateVal.style && rateVal.style.opacity !== "" && Number(rateVal.style.opacity) < 0.9);
+          const rateCtrlDisabled = !!(rateCtrl && (rateCtrl.getAttribute("aria-disabled") === "true" || rateCtrl.classList.contains("vjs-disabled") || rateCtrl.querySelector("button[aria-disabled='true'], .vjs-disabled")));
+          if (rateCtrl && (rateDimmed || rateCtrlDisabled)) return "disabled";
+          const rateItems = iframeDocument.querySelectorAll(".vjs-playback-rate .vjs-menu-content .vjs-menu-item").length;
+          if (rateCtrl && rateItems > 0) return "enabled";
+          return "unknown";
+        };
         const MEDIA_CONFIRM_RELOAD_KEY = "xs-cx-media-confirm-reload";
         const mediaJobKey = (() => {
           try {
             const chapter = (document.querySelector("#curChapterId") || {}).value || "";
-            const jobId = (taskContainer && (taskContainer.id || taskContainer.getAttribute("data") || "")) || "";
+            const jobId = cxTaskIdentityOf(iframe) || (taskContainer && (taskContainer.id || taskContainer.getAttribute("data") || "")) || "";
             const src = (iframe && iframe.src) || "";
             return `${location.pathname}|${chapter}|${jobId}|${src}`.slice(0, 240);
           } catch (_) {
@@ -15608,37 +15925,63 @@ const MAX_RECORDS = 200;
         })();
         const isJobFinished = () => cxJobBoxFinished(taskContainer);
             // 出问题时要能看出是“进度没提交”还是“提交了但完成态没画出来”
-            const mediaProgressText = (mediaElement) => {
+                const mediaProgressText = (mediaElement) => {
               try {
                 const current = Number(mediaElement.currentTime);
                 const duration = Number(mediaElement.duration);
-                return `进度 ${Number.isFinite(current) ? current.toFixed(1) : "?"}/${Number.isFinite(duration) ? duration.toFixed(1) : "?"} 秒，实际倍速 ${mediaElement.playbackRate || finalRate}x`;
+                return `进度 ${Number.isFinite(current) ? current.toFixed(1) : "?"}/${Number.isFinite(duration) ? duration.toFixed(1) : "?"} 秒，实际倍速 ${mediaElement.playbackRate || "?"}x`;
               } catch (_) {
                 return "进度未知";
               }
             };
-        log.insertLog(`发现一个${mediaType}，开始播放，倍速 ${finalRate}x`);
+            const mediaErrorDetail = (mediaElement) => {
+              try {
+                const err = mediaElement.error;
+                const errText = err ? `错误码 ${err.code}${err.message ? "：" + String(err.message).slice(0, 60) : ""}` : "无错误事件";
+                return `readyState=${mediaElement.readyState}，networkState=${mediaElement.networkState}，${errText}`;
+              } catch (_) {
+                return "状态未知";
+              }
+            };
         let isExecuted = false;
         let isSpeedRestored = false;
         let hasPlaybackEnded = false;
         let isResolved = false;
         let observer = null;
-        let quizHandlerId = null;
         let watchdogId = null;
         let stopRecovery = null;
         let jobWatcher = null;
         let isResuming = false;
         let pausedChecks = 0;
-        if (isRateDisabled && userRate > 1) {
-          log.insertLog(
-            "视频禁止倍速，已临时调整为1倍速，强制倍速回导致任务点无法完成。"
-          );
-        }
+        let mediaStalledAt = Date.now();
+        let mediaLastTime = 0;
+        let mediaReloadTried = false;
+        let mediaErrorCount = 0;
+        const mediaWaitStart = Date.now();
         const intervalId = setInterval(async () => {
+          if (!iframe.isConnected || iframe.contentDocument !== iframeDocument || Date.now() - mediaWaitStart > 60000) {
+            clearInterval(intervalId);
+            if (iframe.isConnected && iframe.contentDocument === iframeDocument) log.insertLog("播放器加载超时，暂不切章，请检查本节视频", "warning");
+            resolve(TASK_RESULT.unconfirmed);
+            return;
+          }
           const mediaElement = iframeDocument.documentElement.querySelector(mediaType);
           if (mediaElement && !isExecuted) {
             isExecuted = true;
             clearInterval(intervalId);
+            // 平台有时会在视频还没播完时就提前把任务点画成完成态；
+            // 必须等媒体真正播到结尾附近才认，避免停在 6:52/7:25 就被跳到下一章。
+            const mediaHasReachedEnd = () => {
+              try {
+                if (mediaElement.ended) return true;
+                const duration = Number(mediaElement.duration);
+                const current = Number(mediaElement.currentTime);
+                return Number.isFinite(duration) && duration > 0 && Number.isFinite(current) && current >= duration - 0.75;
+              } catch (_) {
+                return false;
+              }
+            };
+            let earlyFinishedNoted = false;
             // 播完刷新回来：复查任务点是否已画上完成态
             let afterConfirmReload = false;
             try {
@@ -15656,6 +15999,18 @@ const MAX_RECORDS = 200;
               }
               log.insertLog(`${mediaType}刷新后等待${JOB_CONFIRM_RELOAD_TIMEOUT}秒仍未标记完成（${mediaProgressText(mediaElement)}），将重新播放`, "warning");
             }
+            if (mediaType === "video") {
+              const probed = probeVideoRateControl();
+              if (probed === "disabled") isRateDisabled = true;
+              else if (probed === "unknown") rateProbePending = true;
+            }
+            const initialRateNow = isRateDisabled || rateProbePending ? 1 : initialUserRate;
+            log.insertLog(`发现一个${mediaType}，开始播放，倍速 ${initialRateNow}x`);
+            if (isRateDisabled && initialUserRate > 1) {
+              log.insertLog(
+                "视频禁止倍速，已临时调整为1倍速，强制倍速会导致任务点无法完成。"
+              );
+            }
             await waitForCxFaceRecognition({
               log,
               setting,
@@ -15667,18 +16022,53 @@ const MAX_RECORDS = 200;
             mediaElement.__xsRateRestricted = isRateDisabled;
             mediaElement.__xsFinishingAtNormalRate = false;
             if (mediaType === "video") {
-              quizHandlerId = setupVideoQuizHandler(iframeDocument);
+              setupVideoQuizHandler(iframeDocument);
             }
             const applyPlaybackRate = (rate) => {
               delete mediaElement.playbackRate;
               hookVedio(mediaElement, rate);
             };
+            const getDesiredRate = () => {
+              if (isSpeedRestored || isRateDisabled || rateProbePending) return 1;
+              const raw = Number(setting.config.basicConfig.videoPlayrate.value);
+              return Number.isFinite(raw) && raw >= 0.5 && raw <= 16 ? raw : 1;
+            };
+            const applyCurrentRate = () => {
+              if (mediaType === "video") {
+                if (rateProbePending) {
+                  const probed = probeVideoRateControl();
+                  if (probed !== "unknown") {
+                    rateProbePending = false;
+                    isRateDisabled = probed === "disabled";
+                    if (isRateDisabled && initialUserRate > 1) {
+                      log.insertLog("视频禁止倍速，已临时调整为1倍速，强制倍速会导致任务点无法完成。");
+                    }
+                  }
+                } else {
+                  isRateDisabled = isVideoPlaybackRateDisabled(iframeDocument);
+                }
+              }
+              const duration = Number(mediaElement.duration);
+              const current = Number(mediaElement.currentTime);
+              const nearEnd = Number.isFinite(duration) && duration > 0 && Number.isFinite(current) && duration - current < 10;
+              if (!isSpeedRestored && getDesiredRate() > 1 && nearEnd) {
+                isSpeedRestored = true;
+                mediaElement.__xsFinishingAtNormalRate = true;
+              }
+              mediaElement.__xsRateRestricted = isRateDisabled;
+              applyPlaybackRate(getDesiredRate());
+            };
             const tryPlay = () => {
               var _a, _b;
               mediaElement.muted = true;
-              (_b = (_a = mediaElement.play()) == null ? void 0 : _a.catch) == null ? void 0 : _b.call(_a, (error) => {
-                console.warn("[cx] 起播失败，稍后重试。", error);
-              });
+              const played = mediaElement.play();
+              if (played && typeof played.then === "function") {
+                return played.then(() => true).catch((error) => {
+                  console.warn("[cx] 起播失败，稍后重试。", error);
+                  return false;
+                });
+              }
+              return Promise.resolve(!mediaElement.paused);
             };
             const resumePlayback = async () => {
               if (hasPlaybackEnded || isResolved || isResuming || mediaElement.ended) return;
@@ -15703,11 +16093,56 @@ const MAX_RECORDS = 200;
             };
             const playingHandler = () => {
               pausedChecks = 0;
-              applyPlaybackRate(isSpeedRestored ? 1 : finalRate);
+              mediaStalledAt = Date.now();
+              try { mediaLastTime = Number(mediaElement.currentTime) || 0; } catch (_) {}
+              // 每次恢复播放都重新读取设置：中途改倍速后不能再用启动时的旧值覆盖
+              applyCurrentRate();
+            };
+            const onMediaError = () => {
+              if (hasPlaybackEnded || isResolved) return;
+              mediaErrorCount += 1;
+              const detail = `${mediaProgressText(mediaElement)}，${mediaErrorDetail(mediaElement)}`;
+              if (!mediaReloadTried) {
+                mediaReloadTried = true;
+                mediaStalledAt = Date.now();
+                log.insertLog(`${mediaType}资源加载出错（${detail}），正在重新加载一次播放器`, "warning", 4);
+                try { mediaElement.preload = "auto"; } catch (_) {}
+                try { mediaElement.load(); } catch (_) {}
+                resumePlayback();
+                return;
+              }
+              log.insertLog(`${mediaType}资源加载失败（${detail}），已停止等待，请手动检查本节${mediaType === "video" ? "视频" : "音频"}或刷新页面`, "warning", 8);
+              try { mediaElement.pause(); } catch (_) {}
+              finishTask(TASK_RESULT.unconfirmed);
             };
             mediaElement.addEventListener("playing", playingHandler);
             mediaElement.addEventListener("pause", resumePlayback);
+            mediaElement.addEventListener("error", onMediaError);
             watchdogId = setInterval(() => {
+              if (!iframe.isConnected || iframe.contentDocument !== iframeDocument) { finishTask(TASK_RESULT.unconfirmed); return; }
+              if (mediaElement.ended && !hasPlaybackEnded && !isResolved) { void onMediaEnded(); return; }
+              const nowWatch = Date.now();
+              const curTime = Number(mediaElement.currentTime) || 0;
+              if (Math.abs(curTime - mediaLastTime) > 0.2 || (!mediaElement.paused && mediaElement.readyState >= 2)) {
+                mediaLastTime = curTime;
+                mediaStalledAt = nowWatch;
+              }
+              if (!mediaElement.ended && !hasPlaybackEnded && !isResolved && nowWatch - mediaStalledAt > 90e3) {
+                const detail = `${mediaProgressText(mediaElement)}，${mediaErrorDetail(mediaElement)}`;
+                if (!mediaReloadTried && curTime < 1) {
+                  mediaReloadTried = true;
+                  mediaStalledAt = nowWatch;
+                  log.insertLog(`${mediaType}长时间没有开始播放（${detail}），重新加载一次播放器`, "warning", 4);
+                  try { mediaElement.preload = "auto"; } catch (_) {}
+                  try { mediaElement.load(); } catch (_) {}
+                  resumePlayback();
+                  return;
+                }
+                log.insertLog(`${mediaType}长时间没有播放进度（${detail}），已停止等待，请手动检查本节${mediaType === "video" ? "视频" : "音频"}或刷新页面`, "warning", 8);
+                try { mediaElement.pause(); } catch (_) {}
+                finishTask(TASK_RESULT.unconfirmed);
+                return;
+              }
               if (!mediaElement.paused || hasPlaybackEnded || isResolved) return;
               pausedChecks += 1;
               if (pausedChecks === PLAY_FAIL_HINT_THRESHOLD) {
@@ -15720,25 +16155,33 @@ const MAX_RECORDS = 200;
               resumePlayback();
             }, PLAYBACK_WATCHDOG_INTERVAL * 1e3);
             const timeUpdateHandler = () => {
-              if (!isSpeedRestored && mediaElement.duration - mediaElement.currentTime < 10) {
+              try {
+                const nowT = Date.now();
+                const curT = Number(mediaElement.currentTime) || 0;
+                if (Math.abs(curT - mediaLastTime) > 0.2) {
+                  mediaLastTime = curT;
+                  mediaStalledAt = nowT;
+                }
+              } catch (_) {}
+              if (isSpeedRestored) return;
+              const duration = Number(mediaElement.duration);
+              const current = Number(mediaElement.currentTime);
+              if (Number.isFinite(duration) && duration > 0 && Number.isFinite(current) && duration - current < 10 && getDesiredRate() > 1) {
                 isSpeedRestored = true;
                 mediaElement.__xsFinishingAtNormalRate = true;
                 applyPlaybackRate(1);
               }
             };
-            if (finalRate > 1) {
-              mediaElement.addEventListener("timeupdate", timeUpdateHandler);
-            }
+            // 启动时是 1 倍速、中途调到大于 1 倍也要在最后 10 秒恢复原速
+            mediaElement.addEventListener("timeupdate", timeUpdateHandler);
             const cleanup = () => {
               markAutoPlaying(false);
               if (stopRecovery) { stopRecovery(); stopRecovery = null; }
+              mediaElement.removeEventListener("ended", onMediaEnded);
               mediaElement.removeEventListener("playing", playingHandler);
               mediaElement.removeEventListener("pause", resumePlayback);
+              mediaElement.removeEventListener("error", onMediaError);
               mediaElement.removeEventListener("timeupdate", timeUpdateHandler);
-              if (quizHandlerId) {
-                clearInterval(quizHandlerId);
-                quizHandlerId = null;
-              }
               if (watchdogId) {
                 clearInterval(watchdogId);
                 watchdogId = null;
@@ -15771,7 +16214,7 @@ const MAX_RECORDS = 200;
               }, 300);
               return true;
             };
-            mediaElement.addEventListener("ended", async () => {
+            const onMediaEnded = async () => {
               if (isResolved || hasPlaybackEnded) return;
               hasPlaybackEnded = true;
               if (!taskContainer) {
@@ -15796,6 +16239,7 @@ const MAX_RECORDS = 200;
               let jobReportConfirmed = false;
               reportPromise.then((value) => { jobReportConfirmed = !!value; }).catch(() => {});
               const confirmed = await confirmJobFinished(taskContainer, reportPromise, JOB_CONFIRM_TIMEOUT);
+              if (!iframe.isConnected || iframe.contentDocument !== iframeDocument) { finishTask(TASK_RESULT.unconfirmed); return; }
               if (isResolved) return;
               if (confirmed || isJobFinished()) {
                 log.insertLog(`${mediaType}任务点已完成，停止播放`);
@@ -15812,10 +16256,19 @@ const MAX_RECORDS = 200;
                 try { mediaElement.pause(); } catch (_) {}
                 finishTask(TASK_RESULT.unconfirmed);
               }
-            });
+            };
+            mediaElement.addEventListener("ended", onMediaEnded);
+            if (mediaElement.ended) { void onMediaEnded(); return; }
             if (taskContainer) {
               observer = new MutationObserver(() => {
-                if (cxJobBoxFinished(taskContainer)) {
+                if (cxJobBoxFinished(taskContainer) && !mediaHasReachedEnd()) {
+                  if (!earlyFinishedNoted) {
+                    earlyFinishedNoted = true;
+                    log.insertLog(`${mediaType}还没播放完，平台已提前标记任务点完成，继续播到结尾再切换`, "warning");
+                  }
+                  return;
+                }
+                if (cxJobBoxFinished(taskContainer) && mediaHasReachedEnd()) {
                   log.insertLog(`${mediaType}任务点已完成，停止播放`);
                   try { mediaElement.pause(); } catch (_) {}
                   finishTask();
@@ -15826,7 +16279,7 @@ const MAX_RECORDS = 200;
                 attributeFilter: ["class", "aria-label"],
                 subtree: true
               });
-              if (isJobFinished()) {
+              if (isJobFinished() && mediaHasReachedEnd()) {
                 log.insertLog(`${mediaType}任务点已完成，停止播放`);
                 try { mediaElement.pause(); } catch (_) {}
                 finishTask();
@@ -15838,7 +16291,7 @@ const MAX_RECORDS = 200;
                 recover: resumePlayback,
                 checkComplete: () => {
                   if (isResolved) return true;
-                  if (isJobFinished()) {
+                  if (isJobFinished() && mediaHasReachedEnd()) {
                     try { mediaElement.pause(); } catch (_) {}
                     finishTask();
                     return true;
@@ -15847,10 +16300,16 @@ const MAX_RECORDS = 200;
                 },
                 onError: e => log.insertLog("后台恢复播放失败，将继续重试：" + e.message, "warning")
               });
-              applyPlaybackRate(finalRate);
+              applyCurrentRate();
               markAutoPlaying(true);
-              tryPlay();
-              log.insertLog(`播放成功，当前实际播放倍速为${mediaElement.playbackRate || finalRate}x.`);
+              tryPlay().then((ok) => {
+                if (isResolved) return;
+                if (ok) {
+                  log.insertLog(`播放成功，当前实际播放倍速为${mediaElement.playbackRate || getDesiredRate()}x.`);
+                } else {
+                  log.insertLog(`${mediaType}自动起播暂未成功，稍后会自动重试`, "warning", 4);
+                }
+              });
             }
           }
         }, 2500);
@@ -15956,7 +16415,7 @@ const MAX_RECORDS = 200;
           }
         };
         let waited = 0;
-        while (waited < 3 * 60 * 60 * 1000) {
+        while (waited < 3 * 60 * 60) {
           const parentEl = cxJobBoxOf(iframe);
           if (cxJobBoxFinished(parentEl)) {
             log.insertLog("直播任务已完成，自动继续", "success", 4);
@@ -15975,7 +16434,7 @@ const MAX_RECORDS = 200;
           await sleep(30);
           waited += 30;
           if (waited % 600 === 0) {
-            log.insertLog(`直播挂机中，已等待 ${Math.round(waited / 60000)} 分钟（进度${pct === null ? "未知" : pct + "%"}），请保持回放页在前台播放`, "warning", 4);
+            log.insertLog(`直播挂机中，已等待 ${Math.round(waited / 60)} 分钟（进度${pct === null ? "未知" : pct + "%"}），请保持回放页在前台播放`, "warning", 4);
           }
         }
         log.insertLog("直播任务超时未完成，请手动检查", "warning", 4);
@@ -15988,7 +16447,7 @@ const MAX_RECORDS = 200;
     // 同一任务点的处理结果按地址+任务点缓存：多条任务链/iframe 重新加载时复用同一次处理，
     // 不再出现 4 个实例同秒解析、作答、提交同一份测验，导致答案互相覆盖、只答一部分、多次提交触发人机验证。
     const cxTaskPromises = /* @__PURE__ */ new Map();
-    const cxTaskDone = /* @__PURE__ */ new Map();
+    const cxTaskDone = /* @__PURE__ */ new WeakMap();
     const cxTaskKeyOf = (iframe) => {
       try {
         const src = String(iframe.getAttribute("src") || iframe.src || "");
@@ -15997,10 +16456,24 @@ const MAX_RECORDS = 200;
           const url = new URL(src, location.href);
           norm = url.host + url.pathname + url.search;
         } catch (_) {}
+        const identity = cxTaskIdentityOf(iframe);
         const box = cxJobBoxOf(iframe);
-        const jobId = box ? String(box.id || box.getAttribute("data") || "") : "";
-        const frameId = jobId ? "" : String(iframe.id || "");
-        return norm + "|" + jobId + "|" + frameId;
+        const jobId = identity || (box ? String(box.id || box.getAttribute("data") || "") : "");
+        let frameId = jobId ? "" : String(iframe.id || "");
+        if (!identity) {
+          try {
+            const doc = iframe.ownerDocument || document;
+            const sameSrcFrames = Array.from(doc.querySelectorAll("iframe")).filter((f) => {
+              try {
+                const fs = String(f.getAttribute("src") || f.src || "");
+                const fu = new URL(fs, location.href);
+                return fu.host + fu.pathname + fu.search === norm;
+              } catch (_) { return false; }
+            });
+            if (sameSrcFrames.length > 1) frameId = "idx:" + sameSrcFrames.indexOf(iframe);
+          } catch (_) {}
+        }
+        return norm + "|" + jobId + "|" + (frameId || "");
       } catch (_) {
         return "";
       }
@@ -16009,23 +16482,23 @@ const MAX_RECORDS = 200;
     const warnedCxIframeSrcs = new Set();
     const processIframe = (iframe) => {
       const cached = inFlightTasks.get(iframe);
-      if (cached && cached.src === iframe.src && iframe.isConnected) {
+      if (cached && cached.src === iframe.src && iframe.isConnected && cached.doc === iframe.contentDocument) {
         return cached.task;
       }
       const key = cxTaskKeyOf(iframe);
       const now = Date.now();
       if (key) {
         const pending = cxTaskPromises.get(key);
-        if (pending && pending.src === iframe.src) return pending.task;
-        const done = cxTaskDone.get(key);
-        if (done && done.src === iframe.src && now - done.at < 10 * 60e3) {
+        if (pending && pending.src === iframe.src && pending.frame === iframe && pending.doc === iframe.contentDocument && iframe.isConnected) return pending.task;
+        const done = cxTaskDone.get(iframe);
+        if (done && done.key === key && iframe.isConnected && done.doc === iframe.contentDocument && done.src === iframe.src && !cxJobBoxUnfinished(cxJobBoxOf(iframe)) && now - done.at < 10 * 60e3) {
           return Promise.resolve(done.result);
         }
       }
+      const originalDoc = iframe.contentDocument, originalSrc = iframe.src;
       const task = runIframeTask(iframe).then((result) => {
-        if (key && (result === TASK_RESULT.finished || result === TASK_RESULT.skipped)) {
-          cxTaskDone.set(key, { src: iframe.src, result, at: Date.now() });
-          if (cxTaskDone.size > 100) cxTaskDone.delete(cxTaskDone.keys().next().value);
+        if (key && iframe.isConnected && originalDoc === iframe.contentDocument && !cxJobBoxUnfinished(cxJobBoxOf(iframe)) && originalSrc === iframe.src && result === TASK_RESULT.finished) {
+          cxTaskDone.set(iframe, { key, doc: originalDoc, src: originalSrc, result, at: Date.now() });
         }
         return result;
       }).finally(() => {
@@ -16038,8 +16511,8 @@ const MAX_RECORDS = 200;
           if (cur && cur.task === task) cxTaskPromises.delete(key);
         }
       });
-      inFlightTasks.set(iframe, { src: iframe.src, task });
-      if (key) cxTaskPromises.set(key, { src: iframe.src, task });
+      inFlightTasks.set(iframe, { src: iframe.src, frame: iframe, doc: originalDoc, task });
+      if (key) cxTaskPromises.set(key, { src: iframe.src, frame: iframe, doc: originalDoc, task });
       return task;
     };
     // 平台会在等待加载期间重新挂载/导航任务点 iframe：旧元素上的 contentDocument 会变成 null，
@@ -16131,7 +16604,9 @@ const MAX_RECORDS = 200;
         return workResult && workResult.done === false ? TASK_RESULT.unconfirmed : TASK_RESULT.finished;
       }
       const ansJobIcon = taskBox == null ? void 0 : taskBox.querySelector(".ans-job-icon");
-      if (ansJobIcon) {
+      // 部分旧课程先挂载播放器，之后才显示图标；仍由原流程核对平台完成状态。
+      const mediaBox = taskBox?.classList?.contains("ans-job") && /modules\/(video|audio)/.test(iframeSrc) && iframeDocument.querySelector("video, audio");
+      if (ansJobIcon || mediaBox) {
         if (iframeSrc.includes("video")) {
           return await processMedia("video", iframeDocument, iframe) || TASK_RESULT.finished;
         }
@@ -16149,7 +16624,7 @@ const MAX_RECORDS = 200;
     };
     init();
     setupFaceRecognitionWatcher();
-    processIframeTask();
+    cxWhenLeader(() => processIframeTask());
     setupInterceptor();
   };
   const cxLiveReplayLogic = () => {
@@ -16234,7 +16709,7 @@ const MAX_RECORDS = 200;
     const accuracy = await new QuestionHandler$1("zy").init();
     questionStore.accuracy = accuracy;
     log.insertLog(
-      `答题完毕,正确率为${accuracy}%,详情请前往<span class='module'>答题</span>模块查看..`
+      `答题完毕，已填写比例为${accuracy}%，详情请前往<span class='module'>答题</span>模块查看..`
     );
     await submitCxHomework(log, setting, accuracy, typeof unsafeWindow !== "undefined" ? unsafeWindow : window);
   };
@@ -16273,7 +16748,7 @@ const MAX_RECORDS = 200;
   const submitCxExam = async (log, setting) => {
     if (!setting.config.examConfig.autoSubmit.value) {
       log.insertLog(
-        settingJumpHtml("examConfig.autoSubmit", "自动交卷未开启，答案已暂存；", "去开启自动交卷"),
+        settingJumpHtml("examConfig.autoSubmit", "自动交卷未开启，未自动交卷；答案已填入页面，请自行检查并提交；", "去开启自动交卷"),
         "warning",
         4
       );
@@ -16576,6 +17051,8 @@ const MAX_RECORDS = 200;
           // 否则它会拿着旧题目继续往新页面上点。
           const routeKey = () => String((this._window || window).location.href);
           const startRouteKey = routeKey();
+          const active = () => this.setting.config.basicConfig.autoAnswer.value && routeKey() === startRouteKey;
+          registerQuestionFillHook(this);
           const pageStartIndex = pagedMode ? this.zhsPageStartIndex(this.questions) : 0;
           if (pageStartIndex > 0) {
             this.log.insertLog(`页面当前停在第${pageStartIndex + 1}题，从这道题开始答，不从头重答`);
@@ -16593,8 +17070,8 @@ const MAX_RECORDS = 200;
             return zhsLoginFailStreak;
           };
           for (let index = pageStartIndex; index < this.questions.length; index++) {
-            if (routeKey() !== startRouteKey) {
-              this.log.insertLog("页面已切换，停止上一份作业的答题", "warning");
+            if (!active()) {
+              this.log.insertLog("已关闭自动答题或页面已切换，停止本轮答题", "warning");
               break;
             }
             // 平台偶尔会自己往前跳题（保存后自动下一题、刷新回来停在中途），
@@ -16619,19 +17096,23 @@ const MAX_RECORDS = 200;
                 }
               }
             }
-            const question = this.questions[index];
+            if (!active()) break;
+            const question = vue.shallowReactive(this.questions[index]);
             // 1 基：停在这一题等待人工选相似题时，这一题的候选要显示在面板里，
             // 否则点题号没有对应 DOM，会把面板渲染打断（2026-12-12 用户 ngm）。
             this.questionStore.currentQuestionIndex = index + 1;
+            question.answer = searchingAnswer();
             let handled = false;
             if (mode !== "ai") {
               const answerData = mode === "questionBank" ? await getQuestionBankAnswer(question) : await getAccurateAnswer(question);
               if (noteZhsLoginState(answerData) >= 3) {
                 this.log.insertLog("连续多题提示登录态失效，已停止自动答题；请重新登录用户中心后再试", "warning");
+                question.answer = { code: -1, answer: [], msg: "本轮已停止" };
                 break;
               }
-              if (routeKey() !== startRouteKey) {
-                this.log.insertLog("页面已切换，停止上一份作业的答题", "warning");
+              if (!active()) {
+                this.log.insertLog("已关闭自动答题或页面已切换，停止本轮答题", "warning");
+                question.answer = { code: -1, answer: [], msg: "本轮已停止" };
                 break;
               }
               if (answerData.code === 1) {
@@ -16643,21 +17124,18 @@ const MAX_RECORDS = 200;
                     continue;
                   }
                   this.log.insertLog(`第${index + 1}题有${answerData.data.candidates.length}道相似题，已暂停，等待你选择后继续…`, "warning", 8);
-                  const picked = await waitForManualPick(index);
+                  const picked = await waitForManualPick(index, active);
+                  if (!active()) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
                   if (!picked) {
                     this.log.insertLog(`第${index + 1}题等待选择超时，已跳过（本轮不自动提交）`, "warning", 6);
                     continue;
                   }
-                  question.answer = Object.assign({}, question.answer, { code: 1, answer: picked });
+                  question.answer = { ...picked };
+                  this.correctNum += 1;
                   this.log.insertLog(`第${index + 1}题已按你的选择填入，继续答题`, void 0, 4);
                   continue;
                 }
-                question.answer = {
-                  code: 1,
-                  answer: answerData.data.answer,
-                  src: answerData.data.src,
-                  model: answerData.data.model || ""
-                };
+                question.answer = { ...panelAnswer(answerData.data), filling: true };
                 this.setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
                 saveAnswerRecord({
                   question,
@@ -16667,10 +17145,11 @@ const MAX_RECORDS = 200;
                 });
                 const errorStatus = !(await this.fillQuestion(question, index));
                 if (errorStatus) {
-                  question.answer.code = 0;
+                  question.answer = { ...question.answer, code: 0, filling: false };
                   question.answer.msg = describeFillReason(question.__xsFillReason) || "答案拿到了但没点上去";
                   reportFillFail(question);
                 } else {
+                  question.answer = { ...question.answer, filling: false };
                   this.correctNum += 1;
                   handled = true;
                 }
@@ -16693,7 +17172,8 @@ const MAX_RECORDS = 200;
                 else if ((question.element && question.element.querySelector && question.element.querySelector("input[type='radio'], [role='radio']")) || (question.optionsText || []).length >= 2) question.type = "单选题";
               }
             }
-            if (!handled) {
+            if (!active()) break;
+            if (!handled && mode !== "questionBank") {
               if (this.AI_ALLOW_QUESTION_TYPE.includes(question.type)) {
                 const aiQuestion = {
                   ...question,
@@ -16702,32 +17182,30 @@ const MAX_RECORDS = 200;
                 const aiAnswerData = await getAIAnswer(aiQuestion);
                 if (noteZhsLoginState(aiAnswerData) >= 3) {
                   this.log.insertLog("连续多题提示登录态失效，已停止自动答题；请重新登录用户中心后再试", "warning");
+                  question.answer = { code: -1, answer: [], msg: "本轮已停止" };
                   break;
                 }
-                if (routeKey() !== startRouteKey) {
-                  this.log.insertLog("页面已切换，停止上一份作业的答题", "warning");
+                if (!active()) {
+                  this.log.insertLog("已关闭自动答题或页面已切换，停止本轮答题", "warning");
+                  question.answer = { code: -1, answer: [], msg: "本轮已停止" };
                   break;
                 }
                 if (aiAnswerData.code === 1) {
-                  question.answer = {
-                    code: 2,
-                    answer: aiAnswerData.data.answer,
-                    src: aiAnswerData.data.src || "ai",
-                    model: aiAnswerData.data.model || ""
-                  };
+                  question.answer = { ...panelAnswer(aiAnswerData.data, aiAnswerData.data.answer, "ai"), filling: true };
                   this.setting.userInfo.remainCount = formatLocalRemainCount(aiAnswerData.data.remainCount);
                   saveAnswerRecord({
                     question,
                     answer: aiAnswerData.data.answer,
-                    source: "ai",
+                    source: question.answer.src,
                     model: aiAnswerData.data.model || ""
                   });
                   const errorStatus = !(await this.fillQuestion(question, index));
                   if (errorStatus) {
-                    question.answer.code = 0;
+                    question.answer = { ...question.answer, code: 0, filling: false };
                     question.answer.msg = describeFillReason(question.__xsFillReason) || "答案拿到了但没点上去";
                     reportFillFail(question);
                   } else {
+                    question.answer = { ...question.answer, filling: false };
                     this.correctNum += 1;
                   }
                 } else if (!(question.answer && question.answer.code === 0 && Array.isArray(question.answer.answer) && question.answer.answer.length)) {
@@ -16805,6 +17283,7 @@ const MAX_RECORDS = 200;
             // 页面上的题和接口题对不上（question_mismatch）时先别翻页：翻页会和接口
             // 一起往前挪，错位永远对不齐（2026-12-01 智慧树考试页 22 条上报，每道题都在错位上翻页）。
             // 留在当前题，继续用下一道接口题去匹配同一屏的题，错位能自己对齐。
+            if (!active()) break;
             const holdForMismatch = pagedMode && question.__xsFillReason === "question_mismatch";
             if (this.type == "zy" && holdForMismatch) {
               if (!this.__zsMismatchLogged) {
@@ -18976,9 +19455,11 @@ const MAX_RECORDS = 200;
     log.insertLog("进入作业页面，脚本开始工作中..");
     questionStore.accuracy = -1;
     const handleFetchHook = async () => {
+      if (!useSettingStore().config.basicConfig.autoAnswer.value) return;
       const accuracy = await new QuestionHandler2("zy").init();
+      if (!useSettingStore().config.basicConfig.autoAnswer.value) return;
       questionStore.accuracy = accuracy;
-      log.insertLog(`答题完毕,正确率为${accuracy}%,详情请前往<span class='module'>答题</span>模块查看..`);
+      log.insertLog(`答题完毕，已填写比例为${accuracy}%，详情请前往<span class='module'>答题</span>模块查看..`);
     };
     ["doHomework", "doExam"].forEach((type) => {
       fetchHook(type, () => handleFetchHook());
@@ -19098,6 +19579,26 @@ const MAX_RECORDS = 200;
     let videoEl = null;
     let pollIntervalId = null;
     let isAnsweringQuiz = false;
+    let stopped = false;
+    let nextTaskBusy = false;
+    let lastAdvanceAt = 0;
+    let lastAutoChangeWarnKey = "";
+    let chapterStartTimer = null;
+    let videoListeners = null;
+    let stopAutoChangeWatch = null;
+    const timers = new Set();
+    const later = (fn, ms) => {
+      const id = setTimeout(() => {
+        timers.delete(id);
+        if (!stopped) fn();
+      }, ms);
+      timers.add(id);
+      return id;
+    };
+    const clearTimers = () => {
+      timers.forEach((id) => clearTimeout(id));
+      timers.clear();
+    };
     const injectQuizHelper = () => {
       const script = document.createElement("script");
       script.textContent = `
@@ -19167,6 +19668,11 @@ const MAX_RECORDS = 200;
       return new Promise((resolve, reject) => {
         const startTime = Date.now();
         const check = setInterval(() => {
+          if (stopped) {
+            clearInterval(check);
+            reject(new Error("__xs_stopped__"));
+            return;
+          }
           const video = document.querySelector("video");
           if (video) {
             clearInterval(check);
@@ -19178,6 +19684,7 @@ const MAX_RECORDS = 200;
             reject(new Error("等待视频元素超时"));
           }
         }, 500);
+        timers.add(check);
       });
     };
     const clickEl = (el) => {
@@ -19196,42 +19703,81 @@ const MAX_RECORDS = 200;
       return num ? `${num} ${title}` : title;
     };
     const playVideo = () => {
+      if (stopped || !setting.config.basicConfig.assistVideo.value) return;
       clearOverlays();
       videoEl = document.querySelector("#vjs_container_html5_api");
       if (!videoEl) return;
+      // 切章时播放器可能已在播放，不一定会再触发 play。每次接手都先应用当前设置。
+      const rate = Number(setting.config.basicConfig.videoPlayrate.value);
+      hookVedio(videoEl, Number.isFinite(rate) && rate >= 1 && rate <= 16 ? rate : 1);
       videoEl.muted = true;
       videoEl.play().catch(() => {
       });
     };
+    const unbindVideoListeners = () => {
+      const bound = videoListeners;
+      videoListeners = null;
+      if (!bound || !bound.video) return;
+      try {
+        bound.video.removeEventListener("playing", bound.onPlaying);
+        bound.video.removeEventListener("pause", bound.onPause);
+        bound.video.removeEventListener("ended", bound.onEnded);
+        bound.video.removeEventListener("playing", bound.logPlayback);
+      } catch (_) {}
+    };
     const startVideo = () => {
+      if (stopped) return;
       playVideo();
       if (!videoEl) return;
-      videoEl.addEventListener("play", () => {
-        const title = getCurrentChapterTitle();
-        log.insertLog(`${title} - 视频开始播放`);
-        hookVedio(videoEl, 1.5);
-        log.insertLog(`已设置播放倍速: 1.5x`);
-      }, { once: true });
-      videoEl.addEventListener("playing", () => {
+      const video = videoEl;
+      unbindVideoListeners();
+      let playbackLogged = false;
+      const logPlayback = () => {
+        if (stopped || video !== videoEl || playbackLogged) return;
+        playbackLogged = true;
+        log.insertLog(`${getCurrentChapterTitle()} - 视频开始播放`);
+        const actual = video.playbackRate;
+        if (Math.abs(actual - Number(setting.config.basicConfig.videoPlayrate.value)) < 0.01) {
+          log.insertLog(`已设置播放倍速: ${actual}x`);
+        } else {
+          log.insertLog(`未能按设置播放，当前实际倍速为 ${actual}x`, "warning");
+        }
+      };
+      const onPlaying = () => {
+        if (stopped) return;
         clearOverlays();
-      });
-      videoEl.addEventListener("pause", () => {
-        if (videoEl.ended || isAnsweringQuiz) return;
+      };
+      const onPause = () => {
+        if (stopped || video.ended || isAnsweringQuiz) return;
         const dialog = document.querySelector("#playTopic-dialog");
         if (!dialog) {
           log.insertLog("视频被暂停，将在下次轮询中恢复..");
         }
-      });
-      videoEl.addEventListener("ended", () => {
+      };
+      const onEnded = () => {
+        if (stopped) return;
         log.insertLog("当前视频播放完毕");
-        nextTask();
-      });
+        const chapter = document.querySelector(".video.current_play");
+        const remaining = 8000 - (Date.now() - lastAdvanceAt);
+        if (remaining > 0 && chapter && setting.config.basicConfig.autoChangeChapter.value) {
+          later(() => {
+            if (chapter === document.querySelector(".video.current_play") && video.isConnected && video.ended && videoListeners?.video === video) nextTask();
+          }, remaining + 50);
+        } else nextTask();
+      };
+      video.addEventListener("playing", logPlayback, { once: true });
+      video.addEventListener("playing", onPlaying);
+      video.addEventListener("pause", onPause);
+      video.addEventListener("ended", onEnded, { once: true });
+      videoListeners = { video, logPlayback, onPlaying, onPause, onEnded };
+      if (!video.paused && video.readyState >= 3) logPlayback();
     };
     const handlePopupQuiz = async () => {
       var _a;
-      if (isAnsweringQuiz) return;
+      if (stopped || isAnsweringQuiz) return;
       isAnsweringQuiz = true;
       await sleep(1);
+      if (stopped) { isAnsweringQuiz = false; return; }
       const dialog = document.querySelector("#playTopic-dialog");
       if (!dialog) {
         isAnsweringQuiz = false;
@@ -19256,17 +19802,18 @@ const MAX_RECORDS = 200;
       log.insertLog("检测到弹题测验，尝试自动作答..");
       // 弹题前可能弹验证码，等用户过验证再继续，别硬点
       const captchaPassed = await zhsWaitForYidun(log);
-      if (!captchaPassed) {
+      if (!captchaPassed || stopped) {
         isAnsweringQuiz = false;
         return;
       }
       return new Promise((resolve) => {
         const timeout = setTimeout(() => {
           window.removeEventListener("message", handler);
+          if (stopped) { resolve(); return; }
           log.insertLog("弹题自动作答超时，关闭弹窗..", "warning");
           closeQuizDialog();
           isAnsweringQuiz = false;
-          setTimeout(playVideo, 1e3);
+          later(playVideo, 1e3);
           resolve();
         }, 2e4);
         const handler = async (e) => {
@@ -19274,6 +19821,7 @@ const MAX_RECORDS = 200;
           if (((_a2 = e.data) == null ? void 0 : _a2.type) !== "ABC_ZHS_QUIZ_RESULT") return;
           clearTimeout(timeout);
           window.removeEventListener("message", handler);
+          if (stopped) { isAnsweringQuiz = false; resolve(); return; }
           if (e.data.success) {
             const answeredCount = e.data.questions != null ? e.data.questions : e.data.count;
             log.insertLog(`弹题已自动作答完成（${answeredCount}题），继续播放视频`);
@@ -19287,7 +19835,7 @@ const MAX_RECORDS = 200;
             if (!domHandled) closeQuizDialog();
           }
           isAnsweringQuiz = false;
-          setTimeout(playVideo, 1e3);
+          later(playVideo, 1e3);
           resolve();
         };
         window.addEventListener("message", handler);
@@ -19316,7 +19864,7 @@ const MAX_RECORDS = 200;
         if ((btn == null ? void 0 : btn.textContent) === "我知道了") {
           clickEl(btn);
           log.insertLog("已关闭「温馨提示」弹窗");
-          setTimeout(playVideo, 500);
+          later(playVideo, 500);
           return;
         }
       }
@@ -19329,33 +19877,51 @@ const MAX_RECORDS = 200;
       const currentChapter = document.querySelector("li.video.current_play");
       if (!currentChapter || allChapters.length === 0) return null;
       const currentIndex = allChapters.indexOf(currentChapter);
-      const ordered = [
-        ...allChapters.slice(currentIndex + 1),
-        ...allChapters.slice(0, currentIndex)
-      ];
-      return ordered.find((el) => !isChapterCompleted(el));
+      if (currentIndex < 0) return null;
+      const skipFinished = !!(setting.config.basicConfig.skipFinishedChapter && setting.config.basicConfig.skipFinishedChapter.value);
+      if (skipFinished) {
+        const ordered = [
+          ...allChapters.slice(currentIndex + 1),
+          ...allChapters.slice(0, currentIndex)
+        ];
+        return ordered.find((el) => !isChapterCompleted(el)) || null;
+      }
+      // 关闭「跳过已完成章节」：只按目录顺序往后播放（已完成的也照常重看），到最后一节就停，不回头循环
+      return allChapters[currentIndex + 1] || null;
     };
     const nextTask = async () => {
       var _a;
+      if (stopped || nextTaskBusy) return;
+      if (!setting.config.basicConfig.assistVideo.value) return;
       if (!setting.config.basicConfig.autoChangeChapter.value) {
-        log.insertLog(
-          settingJumpHtml("basicConfig.autoChangeChapter", "自动切换章节未开启；如需继续，", "点这里开启「自动切换章节」"),
-          "warning"
-        );
+        const warnKey = (document.querySelector("li.video.current_play") ? getChapterLabel(document.querySelector("li.video.current_play")) : "") + "|off";
+        if (lastAutoChangeWarnKey !== warnKey) {
+          lastAutoChangeWarnKey = warnKey;
+          log.insertLog(
+            settingJumpHtml("basicConfig.autoChangeChapter", "自动切换章节未开启；如需继续，", "点这里开启「自动切换章节」"),
+            "warning"
+          );
+        }
         return;
       }
+      const now = Date.now();
+      if (now - lastAdvanceAt < 8000) return;
       const currentTitle = ((_a = document.querySelector("li.video.current_play .catalogue_title")) == null ? void 0 : _a.innerText) || "当前章节";
-      log.insertLog(`「${currentTitle}」已完成`);
       const next = findNextChapter();
       if (next) {
+        nextTaskBusy = true;
+        lastAdvanceAt = now;
         const nextLabel = getChapterLabel(next);
-        log.insertLog(`跳转到: ${nextLabel}`);
+        log.insertLog(`「${currentTitle}」已播放完毕，跳转到: ${nextLabel}`);
         clickEl(next);
         await sleep(5);
+        if (stopped) return;
+        nextTaskBusy = false;
         initVideoTask();
       } else {
+        const skipFinished = !!(setting.config.basicConfig.skipFinishedChapter && setting.config.basicConfig.skipFinishedChapter.value);
         reportCourseResult("done", "视频章节全部完成");
-        log.insertLog("所有章节视频已完成！");
+        log.insertLog(skipFinished ? "所有章节视频已完成！" : "已播放到最后一节，停止自动切换");
         clearPollInterval();
       }
     };
@@ -19363,15 +19929,19 @@ const MAX_RECORDS = 200;
       let lastHour = null;
       pollIntervalId = setInterval(() => {
         var _a;
+        if (stopped) return;
         const currentEl = document.querySelector(".video.current_play");
         if (!currentEl) return;
         const hour = (_a = currentEl.querySelector(".hour")) == null ? void 0 : _a.textContent;
         if (hour && lastHour !== null && hour !== lastHour) {
           lastHour = hour;
-          setTimeout(startVideo, 3e3);
+          if (chapterStartTimer) clearTimeout(chapterStartTimer);
+          chapterStartTimer = later(startVideo, 3e3);
         }
         if (hour) lastHour = hour;
-        if (isChapterCompleted(currentEl)) {
+        const skipFinished = !!(setting.config.basicConfig.skipFinishedChapter && setting.config.basicConfig.skipFinishedChapter.value);
+        // 关闭跳过已完成时，正在回看的已完成章节不能未经播放就被切走；播完后由 ended 事件推进
+        if (isChapterCompleted(currentEl) && skipFinished) {
           nextTask();
           return;
         }
@@ -19394,10 +19964,13 @@ const MAX_RECORDS = 200;
       }
     };
     const initVideoTask = async () => {
+      if (stopped) return;
       try {
         await waitForVideo();
+        if (stopped) return;
         startVideo();
       } catch (e) {
+        if (stopped || e.message === "__xs_stopped__") return;
         log.insertLog(`${e.message}，尝试跳转下一节..`, "warning");
         nextTask();
       }
@@ -19417,11 +19990,302 @@ const MAX_RECORDS = 200;
         }
       }
       handleMidwayDialogs();
+      if (stopped) return;
       startPolling();
+      stopAutoChangeWatch = vue.watch(
+        () => setting.config.basicConfig.autoChangeChapter.value,
+        () => { lastAutoChangeWarnKey = ""; }
+      );
       initVideoTask();
     };
     start();
+    return () => {
+      stopped = true;
+      clearPollInterval();
+      clearTimers();
+      if (chapterStartTimer) {
+        clearTimeout(chapterStartTimer);
+        chapterStartTimer = null;
+      }
+      if (stopAutoChangeWatch) {
+        try { stopAutoChangeWatch(); } catch (_) {}
+        stopAutoChangeWatch = null;
+      }
+      unbindVideoListeners();
+      if (videoEl && !videoEl.paused) {
+        try { videoEl.pause(); } catch (_) {}
+      }
+    };
   };
+  // 智慧树直播回放（lc.zhihuishu.com/live/vod_room.html）：
+  // 播放器自身按分钟上报观看时长，页面会检测 playbackRate > 1.8 并判定异常脚本，
+  // 所以这里只负责保活播放、倍速封顶 1.8x、提示进度，进度上报交给页面自己完成。
+  const zhsLiveVodLogic = () => {
+    const log = useLogStore();
+    const setting = useSettingStore();
+    const pageWin = _unsafeWindow || window;
+    const MAX_RATE = 1.8;
+    let timer = null;
+    let stopped = false;
+    let boundVideo = null;
+    let appliedRate = null;
+    let failedRate = null;
+    let finishedHandled = false;
+    let stoppedByPage = false;
+    let stopWarned = false;
+    let infoDialogLogged = false;
+    let noVideoWarned = false;
+    let lastPlayAttemptAt = 0;
+    let lastPctBucket = -1;
+    let endedLogged = false;
+    let lastVideoId = null;
+    const startedAt = Date.now();
+    const readNumber = (value) => {
+      const n = Number(value);
+      return Number.isFinite(n) ? n : null;
+    };
+    const getConfiguredRate = () => {
+      const raw = Number(setting.config.basicConfig.videoPlayrate.value);
+      return Math.min(Math.max(Number.isFinite(raw) && raw > 0 ? raw : 1.5, 0.5), MAX_RATE);
+    };
+    const isAssistEnabled = () => {
+      try {
+        return !!setting.config.basicConfig.assistVideo.value;
+      } catch (_) {
+        return true;
+      }
+    };
+    const getVideo = () => document.querySelector("#forFollowBackDiv video") || document.querySelector("video");
+    const closeDialog = (dialog) => {
+      const btn = dialog.querySelector(".popboxes_close") || dialog.querySelector(".popbtn_yes");
+      if (btn) btn.click();
+    };
+    const isFinished = () => {
+      const finishEl = document.querySelector(".qiandao-finish");
+      if (finishEl && !finishEl.classList.contains("disNo")) return true;
+      try {
+        if (String(pageWin.signInStatus) === "2") return true;
+        if (pageWin.loginUserInfo && pageWin.loginUserInfo.signComplete) return true;
+      } catch (_) {
+      }
+      return false;
+    };
+    const getTotalTime = () => {
+      const direct = readNumber(pageWin.totalTime) || 0;
+      if (direct > 0) return direct;
+      try {
+        const list = Array.isArray(pageWin.videoInfo) ? pageWin.videoInfo : [];
+        let end = 0;
+        list.forEach((item, index) => {
+          const dur = readNumber(item && item.duration) || 0;
+          if (!dur) return;
+          end = index === 0 ? Math.ceil(dur / 60) : Math.ceil((end * 60 + dur) / 60);
+        });
+        return end * 60;
+      } catch (_) {
+        return 0;
+      }
+    };
+    const readProgress = () => {
+      try {
+        const history = Array.isArray(pageWin.watchHistory) ? pageWin.watchHistory : [];
+        const total = getTotalTime();
+        if (total > 0) {
+          const maxMinute = Math.floor(total / 60);
+          const seen = new Set();
+          history.forEach((item) => {
+            const n = readNumber(item);
+            if (n !== null && n > 0 && n <= maxMinute) seen.add(Math.floor(n));
+          });
+          return Math.min(100, Math.floor(seen.size * 6000 / total));
+        }
+      } catch (_) {
+      }
+      const numEl = document.querySelector(".qiandao-num");
+      if (numEl) {
+        const n = readNumber((numEl.textContent || "").replace(/[^\d.]/g, ""));
+        if (n !== null) return n;
+      }
+      return null;
+    };
+    const checkDialogs = () => {
+      const dialogs = Array.from(document.querySelectorAll(".wrap_popboxes"));
+      if (!dialogs.length) return;
+      const texts = dialogs.map((el) => (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim());
+      const joined = texts.join(" ");
+      if (/学习时间已经结束|不再计进度/.test(joined)) {
+        if (!stopWarned) {
+          stopWarned = true;
+          log.insertLog("平台提示学习时间已结束，观看见面课不再计进度，脚本已暂停", "warning", 8);
+        }
+        stoppedByPage = true;
+        return;
+      }
+      if (/检测到异常脚本/.test(joined)) {
+        if (!stopWarned) {
+          stopWarned = true;
+          log.insertLog("页面触发了平台异常检测，脚本已停止；请关闭页面后重新进入", "warning", 8);
+        }
+        stoppedByPage = true;
+        return;
+      }
+      if (/无权限|必须去现场|正在处理中|未查询到该课的视频/.test(joined)) {
+        if (!stopWarned) {
+          stopWarned = true;
+          log.insertLog("平台提示当前账号暂时无法观看该回放，请按页面提示处理", "warning", 8);
+        }
+        stoppedByPage = true;
+        return;
+      }
+      // 开课说明弹窗（观看 80% 即可得考勤分）自动关掉，避免遮挡页面
+      dialogs.forEach((el, index) => {
+        if (/即可得考勤分|无需另外签到/.test(texts[index] || "")) {
+          closeDialog(el);
+          if (!infoDialogLogged) {
+            infoDialogLogged = true;
+            log.insertLog("已关闭开课提示弹窗，继续播放..");
+          }
+        }
+      });
+    };
+    const ensurePlaying = async (video, force) => {
+      if (!video || video.ended) return;
+      if (!video.paused) return;
+      const now = Date.now();
+      if (!force && now - lastPlayAttemptAt < 3000) return;
+      lastPlayAttemptAt = now;
+      try {
+        await video.play();
+      } catch (_) {
+        try {
+          video.muted = true;
+          await video.play();
+        } catch (_) {
+        }
+      }
+    };
+    const bindVideo = (video, rate) => {
+      const isNew = boundVideo !== video;
+      boundVideo = video;
+      if (isNew) {
+        // 不要默认静音：页面本身有声播放时，切到后台也不容易被浏览器节流/暂停定时器
+        endedLogged = false;
+        appliedRate = null;
+        log.insertLog("已找到直播回放视频，开始自动播放..");
+      }
+      video.__xsMaxPlaybackRate = MAX_RATE;
+      const actualNow = Number(video.playbackRate);
+      if (appliedRate !== rate || Math.abs(actualNow - rate) > 0.01) {
+        const hooked = hookVedio(video, rate);
+        const actual = Number(video.playbackRate);
+        if (hooked && Number.isFinite(actual) && Math.abs(actual - rate) <= 0.01) {
+          const prev = appliedRate;
+          const firstApply = prev === null || isNew;
+          appliedRate = rate;
+          failedRate = null;
+          if (firstApply) {
+            const userRate = Number(setting.config.basicConfig.videoPlayrate.value);
+            if (Number.isFinite(userRate) && userRate > MAX_RATE) {
+              log.insertLog(`已设置播放倍速: ${rate}x（该页面平台限制最高 ${MAX_RATE} 倍）`);
+            } else {
+              log.insertLog(`已设置播放倍速: ${rate}x`);
+            }
+          } else if (prev !== rate) {
+            log.insertLog(`播放倍速已调整为: ${actual}x`);
+          }
+        } else {
+          // 不能把请求值当成已生效：下一轮继续重试，失败提示只记一次
+          appliedRate = null;
+          if (failedRate !== rate) {
+            failedRate = rate;
+            log.insertLog("设置视频倍速失败，将在下一轮重试", "warning");
+          }
+        }
+      }
+      ensurePlaying(video, isNew);
+    };
+    const tick = async () => {
+      if (stopped) return;
+      checkDialogs();
+      const current = boundVideo || getVideo();
+      if (stoppedByPage) {
+        if (current && !current.paused) {
+          try {
+            current.pause();
+          } catch (_) {
+          }
+        }
+        return;
+      }
+      if (!isAssistEnabled()) return;
+      if (finishedHandled || isFinished()) {
+        if (!finishedHandled) {
+          finishedHandled = true;
+          if (current && !current.paused) {
+            try {
+              current.pause();
+            } catch (_) {
+            }
+          }
+          log.insertLog("直播回放观看已完成，无需继续播放", "success", 6);
+          reportCourseResult("done", "直播回放观看完成");
+        }
+        return;
+      }
+      const video = getVideo();
+      if (!video) {
+        if (!noVideoWarned && Date.now() - startedAt > 12000) {
+          noVideoWarned = true;
+          log.insertLog("暂未找到视频播放器，请刷新页面重试", "warning", 6);
+        }
+        return;
+      }
+      try {
+        const videoId = pageWin.curVideoId;
+        if (videoId && lastVideoId !== null && videoId !== lastVideoId) {
+          log.insertLog("已切换到下一个视频，继续播放..");
+        }
+        if (videoId) lastVideoId = videoId;
+      } catch (_) {
+      }
+      bindVideo(video, getConfiguredRate());
+      const pct = readProgress();
+      if (pct !== null && pct >= 0) {
+        const bucket = Math.floor(pct / 10);
+        if (lastPctBucket < 0) {
+          lastPctBucket = bucket;
+          if (pct > 0) log.insertLog(`当前观看进度: ${pct}%`);
+        } else if (bucket > lastPctBucket) {
+          lastPctBucket = bucket;
+          log.insertLog(`当前观看进度: ${pct}%`);
+        }
+      }
+      if (video.ended && !endedLogged) {
+        endedLogged = true;
+        log.insertLog("当前视频已播放完毕，等待平台更新进度..");
+      }
+    };
+    const start = () => {
+      log.insertLog("进入智慧树直播回放页面，脚本开始工作..");
+      autoSetTab(setting, "1");
+      timer = setInterval(() => {
+        tick().catch(() => {
+        });
+      }, 2000);
+      tick().catch(() => {
+      });
+    };
+    start();
+    return () => {
+      stopped = true;
+      if (timer) clearInterval(timer);
+      timer = null;
+      if (boundVideo && !boundVideo.paused) {
+        try { boundVideo.pause(); } catch (_) {}
+      }
+    };
+  };
+
   const learnPageLogic = () => {
     const log = useLogStore();
     const setting = useSettingStore();
@@ -19487,7 +20351,8 @@ const MAX_RECORDS = 200;
         videoEl.play().catch(() => {
         });
         const userRate = Number(setting.config.basicConfig.videoPlayrate.value) || 1;
-        const rates = [userRate, 2, 1.75, 1.5, 1.25];
+        // 只尝试用户设置及更低的档位，绝不回退到比用户设置更快的倍速
+        const rates = [userRate, ...[2, 1.75, 1.5, 1.25, 1].filter((r) => r < userRate)];
         for (const rate of rates) {
           try {
             videoEl.playbackRate = rate;
@@ -19874,7 +20739,8 @@ const MAX_RECORDS = 200;
         (_a = document.body) == null ? void 0 : _a.addEventListener("click", muteHandler, { once: true });
         (_b = document.querySelector("#container")) == null ? void 0 : _b.addEventListener("click", muteHandler, { once: true });
         const userRate = Number(setting.config.basicConfig.videoPlayrate.value) || 1;
-        const rates = [userRate, 2, 1.75, 1.5, 1.25];
+        // 只尝试用户设置及更低的档位，绝不回退到比用户设置更快的倍速
+        const rates = [userRate, ...[2, 1.75, 1.5, 1.25, 1].filter((r) => r < userRate)];
         for (const rate of rates) {
           try {
             videoEl.playbackRate = rate;
@@ -21863,6 +22729,8 @@ const MAX_RECORDS = 200;
       if (isChoiceType(question.type)) return fillChoice(question, answers);
       return fillBlank(question, answers);
     };
+    const smartPage = location.href;
+    const smartActive = () => setting.config.basicConfig.autoAnswer.value && location.href === smartPage;
     const searchAndFill = async (question) => {
       const { answerMode } = setting.config.basicConfig;
       const mode = answerMode.value;
@@ -21871,31 +22739,34 @@ const MAX_RECORDS = 200;
       // 进答题链路前先把明显对不上的题型纠正过来，后面上报接口/去重键也用纠正后的题型
       ensureChoiceType(question);
       const apiQuestion = toApiQuestion(question);
+      question.answer = searchingAnswer();
       if (mode !== "ai") {
         const answerData = mode === "questionBank" ? await getQuestionBankAnswer(apiQuestion) : await getAccurateAnswer(apiQuestion);
+        if (!smartActive()) { question.answer = { code: -1, answer: [], msg: "已停止" }; return false; }
         if (answerData.code === 1 && answerData.data.multimatch) {
           // 手动选择模式：题库有多道相似题，交给用户挑，不自动填也不转 AI
           question.answer = { code: 0, answer: [], src: "pick", msg: "存在多道相似题，请先手动选择后再填写", candidates: answerData.data.candidates };
-          const _idx = useQuestionStore().questionList.indexOf(question);
+          const _idx = useQuestionStore().questionList.indexOf(vue.toRaw(question));
           if (getManualWaitMode() === "skip") {
             useLogStore().insertLog(`本题有${answerData.data.candidates.length}道相似题，已按设置跳过（本轮不自动提交）`, "warning", 6);
             return false;
           }
           useLogStore().insertLog(`本题有${answerData.data.candidates.length}道相似题，已暂停，等待你选择后继续…`, "warning", 8);
-          const picked = _idx >= 0 ? await waitForManualPick(_idx) : null;
+          const store = useQuestionStore();
+          store.currentQuestionIndex = _idx + 1;
+          registerQuestionFillHook({ questions: store.questionList, fillQuestion, isCurrent: smartActive });
+          const picked = _idx >= 0 ? await waitForManualPick(_idx, smartActive) : null;
+          if (!smartActive()) { question.answer = { code: -1, answer: [], msg: "已停止" }; return false; }
           if (!picked) {
             useLogStore().insertLog("本题等待选择超时，已跳过（本轮不自动提交）", "warning", 6);
             return false;
           }
-          question.answer = Object.assign({}, question.answer, { code: 1, answer: picked });
-          if (await fillQuestion(question)) {
-            bankFilled = true;
-            handled = true;
-          }
+          // 候选已由面板填入并确认，保留来源，不重复点选。
+          question.answer = { ...picked };
           return true;
         }
         if (answerData.code === 1) {
-          question.answer = { code: 1, answer: answerData.data.answer, src: answerData.data.src, model: answerData.data.model || "" };
+          question.answer = { ...panelAnswer(answerData.data), filling: true };
           setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
           saveAnswerRecord({
             question: apiQuestion,
@@ -21904,10 +22775,11 @@ const MAX_RECORDS = 200;
             model: answerData.data.model || ""
           });
           if (await fillQuestion(question)) {
+            question.answer = { ...question.answer, filling: false };
             bankFilled = true;
             handled = true;
           } else {
-            question.answer.code = 0;
+            question.answer = { ...question.answer, code: 0, filling: false };
             question.answer.msg = "答案拿到了但没点上去";
           }
         } else if (mode === "questionBank" || answerData.code !== -1004) {
@@ -21916,16 +22788,18 @@ const MAX_RECORDS = 200;
           handled = true;
         }
       }
-      if (!handled) {
+      if (!smartActive()) { question.answer = { code: -1, answer: [], msg: "已停止" }; return false; }
+      if (!handled && mode !== "questionBank") {
         if (isChoiceType(question.type) || (isFillBlankType(question.type) && hasFillInputs(question.element))) {
           const aiAnswerData = await getAIAnswer(apiQuestion);
+          if (!smartActive()) { question.answer = { code: -1, answer: [], msg: "已停止" }; return false; }
           if (aiAnswerData.code === 1) {
-            question.answer = { code: 2, answer: aiAnswerData.data.answer, src: aiAnswerData.data.src || "ai", model: aiAnswerData.data.model || "" };
+            question.answer = { ...panelAnswer(aiAnswerData.data, aiAnswerData.data.answer, "ai"), filling: true };
             setting.userInfo.remainCount = formatLocalRemainCount(aiAnswerData.data.remainCount);
             saveAnswerRecord({
               question: apiQuestion,
               answer: aiAnswerData.data.answer,
-              source: "ai",
+              source: question.answer.src,
               model: aiAnswerData.data.model || ""
             });
           } else if (!(question.answer && question.answer.code === 0 && Array.isArray(question.answer.answer) && question.answer.answer.length)) {
@@ -21950,8 +22824,9 @@ const MAX_RECORDS = 200;
       if (bankFilled) return true;
       if ([1, 2].includes(question.answer.code)) {
         const filled = await fillQuestion(question);
+        if (filled) question.answer = { ...question.answer, filling: false };
         if (!filled) {
-          question.answer.code = 0;
+          question.answer = { ...question.answer, code: 0, filling: false };
           // 答案本身不完整（填空只答了一半）不是页面问题，本地提示即可
           if (question.__xsSkipPageReport) return filled;
           window.__XSReportPageIssue && window.__XSReportPageIssue({
@@ -22046,6 +22921,7 @@ const MAX_RECORDS = 200;
     const handleCurrentPage = async () => {
       var _a2;
       await waitForQuestionTitle(profile);
+      if (!smartActive()) return false;
       let rawQuestions = parseQuestions(profile);
       if (answerSheetQuestions.length) {
         const apiQuestion = answerSheetQuestions[questions.length];
@@ -22104,6 +22980,7 @@ const MAX_RECORDS = 200;
       questions.push(...pageQuestions);
       questionStore.questionList = [...questions];
       log.insertLog(`当前页面解析到${pageQuestions.length}个题目..`);
+      if (!smartActive()) return false;
       for (const question of pageQuestions) {
         // 查看/解析态的只读回显题：跳过且不上报（见 isReadOnlyReviewQuestion 注释）
         if (isReadOnlyReviewQuestion(question)) {
@@ -22111,9 +22988,11 @@ const MAX_RECORDS = 200;
           continue;
         }
         const questionIndex = questions.indexOf(question);
-        questionStore.currentQuestionIndex = questionIndex;
+        if (!smartActive()) return false;
+        questionStore.currentQuestionIndex = questionIndex + 1;
         questionStore.questionList = [...questions];
-        const filled = await searchAndFill(question);
+        const filled = await searchAndFill(vue.shallowReactive(question));
+        if (!smartActive()) return false;
         if (filled) correctNum += 1;
         questionStore.currentQuestionIndex = questionIndex + 1;
         questionStore.questionList = [...questions];
@@ -22130,7 +23009,9 @@ const MAX_RECORDS = 200;
     // 现在首题没解析到就每秒重试，最多等 60 秒。
     const parseDeadline = Date.now() + 6e4;
     while (true) {
+      if (!smartActive()) return;
       const parsed = await handleCurrentPage();
+      if (!smartActive()) return;
       if (!parsed) {
         if (!parsedOnce && Date.now() < parseDeadline) {
           await sleep(1);
@@ -22156,10 +23037,14 @@ const MAX_RECORDS = 200;
     questionStore.accuracy = (correctNum / questions.length * 100).toFixed(1);
     reportAnswerSummary("zhs-h5", questions);
     log.insertLog(
-      `答题完毕,正确率为${questionStore.accuracy}%,详情请前往<span class='module'>答题</span>模块查看..`
+      `答题完毕，已填写比例为${questionStore.accuracy}%，详情请前往<span class='module'>答题</span>模块查看..`
     );
     // 智慧树作业/考试脚本从不代替交卷，提醒一句，免得以为已经交掉了
-    log.insertLog("已填完全部题目，请核对答案后手动提交", "warning");
+    if (correctNum >= questions.length) {
+      log.insertLog("已填完全部题目，请核对答案后手动提交", "warning");
+    } else {
+      log.insertLog(`已填写${correctNum}/${questions.length}题，还有${questions.length - correctNum}题未填入，请手动补答后再提交`, "warning");
+    }
     setTimeout(() => {
       autoSetTab(setting, "1");
     }, 2e3);
@@ -23600,10 +24485,10 @@ const XS_EXT = (() => {
         // matched=0 说明一个都没勾上（label 对不上），不能报成功
         if (labels.length && matched > 0 && filled > 0) {
           extLog(`${rowText}：已选择 ${labels.join('')}`, 'success');
-          question.answer = { code: 1, answer: answers, src: result.data.src || 'bank', msg: '' };
+          question.answer = panelAnswer(result.data, answers);
         } else {
           extLog(`${rowText}：页面勾选未生效（答案 ${labels.join('') || '无'}，${qsFillDiag(question)}），请手动核对`, 'warning');
-          question.answer = { code: 0, answer: answers, src: result.data.src || '', msg: '页面勾选未生效' };
+          question.answer = { code: 0, answer: answers, ...answerOrigin(result.data), msg: '页面勾选未生效' };
           skipped += 1;
           continue;
         }
@@ -24855,7 +25740,8 @@ const XS_EXT = (() => {
     }),
     getters: {
       currentItem: (state) => state.items.find((item) => item.key === state.currentKey) || null,
-      finishedCount: (state) => state.items.filter((item) => item.status !== "pending" && item.status !== "running").length,
+      finishedCount: (state) => state.items.filter((item) => item.status === "done").length,
+      notFinishedCount: (state) => state.items.filter((item) => item.status === "skipped" || item.status === "failed").length,
       hasQueue: (state) => state.items.length > 0
     },
     actions: {
@@ -24982,7 +25868,7 @@ const XS_EXT = (() => {
           h("span", { style: { color: "var(--t-text3)", flex: "none" } }, this.statusLabel(item))
         ]));
         children.push(row({ display: "flex", flexDirection: "column", gap: "10px" }, [
-          h("div", { style: { color: "var(--t-text3)" } }, `已完成 ${store.finishedCount} / ${store.items.length} 门`),
+          h("div", { style: { color: "var(--t-text3)" } }, "已完成 " + store.finishedCount + " / " + store.items.length + " 门 · 跳过或失败 " + store.notFinishedCount + " 门"),
           row({ display: "flex", flexDirection: "column", gap: "6px" }, items),
           row({ display: "flex", gap: "8px" }, [
             store.status === "running" ? h("button", { onClick: () => store.pause(), style: plain }, "暂停") : null,
@@ -25634,7 +26520,7 @@ const XS_EXT = (() => {
           moduleStart(false);
         },
         pause() {
-          moduleStop("已手动暂停");
+          stopMastery("已手动暂停");
         },
         setActivity(value) {
           if (running || starting) return;
@@ -27110,6 +27996,7 @@ const XS_EXT = (() => {
 
   const zhsRoutes = {
     match: [
+      { keyword: "lc.zhihuishu.com/live/vod_room.html", tab: "1", logic: zhsLiveVodLogic, assist: "video" },
       { keyword: "/studyvideoh5.zhihuishu.com", tab: "1", logic: videoStudyLogic, assist: "video" },
       { keyword: "ai-smart-course-student-pro.zhihuishu.com/learnPage", tab: "1", logic: smartStudyLogic, assist: "video" },
       { keyword: "ai-smart-course-student-pro.zhihuishu.com/singleCourse", tab: "1", logic: smartStudyLogic, assist: "video" },
@@ -27411,13 +28298,88 @@ const XS_EXT = (() => {
       next: [],
       doc: false,
       verified: false
+    },
+    {
+      // 湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn，同系列还有 hlj/hbzjcs.chinamde.net.cn）：
+      // Next.js + xgplayer + HLS，页面路由 /me/courses、/play、/me/exams、/exam。
+      // 平台在 RATE_CHANGE 里把播放倍速强制拉回 1 倍，并每 20 秒用 saveLeaningRecord 记进度；
+      // 目录在 .Play_child_item[data-id] 里，播完由 hubeiTick 切到下一个未完成课件。
+      id: "hubeizj",
+      name: "湖北省专业技术人员继续教育",
+      test: (host) => /(^|\.)chinamde\.(cn|net\.cn)$/.test(host),
+      play: ["video", ".xgplayer-play"],
+      next: [],
+      doc: false,
+      verified: false
+    },
+    {
+      // 鲁东大学继续教育（cjm.ludong.tv）：课程内容在跨域 iframe
+      // ludongcjcdn.sccchina.net 的旧版 sccchina 播放页（window.courseInfo +
+      // #frameVideo 内 video.js HLS，资源切换用页面全局 showRes(id)）。
+      // 外层计时期页面自己每 60 秒上报 adddurationpc，脚本只在内容帧里自动播放/切节。
+      id: "ludong",
+      name: "鲁东大学继续教育",
+      test: (host) => /(^|\.)ludongcjcdn\.sccchina\.net$/.test(host),
+      play: ["video", ".vjs-big-play-button"],
+      next: [],
+      doc: false,
+      verified: true
+    },
+    {
+      // 江苏工程职业技术学院继续教育（www.jsgccj.sccchina.net）：旧线课件页由
+      // fjshare.chinaedu.net/course/courseWare.do 外壳包着 rspcourse.chinaedu.net 的
+      // play.html（window.courseInfo + #frameVideo），和鲁东旧课件模板同套。
+      id: "rspcourse",
+      name: "江苏工程职业技术学院继续教育",
+      test: (host) => /(^|\.)rspcourse\.chinaedu\.net$/.test(host),
+      play: ["video", ".vjs-big-play-button"],
+      next: [],
+      doc: false,
+      verified: true
+    },
+    {
+      // 武汉科技大学继续教育（cjstudent.wust.edu.cn）：弘成学起Plus 第三方课件页
+      // mooc.zhichenghz.com/hcedu/schedule/s/<id>，Vue2 + EduPlayer，
+      // 视频完成要求播放进度>90% 且实际学习时长>时长*90%，所以保持 1 倍速播放。
+      id: "wust",
+      name: "武汉科技大学继续教育",
+      test: (host) => /(^|\.)mooc\.zhichenghz\.com$/.test(host),
+      play: ["video", ".eduplayer-play-btn"],
+      next: [],
+      doc: false,
+      verified: true
+    },
+    {
+      // 呼伦贝尔市专业技术人员继续教育在线学习平台（hlbe.chinahrt.cn，老 ASP 平台）：
+      // 视频页 onlineVideo.asp 用 ckplayer X + 原生 video，页面脚本自己每 5 分钟
+      // POST learn_server.asp 记进度；目录 #cc a[vid] 点一下保存当前章并切章，
+      // 倍速由 chinahrtTick 直接设置 playbackRate（实测 4 倍平台仍正常记进度）。
+      id: "chinahrt",
+      name: "呼伦贝尔市专业技术人员继续教育",
+      test: (host) => /^hlbe\.chinahrt\.cn$/i.test(host),
+      play: ["video"],
+      next: [],
+      doc: false,
+      verified: false
+    },
+    {
+      // 四川干部网络学院（web.scgb.gov.cn）：Vue SPA + video.js + HLS，
+      // 平台自己的 Worker 每真实播放 180 秒 POST learnTimes/add 记 180 秒；
+      // 视频页 #/course，考试在手机端 /h5/evaluation。进度按实际时长记，保持 1 倍速。
+      id: "scgb",
+      name: "四川干部网络学院",
+      test: (host) => /^web\.scgb\.gov\.cn$/i.test(host),
+      play: ["video"],
+      next: [],
+      doc: false,
+      verified: true
     }
   ];
   const xsWatchProfileFor = (hostname) => XS_WATCH_PROFILES.find((profile) => profile.test(hostname || location.hostname)) || null;
   const xsWatchSupported = () => Boolean(xsWatchProfileFor(location.hostname));
   // 倍速、自动翻页、开关都直接用「设置」里的现成项，视频页不再单独放一份
   const readWatchSettings = () => {
-    const fallback = { speed: 1.5, autoNext: true, autoScroll: true, enabled: true, skipDone: true, markDoc: true, mute: false };
+    const fallback = { speed: 1.5, autoNext: true, autoScroll: true, enabled: true, skipDone: true, markDoc: true };
     try {
       const basic = useSettingStore().config.basicConfig;
       const speed = Number(basic.videoPlayrate && basic.videoPlayrate.value) || 1.5;
@@ -27428,9 +28390,7 @@ const XS_EXT = (() => {
         autoScroll: autoNext,
         enabled: basic.watchAssist ? !!basic.watchAssist.value : true,
         skipDone: basic.skipWatchDone ? !!basic.skipWatchDone.value : true,
-        markDoc: basic.xtzxMarkDoc ? !!basic.xtzxMarkDoc.value : true,
-        // 优学院专属：勾选后学习页视频保持静音，不用每节手动点播放器里的喇叭
-        mute: basic.ulVideoMute ? !!basic.ulVideoMute.value : false
+        markDoc: basic.xtzxMarkDoc ? !!basic.xtzxMarkDoc.value : true
       };
     } catch (e) {
       return fallback;
@@ -27448,6 +28408,7 @@ const XS_EXT = (() => {
       logs: []
     });
     let timer = null;
+    let tickGeneration = 0;
     let tickBusy = false;
     let tickStartedAt = 0;
     let originalHasFocus = null;
@@ -27459,6 +28420,40 @@ const XS_EXT = (() => {
     let pausedTicks = 0;
     let disabledNoted = false;
     let lastPlayLoggedId = "";
+    let childBridgeActive = false;
+    const relayToChildFrames = (msg) => {
+      const payload = Object.assign({ __xsWatchBridge: true }, msg);
+      try { window.postMessage(payload, "*"); } catch (e) {}
+      try {
+        for (let i = 0; i < window.frames.length; i++) {
+          try { window.frames[i].postMessage(payload, "*"); } catch (_) {}
+        }
+      } catch (e) {}
+    };
+    const attachChildBridge = () => {
+      if (childBridgeActive) return true;
+      let host = "";
+      try { host = String(location.hostname || ""); } catch (e) {}
+      if (!/(^|\.)ludong\.tv$/i.test(host) && !/(^|\.)ludongcjcdn\.sccchina\.net$/i.test(host) &&
+        !/(^|\.)jsgccj\.sccchina\.net$/i.test(host)) return false;
+      childBridgeActive = true;
+      try {
+        window.addEventListener("message", (ev) => {
+          const data = ev && ev.data;
+          if (!data || data.__xsWatchBridge !== true) return;
+          if (data.kind === "log" && data.text) {
+            log(String(data.text));
+          } else if (data.kind === "state") {
+            if (data.page !== undefined) state.page = String(data.page || "");
+            if (data.media !== undefined) state.media = String(data.media || "");
+            if (data.progress !== undefined) state.progress = String(data.progress || "");
+            if (data.status !== undefined) state.status = String(data.status || "");
+            if (data.running !== false) state.running = true;
+          }
+        });
+      } catch (e) {}
+      return true;
+    };
     const log = (text) => {
       const line = `${(/* @__PURE__ */ new Date()).toLocaleTimeString()}  ${text}`;
       state.logs.unshift(line);
@@ -27472,6 +28467,10 @@ const XS_EXT = (() => {
         console.log(`[视频助手] ${text}`);
       } catch (e) {
       }
+      // 跨域 iframe 里的视频助手把日志同步给顶层页面（顶层面板由顶层脚本挂载）
+      try {
+        if (window.top && window.top !== window) window.top.postMessage({ __xsWatchBridge: true, kind: "log", text: String(text) }, "*");
+      } catch (e) {}
     };
     // 同一套逻辑要能穿透同源 iframe（智慧职教、西财在线把播放器放在 iframe 里）
     const collectDocuments = () => {
@@ -28133,13 +29132,14 @@ const XS_EXT = (() => {
       const at = ouchnPdfState.at[String(activity.id)] || 0;
       return !!at && Date.now() - at < 120e3;
     };
-    const ouchnReadPdf = async () => {
+    const ouchnReadPdf = async (active) => {
       const id = ouchn.currentId || ouchnCurrentId();
       if (!id) return "";
       let activity = ouchnActivityOf(id);
       // 课件页不一定有侧栏菜单数据，先靠整门课程接口补一下活动类型
       if (!activity) {
         await ouchnLoadAllVideos();
+        if (!active() || String(ouchn.currentId || ouchnCurrentId()) !== String(id)) return "";
         activity = ouchnActivityOf(id);
       }
       // 只在课件任务上翻页，视频、测验页面不碰
@@ -28489,9 +29489,9 @@ const XS_EXT = (() => {
       if (!el) return;
       const step = Math.max(120, Math.floor(window.innerHeight * 0.5));
       window.scrollBy(0, step);
-      await sleep(600);
+      await sleep(0.6);
       if (el.scrollTop + window.innerHeight >= el.scrollHeight - 4) {
-        await sleep(2500);
+        await sleep(2.5);
       }
     };
     // ===== 中国大学 MOOC（icourse163）文档 / PPT 课件自动翻页 =====
@@ -29384,7 +30384,24 @@ const XS_EXT = (() => {
     };
     const start = (profile) => {
       const active = profile || xsWatchProfileFor(location.hostname);
+      if (active && (active.id === "ludong" || active.id === "rspcourse")) {
+        try {
+          if (window.name === "frameVideo" || /\/com\/video\.html$/i.test(location.pathname)) return false;
+        } catch (e) {}
+      }
       if (!active) {
+        if (childBridgeActive) {
+          const settings = readWatchSettings();
+          if (!settings.enabled) {
+            log(settingJumpHtml("basicConfig.watchAssist", "视频助手是关闭状态，如需自动播放，", "点这里开启「视频助手」"));
+            return false;
+          }
+          state.running = true;
+          state.status = "正在启动学习页";
+          relayToChildFrames({ cmd: "start" });
+          log("视频助手：已通知学习内容页开始播放");
+          return true;
+        }
         log("当前网站不在通用视频助手的支持范围内");
         return false;
       }
@@ -29410,7 +30427,11 @@ const XS_EXT = (() => {
         } catch (e) {
         }
       }
-      log(`${active.name}：视频助手已启动，倍速 ${settings.speed}x`);
+      let startName = active.name;
+      try {
+        if (active.id === "wust" && window.top !== window && /jsgccj\.sccchina\.net/i.test(String(document.referrer || ""))) startName = "江苏工程继教";
+      } catch (e) {}
+      log(`${startName}：视频助手已启动，倍速 ${settings.speed}x`);
       timer = setInterval(() => {
         void tick(active);
       }, 1e3);
@@ -29420,8 +30441,13 @@ const XS_EXT = (() => {
     const stop = (reason) => {
       if (timer) clearInterval(timer);
       timer = null;
+      try { hubeiRestoreRates(); } catch (e) {
+      }
+      tickGeneration++;
+      tickBusy = false;
       state.running = false;
       state.status = reason || "已暂停";
+      if (childBridgeActive) relayToChildFrames({ cmd: "stop" });
       prefs.autoRun = false;
       xsWatchWritePrefs(prefs);
       if (originalHasFocus !== null) {
@@ -30708,14 +31734,6 @@ const XS_EXT = (() => {
         return;
       }
       setSpeed(video, settings.speed);
-      // 优学院视频静音：HLS 播放器切页或重新加载会重置音轨，每轮 tick 都校一次，
-      // 不用用户每节课手动点播放器里的喇叭图标；设置关掉后只恢复被我们静音的元素。
-      if (settings.mute) {
-        try { video.muted = true; video.__xsUlMuted = true; } catch (_) {}
-      } else if (video.__xsUlMuted) {
-        try { video.muted = false; } catch (_) {}
-        video.__xsUlMuted = false;
-      }
       if (video.paused) safePlay(video);
       const duration = Number(video.duration) || 0;
       const current = Number(video.currentTime) || 0;
@@ -32982,6 +34000,1970 @@ const XS_EXT = (() => {
       state.status = "PPT：正在自动翻页";
       return true;
     };
+    // ===== 湖北省专业技术人员继续教育平台（*.chinamde.cn / *.chinamde.net.cn）=====
+    // 页面路由：/me/courses 我的课程、/play 视频学习、/me/exams 考试列表、/exam 考试作答。
+    // 视频页是 Next.js + xgplayer + HLS：平台在 RATE_CHANGE 里强制把倍速拉回 1 倍；
+    // 进度由平台每 20 秒调用 saveLeaningRecord 上报；目录每个课件是一个 [data-id] 节点。
+    const isHubeiHost = () => {
+      try { return /(^|\.)chinamde\.(cn|net\.cn)$/i.test(location.hostname || ""); } catch (_) { return false; }
+    };
+    const isHubeiWatch = (profile) => !!profile && profile.id === "hubeizj";
+    const hubeiWatch = {
+      courseKey: "",
+      pageEnteredAt: 0,
+      currentId: "",
+      currentTitle: "",
+      currentChangedAt: 0,
+      seenFor: "",
+      endedFor: "",
+      endedAt: 0,
+      lastSwitchAt: 0,
+      lastPlayTryAt: 0,
+      lastModalClickAt: 0,
+      entryChecked: false,
+      allDoneFor: "",
+      pauesWarnAt: 0,
+      muteNoted: false,
+      capNoted: false,
+      loadingSince: 0,
+      loadingLoggedFor: "",
+      stuckLoggedFor: "",
+      courseClickAt: 0,
+      courseNoCardAt: 0,
+      percent: {},
+      warnAt: {},
+      lastProgressAt: 0
+    };
+    const hubeiWarn = (key, text, gap) => {
+      const now = Date.now();
+      if (now - (hubeiWatch.warnAt[key] || 0) < (gap || 60000)) return;
+      hubeiWatch.warnAt[key] = now;
+      log(text, "warning");
+    };
+    const hubeiRateState = new WeakMap();
+    // 平台监听 xgplayer 的 RATE_CHANGE 事件，每次倍速变化都会把播放器拉回 1x。
+    // 在 video 元素上覆盖 playbackRate，外部改成别的倍速时保持脚本设定的倍速。
+    const hubeiHookRate = (video, speed) => {
+      if (!video || !(speed > 0)) return;
+      let state = hubeiRateState.get(video);
+      if (!state) {
+        let proto = Object.getPrototypeOf(video);
+        let desc = null;
+        while (proto && !desc) {
+          desc = Object.getOwnPropertyDescriptor(proto, "playbackRate");
+          proto = Object.getPrototypeOf(proto);
+        }
+        if (!desc || typeof desc.get !== "function" || typeof desc.set !== "function") return;
+        state = { desc, speed, listener: null };
+        try {
+          Object.defineProperty(video, "playbackRate", {
+            configurable: true,
+            enumerable: !!desc.enumerable,
+            get: () => desc.get.call(video),
+            set: (value) => {
+              const num = Number(value);
+              if (!isFinite(num)) return;
+              if (Math.abs(num - state.speed) > 0.01) {
+                desc.set.call(video, state.speed);
+                return;
+              }
+              desc.set.call(video, num);
+            }
+          });
+          // 用户脚本可能运行在隔离环境里，页面自身的 xgplayer 改写倍速不会经过这里的属性覆盖；
+          // 再监听原生 ratechange 事件，平台一拉回 1 倍速就立刻改回脚本设定的倍速。
+          state.listener = () => {
+            try {
+              if (!video.isConnected) return;
+              const cur = Number(state.desc.get.call(video));
+              if (Math.abs(cur - state.speed) > 0.01) state.desc.set.call(video, state.speed);
+            } catch (e) {
+            }
+          };
+          video.addEventListener("ratechange", state.listener);
+          hubeiRateState.set(video, state);
+        } catch (e) {
+          return;
+        }
+      }
+      state.speed = speed;
+      try {
+        if (Math.abs(Number(state.desc.get.call(video)) - speed) > 0.01) state.desc.set.call(video, speed);
+      } catch (e) {
+      }
+      try { video.defaultPlaybackRate = speed; } catch (e) {
+      }
+    };
+    const hubeiRestoreRates = () => {
+      try {
+        for (const video of queryAll("video")) {
+          const state = hubeiRateState.get(video);
+          if (!state) continue;
+          try { if (state.listener) video.removeEventListener("ratechange", state.listener); } catch (e) {
+          }
+          try { delete video.playbackRate; } catch (e) {
+          }
+          try { state.desc.set.call(video, 1); } catch (e) {
+          }
+          hubeiRateState.delete(video);
+        }
+      } catch (e) {
+      }
+    };
+    const hubeiModalButton = (modal, matcher) => {
+      const buttons = Array.from((modal && modal.querySelectorAll ? modal.querySelectorAll("button, [role=button], a") : []));
+      return buttons.find((el) => {
+        if (!isVisible(el) || el.disabled) return false;
+        try {
+          if (String(el.getAttribute("aria-disabled") || "").toLowerCase() === "true") return false;
+        } catch (e) {
+        }
+        return matcher.test(textOf(el));
+      }) || null;
+    };
+    // 读取当前可见的 Arco 弹窗并分类：公告、实名、人脸/摄像头、扫码验证、每日限额、同步中、监控提示、课堂练习等
+    const hubeiReadModal = () => {
+      const modals = [];
+      try {
+        for (const el of queryAll(".arco-modal")) {
+          if (!isVisible(el)) continue;
+          const cls = String(el.className || "");
+          if (/wrapper|mask/i.test(cls)) continue;
+          // 跳过藏在关闭状态 wrapper 里的弹窗
+          let hiddenParent = false;
+          let parent = el.parentElement;
+          for (let i = 0; i < 4 && parent; i++, parent = parent.parentElement) {
+            if (parent.style && (parent.style.display === "none" || parent.style.visibility === "hidden")) { hiddenParent = true; break; }
+          }
+          if (hiddenParent) continue;
+          modals.push(el);
+        }
+      } catch (e) {
+      }
+      for (const el of modals) {
+        const titleEl = el.querySelector(".arco-modal-title, [class*=modal-title]");
+        const title = textOf(titleEl);
+        const text = textOf(el);
+        const full = title + " " + text;
+        if (/公告|本学习平台公需课免费学习|秒后可关闭/.test(full)) return { type: "announce", el, text: full, title };
+        if (/请先完善个人信息|请先完善资料|完善个人信息/.test(full)) return { type: "profile", el, text: full, title };
+        if (/请先实名认证|需实名认证|暂未实名认证|学习此课程需实名认证/.test(full)) return { type: "real", el, text: full, title };
+        if (/未检测到您的摄像头|人脸识别|人脸检测|请缓慢向前靠近|需要人脸|摄像头/.test(full)) return { type: "face", el, text: full, title };
+        if (/微信扫码验证|扫码验证|本人微信扫码/.test(full)) return { type: "qr", el, text: full, title };
+        if (/当日剩余学习时长|剩余学习时长/.test(full)) return { type: "limit", el, text: full, title };
+        if (/正在同步学习状态|需要同步学习状态/.test(full)) return { type: "syncing", el, text: full, title };
+        if (/正在提交考试|正在提交试卷|考试时间到/.test(full)) return { type: "busy", el, text: full, title };
+        if (/当前课程已经开启实时监控|实时监控/.test(full) && /我已知晓/.test(full)) return { type: "notice", el, text: full, title };
+        if (/课堂练习/.test(full)) return { type: "quiz", el, text: full, title };
+        if (/学习时间已达标|学习时长已达标|禁止学习|保存异常|倍速异常|登录已过期|登录状态|频繁请求|退出学习|学习进度异常|禁止使用倍速|重新进入课程播放页/.test(full)) return { type: "error", el, text: full, title };
+        return { type: "unknown", el, text: full, title };
+      }
+      return null;
+    };
+    // 处理会打断学习的弹窗；返回 true 表示本轮已处理/需要停住
+    const hubeiHandleModal = (modal) => {
+      if (!modal) return false;
+      const now = Date.now();
+      const short = String(modal.text || "").replace(/\s+/g, "").slice(0, 60);
+      const modalTitle = String(modal.title || "").replace(/\s+/g, "");
+      const bodyShort = modalTitle && short.startsWith(modalTitle) ? short.slice(modalTitle.length) || short : short;
+      if (modal.type === "announce") {
+        const btn = hubeiModalButton(modal.el, /^关闭$/);
+        if (btn) {
+          if (now - hubeiWatch.lastModalClickAt > 2000) {
+            hubeiWatch.lastModalClickAt = now;
+            try { btn.click(); log("湖北继续教育：已关闭平台公告"); } catch (e) {
+            }
+          }
+          state.status = "已关闭平台公告";
+        } else {
+          state.status = "等待平台公告倒计时结束";
+        }
+        return true;
+      }
+      if (modal.type === "notice") {
+        const btn = hubeiModalButton(modal.el, /我已知晓/);
+        if (btn && now - hubeiWatch.lastModalClickAt > 2000) {
+          hubeiWatch.lastModalClickAt = now;
+          try { btn.click(); log("湖北继续教育：已确认平台提示"); } catch (e) {
+          }
+          return true;
+        }
+        state.status = "等待平台提示确认";
+        return true;
+      }
+      if (modal.type === "syncing") {
+        state.status = "正在同步学习状态，稍候";
+        return true;
+      }
+      if (modal.type === "limit") {
+        state.status = `平台提示：${bodyShort}`;
+        return true;
+      }
+      if (modal.type === "busy") {
+        state.status = "平台正在提交，请稍候";
+        return true;
+      }
+      if (modal.type === "real") {
+        state.status = "平台要求先完成实名认证，请手动处理后继续";
+        hubeiWarn("real", "湖北继续教育：平台要求先完成实名认证，已暂停自动播放，请先去完成实名认证", 120000);
+        return true;
+      }
+      if (modal.type === "profile") {
+        state.status = "请先在平台完善个人信息，再继续学习";
+        hubeiWarn("profile", "湖北继续教育：平台提示请先完善个人信息，请手动补充后再学习", 120000);
+        return true;
+      }
+      if (modal.type === "face") {
+        state.status = "平台要求人脸识别/摄像头验证，请手动完成后继续";
+        hubeiWarn("face", "湖北继续教育：平台弹出人脸识别/摄像头验证，已暂停，请本人按页面提示完成后会自动继续", 120000);
+        return true;
+      }
+      if (modal.type === "qr") {
+        state.status = "平台要求微信扫码验证，请本人扫码后继续";
+        hubeiWarn("qr", "湖北继续教育：平台要求微信扫码验证，请本人按页面提示扫码，验证通过后会自动继续", 120000);
+        return true;
+      }
+      if (modal.type === "quiz") {
+        state.status = "视频弹出课堂练习，请手动完成后自动继续";
+        hubeiWarn("quiz", "湖北继续教育：视频弹出课堂练习，请手动作答，提交后继续播放", 120000);
+        return true;
+      }
+      if (modal.type === "error") {
+        const isSpeed = /学习进度异常|禁止使用倍速|重新进入课程播放页/.test(short);
+        state.status = isSpeed ? "平台检测到倍速/进度异常，已暂停，请重新进入课程播放页手动查看" : `平台提示：${bodyShort}，请手动查看`;
+        hubeiWarn("error", isSpeed ? "湖北继续教育：平台提示倍速或学习进度异常，已暂停自动播放，请重新进入课程后再试" : `湖北继续教育：平台提示「${bodyShort}」，已暂停，请手动处理后继续`, 120000);
+        return true;
+      }
+      state.status = "页面有弹窗提示，请手动查看";
+      hubeiWarn("unknown", `湖北继续教育：页面出现弹窗「${short}」，已暂停自动操作，请手动查看`, 120000);
+      return true;
+    };
+    // 目录里所有课件节点：.Play_child_item[data-id]（CSS 模块后缀会变，用包含匹配）
+    const hubeiReadItems = () => {
+      let els = [];
+      try {
+        els = Array.from(document.querySelectorAll('[class*="child_item"][data-id]'));
+      } catch (e) {
+        els = [];
+      }
+      const list = [];
+      for (const el of els) {
+        const id = String(el.getAttribute("data-id") || "");
+        if (!id) continue;
+        const isCurrent = /playedd/i.test(String(el.className || "")) || !!el.querySelector('img[alt="播放"]');
+        const titleEl = el.querySelector('[class*="child_title"]');
+        const title = titleEl ? String(titleEl.getAttribute("title") || textOf(titleEl)) : textOf(el);
+        let percent = null;
+        if (!isCurrent) {
+          const pctEl = el.querySelector(".arco-progress-circle-text");
+          if (pctEl) {
+            const m = textOf(pctEl).match(/(\d+(?:\.\d+)?)/);
+            if (m) percent = Number(m[1]);
+          }
+        }
+        list.push({ el, id, title, isCurrent, percent });
+      }
+      return list;
+    };
+    const hubeiExpandChapters = async () => {
+      let toggles = [];
+      try {
+        toggles = Array.from(document.querySelectorAll('[class*="video_title_item"]'))
+          .filter((el) => isVisible(el) && /展开/.test(textOf(el)));
+      } catch (e) {
+        toggles = [];
+      }
+      if (!toggles.length) return false;
+      for (const el of toggles.slice(0, 30)) {
+        try { el.click(); } catch (e) {
+        }
+        await sleep(0.25);
+      }
+      return true;
+    };
+    const hubeiNextItem = (settings, currentId, items) => {
+      if (!items || !items.length) return null;
+      const idx = items.findIndex((it) => it.id === currentId);
+      const after = idx >= 0 ? items.slice(idx + 1) : items.slice();
+      const ordered = settings.skipDone ? after.concat(idx >= 0 ? items.slice(0, idx) : []) : after;
+      for (const it of ordered) {
+        if (it.id === currentId) continue;
+        if (settings.skipDone) {
+          const pct = hubeiWatch.percent[it.id];
+          if (pct != null && pct >= 99.5) continue;
+        }
+        return it;
+      }
+      return null;
+    };
+    const hubeiSwitchTo = (item, why) => {
+      if (!item || !item.el) return false;
+      hubeiWatch.lastSwitchAt = Date.now();
+      hubeiWatch.endedFor = "";
+      hubeiWatch.endedAt = 0;
+      try {
+        item.el.click();
+      } catch (e) {
+        return false;
+      }
+      log(`湖北继续教育：${why}，切换到「${item.title || item.id}」`);
+      state.media = `视频：${item.title || ""}`;
+      state.status = "正在切换课件";
+      return true;
+    };
+    const hubeiCoursesTick = (settings) => {
+      const modal = hubeiReadModal();
+      if (modal) {
+        hubeiHandleModal(modal);
+        return;
+      }
+      if (!settings.autoNext) {
+        state.status = "课程列表页（自动切换章节已关闭）";
+        return;
+      }
+      let cards = [];
+      try {
+        cards = Array.from(document.querySelectorAll('[class*="Course_course_item"]'));
+      } catch (e) {
+        cards = [];
+      }
+      if (!cards.length) {
+        state.status = "等待课程列表加载";
+        return;
+      }
+      let target = null;
+      for (const card of cards) {
+        const btns = Array.from(card.querySelectorAll('[class*="Course_continue"]'));
+        const btn = btns.find((b) => isVisible(b) && /开始学习|继续学习/.test(textOf(b)));
+        if (!btn) continue;
+        const titleEl = card.querySelector('[class*="courser_title"] span[title]');
+        const name = titleEl ? String(titleEl.getAttribute("title") || textOf(titleEl)) : textOf(card).slice(0, 30);
+        target = { card, btn, name };
+        break;
+      }
+      if (!target) {
+        state.status = "课程列表里的课程都已完成";
+        if (Date.now() - hubeiWatch.courseNoCardAt > 60000) {
+          hubeiWatch.courseNoCardAt = Date.now();
+          log("湖北继续教育：列表里没有未完成的课程");
+        }
+        return;
+      }
+      const now = Date.now();
+      if (now - hubeiWatch.courseClickAt < 6000) {
+        state.status = `准备进入课程「${target.name}」`;
+        return;
+      }
+      hubeiWatch.courseClickAt = now;
+      try {
+        target.btn.click();
+        log(`湖北继续教育：自动进入课程「${target.name}」`);
+        state.status = `正在进入课程「${target.name}」`;
+      } catch (e) {
+        state.status = "点击进入课程失败";
+      }
+    };
+    const hubeiTick = async (profile, settings) => {
+      const path = String(location.pathname || "");
+      if (/^\/me\/courses\/?$/i.test(path)) {
+        hubeiCoursesTick(settings);
+        return;
+      }
+      if (!/^\/play\/?$/i.test(path)) {
+        state.media = "";
+        state.progress = "";
+        if (/^\/me\/exams\/?$/i.test(path)) state.status = "考试列表页，答题由答题助手处理";
+        else if (/^\/exam(\/|$)/i.test(path)) state.status = "考试页面，由答题助手处理";
+        else state.status = "运行中";
+        return;
+      }
+      const courseKey = path + String(location.search || "");
+      if (hubeiWatch.courseKey !== courseKey) {
+        hubeiWatch.courseKey = courseKey;
+        hubeiWatch.currentId = "";
+        hubeiWatch.currentTitle = "";
+        hubeiWatch.currentChangedAt = 0;
+        hubeiWatch.seenFor = "";
+        hubeiWatch.endedFor = "";
+        hubeiWatch.endedAt = 0;
+        hubeiWatch.lastSwitchAt = 0;
+        hubeiWatch.lastPlayTryAt = 0;
+        hubeiWatch.entryChecked = false;
+        hubeiWatch.allDoneFor = "";
+        hubeiWatch.percent = {};
+        hubeiWatch.pauesWarnAt = 0;
+        hubeiWatch.muteNoted = false;
+        hubeiWatch.capNoted = false;
+        hubeiWatch.loadingSince = 0;
+        hubeiWatch.loadingLoggedFor = "";
+        hubeiWatch.stuckLoggedFor = "";
+        hubeiWatch.warnAt = {};
+        hubeiWatch.pageEnteredAt = Date.now();
+      }
+      const modal = hubeiReadModal();
+      if (modal) {
+        // 弹窗期间平台可能把倍速拉回 1x，先把当前视频的倍速锁好再等弹窗
+        const modalVideo = findVideo();
+        if (modalVideo && !modalVideo.ended) {
+          try { hubeiHookRate(modalVideo, Math.min(2, Math.max(0.5, Number(settings.speed) || 1.5))); } catch (e) {
+          }
+        }
+        hubeiHandleModal(modal);
+        return;
+      }
+      const items = hubeiReadItems();
+      for (const it of items) {
+        if (!it.isCurrent && it.percent != null) hubeiWatch.percent[it.id] = it.percent;
+      }
+      const currentItem = items.find((it) => it.isCurrent) || null;
+      const currentId = currentItem ? currentItem.id : "";
+      const video = findVideo();
+      if (currentId && currentId !== hubeiWatch.currentId) {
+        const prevId = hubeiWatch.currentId;
+        if (prevId) {
+          const dur = video ? Number(video.duration) || 0 : 0;
+          const cur = video ? Number(video.currentTime) || 0 : 0;
+          if (hubeiWatch.endedFor === prevId || (dur > 0 && cur >= dur - 2)) hubeiWatch.percent[prevId] = 100;
+        }
+        hubeiWatch.currentId = currentId;
+        hubeiWatch.currentTitle = currentItem ? currentItem.title : "";
+        hubeiWatch.currentChangedAt = Date.now();
+        hubeiWatch.seenFor = "";
+        hubeiWatch.endedFor = "";
+        hubeiWatch.endedAt = 0;
+        hubeiWatch.lastPlayTryAt = 0;
+        hubeiWatch.pauesWarnAt = 0;
+        hubeiWatch.allDoneFor = "";
+        if (currentItem && currentItem.title) log(`湖北继续教育：开始学习「${currentItem.title}」`);
+      }
+      if (!currentId) {
+        state.media = "等待课件目录加载";
+        state.status = "等待课件目录加载";
+        return;
+      }
+      // 平台默认打开的是上次学习的课件或第一章第一节；只有当前视频已播完（已完成课件）时
+      // 才点「跳转至未完成课件」，避免刚进来就把用户正在看的未完成课件重新加载一遍
+      if (settings.skipDone && !hubeiWatch.entryChecked && Date.now() - hubeiWatch.pageEnteredAt > 2500 && Date.now() - hubeiWatch.lastSwitchAt > 1200) {
+        const ev0 = findVideo();
+        const d0 = ev0 ? Number(ev0.duration) || 0 : 0;
+        const c0 = ev0 ? Number(ev0.currentTime) || 0 : 0;
+        const curLooksDone = !!ev0 && (ev0.ended || (d0 > 0 && c0 >= d0 - 1.5));
+        if (curLooksDone) {
+          hubeiWatch.entryChecked = true;
+          let goBtn = null;
+          try {
+            goBtn = Array.from(document.querySelectorAll('[class*="gotoUnfinish"] span'))
+              .find((el) => isVisible(el) && /跳转至未完成课件/.test(textOf(el)));
+          } catch (e) {
+            goBtn = null;
+          }
+          if (goBtn) {
+            hubeiWatch.lastSwitchAt = Date.now();
+            try {
+              goBtn.click();
+              log("湖北继续教育：已自动定位到未完成课件");
+              state.status = "正在定位未完成课件";
+            } catch (e) {
+            }
+            return;
+          }
+        }
+      }
+      // 平台自动连播或刚切过来的是已完成课件：直接跳到下一个未完成课件
+      if (settings.skipDone && currentId && Date.now() - hubeiWatch.currentChangedAt > 700) {
+        const cached = hubeiWatch.percent[currentId];
+        if (cached != null && cached >= 99.5) {
+          if (Date.now() - hubeiWatch.lastSwitchAt > 2500) {
+            const next = hubeiNextItem(settings, currentId, hubeiReadItems());
+            if (next) {
+              hubeiSwitchTo(next, "已跳过已完成的课件");
+              return;
+            }
+            state.media = `视频：${currentItem ? currentItem.title : ""}`;
+            state.progress = "已完成";
+            state.status = "本课程课件已全部学完";
+            if (hubeiWatch.allDoneFor !== currentId) {
+              hubeiWatch.allDoneFor = currentId;
+              log("湖北继续教育：本课程课件已全部学完");
+            }
+            return;
+          }
+          state.status = "已完成的课件，准备跳过";
+          return;
+        }
+      }
+      if (!video) {
+        if (!hubeiWatch.loadingSince) hubeiWatch.loadingSince = Date.now();
+        state.media = `视频：${currentItem ? currentItem.title : ""}`;
+        state.progress = "";
+        state.status = "等待视频加载";
+        if (Date.now() - hubeiWatch.loadingSince > 15000 && hubeiWatch.loadingLoggedFor !== currentId) {
+          hubeiWatch.loadingLoggedFor = currentId;
+          log("湖北继续教育：视频加载较慢，请保持页面在前台，稍候会自动开始", "warning");
+        }
+        return;
+      }
+      hubeiWatch.loadingSince = 0;
+      if (video.readyState < 1) {
+        state.media = `视频：${currentItem ? currentItem.title : ""}`;
+        state.progress = "";
+        state.status = "视频加载中";
+        if (Date.now() - hubeiWatch.currentChangedAt > 15000 && hubeiWatch.loadingLoggedFor !== currentId) {
+          hubeiWatch.loadingLoggedFor = currentId;
+          log("湖北继续教育：视频还没加载出来，请保持页面在前台，稍候会自动开始", "warning");
+        }
+        return;
+      }
+      const capSpeed = Math.min(2, Math.max(0.5, Number(settings.speed) || 1.5));
+      if (Number(settings.speed) > 2.01 && !hubeiWatch.capNoted) {
+        hubeiWatch.capNoted = true;
+        log("湖北继续教育：平台最高稳定支持 2 倍速，已按 2 倍速播放");
+      }
+      const duration = Number(video.duration) || 0;
+      const current = Number(video.currentTime) || 0;
+      const ended = video.ended || (duration > 0 && current >= duration - 0.4);
+      const title = currentItem ? currentItem.title : "";
+      state.media = `视频：${title}`;
+      state.progress = duration > 0 ? `${formatTime(current)} / ${formatTime(duration)}（${Math.floor(current / duration * 100)}%）` : "";
+      if (!ended) {
+        if (hubeiWatch.endedFor === currentId) {
+          hubeiWatch.endedFor = "";
+          hubeiWatch.endedAt = 0;
+        }
+        if (current > 0.5 || (!video.paused && duration > 0)) hubeiWatch.seenFor = currentId;
+        hubeiHookRate(video, capSpeed);
+        if (!video.muted) {
+          try { video.muted = true; } catch (e) {
+          }
+          if (!hubeiWatch.muteNoted) {
+            hubeiWatch.muteNoted = true;
+            log("湖北继续教育：已静音自动播放，需要声音可在播放器里手动打开");
+          }
+        }
+        if (video.paused) {
+          const now = Date.now();
+          if (now - hubeiWatch.lastPlayTryAt > 2000) {
+            hubeiWatch.lastPlayTryAt = now;
+            const playBtn = queryAll(".xgplayer-play").find((el) => isVisible(el) && !el.disabled);
+            if (playBtn) {
+              try { playBtn.click(); } catch (e) {
+              }
+            } else {
+              safePlay(video);
+            }
+          }
+          if (now - hubeiWatch.currentChangedAt > 8000 && now - hubeiWatch.lastPlayTryAt > 6000) {
+            hubeiWarn("paused:" + currentId, "湖北继续教育：自动播放还没开始，页面可能拦截了自动播放，请随手点一下播放器的播放按钮", 60000);
+          }
+          state.status = "准备播放";
+        } else {
+          hubeiWatch.pauesWarnAt = 0;
+          state.status = "运行中";
+        }
+        return;
+      }
+      // 视频已播完：等平台把终点进度保存完再切下一个
+      if (hubeiWatch.seenFor === currentId || Date.now() - hubeiWatch.currentChangedAt > 8000) {
+        if (hubeiWatch.endedFor !== currentId) {
+          hubeiWatch.endedFor = currentId;
+          hubeiWatch.endedAt = Date.now();
+          hubeiWatch.percent[currentId] = 100;
+          log(`湖北继续教育：「${title || currentId}」已播完`);
+        }
+      }
+      if (hubeiWatch.endedFor !== currentId) {
+        state.status = "运行中";
+        return;
+      }
+      state.progress = "已播完";
+      if (!settings.autoNext) {
+        state.status = "本节已播完（自动切换章节已关闭）";
+        return;
+      }
+      if (Date.now() - hubeiWatch.endedAt < 2200) {
+        state.status = "本节已播完，等待平台保存进度";
+        return;
+      }
+      if (Date.now() - hubeiWatch.lastSwitchAt < 3500) {
+        state.status = "等待下一个课件加载";
+        return;
+      }
+      let list = hubeiReadItems();
+      let next = hubeiNextItem(settings, currentId, list);
+      if (!next) {
+        // 折叠的章节里可能还有未完成课件，先展开目录再找一次
+        if (await hubeiExpandChapters()) {
+          await sleep(0.4);
+          list = hubeiReadItems();
+          next = hubeiNextItem(settings, currentId, list);
+        }
+      }
+      if (next) {
+        hubeiSwitchTo(next, "本节已播完");
+        return;
+      }
+      state.status = settings.skipDone ? "本课程课件已全部学完" : "已是最后一个课件";
+      if (hubeiWatch.allDoneFor !== currentId) {
+        hubeiWatch.allDoneFor = currentId;
+        log(settings.skipDone ? "湖北继续教育：本课程课件已全部学完" : "湖北继续教育：已是最后一个课件");
+      }
+    };
+
+    // ===== 呼伦贝尔市专业技术人员继续教育（hlbe.chinahrt.cn，老 ASP 平台）视频助手 =====
+    // 视频页 onlineVideo.asp：ckplayer X + 原生 video，页面自己的 js/player.comm.js 每 5 分钟
+    // POST learn_server.asp 保存进度（返回 state=1 表示整个课件学完，st 置 1）。
+    // 章节列表 #cc a[vid]，当前章带 .current；点非当前章会先保存当前进度再切章。
+    // 整个课件学完后自动回 course_study.asp 打开下一个未完成课件。
+    const isChinahrtWatch = (profile) => !!profile && profile.id === "chinahrt";
+    const chinahrtWatch = {
+      key: "",
+      hooked: false,
+      lastLearn: null,
+      savedEnd: new Set(),
+      endedFor: "",
+      endedAt: 0,
+      lastSwitchAt: 0,
+      lastPlayTryAt: 0,
+      lastPopupClickAt: 0,
+      muteNoted: false,
+      rateNoted: "",
+      loadingSince: 0,
+      loadingLoggedFor: "",
+      navAt: 0,
+      navTarget: "",
+      listEnteredAt: 0,
+      completedNoted: "",
+      warnedAt: {}
+    };
+    const chinahrtWarn = (key, text, gap) => {
+      const now = Date.now();
+      if (now - (chinahrtWatch.warnedAt[key] || 0) < (gap || 60000)) return;
+      chinahrtWatch.warnedAt[key] = now;
+      log(text, "warning");
+    };
+    const chinahrtPageWin = () => _unsafeWindow || window;
+    // 监听页面 jQuery 的 learn_server.asp 响应，知道章节进度什么时候保存完、是不是整门学完
+    const chinahrtHookAjax = () => {
+      if (chinahrtWatch.hooked) return;
+      try {
+        const pw = chinahrtPageWin();
+        const jq = pw.jQuery || pw.$;
+        if (!jq || typeof jq !== "function") return;
+        const doc = pw.document || document;
+        jq(doc).ajaxComplete((ev, xhr, settings) => {
+          try {
+            const url = String((settings && settings.url) || "");
+            if (!/learn_server\.asp/i.test(url)) return;
+            const data = settings.data;
+            let action = "";
+            let video = "";
+            if (typeof data === "string") {
+              const ma = data.match(/(?:^|&)action=([^&]*)/);
+              const mv = data.match(/(?:^|&)curVideo=([^&]*)/);
+              action = ma ? decodeURIComponent(ma[1].replace(/\+/g, " ")) : "";
+              video = mv ? decodeURIComponent(mv[1].replace(/\+/g, " ")) : "";
+            } else if (data && typeof data === "object") {
+              action = String(data.action || "");
+              video = String(data.curVideo || "");
+            }
+            let resp = null;
+            try { resp = JSON.parse(xhr.responseText); } catch (e) { resp = null; }
+            if (action === "end" && video) chinahrtWatch.savedEnd.add(video);
+            chinahrtWatch.lastLearn = {
+              action,
+              video,
+              at: Date.now(),
+              jg: resp ? resp.jg : null,
+              state: resp ? resp.state : null,
+              percent: resp ? resp.percent : ""
+            };
+            if (action === "end" && resp && Number(resp.jg) === 1) {
+              const st = Number((pw.study && pw.study.st) || 0);
+              log("呼伦贝尔继续教育：本章进度已保存" + (st === 1 || Number(resp.state) === 1 ? "，整个课件已学完" : ""));
+            }
+          } catch (e) {}
+        });
+        chinahrtWatch.hooked = true;
+      } catch (e) {}
+    };
+    const chinahrtReadChapters = () => {
+      let list = [];
+      try { list = Array.from(document.querySelectorAll("#cc a")); } catch (e) { list = []; }
+      return list.map((el, index) => ({
+        el,
+        index,
+        vid: String(el.getAttribute("vid") || ""),
+        title: textOf(el),
+        current: /(^|\s)current(\s|$)/.test(String(el.className || ""))
+      }));
+    };
+    const chinahrtVideo = () => {
+      try {
+        const inner = Array.from(document.querySelectorAll("#libVideo video")).filter((v) => isVisible(v) || Number(v.duration) > 0);
+        if (inner.length) return inner[inner.length - 1];
+      } catch (e) {}
+      return findVideo();
+    };
+    const chinahrtReadPage = () => {
+      const jdEl = document.querySelector("#jd_txt");
+      const stateEl = document.querySelector("#curState");
+      const study = chinahrtPageWin().study || {};
+      return {
+        percentText: jdEl ? textOf(jdEl) : "",
+        stateText: stateEl ? textOf(stateEl) : "",
+        st: Number(study.st || 0),
+        kcid: String(study.kcid || ""),
+        gcid: String(study.gcid || ""),
+        kjid: String(study.kjid || "")
+      };
+    };
+    const chinahrtCoursewareDone = (page) => {
+      if (page.st === 1) return true;
+      if (/100\s*%/.test(page.percentText || "")) return true;
+      return /本课程学习已完成|课件学习已完成/.test(page.stateText || "");
+    };
+    const chinahrtCourseStudyUrl = (page) => {
+      const qs = new URLSearchParams(location.search || "");
+      const kcid = page.kcid || qs.get("kcid") || "";
+      const gcid = page.gcid || qs.get("gcid") || "";
+      if (!kcid || !gcid) return "";
+      return "/course_study.asp?id=" + encodeURIComponent(kcid) + "&gcid=" + encodeURIComponent(gcid);
+    };
+    // 防挂机弹窗（layer）：有题目就按 sysAns 勾选，再点「确定/继续」；没有题目直接点确定
+    const chinahrtHandlePopup = () => {
+      let layerEl = null;
+      try {
+        const layers = Array.from(document.querySelectorAll(".layui-layer")).filter(isVisible);
+        layerEl = layers.find((el) => el.querySelector("#popquestion") || /自觉学习要求|确认.*学习/.test(textOf(el))) || null;
+      } catch (e) { layerEl = null; }
+      if (!layerEl) return false;
+      const now = Date.now();
+      if (now - chinahrtWatch.lastPopupClickAt < 2500) {
+        state.status = "正在处理平台学习确认弹窗";
+        return true;
+      }
+      chinahrtWatch.lastPopupClickAt = now;
+      const q = layerEl.querySelector("#popquestion");
+      if (q) {
+        const ans = String(q.getAttribute("sysAns") || "").split(/[,，\s]+/).map((x) => x.trim()).filter(Boolean);
+        ans.forEach((val) => {
+          try {
+            const input = Array.from(q.querySelectorAll("input[name='popquestion']")).find((el) => String(el.value) === val);
+            if (input && !input.checked) input.click();
+          } catch (e) {}
+        });
+      }
+      let btn = null;
+      try {
+        btn = layerEl.querySelector(".layui-layer-btn0") || Array.from(layerEl.querySelectorAll(".layui-layer-btn a, button, a")).find((el) => /确定|继续学习|我已知晓/.test(textOf(el)));
+      } catch (e) { btn = null; }
+      if (btn) {
+        try {
+          btn.click();
+          log(q ? "呼伦贝尔继续教育：已自动完成学习确认弹窗并继续播放" : "呼伦贝尔继续教育：已关闭平台提示弹窗");
+        } catch (e) {}
+      }
+      state.status = "已处理平台弹窗";
+      return true;
+    };
+    const chinahrtReadCourses = () => {
+      let items = [];
+      try {
+        items = Array.from(document.querySelectorAll("ul.ui-bxkc li")).map((li, index) => {
+          const a = li.querySelector('a[href*="onlineVideo.asp"]');
+          if (!a) return null;
+          const titleEl = li.querySelector(".kj_title");
+          // 学完的课件平台把 .hongbg 换成 .lanbg 显示 ok，此时没有百分比文字
+          const okEl = li.querySelector(".lanbg");
+          const isOk = !!(okEl && /ok|已完成/i.test(String(okEl.textContent || "")));
+          const pctEl = li.querySelector(".hongbg p");
+          const rawPct = pctEl ? String(pctEl.textContent || "") : "";
+          const pct = parseFloat(rawPct.replace(/[^\d.]/g, ""));
+          const href = a.href || a.getAttribute("href") || "";
+          let id = "";
+          try { id = new URL(href, location.href).searchParams.get("id") || ""; } catch (e) { id = ""; }
+          return {
+            el: li,
+            a,
+            index,
+            href,
+            id,
+            title: String(li.getAttribute("title") || textOf(titleEl) || textOf(a)).trim(),
+            percent: isOk ? 100 : isFinite(pct) ? pct : null,
+            done: isOk || (isFinite(pct) && pct >= 99.5)
+          };
+        }).filter(Boolean);
+      } catch (e) { items = []; }
+      return items;
+    };
+    const chinahrtCourseStudyTick = (settings) => {
+      const page = location.href;
+      if (chinahrtWatch.key !== page) {
+        chinahrtWatch.key = page;
+        chinahrtWatch.listEnteredAt = Date.now();
+        chinahrtWatch.navTarget = "";
+        chinahrtWatch.navAt = 0;
+        chinahrtWatch.completedNoted = "";
+      }
+      const items = chinahrtReadCourses();
+      state.media = "课件列表";
+      state.progress = "";
+      if (!items.length) {
+        state.status = "等待课件列表加载";
+        return;
+      }
+      const doneItems = items.filter((it) => it.done).length;
+      let afterId = "";
+      try {
+        const raw = sessionStorage.getItem("xsChinahrtAfter");
+        if (raw) {
+          const info = JSON.parse(raw);
+          if (info && Date.now() - Number(info.at || 0) < 10 * 60 * 1000) afterId = String(info.kjid || "");
+          sessionStorage.removeItem("xsChinahrtAfter");
+        }
+      } catch (e) {}
+      if (!settings.autoNext) {
+        state.status = "课件列表（" + doneItems + "/" + items.length + " 已完成，自动切换章节已关闭）";
+        return;
+      }
+      let target = null;
+      if (afterId) {
+        const idx = items.findIndex((it) => it.id === afterId);
+        const ordered = idx >= 0 ? items.slice(idx + 1).concat(items.slice(0, idx)) : items.slice();
+        target = ordered.find((it) => !it.done) || null;
+      }
+      if (!target) {
+        target = settings.skipDone ? (items.find((it) => !it.done) || null) : (items[0] || null);
+      }
+      if (!target) {
+        state.status = "本课程全部课件已学完";
+        if (chinahrtWatch.completedNoted !== page) {
+          chinahrtWatch.completedNoted = page;
+          log("呼伦贝尔继续教育：本课程全部课件已学完");
+        }
+        return;
+      }
+      // 从视频页播完跳回来时立即进下一个；直接在列表页时稍等 1 秒再进
+      const wait = afterId ? 300 : 1200;
+      if (Date.now() - chinahrtWatch.listEnteredAt < wait) {
+        state.status = "准备打开课件「" + target.title + "」";
+        return;
+      }
+      if (chinahrtWatch.navTarget === target.href && Date.now() - chinahrtWatch.navAt < 8000) {
+        state.status = "正在打开课件「" + target.title + "」";
+        return;
+      }
+      chinahrtWatch.navTarget = target.href;
+      chinahrtWatch.navAt = Date.now();
+      log("呼伦贝尔继续教育：打开课件「" + target.title + "」");
+      state.status = "正在打开课件「" + target.title + "」";
+      location.href = target.href;
+    };
+    const chinahrtVideoTick = async (settings) => {
+      chinahrtHookAjax();
+      const page = location.href;
+      if (chinahrtWatch.key !== page) {
+        chinahrtWatch.key = page;
+        chinahrtWatch.savedEnd = new Set();
+        chinahrtWatch.endedFor = "";
+        chinahrtWatch.endedAt = 0;
+        chinahrtWatch.lastSwitchAt = 0;
+        chinahrtWatch.lastPlayTryAt = 0;
+        chinahrtWatch.loadingSince = 0;
+        chinahrtWatch.loadingLoggedFor = "";
+        chinahrtWatch.rateNoted = "";
+        chinahrtWatch.muteNoted = false;
+        chinahrtWatch.navTarget = "";
+        chinahrtWatch.navAt = 0;
+      }
+      if (chinahrtHandlePopup()) return;
+      const pageInfo = chinahrtReadPage();
+      if (chinahrtCoursewareDone(pageInfo)) {
+        state.media = "本课件已学完";
+        state.progress = "100%";
+        if (!settings.autoNext) {
+          state.status = "本课件已学完（自动切换章节已关闭）";
+          return;
+        }
+        const url = chinahrtCourseStudyUrl(pageInfo);
+        if (!url) {
+          state.status = "本课件已学完";
+          return;
+        }
+        state.status = "本课件已学完，正在打开下一个课件";
+        if (chinahrtWatch.navTarget === url && Date.now() - chinahrtWatch.navAt < 1e4) return;
+        chinahrtWatch.navTarget = url;
+        chinahrtWatch.navAt = Date.now();
+        try {
+          sessionStorage.setItem("xsChinahrtAfter", JSON.stringify({ kjid: pageInfo.kjid, at: Date.now() }));
+        } catch (e) {}
+        log("呼伦贝尔继续教育：本课件已学完，返回课件列表继续下一个");
+        location.href = url;
+        return;
+      }
+      const chapters = chinahrtReadChapters();
+      const current = chapters.find((ch) => ch.current) || null;
+      const currentVid = current ? current.vid : "";
+      const title = current ? current.title : "";
+      if (!current) {
+        state.media = "";
+        state.progress = "";
+        state.status = "等待章节加载";
+        return;
+      }
+      state.media = "视频：" + title;
+      if (chinahrtWatch.endedFor && chinahrtWatch.endedFor !== currentVid) {
+        chinahrtWatch.endedFor = "";
+        chinahrtWatch.endedAt = 0;
+      }
+      const video = chinahrtVideo();
+      if (!video) {
+        if (!chinahrtWatch.loadingSince) chinahrtWatch.loadingSince = Date.now();
+        state.progress = "";
+        state.status = "等待视频加载";
+        if (Date.now() - chinahrtWatch.loadingSince > 15000 && chinahrtWatch.loadingLoggedFor !== currentVid) {
+          chinahrtWatch.loadingLoggedFor = currentVid;
+          chinahrtWarn("load:" + currentVid, "呼伦贝尔继续教育：视频加载较慢，请保持页面在前台", 30000);
+        }
+        return;
+      }
+      chinahrtWatch.loadingSince = 0;
+      if (video.readyState < 1) {
+        state.progress = "";
+        state.status = "视频加载中";
+        return;
+      }
+      const speed = Math.min(4, Math.max(0.5, Number(settings.speed) || 1.5));
+      const duration = Number(video.duration) || 0;
+      const currentTime = Number(video.currentTime) || 0;
+      state.progress = duration > 0 ? formatTime(currentTime) + " / " + formatTime(duration) + "（" + Math.floor(currentTime / duration * 100) + "%）" : "";
+      const ended = video.ended || (duration > 0 && currentTime >= duration - 0.4);
+      if (!ended) {
+        if (Math.abs((Number(video.playbackRate) || 1) - speed) > 0.01) {
+          try { video.playbackRate = speed; } catch (e) {}
+        }
+        if (!video.muted) {
+          try { video.muted = true; } catch (e) {}
+          if (!chinahrtWatch.muteNoted) {
+            chinahrtWatch.muteNoted = true;
+            log("呼伦贝尔继续教育：已静音自动播放，需要声音可在播放器里手动打开");
+          }
+        }
+        if (video.paused) {
+          const now = Date.now();
+          if (now - chinahrtWatch.lastPlayTryAt > 1500) {
+            chinahrtWatch.lastPlayTryAt = now;
+            safePlay(video);
+          }
+          state.status = "准备播放";
+        } else {
+          state.status = "运行中";
+          if (chinahrtWatch.rateNoted !== String(speed)) {
+            chinahrtWatch.rateNoted = String(speed);
+            log("呼伦贝尔继续教育：已按 " + speed + " 倍速自动播放「" + title + "」");
+          }
+        }
+        return;
+      }
+      // 本章已播完：等页面自己的 updateLearn("end") 保存完（hook 到响应或最多等 3.5 秒）
+      if (chinahrtWatch.endedFor !== currentVid) {
+        chinahrtWatch.endedFor = currentVid;
+        chinahrtWatch.endedAt = Date.now();
+        log("呼伦贝尔继续教育：「" + title + "」已播完");
+      }
+      state.progress = "已播完";
+      const now = Date.now();
+      const learn = chinahrtWatch.lastLearn;
+      const saved = !!(learn && learn.at >= chinahrtWatch.endedAt && (learn.action === "end" || learn.action === "studying"));
+      if (now - chinahrtWatch.endedAt < (saved ? 600 : 1500)) {
+        state.status = "本节已播完，等待平台保存进度";
+        return;
+      }
+      if (!saved && now - chinahrtWatch.endedAt < 3500) {
+        state.status = "本节已播完，等待平台保存进度";
+        return;
+      }
+      if (!settings.autoNext) {
+        state.status = "本节已播完（自动切换章节已关闭）";
+        return;
+      }
+      if (now - chinahrtWatch.lastSwitchAt < 1800) {
+        state.status = "正在切换章节";
+        return;
+      }
+      // 再次确认整门课件是否已经完成
+      const freshInfo = chinahrtReadPage();
+      if (chinahrtCoursewareDone(freshInfo)) {
+        chinahrtWatch.lastSwitchAt = now;
+        return;
+      }
+      const freshChapters = chinahrtReadChapters();
+      const curIdx = freshChapters.findIndex((ch) => ch.vid === currentVid);
+      let next = curIdx >= 0 ? freshChapters[curIdx + 1] || null : null;
+      if (!next) {
+        // 已到最后一章但整个课件没完成：可能前面还有没播完的章节，按顺序找没保存过 end 的章
+        const pending = freshChapters.filter((ch) => ch.vid !== currentVid && !chinahrtWatch.savedEnd.has(ch.vid));
+        next = pending[0] || freshChapters.find((ch) => ch.vid !== currentVid) || null;
+      }
+      if (!next) {
+        state.status = "已到最后一章，但平台未标记课件完成，请手动检查";
+        chinahrtWarn("last:" + currentVid, "呼伦贝尔继续教育：本章已播完但平台进度未到 100%，请检查页面提示", 60000);
+        return;
+      }
+      chinahrtWatch.lastSwitchAt = now;
+      try {
+        next.el.click();
+        log("呼伦贝尔继续教育：「" + title + "」已完成，切换到「" + next.title + "」");
+        state.status = "正在切换到「" + next.title + "」";
+      } catch (e) {
+        state.status = "切换下一章失败";
+      }
+    };
+    const chinahrtTick = async (profile, settings) => {
+      const path = String(location.pathname || "");
+      if (/\/onlineVideo\.asp$/i.test(path)) {
+        await chinahrtVideoTick(settings);
+        return;
+      }
+      if (/\/course_study\.asp$/i.test(path)) {
+        chinahrtCourseStudyTick(settings);
+        return;
+      }
+      if (/\/get_exam2?\.asp$/i.test(path) || /\/show_exam\.asp$/i.test(path)) {
+        state.media = "";
+        state.progress = "";
+        state.status = "考试页面，由答题助手处理";
+        return;
+      }
+      state.media = "";
+      state.progress = "";
+      if (/\/myCourses\.asp$/i.test(path)) state.status = "我的课程页，请进入要学习的课程";
+      else state.status = "运行中";
+    };
+
+    // ===== 四川干部网络学院（web.scgb.gov.cn）视频助手 =====
+    // 课程页 #/course?id=...&classId=... 是 Vue SPA：video.js 播放 HLS，目录 .catalog .item，
+    // 平台 Worker 每真实播放 180 秒 POST learnTimes/add（每次加 180 秒）；studyState 3 表示
+    // 学习行为异常（页面暂停并弹窗）。平台按实际播放时长记进度，倍速过快会播完但学时不够，
+    // 所以这里固定 1 倍速，自动续播、自动跳过已完成课件、自动处理「继续播放」弹窗。
+    const isScgbWatch = (profile) => !!profile && profile.id === "scgb";
+    const scgbWatch = {
+      key: "",
+      hooked: false,
+      lastLearn: null,
+      warnedAt: {},
+      muteNoted: false,
+      rateNoted: "",
+      lastPlayTryAt: 0,
+      lastSwitchAt: 0,
+      switchTarget: "",
+      endedKey: "",
+      endedAt: 0,
+      replayAt: 0,
+      abnormalAt: 0,
+      abnormalSeen: "",
+      modalClickAt: 0,
+      completedNoted: ""
+    };
+    const scgbText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+    const scgbWarn = (key, text, gap) => {
+      const now = Date.now();
+      if (now - (scgbWatch.warnedAt[key] || 0) < (gap || 60000)) return;
+      scgbWatch.warnedAt[key] = now;
+      log(text, "warning");
+    };
+    const scgbPageWin = () => _unsafeWindow || window;
+    const scgbShown = (el) => {
+      try {
+        if (!el || !el.isConnected) return false;
+        const st = getComputedStyle(el);
+        if (st.display === "none" || st.visibility === "hidden") return false;
+        return el.getClientRects().length > 0;
+      } catch (_) { return false; }
+    };
+    const scgbHookNet = () => {
+      if (scgbWatch.hooked) return;
+      try {
+        const pw = scgbPageWin();
+        const XHR = pw.XMLHttpRequest;
+        if (XHR && XHR.prototype && !XHR.prototype.__xsScgbHooked) {
+          const origOpen = XHR.prototype.open;
+          const origSend = XHR.prototype.send;
+          XHR.prototype.open = function (method, url) {
+            try {
+              this.__xsScgbUrl = String(url || "");
+              this.__xsScgbMethod = String(method || "");
+            } catch (_) {}
+            return origOpen.apply(this, arguments);
+          };
+          XHR.prototype.send = function (body) {
+            try {
+              if (/learnTimes\/add/i.test(String(this.__xsScgbUrl || ""))) {
+                const reqBody = body ? String(body) : "";
+                this.addEventListener("loadend", function () {
+                  try {
+                    let resp = null;
+                    try { resp = JSON.parse(this.responseText); } catch (_) { resp = null; }
+                    const result = (resp && resp.result) || {};
+                    const stateNum = Number(result.studyState);
+                    scgbWatch.lastLearn = {
+                      at: Date.now(),
+                      status: this.status,
+                      state: stateNum,
+                      message: result.message || (resp && resp.message) || "",
+                      req: reqBody.slice(0, 300)
+                    };
+                    if (stateNum === 3) {
+                      scgbWatch.abnormalAt = Date.now();
+                      log("四川干部网络学院：平台判定学习行为异常" + (result.message ? "（" + result.message + "）" : "") + "，已暂停自动播放，请按页面提示处理", "warning");
+                    } else if (stateNum === 1 || stateNum === 2) {
+                      log("四川干部网络学院：学习进度已上报（平台 +180 秒）");
+                    }
+                  } catch (_) {}
+                });
+              }
+            } catch (_) {}
+            return origSend.apply(this, arguments);
+          };
+          XHR.prototype.__xsScgbHooked = true;
+        }
+      } catch (_) {}
+      scgbWatch.hooked = true;
+    };
+    const scgbReadCatalog = () => {
+      let items = [];
+      try {
+        let els = Array.from(document.querySelectorAll(".catalog .introduce-box .item"));
+        if (!els.length) els = Array.from(document.querySelectorAll(".specialColumn-index .introduce-box .item"));
+        items = els.map((el, index) => {
+          const nameEl = el.querySelector(".name");
+          const statusEl = el.querySelector(".i-num span") || el.querySelector(".i-num");
+          const statusText = scgbText(statusEl);
+          const cls = String(el.className || "");
+          const disabled = /(^|\s)disabled(\s|$)/.test(cls) || /已禁用|已暂停/.test(statusText);
+          let pct = null;
+          const pm = statusText.match(/([\d.]+)\s*%/);
+          if (pm) pct = Number(pm[1]);
+          const done = /已完成/.test(statusText) || (pct !== null && isFinite(pct) && pct >= 99.5);
+          const active = /(^|\s)active(\s|$)/.test(cls);
+          return {
+            el,
+            index,
+            title: scgbText(nameEl) || ("课件" + (index + 1)),
+            statusText,
+            pct,
+            done,
+            disabled,
+            active
+          };
+        });
+      } catch (_) { items = []; }
+      return items;
+    };
+    const scgbModal = () => {
+      let el = null;
+      try {
+        const list = Array.from(document.querySelectorAll(".ivu-modal-wrap")).filter(scgbShown);
+        el = list.find((m) => /学习行为异常|系统监测到学习行为异常|是否从.*继续播放/.test(scgbText(m))) || null;
+      } catch (_) { el = null; }
+      if (!el) return null;
+      const text = scgbText(el);
+      if (/学习行为异常|系统监测到学习行为异常/.test(text)) return { type: "abnormal", el, text };
+      if (/是否从.*继续播放/.test(text)) return { type: "continue", el, text };
+      return { type: "other", el, text };
+    };
+    const scgbVideo = () => {
+      try {
+        // 页面里 #videoPlayer 是 video.js 的外层 div，真正的播放元素是 video.vjs-tech
+        const list = Array.from(document.querySelectorAll("video.vjs-tech, .video-js video, video"));
+        const v = list.find((item) => !item.paused) || list.find((item) => item.readyState >= 1) || list[0];
+        if (v) return v;
+      } catch (_) {}
+      return findVideo();
+    };
+    const scgbCourseTick = async (settings) => {
+      scgbHookNet();
+      const page = location.href;
+      if (scgbWatch.key !== page) {
+        scgbWatch.key = page;
+        scgbWatch.endedKey = "";
+        scgbWatch.endedAt = 0;
+        scgbWatch.replayAt = 0;
+        scgbWatch.switchTarget = "";
+        scgbWatch.lastSwitchAt = 0;
+        scgbWatch.rateNoted = "";
+        scgbWatch.muteNoted = false;
+        scgbWatch.completedNoted = "";
+        scgbWatch.abnormalSeen = "";
+      }
+      const modal = scgbModal();
+      if (modal) {
+        if (modal.type === "abnormal") {
+          if (scgbWatch.abnormalSeen !== modal.text) {
+            scgbWatch.abnormalSeen = modal.text;
+            log("四川干部网络学院：平台提示学习行为异常，已暂停自动播放，请关闭提示后检查", "warning");
+          }
+          state.media = state.media || "视频";
+          state.status = "平台提示学习行为异常，已暂停自动播放";
+          return;
+        }
+        if (modal.type === "continue") {
+          const now = Date.now();
+          if (now - scgbWatch.modalClickAt < 1500) {
+            state.status = "正在确认从上次进度继续播放";
+            return;
+          }
+          scgbWatch.modalClickAt = now;
+          const btn = Array.from(modal.el.querySelectorAll(".ivu-btn, button")).find((b) => scgbShown(b) && /确定/.test(scgbText(b)) && !/取消/.test(scgbText(b)));
+          if (btn) {
+            try {
+              btn.click();
+              log("四川干部网络学院：已确认从上次学习进度继续播放");
+            } catch (_) {}
+          }
+          state.status = "正在确认从上次进度继续播放";
+          return;
+        }
+      } else {
+        scgbWatch.abnormalSeen = "";
+      }
+      const items = scgbReadCatalog();
+      if (!items.length) {
+        state.media = "课程页";
+        state.progress = "";
+        state.status = "等待课件列表加载";
+        return;
+      }
+      const active = items.find((it) => it.active) || items.find((it) => !it.disabled) || items[0];
+      state.media = "视频：" + active.title;
+      const now = Date.now();
+      if (active.done) {
+        state.progress = "100%";
+        if (!settings.autoNext) {
+          state.status = "本节已完成（自动切换章节已关闭）";
+          return;
+        }
+        let target = null;
+        if (settings.skipDone) {
+          target = items.slice(active.index + 1).find((it) => !it.done && !it.disabled)
+            || items.find((it) => !it.done && !it.disabled)
+            || null;
+        } else {
+          target = items.slice(active.index + 1).find((it) => !it.disabled)
+            || null;
+        }
+        if (!target || target.el === active.el) {
+          state.status = "本课程全部课件已学完";
+          if (scgbWatch.completedNoted !== page) {
+            scgbWatch.completedNoted = page;
+            log("四川干部网络学院：本课程全部课件已学完");
+          }
+          return;
+        }
+        state.status = "本节已完成，准备切换到「" + target.title + "」";
+        if (scgbWatch.switchTarget === target.title && now - scgbWatch.lastSwitchAt < 6000) return;
+        if (now - scgbWatch.lastSwitchAt < 1800) return;
+        scgbWatch.switchTarget = target.title;
+        scgbWatch.lastSwitchAt = now;
+        try {
+          target.el.click();
+          log("四川干部网络学院：「" + active.title + "」已完成，切换到「" + target.title + "」");
+        } catch (_) {}
+        return;
+      }
+      const video = scgbVideo();
+      if (!video) {
+        state.progress = "";
+        state.status = "等待视频加载";
+        return;
+      }
+      if (video.readyState < 1) {
+        state.progress = "";
+        state.status = "视频加载中";
+        return;
+      }
+      const duration = Number(video.duration) || 0;
+      const currentTime = Number(video.currentTime) || 0;
+      state.progress = duration > 0
+        ? formatTime(currentTime) + " / " + formatTime(duration) + "（" + Math.floor(currentTime / duration * 100) + "%）"
+        : scgbText(active.statusText);
+      // 该平台按真实播放时长每 180 秒记一次进度，倍速播完学时不够，固定 1 倍速
+      if (Math.abs((Number(video.playbackRate) || 1) - 1) > 0.01) {
+        try { video.playbackRate = 1; } catch (_) {}
+      }
+      if (scgbWatch.rateNoted !== active.title) {
+        scgbWatch.rateNoted = active.title;
+        log("四川干部网络学院：平台按实际播放时长记进度，已保持 1 倍速播放「" + active.title + "」");
+      }
+      if (!video.muted) {
+        try { video.muted = true; } catch (_) {}
+        if (!scgbWatch.muteNoted) {
+          scgbWatch.muteNoted = true;
+          log("四川干部网络学院：已静音自动播放，需要声音可在播放器里手动打开");
+        }
+      }
+      const ended = !!video.ended || (duration > 0 && currentTime >= duration - 0.4);
+      if (!ended) {
+        scgbWatch.endedKey = "";
+        scgbWatch.endedAt = 0;
+        if (video.paused) {
+          if (now - scgbWatch.lastPlayTryAt > 1500) {
+            scgbWatch.lastPlayTryAt = now;
+            safePlay(video);
+          }
+          state.status = "准备播放";
+        } else {
+          state.status = "运行中";
+        }
+        return;
+      }
+      const endKey = active.title + "|" + active.index;
+      if (scgbWatch.endedKey !== endKey) {
+        scgbWatch.endedKey = endKey;
+        scgbWatch.endedAt = now;
+        log("四川干部网络学院：「" + active.title + "」已播完");
+      }
+      state.progress = "已播完";
+      // 等平台自己的 toNext 刷新列表并切到下一个课件（平台延迟 2 秒）
+      if (now - scgbWatch.endedAt < 3800) {
+        state.status = "本节已播完，等待平台保存进度并切换";
+        return;
+      }
+      const fresh = scgbReadCatalog();
+      const freshActive = fresh.find((it) => it.active) || null;
+      if (freshActive && (freshActive.done || freshActive.title !== active.title)) {
+        state.status = "正在切换下一节";
+        return;
+      }
+      if (!settings.autoNext) {
+        state.status = "本节已播完（自动切换章节已关闭）";
+        return;
+      }
+      // 播完但平台进度没满（学时不够）：重新从头播放补足学时
+      if (now - scgbWatch.replayAt < 5000) {
+        state.status = "本节已播完但学时未满，准备重新播放补足";
+        return;
+      }
+      scgbWatch.replayAt = now;
+      scgbWatch.endedKey = "";
+      scgbWatch.endedAt = 0;
+      try {
+        video.currentTime = 0;
+        safePlay(video);
+        log("四川干部网络学院：「" + active.title + "」播完但平台学时未满，重新播放补足学时");
+      } catch (_) {}
+      state.status = "本节已播完但学时未满，重新播放补足学时";
+    };
+    const scgbTick = async (profile, settings) => {
+      const path = String(location.pathname || "");
+      if (/^\/h5(\/|$)/i.test(path)) {
+        state.media = "";
+        state.progress = "";
+        if (/^\/h5\/evaluation/i.test(path)) state.status = "考试页面，由答题助手处理";
+        else state.status = "运行中";
+        return;
+      }
+      if (/#\/course(\?|$)/.test(String(location.hash || "")) || document.querySelector(".catalog .introduce-box .item")) {
+        await scgbCourseTick(settings);
+        return;
+      }
+      state.media = "";
+      state.progress = "";
+      state.status = "运行中";
+    };
+
+    // ===== 鲁东大学继续教育（ludongcjcdn.sccchina.net 内容帧）视频助手 =====
+    const isLudongWatch = (profile) => !!profile && (profile.id === "ludong" || profile.id === "rspcourse");
+    const ludongWatch = {
+      doneKey: "",
+      doneSet: new Set(),
+      lastAdvanceAt: 0,
+      lastAdvanceId: "",
+      endedId: "",
+      docDwell: { id: "", at: 0 },
+      allDoneNoted: "",
+      lastNotifyAt: 0,
+      lastStatusText: "",
+      lastRateWarnAt: 0,
+      tag: "鲁东",
+      justSwitchedId: "",
+      justSwitchedAt: 0,
+      justSeekedId: ""
+    };
+    const ludongBridgePost = (msg) => {
+      try {
+        if (window.top && window.top !== window) window.top.postMessage(Object.assign({ __xsWatchBridge: true }, msg), "*");
+      } catch (e) {}
+    };
+    const ludongLog = (text) => {
+      log(text);
+    };
+    let bridgeStateKey = "";
+    let bridgeStateAt = 0;
+    const watchBridgeState = (force) => {
+      try {
+        if (!(window.top && window.top !== window)) return;
+        const now = Date.now();
+        const key = `${state.page}|${state.media}|${state.progress}|${state.status}`;
+        if (!force && key === bridgeStateKey && now - bridgeStateAt < 1500) return;
+        bridgeStateKey = key;
+        bridgeStateAt = now;
+        window.top.postMessage({ __xsWatchBridge: true, kind: "state", running: true, page: state.page, media: state.media, progress: state.progress, status: state.status }, "*");
+      } catch (e) {}
+    };
+    const ludongNotifyState = (force) => {
+      watchBridgeState(force);
+    };
+    const ludongLoadDone = () => {
+      try {
+        const key = "xs_ludong_done_v1:" + String(location.pathname || "");
+        let arr = [];
+        try { arr = JSON.parse(localStorage.getItem(key) || "[]"); } catch (_) { arr = []; }
+        if (!Array.isArray(arr)) arr = [];
+        ludongWatch.doneKey = key;
+        ludongWatch.doneSet = new Set(arr.map((x) => String(x || "")).filter(Boolean));
+      } catch (e) {
+        ludongWatch.doneKey = "";
+        ludongWatch.doneSet = new Set();
+      }
+    };
+    const ludongSaveDone = () => {
+      try {
+        if (ludongWatch.doneKey) localStorage.setItem(ludongWatch.doneKey, JSON.stringify(Array.from(ludongWatch.doneSet)));
+      } catch (e) {}
+    };
+    const ludongResources = () => {
+      const w = _unsafeWindow || window;
+      const out = [];
+      const seen = new Set();
+      const walk = (node, col) => {
+        if (!node) return;
+        if (Array.isArray(node.res)) {
+          node.res.forEach((r) => {
+            if (!r || !r.id) return;
+            const id = String(r.id);
+            if (seen.has(id)) return;
+            seen.add(id);
+            out.push({
+              id,
+              name: String(r.name || "").trim(),
+              type: String(r.type || "video").toLowerCase(),
+              url: String(r.url || ""),
+              colId: col && col.id ? String(col.id) : "",
+              colName: col && col.name ? String(col.name) : ""
+            });
+          });
+        }
+        if (Array.isArray(node.child)) node.child.forEach((c) => walk(c, col || node));
+      };
+      try {
+        const ci = w.courseInfo;
+        if (ci && Array.isArray(ci.child)) ci.child.forEach((col) => walk(col, col));
+      } catch (e) {}
+      if (!out.length) {
+        try {
+          Array.from(document.querySelectorAll(".resBtn[resid]")).forEach((a) => {
+            const id = String(a.getAttribute("resid") || "");
+            if (!id || seen.has(id)) return;
+            seen.add(id);
+            out.push({ id, name: String((a.textContent || "")).trim(), type: "video", url: "", colId: "", colName: "" });
+          });
+        } catch (e) {}
+      }
+      return out;
+    };
+    const ludongCurrentId = () => {
+      const w = _unsafeWindow || window;
+      try { if (w.currResId) return String(w.currResId); } catch (e) {}
+      try {
+        const frame = document.querySelector("#frameVideo");
+        const src = String((frame && (frame.getAttribute("src") || frame.src)) || "");
+        const m = src.match(/[?&]cid=([^&]+)/);
+        if (m) return decodeURIComponent(m[1]);
+      } catch (e) {}
+      return "";
+    };
+    const ludongNormalizeName = (text) => String(text || "").replace(/\s+/g, " ").trim();
+    const ludongShowRes = async (res) => {
+      if (!res) return false;
+      const w = _unsafeWindow || window;
+      try {
+        if (res.type === "video" && typeof history.replaceState === "function") {
+          const u = new URL(location.href);
+          if (u.searchParams.has("pos")) {
+            u.searchParams.set("pos", "0");
+            history.replaceState(null, "", u.href);
+          }
+        }
+      } catch (e) {}
+      try {
+        if (res.colId) {
+          let curCol = "";
+          let hasActiveNav = false;
+          try {
+            const activeNav = document.querySelector(".navUl li.cur");
+            if (activeNav) {
+              hasActiveNav = true;
+              curCol = String(activeNav.getAttribute("nid") || "");
+            }
+          } catch (e) {}
+          if (!hasActiveNav) {
+            const curRes = ludongResources().find((r) => r.id === ludongCurrentId());
+            if (curRes && curRes.colId) curCol = curRes.colId;
+          }
+          if (!hasActiveNav && !curCol) {
+            try {
+              if (Array.isArray(w.navArray) && typeof w.navIndex === "number" && w.navArray[w.navIndex]) {
+                curCol = String(w.navArray[w.navIndex].id || "");
+              }
+            } catch (e) {}
+          }
+          if (curCol !== res.colId) {
+            const nav = Array.from(document.querySelectorAll(".navUl li[nid]")).find((el) => String(el.getAttribute("nid")) === res.colId);
+            if (nav) { try { nav.click(); } catch (e) {} await sleep(0.9); }
+          }
+        }
+      } catch (e) {}
+      try {
+        if (typeof w.showRes === "function") {
+          w.showRes(res.id);
+          ludongWatch.justSwitchedId = res.id;
+          ludongWatch.justSwitchedAt = Date.now();
+          return true;
+        }
+      } catch (e) {}
+      try {
+        const btn = Array.from(document.querySelectorAll(".resBtn[resid]")).find((el) => String(el.getAttribute("resid")) === res.id);
+        if (btn) { btn.click(); return true; }
+      } catch (e) {}
+      return false;
+    };
+    const ludongNextResource = (list, curId, settings) => {
+      const curIdx = list.findIndex((r) => r.id === curId);
+      const usable = (r) => !settings.skipDone || !ludongWatch.doneSet.has(r.id);
+      for (let i = curIdx + 1; i < list.length; i++) if (usable(list[i])) return list[i];
+      if (curIdx < 0) for (const r of list) if (usable(r)) return r;
+      return null;
+    };
+    const ludongTick = async (profile, settings) => {
+      if (!document.body) return;
+      try {
+        if (window.name === "frameVideo" || /\/com\/video\.html$/i.test(location.pathname)) return;
+      } catch (e) {}
+      ludongWatch.tag = profile && profile.id === "rspcourse" ? "江苏工程继教" : "鲁东";
+      if (!ludongWatch.doneKey) ludongLoadDone();
+      const list = ludongResources();
+      state.media = "";
+      if (!list.length) {
+        state.media = "等待课程目录加载";
+        state.status = "等待课程目录加载";
+        ludongNotifyState();
+        return;
+      }
+      const curId = ludongCurrentId();
+      const cur = list.find((r) => r.id === curId) || null;
+      if (!cur) {
+        const first = list.find((r) => !settings.skipDone || !ludongWatch.doneSet.has(r.id)) || list[0];
+        if (first && settings.autoNext && Date.now() - ludongWatch.lastAdvanceAt > 1500) {
+          ludongWatch.lastAdvanceAt = Date.now();
+          await ludongShowRes(first);
+        }
+        state.media = "等待资源加载";
+        state.status = "正在打开第一节";
+        ludongNotifyState();
+        return;
+      }
+      const currentName = ludongNormalizeName(cur.name || "课程视频");
+      state.page = currentName;
+      if (cur.type !== "video") {
+        const typeLabel = cur.type === "sfp" || /\.pdf$/i.test(cur.url) ? "文档" : cur.type === "img" ? "图片" : cur.type === "txt" ? "图文" : "资料";
+        state.media = `${typeLabel}：${currentName}`;
+        state.progress = "";
+        if (settings.skipDone && ludongWatch.doneSet.has(cur.id)) {
+          const next = ludongNextResource(list, cur.id, settings);
+          if (next && settings.autoNext && Date.now() - ludongWatch.lastAdvanceAt > 1200) {
+            ludongWatch.lastAdvanceAt = Date.now();
+            ludongLog(`${ludongWatch.tag}：跳过已看过的${typeLabel}「${currentName}」`);
+            await ludongShowRes(next);
+          } else {
+            state.status = next ? "跳过已看过的资源" : "本课程资源已全部看完";
+          }
+          ludongNotifyState();
+          return;
+        }
+        if (!ludongWatch.docDwell || ludongWatch.docDwell.id !== cur.id) {
+          ludongWatch.docDwell = { id: cur.id, at: Date.now() };
+          state.status = `正在浏览${typeLabel}`;
+          ludongNotifyState(true);
+          return;
+        }
+        const dwell = Date.now() - ludongWatch.docDwell.at;
+        if (!settings.autoNext || dwell < 8000) {
+          state.status = settings.autoNext ? `正在浏览${typeLabel}，稍后切换下一节` : `正在浏览${typeLabel}（自动切换章节已关闭）`;
+          ludongNotifyState();
+          return;
+        }
+        ludongWatch.doneSet.add(cur.id);
+        ludongSaveDone();
+        const next = ludongNextResource(list, cur.id, settings);
+        if (next) {
+          if (Date.now() - ludongWatch.lastAdvanceAt > 1000) {
+            ludongWatch.lastAdvanceAt = Date.now();
+            ludongLog(`${ludongWatch.tag}：「${currentName}」已浏览，切到「${next.name || "下一节"}」`);
+            await ludongShowRes(next);
+          }
+          state.status = "切换到下一节";
+        } else {
+          state.status = "本课程资源已全部看完";
+          if (ludongWatch.allDoneNoted !== cur.id) {
+            ludongWatch.allDoneNoted = cur.id;
+            ludongLog(`${ludongWatch.tag}：本课程资源已全部看完`);
+          }
+        }
+        ludongNotifyState();
+        return;
+      }
+      // 视频资源
+      if (settings.skipDone && ludongWatch.doneSet.has(cur.id)) {
+        const next = ludongNextResource(list, cur.id, settings);
+        state.media = `视频：${currentName}`;
+        if (next && settings.autoNext) {
+          if (Date.now() - ludongWatch.lastAdvanceAt > 1200) {
+            ludongWatch.lastAdvanceAt = Date.now();
+            ludongLog(`${ludongWatch.tag}：跳过已看过的「${currentName}」，切到「${next.name || "下一节"}」`);
+            await ludongShowRes(next);
+          }
+          state.status = "跳过已看过的视频";
+        } else {
+          state.status = next ? "当前视频已看过" : "本课程视频已全部看完";
+          if (!next && ludongWatch.allDoneNoted !== cur.id) {
+            ludongWatch.allDoneNoted = cur.id;
+            ludongLog(`${ludongWatch.tag}：本课程视频已全部看完`);
+          }
+        }
+        ludongNotifyState();
+        return;
+      }
+      // 视频一定在当前资源自己的 #frameVideo 里；切资源瞬间旧视频可能还没销毁，不能拿旧视频的结束状态误判下一节
+      let frameCid = "";
+      try {
+        const frame = document.querySelector("#frameVideo");
+        const src = String((frame && (frame.getAttribute("src") || frame.src)) || "");
+        const cm = src.match(/[?&]cid=([^&]+)/);
+        if (cm) frameCid = decodeURIComponent(cm[1]);
+      } catch (e) {}
+      if (frameCid && frameCid !== cur.id) {
+        state.media = `视频：${currentName}`;
+        state.progress = "";
+        state.status = "正在切换视频";
+        ludongNotifyState();
+        return;
+      }
+      let video = null;
+      try {
+        const frame = document.querySelector("#frameVideo");
+        const vdoc = frame && frame.contentDocument;
+        video = vdoc ? vdoc.querySelector("video") : null;
+      } catch (e) { video = null; }
+      if (!video) video = findVideo();
+      state.media = `视频：${currentName}`;
+      if (!video) {
+        state.progress = "";
+        // 课程首页/课件列表页还没有视频容器时，自动切到视频栏目并打开当前节
+        let hasFrame = false;
+        try { hasFrame = !!document.querySelector("#frameVideo"); } catch (e) {}
+        if (!hasFrame && settings.autoNext && Date.now() - (ludongWatch.lastAdvanceAt || 0) > 2000) {
+          ludongWatch.lastAdvanceAt = Date.now();
+          state.status = "正在打开视频学习页";
+          ludongNotifyState(true);
+          await ludongShowRes(cur);
+          return;
+        }
+        state.status = "等待视频加载";
+        ludongNotifyState();
+        return;
+      }
+      // 脚本切到新视频后，平台可能沿用上一节的位置参数把新视频定位到中间；
+      // 自动连播为保证整节看完，新切过来的视频只回零一次
+      if (ludongWatch.justSwitchedId === cur.id && Date.now() - ludongWatch.justSwitchedAt < 20000 && ludongWatch.justSeekedId !== cur.id) {
+        try {
+          if (Number(video.currentTime) > 1) {
+            video.currentTime = 0;
+            ludongWatch.justSeekedId = cur.id;
+            state.media = `视频：${currentName}`;
+            state.status = "从本节开头重新播放";
+            ludongNotifyState(true);
+            return;
+          }
+          ludongWatch.justSeekedId = cur.id;
+        } catch (e) {}
+      }
+      const dur = Number(video.duration) || 0;
+      const now = Number(video.currentTime) || 0;
+      state.progress = `${formatTime(now)} / ${dur > 0 ? formatTime(dur) : "--:--"}`;
+      if (video.ended) {
+        if (ludongWatch.endedId !== cur.id) {
+          ludongWatch.endedId = cur.id;
+          ludongWatch.doneSet.add(cur.id);
+          ludongSaveDone();
+          const next = ludongNextResource(list, cur.id, settings);
+          if (settings.autoNext && next) {
+            if (Date.now() - ludongWatch.lastAdvanceAt > 800) {
+              ludongWatch.lastAdvanceAt = Date.now();
+              ludongLog(`${ludongWatch.tag}：「${currentName}」已播完，切到「${next.name || "下一节"}」`);
+              await ludongShowRes(next);
+            }
+            state.status = "本节已播完，切换到下一节";
+          } else {
+            state.status = next ? "本节已播完（自动切换章节已关闭）" : "本课程视频已全部看完";
+            if (!next && ludongWatch.allDoneNoted !== cur.id) {
+              ludongWatch.allDoneNoted = cur.id;
+              ludongLog(`${ludongWatch.tag}：本课程视频已全部看完`);
+            }
+          }
+        }
+        ludongNotifyState();
+        return;
+      }
+      ludongWatch.endedId = "";
+      const rate = Math.min(2, Math.max(0.5, Number(settings.speed) || 1));
+      if (video.paused) {
+        safePlay(video);
+        state.status = "准备播放";
+      } else {
+        state.status = "运行中";
+      }
+      if (Math.abs(Number(video.playbackRate || 1) - rate) > 0.01) {
+        try { video.playbackRate = rate; } catch (e) {}
+        if (rate !== 1 && Date.now() - ludongWatch.lastRateWarnAt > 5000 && Math.abs(Number(video.playbackRate || 1) - rate) > 0.05) {
+          ludongWatch.lastRateWarnAt = Date.now();
+          ludongLog(`${ludongWatch.tag}：当前播放器把倍速限制为 ${video.playbackRate || 1}x`);
+        }
+      }
+      ludongNotifyState();
+    };
+
+    // ===== 武汉科技大学继续教育（mooc.zhichenghz.com 第三方课件页）视频助手 =====
+    const isWustWatch = (profile) => !!profile && profile.id === "wust";
+    const wustWatch = {
+      rateLogShown: false,
+      lastAdvanceAt: 0,
+      tabClickAt: 0,
+      pendingReplay: null,
+      replayTries: {},
+      prev: null,
+      doneNotified: false,
+      endedKey: "",
+      endedAt: 0,
+      lastVideoId: "",
+      tag: "武汉科技大学继续教育"
+    };
+    const wustVm = () => {
+      try {
+        const w = _unsafeWindow || window;
+        let vm = w.vm || null;
+        if (!vm) {
+          const app = document.querySelector("#app");
+          vm = app && app.__vue__ ? app.__vue__ : null;
+        }
+        if (!vm || !vm.$data || !Array.isArray(vm.$data.courseList)) return null;
+        return vm;
+      } catch (e) { return null; }
+    };
+    const wustFlatten = (vm) => {
+      const out = [];
+      const list = (vm && vm.$data && vm.$data.courseList) || [];
+      list.forEach((chapter, ci) => {
+        ((chapter && chapter.videos) || []).forEach((video, vi) => {
+          out.push({ video, chapterIndex: ci, chapterName: (chapter && chapter.name) || "", videoIndex: vi });
+        });
+      });
+      return out;
+    };
+    const wustStatusOf = (video) => String((video && video.studyProgress && video.studyProgress.status) || "");
+    const wustPlay = (vm, target, reason) => {
+      if (!vm || !target || !target.video) return false;
+      try {
+        if (vm.$data.currentChapter !== target.chapterIndex) {
+          try { vm.$data.currentChapter = target.chapterIndex; } catch (e) {}
+        }
+        vm.play(target.video);
+        wustWatch.lastAdvanceAt = Date.now();
+        log(`${wustWatch.tag}：${reason || "开始播放"}「${target.video.name || "视频"}」`);
+        return true;
+      } catch (e) {
+        try {
+          if (typeof vm.selectChapter === "function") vm.selectChapter(vm.$data.courseList[target.chapterIndex], target.chapterIndex);
+        } catch (_) {}
+        return false;
+      }
+    };
+    const wustTick = async (profile, settings) => {
+      try {
+        wustWatch.tag = (window.top !== window && /jsgccj\.sccchina\.net/i.test(String(document.referrer || "")))
+          ? "江苏工程继教"
+          : "武汉科技大学继续教育";
+      } catch (e) {}
+      const vm = wustVm();
+      if (!vm) {
+        state.media = "等待课程页面加载";
+        state.progress = "";
+        state.status = "等待课程页面加载";
+        return;
+      }
+      const data = vm.$data;
+      const flat = wustFlatten(vm);
+      if (!flat.length) {
+        state.media = "";
+        state.progress = "";
+        state.status = "课程暂无视频";
+        return;
+      }
+      const courseName = (data.courseInfo && (data.courseInfo.name || data.courseInfo.title || data.courseInfo.courseName)) || "";
+      state.page = String(courseName || "课程学习").slice(0, 60);
+      const curVideo = data.currentVideo || null;
+      if (!curVideo) {
+        const target = (settings.skipDone ? flat.find((x) => wustStatusOf(x.video) !== "1") : flat[0]) || null;
+        if (!target) {
+          state.media = "全部完成";
+          state.progress = "";
+          state.status = "本课程视频已全部学完（平台标记完成）";
+          if (!wustWatch.doneNotified) {
+            wustWatch.doneNotified = true;
+            log(`${wustWatch.tag}：本课程视频已全部学完（平台已标记完成）`);
+          }
+          return;
+        }
+        const tab = document.querySelector("#tab-video");
+        const tabActive = !!(tab && /is-active/.test(String(tab.className || "")));
+        state.media = `视频：${target.video.name || ""}`;
+        if (tab && !tabActive) {
+          if (Date.now() - wustWatch.tabClickAt > 3000) {
+            wustWatch.tabClickAt = Date.now();
+            try { tab.click(); } catch (e) {}
+          }
+          state.status = "正在打开视频学习页";
+          return;
+        }
+        if (settings.autoNext || !curVideo) {
+          if (Date.now() - (wustWatch.lastAdvanceAt || 0) > 1200) {
+            wustPlay(vm, target, "开始播放");
+          }
+        }
+        state.status = "正在打开视频";
+        return;
+      }
+      wustWatch.doneNotified = false;
+      const cur = flat.find((x) => x.video === curVideo) || null;
+      if (!cur) return;
+      const curId = String(curVideo.videoId || cur.video.name || "");
+      const curStatus = wustStatusOf(curVideo);
+      // 平台 onPlayEnd 会自动切到下一个视频；如果上一个视频结束时平台还没记为完成，需要重新播放补足时长
+      if (wustWatch.prev && wustWatch.prev.video !== curVideo) {
+        const prev = wustWatch.prev;
+        const prevSt = wustStatusOf(prev.video);
+        const nearEnd = prev.duration > 0 && prev.currentTime >= prev.duration - 6;
+        if (prevSt !== "1" && nearEnd && !wustWatch.pendingReplay) {
+          wustWatch.pendingReplay = { video: prev.video, at: Date.now() };
+        }
+      }
+      if (wustWatch.pendingReplay && wustWatch.pendingReplay.video !== curVideo) {
+        const pending = wustWatch.pendingReplay;
+        wustWatch.pendingReplay = null;
+        const pendingSt = wustStatusOf(pending.video);
+        if (pendingSt !== "1") {
+          const key = String(pending.video.videoId || pending.video.name || "");
+          const tries = wustWatch.replayTries[key] || 0;
+          const target = flat.find((x) => x.video === pending.video);
+          if (target && tries < 3 && settings.autoNext) {
+            wustWatch.replayTries[key] = tries + 1;
+            if (wustPlay(vm, target, "平台还没记为完成，重新播放")) {
+              state.media = `视频：${target.video.name || ""}`;
+              state.status = "重新播放上一个视频";
+              wustWatch.prev = null;
+              return;
+            }
+          }
+          if (target && tries >= 3) {
+            log(`${wustWatch.tag}：「${pending.video.name || "视频"}」多次播放后平台仍未标记完成，请刷新页面后重试`, "warning");
+          }
+        }
+      }
+      if (settings.skipDone && curStatus === "1") {
+        const idx = flat.indexOf(cur);
+        let next = null;
+        for (let i = idx + 1; i < flat.length; i++) {
+          if (wustStatusOf(flat[i].video) !== "1") { next = flat[i]; break; }
+        }
+        if (!next) {
+          state.media = "全部完成";
+          state.progress = "";
+          state.status = "本课程视频已全部学完（平台标记完成）";
+          if (!wustWatch.doneNotified) {
+            wustWatch.doneNotified = true;
+            log(`${wustWatch.tag}：本课程视频已全部学完（平台已标记完成）`);
+          }
+          return;
+        }
+        state.media = `视频：${cur.video.name || ""}`;
+        if (settings.autoNext) {
+          if (Date.now() - (wustWatch.lastAdvanceAt || 0) > 1500) {
+            wustPlay(vm, next, "跳过已完成，切到");
+          }
+          state.status = "跳过已完成的视频";
+        } else {
+          state.status = "当前视频已完成（自动切换章节已关闭）";
+        }
+        return;
+      }
+      state.media = `视频：${cur.video.name || ""}`;
+      const video = findVideo();
+      if (!video) {
+        state.progress = "";
+        state.status = "等待视频加载";
+        return;
+      }
+      const dur = Number(video.duration) || 0;
+      const now = Number(video.currentTime) || 0;
+      state.progress = `${formatTime(now)} / ${dur > 0 ? formatTime(dur) : "--:--"}`;
+      if (Math.abs((Number(video.playbackRate) || 1) - 1) > 0.01) {
+        try { video.playbackRate = 1; } catch (e) {}
+      }
+      if (!wustWatch.rateLogShown && Number(settings.speed) > 1) {
+        wustWatch.rateLogShown = true;
+        log(`${wustWatch.tag}：平台按实际观看时长记录完成，保持 1 倍速播放`);
+      }
+      if (video.ended || (dur > 0 && now >= dur - 0.6)) {
+        state.status = "本节已播完";
+        const key = `${curId}|${Math.round(dur)}`;
+        if (curStatus !== "1" && wustWatch.endedKey !== key) {
+          wustWatch.endedKey = key;
+          wustWatch.endedAt = Date.now();
+          wustWatch.pendingReplay = { video: cur.video, at: Date.now() };
+        } else if (curStatus !== "1" && Date.now() - wustWatch.endedAt > 2500 && wustWatch.pendingReplay) {
+          wustWatch.pendingReplay = null;
+          const tries = wustWatch.replayTries[curId] || 0;
+          if (tries < 3 && settings.autoNext) {
+            wustWatch.replayTries[curId] = tries + 1;
+            wustPlay(vm, cur, "播放完后平台未记为完成，重新播放");
+          } else {
+            state.status = "视频未确认完成";
+            log(`${wustWatch.tag}：「${cur.video.name || "视频"}」播放完后平台未确认完成，请刷新页面后重试`, "warning");
+          }
+        }
+        wustWatch.prev = { video: curVideo, duration: dur, currentTime: now };
+        return;
+      }
+      wustWatch.endedKey = "";
+      if (video.paused) {
+        safePlay(video);
+        state.status = "准备播放";
+      } else {
+        state.status = "运行中";
+      }
+      wustWatch.prev = { video: curVideo, duration: dur, currentTime: now };
+    };
     const tick = async (profile) => {
       if (!state.running) return;
       // 上一轮卡在慢请求上时不要一直占着锁，超过 15 秒就放开重来
@@ -32991,6 +35973,10 @@ const XS_EXT = (() => {
       }
       tickBusy = true;
       tickStartedAt = Date.now();
+      const generation = ++tickGeneration;
+      const page = location.href;
+      const active = () => generation === tickGeneration && state.running && location.href === page && readWatchSettings().enabled;
+      const canAdvance = () => active() && readWatchSettings().autoNext;
       try {
         if (!document.body) return;
         const settings = readWatchSettings();
@@ -33002,6 +35988,7 @@ const XS_EXT = (() => {
         // 国开：每秒跟随地址里的任务号，进入新任务时重置节流，并从平台接口读完成度
         if (isOuchnWatch(profile)) {
           await ouchnRefreshReads();
+          if (!active()) return;
           // 页面是浏览器后退/前进回来的：当作用户手动返回总览，冷却期内不自动拉回视频
           // （openActivity 是整页跳转，内存里的冷却会丢，这里按导航类型补回来）
           if (!ouchn.navChecked) {
@@ -33046,6 +36033,7 @@ const XS_EXT = (() => {
             return;
           }
           await qsRefreshRecords();
+          if (!active()) return;
           const qsId = qsNodeId();
           if (!qsId) {
             qsWatch.currentId = "";
@@ -33082,6 +36070,17 @@ const XS_EXT = (() => {
         if (profile.id === "ykt") {
           if (yktPptTick(settings)) return;
         }
+        // 鲁东大学继续教育：内容帧里的 sccchina 旧版播放页，按资源列表自动播放/切节
+        if (isLudongWatch(profile)) {
+          await ludongTick(profile, settings);
+          return;
+        }
+        // 武汉科技大学继续教育 / 江苏工程继教 mooc 线：第三方 MOOC 课件页，保持 1 倍速按实际时长记完成
+        if (isWustWatch(profile)) {
+          await wustTick(profile, settings);
+          watchBridgeState();
+          return;
+        }
         // 酷学院：视频播完由平台自己切下一个素材；文档按前台学习时长倒计时
         if (isCoolcollegeWatch(profile)) {
           await coolcollegeTick(profile, settings);
@@ -33095,6 +36094,21 @@ const XS_EXT = (() => {
         // 浙江在线开放课程：章节树 + learningmonitor 进度上报，按顺序补齐未完成章节
         if (isZjoocWatch(profile)) {
           await zjoocTick(profile, settings);
+          return;
+        }
+        // 湖北省专业技术人员继续教育：xgplayer + HLS，倍速锁定、自动播完切下一个未完成课件
+        if (isHubeiWatch(profile)) {
+          await hubeiTick(profile, settings);
+          return;
+        }
+        // 呼伦贝尔市专业技术人员继续教育：老 ASP 平台，ckplayer X + 原生 video
+        if (isChinahrtWatch(profile)) {
+          await chinahrtTick(profile, settings);
+          return;
+        }
+        // 四川干部网络学院：Vue SPA + video.js，按实际时长记进度，固定 1 倍速
+        if (isScgbWatch(profile)) {
+          await scgbTick(profile, settings);
           return;
         }
         // 医学类继续教育：平台按时长记进度，只能 1 倍速，切课逻辑各家不同
@@ -33175,13 +36189,15 @@ const XS_EXT = (() => {
           }
           // 国开课件（PDF/PPT）：自动翻页，翻到底后接着找下一个没完成的视频
           if (isOuchnWatch(profile)) {
-            const pdfState = await ouchnReadPdf();
+            const pdfState = await ouchnReadPdf(active);
+            if (!active()) return;
             if (pdfState) {
               state.media = pdfState === "done" ? "课件已翻到最后一页"
                 : pdfState === "skip" ? "课件已完成，跳过"
                 : pdfState === "stalled" ? "课件打不开，先跳过"
                 : "课件：正在自动翻页";
               if ((pdfState === "done" || pdfState === "skip" || pdfState === "stalled") && Date.now() - ouchnPdfState.doneAt > 8000 && Date.now() - ouchn.lastOpenAt > 8000) {
+                if (!canAdvance()) { state.status = "自动切换已关闭，停留在本课件"; return; }
                 const pdfId = ouchn.currentId || ouchnCurrentId();
                 // 平台要过几秒才把课件记成完成；没确认前先别切走，切走了会被反复重读
                 if (pdfState === "done" && pdfId && !ouchnIsFull(pdfId) && Date.now() - (ouchnPdfState.at[pdfId] || ouchnPdfState.doneAt) < 45000) {
@@ -33189,6 +36205,7 @@ const XS_EXT = (() => {
                   return;
                 }
                 const next = await ouchnNextGlobal(pdfId);
+                if (!canAdvance() || String(ouchn.currentId || ouchnCurrentId()) !== String(pdfId)) return;
                 if (next) {
                   ouchn.lastOpenAt = Date.now();
                   if (ouchnOpen(next)) {
@@ -33219,6 +36236,7 @@ const XS_EXT = (() => {
                 state.status = "等待平台记录阅读完成";
                 return;
               }
+              if (!settings.autoNext) { state.status = "本页已完成（自动切换已关闭）"; return; }
               state.status = "本页已完成，准备下一节";
               if (Date.now() - ouchn.arrivedAt > 3000 && Date.now() - ouchn.lastOpenAt > 6000) {
                 const next = ouchnNextVideo(pageId);
@@ -33230,6 +36248,7 @@ const XS_EXT = (() => {
                   }
                 }
                 const globalNext = await ouchnNextGlobal(pageId);
+                if (!canAdvance()) return;
                 if (globalNext) {
                   ouchn.lastOpenAt = Date.now();
                   if (ouchnOpen(globalNext)) {
@@ -33281,7 +36300,7 @@ const XS_EXT = (() => {
           if (isOuchnWatch(profile) && Date.now() - ouchn.arrivedAt > 3000 && Date.now() - ouchn.lastOpenAt > 6000) {
             const ouchnId = ouchn.currentId || ouchnCurrentId();
             const activity = ouchnId ? ouchnActivityOf(ouchnId) : null;
-            if (activity && activity.type === "online_video" && ouchnIsFull(ouchnId)) {
+            if (settings.autoNext && settings.skipDone && activity && activity.type === "online_video" && ouchnIsFull(ouchnId)) {
               const next = ouchnNextVideo(ouchnId);
               if (next) {
                 ouchn.lastOpenAt = Date.now();
@@ -33292,6 +36311,7 @@ const XS_EXT = (() => {
                 }
               } else {
                 const globalNext = await ouchnNextGlobal(ouchnId);
+                if (!canAdvance()) return;
                 if (globalNext) {
                   ouchn.lastOpenAt = Date.now();
                   log(`${ouchnLabel(ouchnId)}已完成，本模块看完了，接着打开「${globalNext.title || globalNext.id}」`);
@@ -33312,6 +36332,7 @@ const XS_EXT = (() => {
           if (isOuchnWatch(profile) && !ouchn.currentId && isOuchnOverview() && Date.now() - ouchn.lastOpenAt > 8000
             && !ouchn.overviewCooling) {
             const allVideos = await ouchnLoadAllVideos();
+            if (!active()) return;
             const tasks = (ouchnAll.list && ouchnAll.list.length) ? ouchnAll.list : allVideos;
             const first = tasks.find((activity) => ouchnAutoTask(activity) && (settings.skipDone ? !ouchnIsFull(activity.id) : true) && !ouchnIsLocked(activity));
             if (first) {
@@ -33328,7 +36349,7 @@ const XS_EXT = (() => {
               }
             } else if (Date.now() - ouchn.lastSkipLogAt > 60000) {
               // 课程数据还没加载出来时先不提示，免得用户以为课程里没有视频
-              const menu2 = scope && scope.$parent;
+              const menu2 = ouchnScope()?.$parent;
               const modules2 = (menu2 && menu2.course && menu2.course.modules) || [];
               if (modules2.length) {
                 ouchn.lastSkipLogAt = Date.now();
@@ -33440,7 +36461,7 @@ const XS_EXT = (() => {
         // 国开：已完成的任务不再重播（从头或停在结尾都跳过）；没看完的从上次位置接着播
         if (isOuchnWatch(profile) && ouchn.currentId) {
           const atEnd = duration > 0 && current >= duration - 3;
-          if (settings.skipDone && ouchnIsFull(ouchn.currentId) && (current < 2 || atEnd) && Date.now() - ouchn.arrivedAt > 3000) {
+          if (settings.autoNext && settings.skipDone && ouchnIsFull(ouchn.currentId) && (current < 2 || atEnd) && Date.now() - ouchn.arrivedAt > 3000) {
             const next = ouchnNextVideo(ouchn.currentId);
             if (next && Date.now() - ouchn.lastOpenAt > 6000) {
               ouchn.lastOpenAt = Date.now();
@@ -33453,6 +36474,7 @@ const XS_EXT = (() => {
             // 本模块没有下一个：跨模块找第一个没看完且已解锁的视频
             if (!next && Date.now() - ouchn.lastOpenAt > 6000) {
               const globalNext = await ouchnNextGlobal(ouchn.currentId);
+              if (!canAdvance()) return;
               if (globalNext) {
                 ouchn.lastOpenAt = Date.now();
                 log(`${ouchnLabel(ouchn.currentId)}已完成，本模块看完了，接着打开「${globalNext.title || globalNext.id}」`);
@@ -33487,31 +36509,8 @@ const XS_EXT = (() => {
             }
           }
         }
-        // 中国大学MOOC：按设置里的「视频静音」决定，勾上后把页面里所有 video 都静音
-        // （2026-12-05 haha01 反馈视频有声音；一个页面里可能挂着不止一个 video，
-        //  只静音 findVideo 挑中的那个不够），取消勾选时恢复被我们静音的元素。
-        // 其它通用平台保持原来的默认静音。
-        if (profile.id === "mooc") {
-          try {
-            const moocVideos = new Set([video, ...queryAll("video")]);
-            moocVideos.forEach((v) => {
-              try {
-                if (!v) return;
-                if (settings.mute) {
-                  if (!v.muted) {
-                    v.muted = true;
-                    v.__xsMoocMuted = true;
-                  }
-                } else if (v.__xsMoocMuted) {
-                  v.muted = false;
-                  v.__xsMoocMuted = false;
-                }
-              } catch (e) {
-              }
-            });
-          } catch (e) {
-          }
-        } else if (!video.muted) {
+        // 其它通用平台原有播放逻辑不变；中国大学MOOC交给共用静音开关处理。
+        if (profile.id !== "mooc" && !video.muted) {
           try {
             video.muted = true;
           } catch (e) {
@@ -33540,6 +36539,7 @@ const XS_EXT = (() => {
               return;
             }
             await qsRefreshRecords(true);
+            if (!canAdvance()) return;
             const rec = qsWatch.records[qsWatch.currentId];
             // 用当前视频的真实时长判定（这一刻 video 就是要确认的节点），不用间接层
             const progressOk = rec && duration > 0 && rec.playerProgress >= duration * 0.95;
@@ -33588,6 +36588,7 @@ const XS_EXT = (() => {
             if (ouchn.savedFor !== ouchn.currentId && Date.now() - (ouchn.savedRetryAt || 0) > 5000) {
               ouchn.savedFor = ouchn.currentId;
               const saved = await ouchnSaveProgress(ouchn.currentId, duration || video.duration);
+              if (!canAdvance()) return;
               if (saved) {
                 log(`${ouchnLabel(ouchn.currentId)}已播完，已补报观看进度`);
               } else {
@@ -33596,6 +36597,7 @@ const XS_EXT = (() => {
                 ouchn.savedRetryAt = Date.now();
               }
               await ouchnRefreshReads(true);
+              if (!canAdvance()) return;
             }
             if (!ouchn.endedAt) ouchn.endedAt = Date.now();
             const waited = Date.now() - ouchn.endedAt;
@@ -33604,6 +36606,7 @@ const XS_EXT = (() => {
               return;
             }
             await ouchnRefreshReads(waited < 4000);
+            if (!canAdvance()) return;
             if (ouchnIsFull(ouchn.currentId)) {
               const next = ouchnNextVideo(ouchn.currentId);
               if (next) {
@@ -33626,6 +36629,7 @@ const XS_EXT = (() => {
               } else {
                 // 本模块看完了：跨模块找第一个没看完且已解锁的视频
                 const globalNext = await ouchnNextGlobal(ouchn.currentId);
+                if (!canAdvance()) return;
                 if (globalNext) {
                   ouchn.lastOpenAt = Date.now();
                   log(`${ouchnLabel(ouchn.currentId)}已确认完成，本模块看完了，接着打开「${globalNext.title || globalNext.id}」`);
@@ -33653,6 +36657,7 @@ const XS_EXT = (() => {
               if (Date.now() - ouchn.readsForceAt > 5000) {
                 ouchn.readsForceAt = Date.now();
                 await ouchnRefreshReads(true);
+                if (!canAdvance()) return;
                 if (ouchnIsFull(ouchn.currentId)) {
                   state.status = "平台已记账，等待切节";
                   return;
@@ -33717,7 +36722,7 @@ const XS_EXT = (() => {
           // 有的播放器只认画布点击，找不到播放按钮时补一次点击
           if (!playBtn) {
             setTimeout(() => {
-              if (!state.running || !video.paused) return;
+              if (!active() || !video.isConnected || !video.paused || video.ended) return;
               try { video.click(); } catch (e) {}
             }, 500);
           }
@@ -33728,7 +36733,7 @@ const XS_EXT = (() => {
       } catch (error) {
         log(`运行出错：${error && error.message ? error.message : error}`);
       } finally {
-        tickBusy = false;
+        if (generation === tickGeneration) tickBusy = false;
       }
     };
     const watchApi = { prefs, state, start, stop, tick, open: ouchnOpen, nextGlobal: ouchnNextGlobal, profileFor: xsWatchProfileFor, supported: xsWatchSupported,
@@ -33749,6 +36754,44 @@ const XS_EXT = (() => {
         if (state.running && timer) return true;
         if (!readWatchSettings().enabled) return false;
         return start(profile);
+      },
+      // 鲁东大学继续教育：内容帧在跨域 iframe（ludongcjcdn.sccchina.net）里，
+      // 顶层面板通过 postMessage 桥接收日志/状态并转发开始暂停命令
+      attachChildBridge,
+      startLudongPlayer: () => {
+        try {
+          if (window.name === "frameVideo" || /\/com\/video\.html$/i.test(location.pathname)) return false;
+        } catch (e) {}
+        const profile = xsWatchProfileFor(location.hostname);
+        if (!profile || (profile.id !== "ludong" && profile.id !== "rspcourse")) return false;
+        if (state.running && timer) return true;
+        if (!readWatchSettings().enabled) return false;
+        return start(profile);
+      },
+      startWustPlayer: () => {
+        const profile = xsWatchProfileFor(location.hostname);
+        if (!profile || profile.id !== "wust") return false;
+        if (state.running && timer) return true;
+        if (!readWatchSettings().enabled) return false;
+        return start(profile);
+      },
+      // 武汉科技大学继续教育：视频在第三方课件页，课程学习页的确认弹窗要自动点开新页
+      openWustEntry: () => {
+        try {
+          if (!/(^|\.)cjstudent\.wust\.edu\.cn$/i.test(location.hostname) && !/(^|\.)jsgccj\.sccchina\.net$/i.test(location.hostname)) return false;
+          const btn = document.querySelector(".tip-win .openNewPage, .openNewPage");
+          if (!btn || !isVisible(btn)) return false;
+          const mark = "xs_wust_entry_clicked";
+          try {
+            if (sessionStorage.getItem(mark) === location.href) return false;
+            sessionStorage.setItem(mark, location.href);
+          } catch (e) {}
+          btn.click();
+          log("继续教育学习平台：已自动打开第三方课件学习页");
+          return true;
+        } catch (e) {
+          return false;
+        }
       },
       // 学堂在线答题流程（xsQuiz 里的 xtzxQuizAdvanceNext）要读目录、开下一节、
       // 记「已处理」，但 xtzxItems/xtzxOpen/xtzxWatch 是这个闭包的私有函数，
@@ -34684,6 +37727,20 @@ const XS_EXT = (() => {
     const registry = [];
     // 本轮已经拿到的答案（按题号），交卷前用它核对页面上的勾选是否完整
     const answerStore = new Map();
+    const panelOrigins = new Map();
+    const panelKey = (block) => JSON.stringify([location.href, block.title, block.type, (block.options || []).map((opt) => opt.text)]);
+    const rememberPanelOrigin = (index, block, origin) => {
+      panelOrigins.set(index, { key: panelKey(block), picked: JSON.stringify(pageAnswer(block)), origin });
+    };
+    const readPanelOrigin = (index, block, picked) => {
+      const saved = panelOrigins.get(index);
+      if (saved && saved.key === panelKey(block) && saved.picked === JSON.stringify(picked)) return saved.origin;
+      panelOrigins.delete(index);
+      return { src: "page", model: "" };
+    };
+    const restoredPanelAnswer = (origin, picked) => ({
+      ...panelAnswer(origin, picked), issue: !!origin.issue, msg: origin.msg || "页面已作答"
+    });
     // 页面上识别不出选项/输入框的题目数（比如简答富文本），大于 0 就不自动交卷
     let unparsedQuestions = 0;
     let lastQuestionSig = "";
@@ -34698,6 +37755,8 @@ const XS_EXT = (() => {
       pick: null
     });
 
+    let quizGeneration = 0;
+    let stoppedPage = "";
     let pickResolve = null;
     // 等用户点候选：超时 10 分钟按跳过处理，避免整轮答题一直挂着
     const waitPick = (rule) => new Promise((resolve) => {
@@ -34747,6 +37806,47 @@ const XS_EXT = (() => {
         if (!state.running) { void jdzScan(silent); }
         return [];
       }
+      // 弘成学起Plus 作业/考试页（exam.chinaedu.net/oxer）：整卷在 Avalon 数据里，同步到共享答题面板
+      if (isOtsExamPage()) {
+        try {
+          const paper = otsReadPaper();
+          if (paper && paper.total) {
+            otsEnsurePaper(paper);
+            otsSyncPanel(otsReadPaper() || paper, !state.running && !otsExam.asking);
+            state.total = paper.total;
+          }
+        } catch (_) {}
+        return [];
+      }
+      // 四川干部网络学院 H5 考试页：一屏一题，题目在 DOM 里，同步到超星同款答题面板
+      if (isScgbEvaluationRoute()) {
+        if (!state.running) {
+          try {
+            const page = scgbExamReadPage();
+            if (page) {
+              if (page.total) scgbExam.total = Math.max(scgbExam.total || 0, page.total);
+              scgbExam.total = Math.max(scgbExam.total || 0, page.num);
+              scgbExamSyncPanel(page, false);
+            }
+          } catch (_) {}
+        }
+        return [];
+      }
+      // 湖北省专业技术人员继续教育平台：一屏一题，题目在 DOM 里，同步到超星同款答题面板
+      if (isHubeiExamPage()) {
+        if (!state.running) {
+          try {
+            const page = hubeiXReadPage();
+            if (page && page.num) {
+              if (page.total) hubeiExam.total = Math.max(hubeiExam.total || 0, page.total);
+              hubeiExam.total = Math.max(hubeiExam.total || 0, page.num);
+              hubeiXSyncPanel(page, false);
+            }
+          } catch (_) {
+          }
+        }
+        return [];
+      }
       // 答题过程中不要重建列表，否则会把手里的进度和已答结果冲掉
       if (state.running) return [];
       state.scanning = true;
@@ -34768,10 +37868,12 @@ const XS_EXT = (() => {
         }
         const usable = deduped.filter((block) => (block.options && block.options.length >= 2) || (block.inputs && block.inputs.length));
         // 题目换了（或换了考试），之前记下的答案作废；同一套题补答时保留，方便核对
-        const sig = usable.map((block) => (block.title || "").slice(0, 80)).join("\u0001");
+        const sig = JSON.stringify(usable.map(panelKey));
+        const previous = sig === lastQuestionSig ? state.items : [];
         if (sig !== lastQuestionSig) {
           lastQuestionSig = sig;
           answerStore.clear();
+        panelOrigins.clear();
         }
         // 国开：页面上有题目节点却没识别出选项/输入框的，记下来（通常是简答富文本），不能自动交卷。
         // 不再按 class 排除章节标题，改为「有作答区却没解析出来才算漏题」：
@@ -34797,14 +37899,21 @@ const XS_EXT = (() => {
         // 题目节点单独放，不塞进响应式数据里，避免 Vue 去代理整棵 DOM
         registry.length = 0;
         registry.push(...usable);
-        state.items = usable.map((block, index) => ({
-          index,
-          title: block.title || `第 ${index + 1} 题`,
-          type: block.type,
-          answer: "",
-          status: isAnswered(block) ? "done" : "pending",
-          msg: ""
-        }));
+        state.items = usable.map((block, index) => {
+          const picked = pageAnswer(block);
+          const origin = readPanelOrigin(index, block, picked);
+          const prev = previous[index];
+          const answered = isAnswered(block);
+          const partial = block.kind === "input" && answered && picked.length < block.inputs.length;
+          const problem = partial || !!origin.issue;
+          const keepFailure = !answered && prev && (prev.status === "fail" || prev.issue);
+          return {
+            index, title: block.title || `第 ${index + 1} 题`, type: block.type,
+            ...(answered ? origin : {}), answer: picked.join(" "), issue: problem || !!keepFailure,
+            status: problem ? "warn" : answered ? "done" : keepFailure ? "fail" : "pending",
+            msg: partial ? "还有空未填写" : keepFailure ? prev.msg : origin.msg || ""
+          };
+        });
         // 国开 / U 校园：把题目同步到超星那套答题界面，搜到的答案也显示在那里
         if (isStoreQuizPage()) {
           // applyPickedCandidate 需要题目上的 optionsText 来做答案归一化
@@ -34815,18 +37924,20 @@ const XS_EXT = (() => {
           store.questionList = usable.map((block, index) => {
             // 进页面前已经答过的题：把页面上选中的选项读出来，答案区不能空着
             const picked = pageAnswer(block);
+            const saved = readPanelOrigin(index, block, picked);
+            const partial = block.kind === "input" && picked.length > 0 && picked.length < block.inputs.length;
             return {
               index,
               title: escapeHtml(block.title || `第 ${index + 1} 题`),
               titleText: block.title || "",
               type: block.type,
               optionsText: (block.options || []).map((opt) => stripLetter(opt.text)),
-              answer: picked.length
-                ? { code: 1, answer: picked, src: "page", msg: "页面已作答" }
-                : { code: -1, answer: [], msg: "" }
+              answer: partial ? { ...restoredPanelAnswer(saved, picked), issue: true, msg: "还有空未填写" }
+                : picked.length ? restoredPanelAnswer(saved, picked)
+                : { code: -1, answer: [], msg: state.items[index].msg }
             };
           });
-          store.currentQuestionIndex = usable.length ? 1 : 0;
+          store.currentQuestionIndex = 0;
           store.accuracy = -1;
           // 「题目结果」里点相似题候选时，用它把答案填回国开的考试页
           registerQuestionFillHook({
@@ -34837,8 +37948,10 @@ const XS_EXT = (() => {
               if (!block) return false;
               if (answer.length) answerStore.set(index, answer);
               const filled = fill(block, answer);
+              const origin = answerOrigin(question.answer);
+              if (filled.ok) rememberPanelOrigin(index, block, origin);
               setItem(index, filled.ok
-                ? { status: "done", answer: answer.join(" "), msg: `已填 ${filled.filled} 项` }
+                ? { ...origin, status: "done", answer: answer.join(" "), msg: `已填 ${filled.filled} 项` }
                 : { status: "fail", answer: answer.join(" "), msg: filled.reason || "填写失败" });
               return filled.ok;
             }
@@ -34905,15 +38018,67 @@ const XS_EXT = (() => {
           && /\/exam\/examflow_index\.action/i.test(String(location.pathname || ""));
       } catch (_) { return false; }
     };
+    // 湖北省专业技术人员继续教育平台（*.chinamde.cn / *.chinamde.net.cn）：考试页 /exam 一屏一题
+    const isHubeiPlatformHost = () => {
+      try { return /(^|\.)chinamde\.(cn|net\.cn)$/i.test(location.hostname || ""); } catch (_) { return false; }
+    };
+    const isHubeiExamPage = () => {
+      try { return isHubeiPlatformHost() && /^\/exam\/?$/i.test(String(location.pathname || "")); } catch (_) { return false; }
+    };
+    // 呼伦贝尔市专业技术人员继续教育平台（hlbe.chinahrt.cn）：老 ASP 考试页
+    // get_exam.asp（新版提交 ajExam.2.0.asp）/ get_exam2.asp（旧版 ajExam.asp）
+    const isChinahrtHost = () => {
+      try { return /^hlbe\.chinahrt\.cn$/i.test(location.hostname || ""); } catch (_) { return false; }
+    };
+    const isChinahrtExamPage = () => {
+      try {
+        if (!isChinahrtHost()) return false;
+        if (!/^\/get_exam2?\.asp$/i.test(String(location.pathname || ""))) return false;
+        // 未学完时 get_exam.asp 只返回一段 alert + window.close，没有作答控件
+        return !!document.querySelector("input[name^='qAnswer'], input[name^='qanswer'], input[type='radio'], input[type='checkbox']");
+      } catch (_) { return false; }
+    };
+    // 弘成学起Plus 的 OTS 作业/考试页（鲁东大学、武汉科技大学等共用 exam.chinaedu.net/oxer）
+    const isOtsExamHost = () => {
+      try { return /(^|\.)exam\.chinaedu\.net$/i.test(location.hostname || ""); } catch (_) { return false; }
+    };
+    const otsPageVm = () => {
+      try {
+        const w = _unsafeWindow || window;
+        const av = w.avalon;
+        const pvm = av && av.vmodels && av.vmodels.page_VM;
+        if (pvm && Array.isArray(pvm.questionBack)) return pvm;
+      } catch (_) {}
+      return null;
+    };
+    const isOtsExamPage = () => {
+      try {
+        if (!isOtsExamHost() || !/\/oxer\//i.test(String(location.pathname || ""))) return false;
+        if (otsPageVm()) return true;
+        return !!(document.querySelector(".queItemClass") && document.querySelector(".tika_foot, .tika_new"));
+      } catch (_) { return false; }
+    };
+    // 四川干部网络学院（web.scgb.gov.cn）：考试在手机端 H5 页面 /h5/evaluation，
+    // 一屏一题（Vant），整卷题目节点都在 .evaluation-top 里，由 scgbExam 适配器作答。
+    const isScgbHost = () => {
+      try { return /^web\.scgb\.gov\.cn$/i.test(location.hostname || ""); } catch (_) { return false; }
+    };
+    const isScgbEvaluationRoute = () => {
+      try { return isScgbHost() && /^\/h5\/evaluation\/?$/i.test(String(location.pathname || "")); } catch (_) { return false; }
+    };
+    const isScgbExamPage = () => {
+      try { return isScgbEvaluationRoute() && !!document.querySelector(".view-box .evaluation-top"); } catch (_) { return false; }
+    };
     const isStoreQuizPage = () => isOuchnHost() || isUschoolQuizPage() || isUlearningQuizPage()
       || isMoocQuizPage() || isYktQuizPage() || isYktAiQuizPage() || isYktAiExercisePage()
       || isMsktQuizPage() || isIcveAiQuizPage() || zjyHost() || isIcveSpocJobPage()
-      || coolcollegeHost() || isMedQuizHost() || isWebtrnExamHost()
+      || coolcollegeHost() || isMedQuizHost() || isWebtrnExamHost() || isHubeiExamPage() || isOtsExamPage()
       // 浙江在线开放课程：单题/整卷作答页也同步到共享答题面板（超星那套题目结果界面）
       || (/(^|\.)zjooc\.cn$/i.test(location.hostname || "")
-        && /\/(singleQuestion\/do\/|(?:homework|test|exam)\/(?:do|redo)\/)/.test(String(location.pathname || "")));
-    const syncStoreItem = (index, patch) => {
-      if (!isStoreQuizPage()) return;
+        && /\/(singleQuestion\/do\/|(?:homework|test|exam)\/(?:do|redo)\/)/.test(String(location.pathname || "")))
+      || isChinahrtExamPage() || isScgbExamPage();
+    const syncStoreItem = (index, patch, specialized = false) => {
+      if (!specialized && !isStoreQuizPage()) return;
       const store = useQuestionStore();
       const list = store.questionList.slice();
       if (!list[index]) return;
@@ -34963,6 +38128,14 @@ const XS_EXT = (() => {
         (block.options || []).forEach((opt) => {
           if (opt.input && opt.input.checked) picked.push(opt.letter || stripLetter(opt.text));
         });
+      } else if (block.kind === "click" && block.options?.length) {
+        for (const opt of block.options) {
+          const el = opt.el;
+          if (!el) continue;
+          const selected = /(^|[\s-])(active|selected|checked|is-checked|choose|chosen)([\s-]|$)/i.test(String(el.className || ""))
+            || ["aria-checked", "aria-selected", "aria-pressed", "data-active", "data-selected", "data-checked"].some((key) => el.getAttribute?.(key) === "true");
+          if (selected) picked.push(opt.letter || stripLetter(opt.text));
+        }
       } else {
         (block.inputs || []).forEach((input) => {
           // 富文本区没有 .value，读 innerText
@@ -34978,13 +38151,16 @@ const XS_EXT = (() => {
     const keepPageAnswer = (index, block) => {
       const picked = pageAnswer(block);
       if (!picked.length) return false;
-      setItem(index, { status: "done", answer: picked.join(" "), msg: "保留页面已有答案" });
-      syncStoreItem(index, { answer: { code: 1, answer: picked, src: "page", msg: "页面已作答" } });
+      const origin = readPanelOrigin(index, block, picked);
+      const partial = block.kind === "input" && picked.length < block.inputs.length;
+      const saved = partial ? { ...origin, issue: true, msg: "还有空未填写" } : origin;
+      setItem(index, { ...saved, status: saved.issue ? "warn" : "done", answer: picked.join(" "), msg: saved.msg || "保留页面已有答案" });
+      syncStoreItem(index, { answer: restoredPanelAnswer(saved, picked) });
       return true;
     };
     // 把页面上的勾选和答案对齐：漏勾的补上，多选题多勾的取消掉。
     // 多选题如果不清掉旧勾，手动重答或补答之后会带着上一次的答案交卷。
-    const reconcileChoices = async (block, answer) => {
+    const reconcileChoices = async (block, answer, active = () => true) => {
       if (!block) return { ok: false, matched: { picked: [], unmatched: [] }, want: 0, got: 0 };
       const matched = pickOptions(block, answer);
       if (block.kind === "input" || !block.controls || !block.controls.length) {
@@ -35009,6 +38185,7 @@ const XS_EXT = (() => {
             input.dispatchEvent(new Event("change", { bubbles: true }));
           } catch (_) {}
           await sleep(0.1);
+          if (!active()) return { ok: false, matched, got: 0 };
         }
         const got = block.inputs.filter((input) => {
           const rich = richTextRead(input);
@@ -35025,10 +38202,12 @@ const XS_EXT = (() => {
         if (!!opt.input.checked === want) continue;
         try { (opt.input || opt.el).click(); } catch (_) {}
         await sleep(0.12);
+        if (!active()) return { ok: false, matched, got: 0 };
         // 个别时候点控件不生效，再点一次整行
         if (!!opt.input.checked !== want) {
           try { opt.el.click(); } catch (_) {}
           await sleep(0.12);
+          if (!active()) return { ok: false, matched, got: 0 };
         }
       }
       const got = expected.filter((opt) => opt.input && opt.input.checked).length;
@@ -35041,13 +38220,13 @@ const XS_EXT = (() => {
       if (!block || !isAnswered(block)) return false;
       const answer = answerStore.get(index);
       // 页面本来就有答案、本轮没取到新答案的，以页面为准
-      if (!answer || !answer.length) return true;
       // 填空/简答没有 options，pickOptions 会把答案全塞进 unmatched，必须先走输入分支
       if (block.kind === "input") return block.inputs.every((input) => {
         const rich = richTextRead(input);
         if (rich !== null) return !!rich;
         return String(input.value || "").trim();
       });
+      if (!answer || !answer.length) return true;
       const matched = pickOptions(block, answer);
       if (matched.unmatched.length) return false;
       if (!block.controls || !block.controls.length) return true;
@@ -35112,7 +38291,7 @@ const XS_EXT = (() => {
         const title = norm(question && question.title);
         if (!title) return "";
         const options = (question && question.optionsText || []).map((o) => norm(o)).join("|");
-        return title.slice(0, 400) + "|" + options.slice(0, 400);
+        return JSON.stringify([useSettingStore().config.basicConfig.answerMode.value, question.type, title, options]);
       } catch (_) {
         return "";
       }
@@ -35121,7 +38300,10 @@ const XS_EXT = (() => {
       const cacheKey = yktAnswerCacheKey(question);
       if (cacheKey) {
         const cached = yktAnswerCache.get(cacheKey);
-        if (cached && Date.now() - cached.at < 30 * 60 * 1e3) return cached.res;
+        if (cached && Date.now() - cached.at < 30 * 60 * 1e3) {
+          const { res } = cached;
+          return res.data.src === "ai" ? { ...res, data: { ...res.data, src: "cache" } } : res;
+        }
       }
       let res = await getAnswerByMode(question);
       const retryable = res && (res.code === -1006 || res.code === -1005 || /超时|网络|无法连接|频繁/.test(res.msg || ""));
@@ -35136,12 +38318,13 @@ const XS_EXT = (() => {
       }
       return res;
     };
-    const clickMissing = async (block, answer) => {
+    const clickMissing = async (block, answer, active = () => true) => {
       // 填空/简答、没有 input 的点击式选项，直接交给通用填充逻辑
       if (block.kind === "input" || !block.controls || !block.controls.length) return fill(block, answer);
       const matched = pickOptions(block, answer);
       const targets = block.type === "多选" ? matched.picked : matched.picked.slice(0, 1);
       for (const opt of targets) {
+        if (!active()) return { ok: false };
         if (opt.input && opt.input.checked) continue;
         try { (opt.input || opt.el).click(); } catch (_) {}
         await sleep(0.15);
@@ -35247,7 +38430,7 @@ const XS_EXT = (() => {
       return { ok: false, reason: "简答题需要手动作答" };
     };
     // 走一步：找一道没答的题 -> 取答案 -> 写入 -> 调平台 submitAnswer 保存
-    const examSheetState = { key: "", busy: false, done: {}, skipped: {}, msg: {}, finalLogged: 0 };
+    const examSheetState = { key: "", busy: false, origins: new Map(), done: {}, skipped: {}, msg: {}, finalLogged: 0 };
     const examSheetStep = async () => {
       const vm = examSheetVm();
       if (!vm) return "idle";
@@ -35274,9 +38457,15 @@ const XS_EXT = (() => {
       const q = problems[target];
       const id = examSheetQid(q, target);
       const question = examSheetQuestion(q);
+      const run = quizGeneration, page = location.href;
+      const stillCurrent = () => run === quizGeneration && page === location.href && (state.running || useSettingStore().config.basicConfig.autoAnswer.value) && examSheetVm() === vm && vm.$data.problems[target] === q;
       setItem(target, { status: "running", title: `第 ${target + 1} 题 · ${question.type} · ${question.title.slice(0, 80)}` });
+      syncStoreItem(target, { answer: searchingAnswer() }, true);
       const res = await askAnswer(question);
+      if (!stillCurrent()) return "idle";
       let answer = res && res.data && res.data.answer;
+      let origin = answerOrigin(res?.data);
+      let manualFill;
       const candidates = (res && res.data && res.data.candidates) || [];
       if (res && res.data && res.data.multimatch && candidates.length) {
         if (getManualWaitMode() === "skip") {
@@ -35296,8 +38485,19 @@ const XS_EXT = (() => {
             qs.questionList = [...qs.questionList];
           }
           log(`学堂在线考试：第 ${target + 1} 题有 ${candidates.length} 道相似题，等你选择后继续…`, "warning");
-          const picked = await waitForManualPick(target);
-          answer = picked || [];
+          registerQuestionFillHook({
+            isCurrent: stillCurrent,
+            questions: qs.questionList,
+            fillQuestion: (real, index) => {
+              if (index !== target) return false;
+              manualFill = examSheetFill(vm, q, real.answer.answer);
+              return manualFill.ok;
+            }
+          });
+          const picked = await waitForManualPick(target, stillCurrent);
+          if (!stillCurrent()) return "idle";
+          answer = picked?.answer || [];
+          if (picked) origin = answerOrigin(picked);
           if (!picked) examSheetState.msg[id] = "等待选择超时";
         }
       }
@@ -35307,18 +38507,22 @@ const XS_EXT = (() => {
           examSheetState.msg[id] = (res && res.msg) || "未搜到答案";
           log(`学堂在线考试：第 ${target + 1} 题未搜到答案，先跳过`, "warning");
         }
+        syncStoreItem(target, { answer: { code: -1, answer: [], msg: examSheetState.msg[id] } }, true);
         return "skip";
       }
-      const filled = examSheetFill(vm, q, answer);
+      const filled = manualFill || examSheetFill(vm, q, answer);
       if (!filled.ok) {
         examSheetState.skipped[id] = true;
         examSheetState.msg[id] = filled.reason || "填写失败";
         log(`学堂在线考试：第 ${target + 1} 题${filled.reason || "填写失败"}，先跳过`, "warning");
+        syncStoreItem(target, { answer: { code: -1, answer: [], msg: examSheetState.msg[id] } }, true);
         return "skip";
       }
       examSheetState.done[id] = true;
+      examSheetState.origins.set(id, { ...origin, answer: answer.slice() });
       examSheetState.msg[id] = "已填";
       setItem(target, { status: "warn", answer: filled.text, msg: "已填，待提交" });
+      examSheetSyncPanel(vm);
       log(`学堂在线考试：第 ${target + 1} 题已填 ${filled.text}`);
       // 调平台的 submitAnswer 保存（内部会把这道题放进 results 并 POST answer_problem；
       // 自动交卷关闭时用户手动点页面「提交」一次性交卷，与「只填不提交」的默认行为一致）
@@ -35349,7 +38553,8 @@ const XS_EXT = (() => {
           answer: {
             code: done ? 1 : skipped ? -1 : filled ? 2 : -1,
             answer: [],
-            src: filled ? "bank" : "",
+            src: done ? "page" : "",
+            ...examSheetState.origins.get(id),
             msg: done ? "已提交" : (examSheetState.msg[id] || "")
           }
         };
@@ -35362,11 +38567,13 @@ const XS_EXT = (() => {
         title: `第 ${item.index + 1} 题 · ${item.type} · ${String(item.titleText || "").slice(0, 80)}`,
         type: item.type,
         answer: item.answer.answer.join(" "),
+        ...answerOrigin(item.answer),
         status: item.answer.code === 1 ? "done" : item.answer.code === -1 ? "fail" : item.answer.code === 2 ? "warn" : "pending",
         msg: item.answer.msg
       }));
     };
     const examSheetTick = async () => {
+      if (stoppedPage === location.href) return;
       if (examSheetState.busy) return;
       const vm = examSheetVm();
       if (!vm) return;
@@ -35376,6 +38583,7 @@ const XS_EXT = (() => {
       if (examSheetState.key !== key) {
         examSheetState.key = key;
         examSheetState.done = {};
+        examSheetState.origins.clear();
         examSheetState.skipped = {};
         examSheetState.msg = {};
         examSheetState.finalLogged = 0;
@@ -35476,6 +38684,7 @@ const XS_EXT = (() => {
       submitted: {},
       skipped: {},
       submitFail: {},
+      origins: new Map(),
       answerText: {},
       msg: {},
       submitAt: 0,
@@ -35488,6 +38697,7 @@ const XS_EXT = (() => {
     const xtzxQuizReset = () => {
       xtzxQuizState.settled = false;
       xtzxQuizState.filled = {};
+      xtzxQuizState.origins.clear();
       xtzxQuizState.submitted = {};
       xtzxQuizState.skipped = {};
       xtzxQuizState.submitFail = {};
@@ -35523,10 +38733,14 @@ const XS_EXT = (() => {
         const filled = !!xtzxQuizState.filled[id];
         const skipped = !!xtzxQuizState.skipped[id];
         const answerText = xtzxQuizState.answerText[id] || "";
-        const prevAnswer = (prevList[i] && prevList[i].answer) || {};
+        const prev = prevList[i];
+        const prevAnswer = prev?.panelId === id && prev?.paperKey === xtzxQuizState.key ? prev.answer : null;
+        if (prevAnswer?.src === "pick" && !done && !filled && !skipped) return prev;
         const options = xtzxQuizOptions(item);
         return {
           index: i,
+          panelId: id,
+          paperKey: xtzxQuizState.key,
           // 超星那套界面用 innerHTML 渲染题干，保留原样（图片、公式都能显示）
           title: (item.content && item.content.Body) || `第 ${i + 1} 题`,
           titleText: xtzxHtmlText(item.content && item.content.Body),
@@ -35536,11 +38750,10 @@ const XS_EXT = (() => {
           answer: {
             code: done ? 1 : skipped ? -1 : filled ? 2 : -1,
             answer: answerText ? [answerText] : [],
-            src: filled ? "bank" : "",
+            src: done ? "page" : "",
+            ...xtzxQuizState.origins.get(id),
             msg: done ? "已提交" : (xtzxQuizState.msg[id] || ""),
-            // 正在等用户选相似题时保留候选，别被下一轮同步冲掉
-            candidates: prevAnswer.src === "pick" ? prevAnswer.candidates : void 0,
-            picked: prevAnswer.picked
+            picked: filled && !!prevAnswer?.picked
           }
         };
       });
@@ -35553,6 +38766,7 @@ const XS_EXT = (() => {
         title: `第 ${item.index + 1} 题 · ${item.type} · ${String(item.titleText || "").slice(0, 80)}`,
         type: item.type,
         answer: item.answer.answer.join(" "),
+        ...answerOrigin(item.answer),
         status: item.answer.code === 1 ? "done" : item.answer.code === -1 && xtzxQuizState.skipped[xtzxQuizQid(pr[item.index], item.index)] ? "fail" : item.answer.code === 2 ? "warn" : "pending",
         msg: item.answer.msg
       }));
@@ -35664,20 +38878,18 @@ const XS_EXT = (() => {
       const sheet = vm.$refs && vm.$refs.showAnswerSheet;
       if (!sheet || typeof sheet.submitAll !== "function") {
         log("学堂在线：没找到答题卡交卷入口，请在页面上手动交卷", "warning");
-        xtzxQuizAdvanceNext();
         return "done";
       }
       log("学堂在线：所有题目已提交，正在交卷");
       try { sheet.submitAll(); } catch (_) {
         log("学堂在线：交卷调用失败，请手动交卷", "warning");
-        xtzxQuizAdvanceNext();
         return "done";
       }
       // 等接口回来再看一眼状态，避免「点了但没交上」还提示成功
       await sleep(2.5);
       if (vm.$data && vm.$data.is_apply_answer_sheet) log("学堂在线：交卷成功");
       else log("学堂在线：已点交卷，但没等到成功状态，请到答题卡确认", "warning");
-      xtzxQuizAdvanceNext();
+      if (vm.$data?.is_apply_answer_sheet && vm === xtzxQuizVm()) xtzxQuizAdvanceNext();
       return "done";
     };
 
@@ -35732,6 +38944,7 @@ const XS_EXT = (() => {
     const xtzxQuizRegisterFillHook = (vm) => {
       const pr = (vm && vm.$data && vm.$data.prictice) || [];
       registerQuestionFillHook({
+        isCurrent: (index) => xtzxQuizVm() === vm && vm.$data.prictice[index] === pr[index] && (Number(vm.$data.active) || 0) === index,
         questions: useQuestionStore().questionList || [],
         fillQuestion: (real, index) => {
           const target = pr[index];
@@ -35741,6 +38954,7 @@ const XS_EXT = (() => {
           if (!filled.ok) return false;
           const id = xtzxQuizQid(target, index);
           xtzxQuizState.filled[id] = true;
+          xtzxQuizState.origins.set(id, answerOrigin(real.answer));
           xtzxQuizState.answerText[id] = filled.text || want.join(" ");
           xtzxQuizState.msg[id] = "已填，待提交";
           return true;
@@ -35783,9 +38997,14 @@ const XS_EXT = (() => {
       // 还没填：取一次答案
       if (!xtzxQuizState.filled[qid] && !xtzxQuizState.skipped[qid]) {
         const question = xtzxQuizQuestion(q);
+        const run = quizGeneration, page = location.href;
+        const stillCurrent = () => run === quizGeneration && page === location.href && (state.running || useSettingStore().config.basicConfig.autoAnswer.value) && xtzxQuizVm() === vm && vm.$data.prictice[active] === q && (Number(vm.$data.active) || 0) === active;
         setItem(active, { status: "running", title: `第 ${active + 1} 题 · ${question.type} · ${question.title.slice(0, 80)}` });
+        syncStoreItem(active, { answer: searchingAnswer() }, true);
         const res = await askAnswer(question);
+        if (!stillCurrent()) return "idle";
         let answer = res && res.data && res.data.answer;
+        let origin = answerOrigin(res?.data);
         const candidates = (res && res.data && res.data.candidates) || [];
         // 题库有多道相似题：按「手动选择的处理」设置跳过，或者等用户点选
         if (res && res.data && res.data.multimatch && candidates.length) {
@@ -35808,8 +39027,10 @@ const XS_EXT = (() => {
             }
             xtzxQuizRegisterFillHook(vm);
             log(`学堂在线：第 ${active + 1} 题有 ${candidates.length} 道相似题，等你选择后继续…`, "warning");
-            const picked = await waitForManualPick(active);
-            answer = picked || [];
+            const picked = await waitForManualPick(active, stillCurrent);
+            if (!stillCurrent()) return "idle";
+            answer = picked?.answer || [];
+            if (picked) origin = answerOrigin(picked);
             if (!picked) xtzxQuizState.msg[qid] = "等待选择超时";
           }
         }
@@ -35819,23 +39040,27 @@ const XS_EXT = (() => {
             xtzxQuizState.msg[qid] = (res && res.msg) || "未搜到答案";
             log(`学堂在线：第 ${active + 1} 题未搜到答案，先跳过`, "warning");
           }
+          syncStoreItem(active, { answer: { code: -1, answer: [], msg: xtzxQuizState.msg[qid] } }, true);
           const next = xtzxQuizPending(vm, active, true);
           if (next >= 0) { vm.changeActive(next); return "skip"; }
           return xtzxQuizFinal(vm);
         }
-        const filled = xtzxQuizFill(vm, q, answer);
+        const filled = xtzxQuizState.filled[qid] ? { ok: true, text: xtzxQuizState.answerText[qid] } : xtzxQuizFill(vm, q, answer);
         if (!filled.ok) {
           xtzxQuizState.skipped[qid] = true;
           xtzxQuizState.msg[qid] = filled.reason || "填写失败";
           log(`学堂在线：第 ${active + 1} 题${filled.reason || "填写失败"}，先跳过`, "warning");
+          syncStoreItem(active, { answer: { code: -1, answer: [], msg: xtzxQuizState.msg[qid] } }, true);
           const next = xtzxQuizPending(vm, active, !autoSubmit);
           if (next >= 0) { vm.changeActive(next); return "skip"; }
           return xtzxQuizFinal(vm);
         }
         xtzxQuizState.filled[qid] = true;
+        xtzxQuizState.origins.set(qid, origin);
         xtzxQuizState.answerText[qid] = filled.text || (Array.isArray(answer) ? answer.join(" ") : String(answer));
         xtzxQuizState.msg[qid] = "已填，待提交";
         setItem(active, { status: "warn", answer: xtzxQuizState.answerText[qid], msg: "已填，待提交" });
+        xtzxQuizSyncPanel(vm);
         log(`学堂在线：第 ${active + 1} 题已填 ${xtzxQuizState.answerText[qid]}`);
         if (!autoSubmit) {
           const next = xtzxQuizPending(vm, active, true);
@@ -35876,25 +39101,27 @@ const XS_EXT = (() => {
         return;
       }
       if (state.running) return;
+      const run = ++quizGeneration;
       state.running = true;
       xtzxQuizReset();
       try { useSettingStore().tabIndex = "2"; } catch (_) {}
       log("学堂在线：开始自动答题");
       let guard = 0;
       try {
-        while (state.running && guard < 4000) {
+        while (state.running && run === quizGeneration && guard < 4000) {
           guard += 1;
           const step = await xtzxQuizStep();
           if (step === "done" || step === "blocked" || step === "idle") break;
           await sleep(step === "submitting" ? 1.5 : 1);
         }
       } finally {
-        state.running = false;
+        if (run === quizGeneration) state.running = false;
       }
       log("学堂在线：本轮答题结束");
     };
     // 自动答题开关打开时，2 秒一轮盯着作业/考试页；一次只走一步，不阻塞页面
     const xtzxQuizTick = async () => {
+      if (stoppedPage === location.href) return;
       if (!isXtzxQuizHost() || xtzxQuizState.busy) return;
       const vm = xtzxQuizVm();
       if (!vm) return;
@@ -36044,7 +39271,7 @@ const XS_EXT = (() => {
     const jdzQuizState = {
       key: "", tickKey: "", loading: false, loaded: false, done: false, busy: false, settled: false,
       courseId: "", homeworkId: "", version: "", data: null,
-      blocks: [], order: [], answers: {}, filled: {}, skipped: {}, msg: {}, errLogged: false
+      blocks: [], order: [], answers: {}, origins: new Map(), filled: {}, skipped: {}, msg: {}, errLogged: false
     };
     const jdzPickedOf = (block) => {
       if (!block) return [];
@@ -36143,7 +39370,8 @@ const XS_EXT = (() => {
           answer: {
             code: picked.length ? 1 : filled ? 2 : -1,
             answer: picked.length ? picked : stored,
-            src: filled ? "bank" : picked.length ? "page" : "",
+            src: picked.length || stored.length ? "page" : "",
+            ...jdzQuizState.origins.get(qid),
             msg: jdzQuizState.msg[qid] || (picked.length ? "页面已作答" : skipped ? "已跳过" : "")
           }
         };
@@ -36155,6 +39383,7 @@ const XS_EXT = (() => {
         title: `第 ${item.index + 1} 题 · ${item.type} · ${String(item.titleText || "").slice(0, 80)}`,
         type: item.type,
         answer: item.answer.answer.join(" "),
+        ...answerOrigin(item.answer),
         status: item.answer.code === 1 ? "done" : item.answer.code === 2 ? "warn" : "pending",
         msg: item.answer.msg
       }));
@@ -36177,6 +39406,7 @@ const XS_EXT = (() => {
         if (jdzQuizState.key !== key) {
           jdzQuizState.key = key;
           jdzQuizState.filled = {};
+          jdzQuizState.origins.clear();
           jdzQuizState.skipped = {};
           jdzQuizState.msg = {};
           jdzQuizState.done = false;
@@ -36272,7 +39502,9 @@ const XS_EXT = (() => {
       const blocks = jdzQuizState.blocks || [];
       const left = blocks.filter((block) => !jdzPickedOf(block).length).length;
       const skipped = blocks.filter((block, i) => !!jdzQuizState.skipped[block.api ? block.api.id : "dom-" + i]).length;
+      const run = quizGeneration, page = location.href;
       await sleep(0.6);
+      if (run !== quizGeneration || page !== location.href) return "blocked";
       const saved = await jdzSave();
       if (!saved.ok) log("景德镇：保存答案失败：" + saved.msg, "warning");
       else log("景德镇：答案已保存到作业");
@@ -36291,6 +39523,11 @@ const XS_EXT = (() => {
         jdzQuizState.settled = true;
         return "blocked";
       }
+      if (!saved.ok || !blocks.length || run !== quizGeneration || page !== location.href || skipped || blocks.some((block) => block.kind === "input" ? jdzPickedOf(block).length !== block.inputs.length : !jdzPickedOf(block).length)) {
+        log("景德镇：保存未确认、题目未填完整或页面已变化，已停止自动交卷", "warning");
+        jdzQuizState.settled = true;
+        return "blocked";
+      }
       const submitted = await jdzSubmit();
       if (submitted.ok) log("景德镇：作业已提交");
       else log("景德镇：自动交卷失败：" + submitted.msg, "warning");
@@ -36298,7 +39535,9 @@ const XS_EXT = (() => {
       return "done";
     };
     const jdzStep = async () => {
+      const generation = quizGeneration;
       const loaded = await jdzLoadAndSync();
+      if (generation !== quizGeneration) return "idle";
       if (!loaded.ok) {
         if (!jdzQuizState.errLogged) {
           jdzQuizState.errLogged = true;
@@ -36310,13 +39549,18 @@ const XS_EXT = (() => {
       if (index < 0) return jdzFinish();
       const block = jdzQuizState.blocks[index];
       const qid = block.api ? block.api.id : "dom-" + index;
+      const run = quizGeneration, page = location.href;
+      const stillCurrent = () => run === quizGeneration && page === location.href && (state.running || useSettingStore().config.basicConfig.autoAnswer.value) && jdzQuizState.blocks[index] === block;
       setItem(index, { status: "running" });
+      syncStoreItem(index, { answer: searchingAnswer() }, true);
       // 取答案偶发卡住时不能让定时器一直挂着，超时就按本题失败往下走
       const res = await Promise.race([
         askAnswer(jdzQuestionFor(block)),
         new Promise((resolve) => setTimeout(() => resolve({ code: -1006, msg: "取答案超时" }), 90e3))
       ]);
+      if (!stillCurrent()) return "idle";
       let answer = res && res.data && res.data.answer;
+      let origin = answerOrigin(res?.data);
       const candidates = (res && res.data && res.data.candidates) || [];
       if (res && res.data && res.data.multimatch && candidates.length) {
         if (getManualWaitMode() === "skip") {
@@ -36324,6 +39568,7 @@ const XS_EXT = (() => {
           jdzQuizState.msg[qid] = `有 ${candidates.length} 道相似题，已按设置跳过`;
           setItem(index, { status: "fail", msg: jdzQuizState.msg[qid] });
           log(`景德镇：第 ${index + 1} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+          syncStoreItem(index, { answer: { code: -1, answer: [], msg: jdzQuizState.msg[qid] } }, true);
           return "skip";
         }
         const pickMsg = `有 ${candidates.length} 道相似题，请选择后继续`;
@@ -36337,43 +39582,49 @@ const XS_EXT = (() => {
           qs.questionList = [...qs.questionList];
         }
         registerQuestionFillHook({
+          isCurrent: stillCurrent,
           questions: useQuestionStore().questionList || [],
-          fillQuestion: (real, at) => {
+          fillQuestion: async (real, at) => {
             const target = jdzQuizState.blocks[at];
             const want = (real && real.answer && real.answer.answer) || [];
             if (!target || !want.length) return false;
             const id = target.api ? target.api.id : "dom-" + at;
-            void jdzFillBlock(target, target.kind === "input" ? want : (target.type === "多选题" ? want : want.slice(0, 1))).then((filled) => {
-              if (!filled.ok) return;
-              jdzQuizState.filled[id] = true;
-              jdzQuizState.answers[id] = jdzValueOf(target);
-              jdzQuizState.msg[id] = "已填，待保存";
-            });
+            const filled = await jdzFillBlock(target, target.kind === "input" ? want : (target.type === "多选题" ? want : want.slice(0, 1)));
+            if (!filled.ok) return false;
+            jdzQuizState.filled[id] = true;
+            jdzQuizState.origins.set(id, answerOrigin(real.answer));
+            jdzQuizState.answers[id] = jdzValueOf(target);
+            jdzQuizState.msg[id] = "已填，待保存";
             return true;
           }
         });
         log(`景德镇：第 ${index + 1} 题有 ${candidates.length} 道相似题，等你选择后继续…`, "warning");
-        const picked = await waitForManualPick(index);
-        answer = picked || [];
+        const picked = await waitForManualPick(index, stillCurrent);
+        if (!stillCurrent()) return "idle";
+        answer = picked?.answer || [];
+        if (picked) origin = answerOrigin(picked);
       }
       if (!Array.isArray(answer) || !answer.length) {
         jdzQuizState.skipped[qid] = true;
         jdzQuizState.msg[qid] = (res && res.msg) || "未搜到答案";
         setItem(index, { status: "fail", msg: jdzQuizState.msg[qid] });
         log(`景德镇：第 ${index + 1} 题未搜到答案，先跳过`, "warning");
+        syncStoreItem(index, { answer: { code: -1, answer: [], msg: jdzQuizState.msg[qid] } }, true);
         return "skip";
       }
       const want = block.kind === "input" ? answer : (block.type === "多选题" ? answer : answer.slice(0, 1));
-      const filled = await jdzFillBlock(block, want);
+      const filled = jdzQuizState.filled[qid] ? { ok: true } : await jdzFillBlock(block, want);
       const got = filled.letters || jdzPickedOf(block);
       if (!filled.ok || !got.length) {
         jdzQuizState.skipped[qid] = true;
         jdzQuizState.msg[qid] = filled.reason || "答案没填上";
         setItem(index, { status: "fail", msg: jdzQuizState.msg[qid] });
         log(`景德镇：第 ${index + 1} 题${filled.reason || "答案没填上"}，先跳过`, "warning");
+        syncStoreItem(index, { answer: { code: -1, answer: [], msg: jdzQuizState.msg[qid] } }, true);
         return "skip";
       }
       jdzQuizState.filled[qid] = true;
+      jdzQuizState.origins.set(qid, origin);
       jdzQuizState.answers[qid] = jdzValueOf(block);
       jdzQuizState.msg[qid] = "已填，待保存";
       setItem(index, { status: "done", answer: got.join(" "), msg: "已填，待保存" });
@@ -36387,6 +39638,7 @@ const XS_EXT = (() => {
         return;
       }
       if (state.running) return;
+      const run = ++quizGeneration;
       state.running = true;
       jdzQuizState.done = false;
       jdzQuizState.settled = false;
@@ -36394,14 +39646,14 @@ const XS_EXT = (() => {
       log("景德镇：开始自动答题");
       let guard = 0;
       try {
-        while (state.running && guard < 600) {
+        while (state.running && run === quizGeneration && guard < 600) {
           guard += 1;
           const step = await jdzStep();
           if (step === "done" || step === "blocked" || step === "idle") break;
           await sleep(0.8);
         }
       } finally {
-        state.running = false;
+        if (run === quizGeneration) state.running = false;
       }
       log("景德镇：本轮答题结束");
     };
@@ -36411,6 +39663,7 @@ const XS_EXT = (() => {
       return jdzQuizState.blocks;
     };
     const jdzTick = async () => {
+      if (stoppedPage === location.href) return;
       if (!isJdzQuizPage() || jdzQuizState.busy) return;
       if (state.running || state.scanning || state.pick) return;
       const basic = useSettingStore().config.basicConfig;
@@ -37564,6 +40817,9 @@ const XS_EXT = (() => {
           log("U 校园：没找到「提交」按钮（可能还没到最后一题），请手动继续", "warning");
           return false;
         }
+        const current = quizActionGuard();
+        const canConfirm = () => current() && basic.uschoolAutoSubmit.value;
+        if (!canConfirm()) return false;
         const footBefore = uschoolFootText();
         const hrefBefore = location.href;
         try { btn.click(); } catch (_) { return false; }
@@ -37571,6 +40827,7 @@ const XS_EXT = (() => {
         let confirmInfo = null;
         for (let i = 0; i < 12; i += 1) {
           await sleep(0.25);
+          if (!canConfirm()) return false;
           confirmInfo = uschoolVisibleConfirm();
           if (confirmInfo) break;
         }
@@ -37582,6 +40839,7 @@ const XS_EXT = (() => {
           }
           try { confirmInfo.okBtn.click(); } catch (_) {}
           await sleep(0.6);
+          if (!canConfirm()) return false;
           const second = uschoolVisibleConfirm();
           if (second && second.okBtn && second.text && second.text !== confirmInfo.text) {
             if (/(还有|没有作答|未作答|未完成)/.test(second.text) && /确认|提交|吗/.test(second.text)) {
@@ -37928,7 +41186,7 @@ const XS_EXT = (() => {
         }
         try { useSettingStore().tabIndex = "2"; } catch (_) {}
         log("优学院：检测到单元小测，开始自动填题");
-        await start({ auto: true });
+        if (!(await start({ auto: true }))) return;
         // 一卷一报：这次小测共几题、填上几题、答案来源和没填上的原因，方便后台按真实数据改进
         if (!ulSummaryReported.has(key)) {
           ulSummaryReported.add(key);
@@ -37944,7 +41202,7 @@ const XS_EXT = (() => {
                 type: b.type,
                 title: b.title,
                 answer: {
-                  code: ok ? (src === "ai" ? 2 : 1) : 0,
+                  code: ok ? (isModelSource(src) ? 2 : 1) : 0,
                   answer: ans,
                   src,
                   msg: item.msg || ""
@@ -38089,6 +41347,7 @@ const XS_EXT = (() => {
     const wlxyAnswered = (item) => {
       if (!item) return false;
       const list = Array.isArray(item.userAnswer) ? item.userAnswer : wlxyArray(item.userAnswer);
+      if (Number(item.questionType) === 5 && list.length < (Number(item.fillNumber) || 1)) return false;
       return list.length > 0 && list.every((x) => String(x == null ? "" : x).trim());
     };
     const wlxyUnitAnswered = (unit) => wlxyAnswered(unit && (unit.eq || unit.q));
@@ -38100,6 +41359,7 @@ const XS_EXT = (() => {
       submitting: false,
       filled: {},
       skipped: {},
+      origins: new Map(),
       answerText: {},
       msg: {},
       finalLogged: 0,
@@ -38111,6 +41371,7 @@ const XS_EXT = (() => {
       wlxyState.submitted = false;
       wlxyState.submitting = false;
       wlxyState.filled = {};
+      wlxyState.origins.clear();
       wlxyState.skipped = {};
       wlxyState.answerText = {};
       wlxyState.msg = {};
@@ -38135,6 +41396,7 @@ const XS_EXT = (() => {
       }
       const matched = pickOptions({ options: opts }, answer);
       if (!matched.picked.length) return { ok: false, reason: "答案没对上选项", unmatched: matched.unmatched };
+      if (type === 2 && matched.unmatched?.length) return { ok: false, reason: "多选答案未全部匹配" };
       const want = type === 2 ? matched.picked : matched.picked.slice(0, 1);
       const texts = want.map((opt) => opt.text);
       try {
@@ -38166,10 +41428,8 @@ const XS_EXT = (() => {
         try { vm.$set(current, i, value); } catch (_) { current[i] = value; }
       }
       try { vm.$set(item, "userAnswer", current); } catch (_) { item.userAnswer = current; }
-      const filled = current.filter(Boolean);
-      return filled.length
-        ? { ok: true, text: filled.join(" / ") }
-        : { ok: false, reason: "答案为空" };
+      if (!wlxyAnswered(item)) return { ok: false, reason: "还有空未填写" };
+      return { ok: true, text: current.join(" / ") };
     };
     const wlxyFillUnit = (vm, unit, answer) => {
       const item = unit && (unit.eq || unit.q);
@@ -38196,7 +41456,7 @@ const XS_EXT = (() => {
       let skipped = 0;
       units.forEach((unit) => {
         if (wlxyState.answerText[unit.id]) texts.push(wlxyState.answerText[unit.id]);
-        if (wlxyState.filled[unit.id] || wlxyUnitAnswered(unit)) filled += 1;
+        if (wlxyUnitAnswered(unit)) filled += 1;
         if (wlxyState.skipped[unit.id]) skipped += 1;
       });
       return {
@@ -38222,9 +41482,12 @@ const XS_EXT = (() => {
       });
       state.total = questions.length;
       const list = questions.map((q, i) => {
-        const panel = wlxyPanelAnswer(i, unitsByQi.get(i) || []);
+        const group = unitsByQi.get(i) || [];
+        const panel = wlxyPanelAnswer(i, group);
+        const parts = group.map((unit) => wlxyState.origins.get(unit.id) || (wlxyUnitAnswered(unit) ? { src: "page" } : null)).filter(Boolean);
+        const origin = parts.find((part) => isModelSource(part.src)) || parts[0];
         const answered = wlxyAnswered(q);
-        const code = panel.done || answered ? 1 : panel.skipped ? -1 : wlxyState.filled[String(q.examQuestionId)] ? 2 : -1;
+        const code = panel.done ? 1 : -1;
         return {
           index: i,
           title: escapeHtml(wlxyText(q.examTitle) || `第 ${i + 1} 题`),
@@ -38235,7 +41498,9 @@ const XS_EXT = (() => {
           answer: {
             code,
             answer: panel.text ? [panel.text] : [],
-            src: code === 1 ? "paper" : "",
+            src: answered ? "page" : "",
+            ...origin,
+            parts: parts.length > 1 ? parts : undefined,
             msg: panel.msg || wlxyState.msg[String(q.examQuestionId)] || ""
           }
         };
@@ -38248,11 +41513,12 @@ const XS_EXT = (() => {
         title: `第 ${item.index + 1} 题 · ${item.type} · ${String(item.titleText).slice(0, 80)}`,
         type: item.type,
         answer: item.answer.answer.join(" "),
+        ...answerOrigin(item.answer),
         status: item.answer.code === 1 ? "done" : item.answer.code === 2 ? "warn" : item.answer.code === -1 && item.answer.msg ? "fail" : "pending",
         msg: item.answer.msg
       }));
     };
-    const wlxyRegisterFillHook = (vm) => {
+    const wlxyRegisterFillHook = (vm, selected) => {
       registerQuestionFillHook({
         questions: (vm.$data.examQuestionsList || []).map((q) => ({
           index: -1,
@@ -38263,8 +41529,8 @@ const XS_EXT = (() => {
         fillQuestion: (question, index) => {
           void question;
           const curVm = wlxyExamVm();
-          if (!curVm) return false;
-          const units = wlxyUnits(curVm).filter((unit) => unit.qi === index);
+          if (!curVm || curVm !== vm || !selected || selected.qi !== index || selected.q !== curVm.$data.examQuestionsList[index]) return false;
+          const units = wlxyUnits(curVm).filter((unit) => unit.qi === index && unit.id === selected.id);
           const answer = (question && question.answer && question.answer.answer) || [];
           if (!units.length || !answer.length) return false;
           let ok = false;
@@ -38272,18 +41538,20 @@ const XS_EXT = (() => {
             const filled = wlxyFillUnit(curVm, unit, answer);
             if (filled.ok) {
               wlxyState.filled[unit.id] = true;
+              wlxyState.origins.set(unit.id, answerOrigin(question.answer));
               wlxyState.answerText[unit.id] = filled.text;
               ok = true;
             }
           });
-          wlxySyncPanel(curVm, true);
+          // 外层读到候选来源后再统一刷新，提前重建会丢掉 picked 标记。
           return ok;
         }
       });
     };
     const wlxyFinal = async (vm) => {
       const units = wlxyUnits(vm);
-      const left = units.filter((unit) => !wlxyUnitAnswered(unit) && !wlxyState.filled[unit.id] && !wlxyState.skipped[unit.id]);
+      if (!units.length || hasPendingManualPick()) return "blocked";
+      const left = units.filter((unit) => !wlxyUnitAnswered(unit));
       if (left.length) {
         if (Date.now() - wlxyState.finalLogged > 60000) {
           wlxyState.finalLogged = Date.now();
@@ -38378,13 +41646,19 @@ const XS_EXT = (() => {
       }
       const item = target.eq || target.q;
       const no = target.qi + 1;
+      const run = quizGeneration, page = location.href;
+      const stillCurrent = () => run === quizGeneration && page === location.href && (state.running || useSettingStore().config.basicConfig.autoAnswer.value) && wlxyExamVm() === vm && vm.$data.examQuestionsList[target.qi] === target.q;
       setItem(target.qi, { status: "running", msg: "正在获取答案" });
       const built = wlxyBuiltAnswer(item);
+      let origin = { src: "reference" };
       let answer = [];
       if (built.ok) {
         answer = built.answer;
       } else {
+        syncStoreItem(target.qi, { answer: searchingAnswer() }, true);
         const res = await askAnswer(wlxyQuestionOfUnit(target));
+        if (!stillCurrent()) return "idle";
+        origin = answerOrigin(res?.data);
         const data = (res && res.data) || {};
         answer = data.answer || [];
         const candidates = data.candidates || [];
@@ -38396,6 +41670,7 @@ const XS_EXT = (() => {
             wlxySyncPanel(vm, true, units);
             return "skip";
           }
+          wlxyRegisterFillHook(vm, target);
           const store = useQuestionStore();
           if (store.questionList[target.qi]) {
             store.questionList[target.qi] = Object.assign({}, store.questionList[target.qi], {
@@ -38404,8 +41679,10 @@ const XS_EXT = (() => {
             store.questionList = [...store.questionList];
           }
           log(`成都职业培训：第 ${no} 题有 ${candidates.length} 道相似题，等你选择后继续…`, "warning");
-          const picked = await waitForManualPick(target.qi);
-          answer = picked || [];
+          const picked = await waitForManualPick(target.qi, stillCurrent);
+          if (!stillCurrent()) return "idle";
+          answer = picked?.answer || [];
+          if (picked) origin = answerOrigin(picked);
         }
       }
       if (!Array.isArray(answer) || !answer.length) {
@@ -38416,7 +41693,7 @@ const XS_EXT = (() => {
         wlxySyncPanel(vm, true, units);
         return "skip";
       }
-      const filled = wlxyFillUnit(vm, target, answer);
+      const filled = wlxyState.filled[key] && wlxyUnitAnswered(target) ? { ok: true, text: wlxyState.answerText[key] } : wlxyFillUnit(vm, target, answer);
       if (!filled.ok) {
         wlxyState.skipped[key] = true;
         wlxyState.msg[key] = filled.reason || "填写失败";
@@ -38426,6 +41703,7 @@ const XS_EXT = (() => {
         return "skip";
       }
       wlxyState.filled[key] = true;
+      wlxyState.origins.set(key, origin);
       wlxyState.answerText[key] = filled.text || answer.join(" ");
       wlxyState.msg[key] = "已填";
       setItem(target.qi, { status: "warn", answer: wlxyState.answerText[key], msg: "已填，待交卷" });
@@ -38440,24 +41718,26 @@ const XS_EXT = (() => {
         return;
       }
       if (state.running) return;
+      const run = ++quizGeneration;
       state.running = true;
       wlxyResetState();
       try { useSettingStore().tabIndex = "2"; } catch (_) {}
       log("成都职业培训：开始自动答题");
       let guard = 0;
       try {
-        while (state.running && guard < 5000) {
+        while (state.running && run === quizGeneration && guard < 5000) {
           guard += 1;
           const step = await wlxyStep();
           if (step === "done" || step === "idle") break;
           await sleep(0.15);
         }
       } finally {
-        state.running = false;
+        if (run === quizGeneration) state.running = false;
       }
       log("成都职业培训：本轮答题结束");
     };
     const wlxyQuizTick = async () => {
+      if (stoppedPage === location.href) return;
       if (wlxyState.busy) return;
       const vm = wlxyExamVm();
       if (!vm) return;
@@ -38467,7 +41747,6 @@ const XS_EXT = (() => {
       if (wlxyState.key !== key) {
         wlxyState.key = key;
         wlxyResetState();
-        wlxyRegisterFillHook(vm);
         try { useSettingStore().tabIndex = "2"; } catch (_) {}
         log("成都职业培训：检测到考试页面，开始自动答题");
       }
@@ -38485,7 +41764,45 @@ const XS_EXT = (() => {
         setTimeout(() => { void wlxyQuizTick(); }, 200);
       }
     };
+    const quizActionGuard = () => {
+      const generation = quizGeneration, page = location.href;
+      return () => generation === quizGeneration && page === location.href && stoppedPage !== page &&
+        useSettingStore().config.basicConfig.autoAnswer.value && !state.pick && !hasPendingManualPick();
+    };
     const start = async (opts) => {
+      if (opts?.auto && stoppedPage === location.href) return;
+      if (!opts?.auto) stoppedPage = "";
+      // 弘成学起Plus 作业/考试页：整卷同时渲染，逐题搜索并填入，默认只填不交卷
+      if (isOtsExamPage()) {
+        if (state.running || otsExam.manual) return;
+        otsExam.manual = true;
+        otsExam.submittedKey = "";
+        otsExam.pendingSubmit = null;
+        otsExam.manualSubmitHinted = false;
+        for (const rec of Object.values(otsExam.records || {})) {
+          if (rec && !rec.unsupported && rec.code !== 1) {
+            rec.asked = false;
+            rec.tries = 0;
+            rec.nextTryAt = 0;
+            rec.code = -1;
+            rec.msg = "";
+            rec.storeAnswer = { code: -1, answer: [], msg: "" };
+          }
+        }
+        state.running = true;
+        log("弘成学起Plus：开始自动作答");
+        void otsStep();
+        return;
+      }
+      // 湖北省专业技术人员继续教育平台：考试页一屏一题，走专用逐题流程
+      if (isHubeiExamPage()) {
+        if (state.running) return;
+        hubeiExam.manual = true;
+        state.running = true;
+        log("湖北继续教育：开始自动作答");
+        void hubeiXStep();
+        return;
+      }
       // 成都职业培训：考试整卷在 Vue 组件里，按组件数据逐题填写
       if (isWlxyQuizPage()) {
         await wlxyRun();
@@ -38502,7 +41819,43 @@ const XS_EXT = (() => {
         return;
       }
       const auto = !!(opts && opts.auto);
+      const redoRound = Math.max(0, Math.floor(Number(opts && opts.redoRound) || 0));
+      // 举名考核未通过后重新答题：每重答一轮把选择往后挪一个选项，
+      // 避免题库/模型每次都给出同一个错误答案（只用于举名重答轮，不影响首次作答）。
+      const rotateRedoAnswer = (block, item, original) => {
+        if (!(redoRound > 0) || medQuizHost() !== "juming") return original;
+        if (!block || block.kind === "input" || !block.options || block.options.length < 2 || !block.controls || !block.controls.length) return original;
+        const optsList = block.options;
+        const n = optsList.length;
+        const toLetters = (arr) => arr.map((o) => String(o.letter || "").toUpperCase()).filter(Boolean);
+        const matched = pickOptions(block, original).picked;
+        // 没匹配到原答案就不轮换，避免凭空编一个选项
+        if (!matched.length) return original;
+        // 找回原始答案对应的字母，用来生成不同的组合
+        const baseIdx = matched.map((o) => optsList.indexOf(o)).filter((i) => i >= 0);
+        if (!baseIdx.length) return original;
+        const shift = (arr, k) => arr.map((i) => (i + k) % n);
+        const sameSet = (a, b) => a.length === b.length && a.slice().sort().join(",") === b.slice().sort().join(",");
+        let unique = Array.from(new Set(shift(baseIdx, redoRound)));
+        if (block.type === "多选") {
+          // 多选：保持原来选的个数；轮换后若和原来完全一样，就整体再挪一位
+          const count = Math.max(1, Math.min(unique.length, n - 1));
+          let guard = 0;
+          while (guard < n && sameSet(unique, baseIdx)) {
+            unique = Array.from(new Set(shift(unique, 1)));
+            guard += 1;
+          }
+          if (sameSet(unique, baseIdx)) unique = shift(unique.slice(0, Math.min(count, n - 1)), 1);
+          unique = Array.from(new Set(unique)).slice(0, count);
+        } else {
+          unique = [unique[0] === baseIdx[0] ? (baseIdx[0] + 1) % n : unique[0]];
+        }
+        return toLetters(unique.map((i) => optsList[i]).filter(Boolean));
+      };
       if (state.running) return;
+      const run = ++quizGeneration;
+      const page = location.href;
+      const active = () => run === quizGeneration && location.href === page && (!auto || useSettingStore().config.basicConfig.autoAnswer.value);
       // 雨课堂 AI 工作台练习页（/ai-workspace/lms-graph/.../exercise）走的是通用结构，
       // 题目挂在 /v2/web/iframe-exercise/... 这个 iframe 里，不在作业浮层（.container-problem）
       // 和自测页那两条专用流程里，加密字体没人还原：题干和选项读出来是假字，模型只能瞎猜
@@ -38525,6 +41878,7 @@ const XS_EXT = (() => {
       // 一卷一报由调用方决定是否上报（opts.reportSummary）：
       // 自动补答的中间轮不报，只有 autoExamTick 判定不再重试的那轮才报；
       // 这里不能自己读 examNextAt——它在 start() 返回之后才被置成 Infinity，当时读到的还是旧值
+      if (!active()) return;
       const reportSummary = !!(opts && opts.reportSummary);
       const usable = scan(true);
       if (!usable.length) {
@@ -38532,195 +41886,241 @@ const XS_EXT = (() => {
         return;
       }
       state.running = true;
-      state.done = 0;
-      // 记下本轮实际动过的题；收尾核对只补这些题，不碰页面上本来就有答案的题
-      const touched = new Set();
-      log(`开始作答，共 ${usable.length} 道题`);
-      for (const item of state.items.slice()) {
-        if (!state.running) break;
-        // 自动作答不动页面上已经答过的题；用户手动点「开始答题」时整页重新答一遍
-        if (item.status === "done" && auto) {
-          answerStore.delete(item.index);
-          state.done++;
-          continue;
-        }
-        const block = registry[item.index];
-        if (!block) continue;
-        // 听力/视频题：把当前音视频的字幕原文一起交给 AI（截图受平台限制，文字稿更准）
-        if (block.uschool && !block.uschool.vttTried) {
-          block.uschool.vttTried = true;
-          try {
-            if (document.querySelector("video, audio, .video-js")) {
-              const vtt = await uschoolTranscript();
-              if (vtt) {
-                block.context = (block.context ? block.context + "\n" : "")
-                  + "本页音视频的字幕原文（供作答参考，可能有断句）：\n" + vtt.slice(0, 6000);
+      try {
+        state.done = 0;
+        // 记下本轮实际动过的题；收尾核对只补这些题，不碰页面上本来就有答案的题
+        const touched = new Set();
+        log(`开始作答，共 ${usable.length} 道题`);
+        for (const item of state.items.slice()) {
+          if (!state.running || !active()) return;
+          // 自动作答不动页面上已经答过的题；用户手动点「开始答题」时整页重新答一遍
+          if (item.status === "done" && auto) {
+            answerStore.delete(item.index);
+            state.done++;
+            continue;
+          }
+          const block = registry[item.index];
+          if (!block) continue;
+          // 听力/视频题：把当前音视频的字幕原文一起交给 AI（截图受平台限制，文字稿更准）
+          if (block.uschool && !block.uschool.vttTried) {
+            block.uschool.vttTried = true;
+            try {
+              if (document.querySelector("video, audio, .video-js")) {
+                const vtt = await uschoolTranscript();
+                if (!active()) return;
+                if (vtt) {
+                  block.context = (block.context ? block.context + "\n" : "")
+                    + "本页音视频的字幕原文（供作答参考，可能有断句）：\n" + vtt.slice(0, 6000);
+                }
               }
+            } catch (_) {}
+          }
+          setItem(item.index, { status: "running" });
+          if (isStoreQuizPage()) useQuestionStore().currentQuestionIndex = item.index + 1;
+          try {
+            const question = toQuestion(block);
+            syncStoreItem(item.index, { answer: searchingAnswer() });
+            const res = await askAnswer(question);
+            if (!active()) return;
+            let answer = res && res.data && res.data.answer;
+            let origin = answerOrigin(res?.data);
+            if (redoRound > 0) {
+              const rotated = rotateRedoAnswer(block, item, answer);
+              if (rotated !== answer) origin = { src: "retry", model: "" };
+              answer = rotated;
+            }
+            if (block.uschool && Array.isArray(answer)) {
+              const cleanedUschool = answer
+                .map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)))
+                .filter(Boolean);
+              if (cleanedUschool.length) answer = cleanedUschool;
+            }
+            const candidates = (res && res.data && res.data.candidates) || [];
+            let alreadyFilled = false;
+            // 题库里有多道相似题：按「手动选择的处理」等用户点选或直接跳过，不拿空答案硬填
+            if (res && res.data && res.data.multimatch && candidates.length) {
+              if (getManualWaitMode() === "skip") {
+                const kept = keepPageAnswer(item.index, block);
+                if (!kept) {
+                  setItem(item.index, { status: "fail", msg: `有 ${candidates.length} 道相似题，已按设置跳过` });
+                  syncStoreItem(item.index, { answer: { code: 0, answer: [], src: "pick", msg: `有 ${candidates.length} 道相似题，已按设置跳过` } });
+                }
+                log(`第 ${item.index + 1} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+                continue;
+              }
+              const pickMsg = `有 ${candidates.length} 道相似题，请选择后继续`;
+              setItem(item.index, { status: "pick", msg: pickMsg });
+              syncStoreItem(item.index, { answer: { code: 0, answer: [], src: "pick", msg: pickMsg, candidates } });
+              log(`第 ${item.index + 1} 题有 ${candidates.length} 道相似题，等你选择后继续…`, "warning");
+              const picked = isStoreQuizPage()
+                ? await waitForManualPick(item.index, active)
+                : await (async () => {
+                  const cand = await waitPick({ index: item.index, candidates });
+                  if (!cand) return null;
+                  const values = normalizeLocalBackendAnswers(cand.answer, (block.options || []).map((opt) => stripLetter(opt.text)));
+                  return panelAnswer(cand, values);
+                })();
+                if (!active()) return;
+              if (!picked?.answer?.length) {
+                if (!keepPageAnswer(item.index, block)) {
+                  setItem(item.index, { status: "fail", msg: "等待选择超时，已跳过" });
+                  syncStoreItem(item.index, { answer: { code: 0, answer: [], msg: "等待选择超时，已跳过" } });
+                }
+                log(`第 ${item.index + 1} 题等待选择超时，已跳过`, "warning");
+                continue;
+              }
+              answer = picked.answer;
+              origin = answerOrigin(picked);
+              alreadyFilled = isStoreQuizPage();
+            }
+            if (!Array.isArray(answer) || !answer.length) {
+              if (!keepPageAnswer(item.index, block)) {
+                setItem(item.index, { status: "fail", msg: (res && res.msg) || "未搜到答案" });
+                syncStoreItem(item.index, { answer: { code: -1, answer: [], msg: (res && res.msg) || "未搜到答案" } });
+              }
+              log(`第 ${item.index + 1} 题未搜到答案`, "warning");
+              continue;
+            }
+            answerStore.set(item.index, answer);
+            touched.add(item.index);
+            let filled;
+            if (alreadyFilled) {
+              const rec = isOuchnHost() ? await reconcileChoices(block, answer, active) : null;
+              if (!active()) return;
+              filled = rec
+                ? { ok: rec.ok, filled: rec.got, want: rec.want, unmatched: rec.matched.unmatched, missing: 0, extraDropped: 0 }
+                : { ok: isAnswered(block), filled: answer.length, unmatched: [], missing: 0, extraDropped: 0 };
+            } else {
+              filled = await clickMissing(block, answer, active);
+              if (!active()) return;
+              // 国开选择题再对一遍：漏勾补上、多选里多勾的取消，避免带着残缺答案往下走
+              if (isOuchnHost() && block.controls && block.controls.length) {
+                const rec = await reconcileChoices(block, answer, active);
+                if (!active()) return;
+                filled = { ok: rec.ok, filled: rec.got, want: rec.want, unmatched: rec.matched.unmatched, missing: 0, extraDropped: 0 };
+              }
+            }
+            // cache（不带 bank）来自 AI 缓存/后台任务池，也是模型答案，面板应显示成蓝色 AI 答案
+            const fromAI = isModelSource(origin.src);
+            if (filled.ok) {
+              const notes = [];
+              const problems = [];
+              if (filled.unmatched && filled.unmatched.length) problems.push(`有 ${filled.unmatched.length} 个答案没对上选项`);
+              if (filled.missing) problems.push(`还有 ${filled.missing} 个空没有答案`);
+              if (filled.want && filled.filled < filled.want) problems.push(`应填 ${filled.want} 项，只点上 ${filled.filled} 项`);
+              notes.push(...problems);
+              if (filled.extraDropped) notes.push("题目是单选，多余的答案没填");
+              if (fromAI) notes.push("这条是 AI 作答，建议核对");
+              const needCheck = notes.length > 0;
+              rememberPanelOrigin(item.index, block, { ...origin, issue: problems.length > 0, msg: notes.join("；") });
+              setItem(item.index, {
+                status: needCheck ? "warn" : "done",
+                // issue 表示真的没填完整，自动交卷时一律拦住；AI 建议核对只提示不拦
+                issue: problems.length > 0,
+                answer: answer.join(" "),
+                // 答案来源留给答题小结统计，不然「AI 答的」和「题库答的」分不开
+                ...origin,
+                msg: needCheck ? notes.join("；") : `已填 ${filled.filled} 项`
+              });
+              syncStoreItem(item.index, {
+                answer: { ...panelAnswer(origin, answer), issue: problems.length > 0, msg: notes.join("；") }
+              });
+              log(`第 ${item.index + 1} 题${needCheck ? "已填，需核对" : "已作答"}：${answer.join(" ")}`, needCheck ? "warning" : void 0);
+            } else {
+              if (!keepPageAnswer(item.index, block)) {
+                setItem(item.index, { status: "fail", issue: true, answer: answer.join(" "), msg: filled.reason || "填写失败" });
+                syncStoreItem(item.index, { answer: { code: -1, issue: true, ...origin, answer: [], msg: "答案拿到了但没点上去" } });
+              }
+              log(`第 ${item.index + 1} 题 ${filled.reason || "填写失败"}`, "warning");
+            }
+            state.done++;
+          } catch (e) {
+            if (!active()) return;
+            const msg = String((e && e.message) || e).slice(0, 80);
+            setItem(item.index, { status: "fail", msg });
+            syncStoreItem(item.index, { answer: { code: 0, answer: [], msg } });
+            log(`第 ${item.index + 1} 题出错`, "warning");
+          }
+          // sleep 的单位是秒，这里每题之间停 1 秒，给页面留出更新时间
+          await sleep(1);
+        }
+        if (!active()) return;
+        // 收尾核对：页面重绘可能把刚点上的勾清掉，按已拿到的答案再对一遍，
+        // 漏勾的补勾、多选多勾的取消；不只看「有没有勾」，要看勾的是不是答案里的选项
+        if (isOuchnHost()) {
+          await sleep(1);
+          if (!active()) return;
+          let repaired = 0;
+          for (const [index, answer] of Array.from(answerStore.entries())) {
+            if (!touched.has(index)) continue;
+            const block = registry[index];
+            if (!block || blockOkay(block, index)) continue;
+            const rec = await reconcileChoices(block, answer, active);
+            if (!active()) return;
+            const complete = rec.ok && (!rec.want || rec.got >= rec.want);
+            if (!complete) continue;
+            repaired++;
+            const item = (state.items || [])[index];
+            if (item && item.status === "warn" && !(rec.matched.unmatched || []).length) {
+              setItem(index, { status: "done", issue: false, msg: "" });
+              try {
+                const cur = useQuestionStore().questionList[index];
+                const origin = answerOrigin(cur?.answer || item);
+                rememberPanelOrigin(index, block, origin);
+                syncStoreItem(index, { answer: { ...panelAnswer(origin, answer.slice()), msg: "已补齐选项" } });
+              } catch (_) {}
+            }
+          }
+          await sleep(0.6);
+          if (!active()) return;
+          if (repaired) log(`已补齐 ${repaired} 道题的勾选`);
+          const left = registry.filter((block, index) => !blockOkay(block, index)).length;
+          if (left) log(`还有 ${left} 道题没填完整，请检查页面后手动处理`, "warning");
+          else if (unparsedQuestions) log(`有 ${unparsedQuestions} 道题脚本没识别出选项，请手动作答`, "warning");
+          else log("核对完成，所有题目都已填上答案");
+        }
+        // 中国大学MOOC：填完是否自动逐题提交，由这个平台自己的开关决定（默认关）。
+        // 其它平台不会进入这个分支，原有行为不变。
+        if (isMoocQuizPage()) {
+          try {
+            const moocCfg = useSettingStore().config.basicConfig.moocAutoSubmit;
+            if (moocCfg && moocCfg.value) {
+              await sleep(0.6);
+              if (!active()) return;
+              if (moocCfg.value) await submitMoocFilled(() => active() && moocCfg.value);
+            } else {
+              log(`答案已填好，可点每题右侧的「提交答案」；需要自动提交时，${settingJumpHtml("basicConfig.moocAutoSubmit", "", "点这里开启「MOOC 答题后自动提交」")}`);
             }
           } catch (_) {}
         }
-        setItem(item.index, { status: "running" });
-        if (isStoreQuizPage()) useQuestionStore().currentQuestionIndex = item.index + 1;
-        try {
-          const question = toQuestion(block);
-          const res = await askAnswer(question);
-          let answer = res && res.data && res.data.answer;
-          if (block.uschool && Array.isArray(answer)) {
-            const cleanedUschool = answer
-              .map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)))
-              .filter(Boolean);
-            if (cleanedUschool.length) answer = cleanedUschool;
-          }
-          const candidates = (res && res.data && res.data.candidates) || [];
-          let alreadyFilled = false;
-          // 题库里有多道相似题：按「手动选择的处理」等用户点选或直接跳过，不拿空答案硬填
-          if (res && res.data && res.data.multimatch && candidates.length) {
-            if (getManualWaitMode() === "skip") {
-              const kept = keepPageAnswer(item.index, block);
-              if (!kept) {
-                setItem(item.index, { status: "fail", msg: `有 ${candidates.length} 道相似题，已按设置跳过` });
-                syncStoreItem(item.index, { answer: { code: 0, answer: [], src: "pick", msg: `有 ${candidates.length} 道相似题，已按设置跳过` } });
-              }
-              log(`第 ${item.index + 1} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
-              continue;
-            }
-            const pickMsg = `有 ${candidates.length} 道相似题，请选择后继续`;
-            setItem(item.index, { status: "pick", msg: pickMsg });
-            syncStoreItem(item.index, { answer: { code: 0, answer: [], src: "pick", msg: pickMsg, candidates } });
-            log(`第 ${item.index + 1} 题有 ${candidates.length} 道相似题，等你选择后继续…`, "warning");
-            const picked = isStoreQuizPage()
-              ? await waitForManualPick(item.index)
-              : await (async () => {
-                const cand = await waitPick({ index: item.index, candidates });
-                return cand ? normalizeLocalBackendAnswers(cand.answer, (block.options || []).map((opt) => stripLetter(opt.text))) : null;
-              })();
-            if (!picked || !picked.length) {
-              if (!keepPageAnswer(item.index, block)) {
-                setItem(item.index, { status: "fail", msg: "等待选择超时，已跳过" });
-              }
-              log(`第 ${item.index + 1} 题等待选择超时，已跳过`, "warning");
-              continue;
-            }
-            answer = picked;
-            alreadyFilled = isOuchnHost();
-          }
-          if (!Array.isArray(answer) || !answer.length) {
-            if (!keepPageAnswer(item.index, block)) {
-              setItem(item.index, { status: "fail", msg: (res && res.msg) || "未搜到答案" });
-              syncStoreItem(item.index, { answer: { code: -1, answer: [], msg: (res && res.msg) || "未搜到答案" } });
-            }
-            log(`第 ${item.index + 1} 题未搜到答案`, "warning");
-            continue;
-          }
-          answerStore.set(item.index, answer);
-          touched.add(item.index);
-          let filled;
-          if (alreadyFilled) {
-            const rec = isOuchnHost() ? await reconcileChoices(block, answer) : null;
-            filled = rec
-              ? { ok: rec.ok, filled: rec.got, want: rec.want, unmatched: rec.matched.unmatched, missing: 0, extraDropped: 0 }
-              : { ok: isAnswered(block), filled: answer.length, unmatched: [], missing: 0, extraDropped: 0 };
-          } else {
-            filled = await clickMissing(block, answer);
-            // 国开选择题再对一遍：漏勾补上、多选里多勾的取消，避免带着残缺答案往下走
-            if (isOuchnHost() && block.controls && block.controls.length) {
-              const rec = await reconcileChoices(block, answer);
-              filled = { ok: rec.ok, filled: rec.got, want: rec.want, unmatched: rec.matched.unmatched, missing: 0, extraDropped: 0 };
-            }
-          }
-          // cache（不带 bank）来自 AI 缓存/后台任务池，也是模型答案，面板应显示成蓝色 AI 答案
-          const fromAI = !!(res && res.data && (res.data.src === "ai" || res.data.src === "cache"));
-          if (filled.ok) {
-            const notes = [];
-            const problems = [];
-            if (filled.unmatched && filled.unmatched.length) problems.push(`有 ${filled.unmatched.length} 个答案没对上选项`);
-            if (filled.missing) problems.push(`还有 ${filled.missing} 个空没有答案`);
-            if (filled.want && filled.filled < filled.want) problems.push(`应填 ${filled.want} 项，只点上 ${filled.filled} 项`);
-            notes.push(...problems);
-            if (filled.extraDropped) notes.push("题目是单选，多余的答案没填");
-            if (fromAI) notes.push("这条是 AI 作答，建议核对");
-            const needCheck = notes.length > 0;
-            setItem(item.index, {
-              status: needCheck ? "warn" : "done",
-              // issue 表示真的没填完整，自动交卷时一律拦住；AI 建议核对只提示不拦
-              issue: problems.length > 0,
-              answer: answer.join(" "),
-              // 答案来源留给答题小结统计，不然「AI 答的」和「题库答的」分不开
-              src: (res && res.data && res.data.src) || "bank",
-              msg: needCheck ? notes.join("；") : `已填 ${filled.filled} 项`
-            });
-            syncStoreItem(item.index, {
-              answer: { code: problems.length || fromAI ? 2 : 1, answer, src: (res && res.data && res.data.src) || "bank", msg: notes.join("；") }
-            });
-            log(`第 ${item.index + 1} 题${needCheck ? "已填，需核对" : "已作答"}：${answer.join(" ")}`, needCheck ? "warning" : void 0);
-          } else {
-            if (!keepPageAnswer(item.index, block)) {
-              setItem(item.index, { status: "fail", issue: true, answer: answer.join(" "), msg: filled.reason || "填写失败" });
-              syncStoreItem(item.index, { answer: { code: -1, answer: [], msg: "答案拿到了但没点上去" } });
-            }
-            log(`第 ${item.index + 1} 题 ${filled.reason || "填写失败"}`, "warning");
-          }
-          state.done++;
-        } catch (e) {
-          setItem(item.index, { status: "fail", msg: String((e && e.message) || e).slice(0, 80) });
-          log(`第 ${item.index + 1} 题出错`, "warning");
-        }
-        // sleep 的单位是秒，这里每题之间停 1 秒，给页面留出更新时间
-        await sleep(1);
+      } finally {
+        if (run === quizGeneration) state.running = false;
       }
-      // 收尾核对：页面重绘可能把刚点上的勾清掉，按已拿到的答案再对一遍，
-      // 漏勾的补勾、多选多勾的取消；不只看「有没有勾」，要看勾的是不是答案里的选项
-      if (isOuchnHost()) {
-        await sleep(1);
-        let repaired = 0;
-        for (const [index, answer] of Array.from(answerStore.entries())) {
-          if (!touched.has(index)) continue;
-          const block = registry[index];
-          if (!block || blockOkay(block, index)) continue;
-          const rec = await reconcileChoices(block, answer);
-          const complete = rec.ok && (!rec.want || rec.got >= rec.want);
-          if (!complete) continue;
-          repaired++;
-          const item = (state.items || [])[index];
-          if (item && item.status === "warn" && !(rec.matched.unmatched || []).length) {
-            setItem(index, { status: "done", issue: false, msg: "" });
-            try {
-              const cur = useQuestionStore().questionList[index];
-              const src = (cur && cur.answer && cur.answer.src) || "bank";
-              syncStoreItem(index, { answer: { code: (src === "ai" || src === "cache") ? 2 : 1, answer: answer.slice(), src, msg: "已补齐选项" } });
-            } catch (_) {}
-          }
-        }
-        await sleep(0.6);
-        if (repaired) log(`已补齐 ${repaired} 道题的勾选`);
-        const left = registry.filter((block, index) => !blockOkay(block, index)).length;
-        if (left) log(`还有 ${left} 道题没填完整，请检查页面后手动处理`, "warning");
-        else if (unparsedQuestions) log(`有 ${unparsedQuestions} 道题脚本没识别出选项，请手动作答`, "warning");
-        else log("核对完成，所有题目都已填上答案");
-      }
-      // 中国大学MOOC：填完是否自动逐题提交，由这个平台自己的开关决定（默认关）。
-      // 其它平台不会进入这个分支，原有行为不变。
-      if (isMoocQuizPage()) {
-        try {
-          const moocCfg = useSettingStore().config.basicConfig.moocAutoSubmit;
-          if (moocCfg && moocCfg.value) {
-            await sleep(0.6);
-            await submitMoocFilled();
-          } else {
-            log(`答案已填好，可点每题右侧的「提交答案」；需要自动提交时，${settingJumpHtml("basicConfig.moocAutoSubmit", "", "点这里开启「MOOC 答题后自动提交」")}`);
-          }
-        } catch (_) {}
-      }
-      state.running = false;
+      if (!active()) return;
       // 国开一卷一报（是否上报由调用方传 opts.reportSummary，见 start 开头说明）：
       // 每题 code/msg/src 都在 questionStore 里，后台才能看到填充率与卡点
       if (reportSummary) {
         try { reportAnswerSummary("ouchn", useQuestionStore().questionList); } catch (_) {}
       }
       log(auto ? "本轮自动作答结束" : "本轮作答结束，请检查后手动提交");
+      return true;
     };
 
     const stop = () => {
+      quizGeneration++;
+      stoppedPage = location.href;
+      examSubmitRetryAt = 0;
+      if (isHubeiExamPage()) hubeiExam.manual = false;
+      if (isOtsExamPage()) {
+        otsExam.manual = false;
+        otsExam.pendingSubmit = null;
+      }
+      if (isStoreQuizPage() || isExamSheetPage() || isXtzxQuizHost() || isJdzQuizPage() || isWlxyQuizPage()) {
+        const store = useQuestionStore();
+        for (const q of store.questionList) {
+          if (q?.answer?.searching || q?.answer?.filling || q?.answer?.src === "pick" || q?.answer?.picking) q.answer = { code: -1, answer: [], msg: "已停止" };
+        }
+      }
       state.running = false;
       if (pickResolve) pickResolve(null);
       log("已停止");
@@ -38998,7 +42398,7 @@ const XS_EXT = (() => {
     // 只提交「完整填好」的题：status=done/warn 且没有 issue、页面上再核一遍也完整。
     // 没搜到答案、只填了一半的题保持原样，留给用户处理。
     // 两种页面布局都要兼容：有的测验每题自带「提交答案」，有的整卷只有一个提交按钮。
-    const submitMoocFilled = async () => {
+    const submitMoocFilled = async (active = () => true) => {
       if (!isMoocQuizPage()) return { ok: 0, failed: 0 };
       const blocks = registry.slice();
       const items = state.items || [];
@@ -39010,6 +42410,7 @@ const XS_EXT = (() => {
       const hasPerQuestionBtn = blocks.some((block) => block && block.el && block.el.querySelector(".j-submitBtn"));
       if (hasPerQuestionBtn) {
         for (let i = 0; i < blocks.length; i += 1) {
+          if (!active()) break;
           const block = blocks[i];
           const item = items[i];
           if (!block || !item) continue;
@@ -39044,6 +42445,7 @@ const XS_EXT = (() => {
           if (left) log(`中国大学MOOC：还有 ${left} 道题没填完整，先不提交`, "warning");
           return { ok: 0, failed: 0 };
         }
+        if (!active()) return { ok, failed };
         quizBtn.click();
         await sleep(2);
         const still = document.querySelector(".j-submitBtn");
@@ -39073,6 +42475,12 @@ const XS_EXT = (() => {
       // registry 是开答时 scan 的 DOM 快照：国开是 SPA，答题过程中切题/翻页会重建 DOM，
       // 旧节点上的 checked 状态已经不代表页面现状。交卷前必须重新扫一遍
       // （此时 state.running 已是 false，scan 不会被挡），再用新节点核对。
+      const previousSig = lastQuestionSig;
+      const run = quizGeneration;
+      const page = location.href;
+      const allowed = () => stoppedPage !== page && run === quizGeneration && page === location.href && !state.running && !state.pick && !hasPendingManualPick()
+        && useSettingStore().config.examConfig.autoSubmit.value && useSettingStore().config.basicConfig.autoAnswer.value;
+      if (!allowed()) return false;
       const fresh = scan(true);
       // 重扫为空说明页面已经变了（已提交跳转、DOM 暂时不可用、题目容器被整体替换），
       // 这时旧快照的 checked 不可信，继续走会误放行甚至误点别的按钮，直接停手交给用户
@@ -39080,19 +42488,11 @@ const XS_EXT = (() => {
         log("交卷前重新扫描页面没找到题目，页面可能已变化，先不自动交卷", "warning");
         return false;
       }
-      registry.length = 0;
-      registry.push(...fresh);
-      // 重扫会重建 items（只剩 done/pending），把之前 fail/warn 的标记带过来，面板上还能看到哪题失败过
-      const prevStatus = new Map((state.items || []).map((it) => [it.index, it]));
-      state.items = fresh.map((block, index) => {
-        const answered = isAnswered(block);
-        const prev = prevStatus.get(index);
-        // 页面上没答且之前记过 fail/warn：保留旧状态和原因，别把失败痕迹抹掉
-        if (!answered && prev && (prev.status === "fail" || (prev.status === "warn" && prev.issue))) {
-          return { index, title: block.title || `第 ${index + 1} 题`, type: block.type, answer: prev.answer || "", status: prev.status, msg: prev.msg || "" };
-        }
-        return { index, title: block.title || `第 ${index + 1} 题`, type: block.type, answer: "", status: answered ? "done" : "pending", msg: "" };
-      });
+      // scan 已按试卷与题目同步状态，不能再用“有任意答案”覆盖未填完整的警告。
+      if (previousSig && previousSig !== lastQuestionSig) {
+        log("题目已发生变化，请重新核对后手动交卷", "warning");
+        return false;
+      }
       const items = state.items || [];
       if (!items.length) {
         log("没有识别到题目，先不自动交卷", "warning");
@@ -39179,6 +42579,7 @@ const XS_EXT = (() => {
       log("没找到交卷按钮，请在页面上手动交卷", "warning");
       return false;
     }
+    if (!allowed()) return false;
     submitBtn.click();
     log("所有题目已作答，已点击交卷");
     // 弹窗要等页面存完答案才出来，最多等 6 秒
@@ -39207,6 +42608,7 @@ const XS_EXT = (() => {
             && !/取消|关闭|返回|再想想|暂不/.test(ouchnBtnLabel(el)))
           .sort((a, b) => ouchnClickRank(a) - ouchnClickRank(b) || ouchnBtnLabel(a).length - ouchnBtnLabel(b).length)[0] || null;
       if (okBtn) {
+        if (!allowed() || registry.some((block, index) => !blockOkay(block, index))) return false;
         okBtn.click();
         log("已确认交卷，等待页面跳转");
         // 点完确定不等于交卷成功：站点存答案失败会停在原地，等页面离开答题页（或弹出新弹窗）才算数
@@ -39240,6 +42642,7 @@ const XS_EXT = (() => {
     // 交卷 + 失败后安排重试的公共收口：firstRun=true 是补答轮里第一次交卷，
     // false 是重试轮（不重扫面板、不上报小结）
     const trySubmitExam = async (firstRun) => {
+      if (!useSettingStore().config.examConfig.autoSubmit.value || !useSettingStore().config.basicConfig.autoAnswer.value) return false;
       const submitted = await submitExamAuto();
       if (submitted) {
         examSubmitRetryAt = 0;
@@ -39305,20 +42708,23 @@ const XS_EXT = (() => {
         for (let i = 0; i < Math.min(total || 200, 200); i++) {
           if (!useSettingStore().config.basicConfig.autoAnswer.value) { stopped = "自动答题被关闭"; break; }
           if (state.running || state.scanning || state.pick) break;
+          const stillOnQuestion = quizActionGuard();
           let key = icveAiQuestionKey();
           for (let wait = 0; wait < 12 && !key; wait++) {
             await sleep(0.25);
             key = icveAiQuestionKey();
           }
+          if (!stillOnQuestion()) return;
           if (!key) { stopped = "页面还没渲染出题目"; break; }
           if (seen.has(key)) { stopped = "题目没有切走"; break; }
           seen.add(key);
           const blocks = scan(true);
           if (blocks.length) {
             try { useSettingStore().tabIndex = "2"; } catch (_) {}
-            await start({ auto: true });
+            if (!(await start({ auto: true }))) return;
             if (blocks.some((block) => isAnswered(block))) filled += 1;
           }
+          if (stoppedPage === location.href || !useSettingStore().config.basicConfig.autoAnswer.value || hasPendingManualPick()) return;
           const btn = icveAiNextButton();
           if (!btn) { stopped = "已经是最后一题"; break; }
           const before = icveAiQuestionKey();
@@ -39375,7 +42781,7 @@ const XS_EXT = (() => {
         }
         log(`云班课：检测到测验页面，共 ${good.length} 道题，开始自动填写`);
         try { useSettingStore().tabIndex = "2"; } catch (_) {}
-        await start({ auto: true });
+        if (!(await start({ auto: true }))) return;
         log("云班课：本轮填写结束，请核对后手动点交卷", "warning");
       } catch (e) {
         log("云班课自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
@@ -40531,7 +43937,7 @@ const XS_EXT = (() => {
             log("雨课堂：正在作答第 " + progress.index + (total ? "/" + total : "") + " 题");
           }
           log("雨课堂：开始自动填写当前 " + unanswered.length + " 道题");
-          await start({ auto: true });
+          if (!(await start({ auto: true }))) return;
           const left = scan(true).filter((block) => !isAnswered(block));
           if (left.length) {
             log("雨课堂：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后点「下一题」", "warning");
@@ -40555,7 +43961,9 @@ const XS_EXT = (() => {
         // 留 1.2 秒给用户核对，也支持手动翻页：这段时间用户自己点了「下一题」，
         // 脚本就不再点；用户不动，才由脚本自动翻。两种用法都支持。
         const filledKey = yktQuestionKey();
+        const canContinueQuiz = quizActionGuard();
         await sleep(1.2);
+        if (!canContinueQuiz()) return;
         if (yktQuestionKey() === filledKey) {
           const nextBtnNow = yktNextButton();
           try { if (nextBtnNow && nextBtnNow.isConnected) nextBtnNow.click(); } catch (_) {}
@@ -40627,7 +44035,7 @@ const XS_EXT = (() => {
         if (!unanswered.length) return;
         try { useSettingStore().tabIndex = "2"; } catch (_) {}
         log("雨课堂 AI 自测：开始自动填写当前题目");
-        await start({ auto: true });
+        if (!(await start({ auto: true }))) return;
         const left = scan(true).filter((block) => !isAnswered(block));
         if (left.length) {
           log("雨课堂 AI 自测：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后点「提交」", "warning");
@@ -40756,7 +44164,7 @@ const XS_EXT = (() => {
         if (unanswered.length) {
           try { useSettingStore().tabIndex = "2"; } catch (_) {}
           log("雨课堂练习页：开始自动填写当前题目");
-          await start({ auto: true });
+          if (!(await start({ auto: true }))) return;
           const left = scan(true).filter((block) => !isAnswered(block));
           if (left.length) {
             log("雨课堂练习页：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后保存", "warning");
@@ -40772,6 +44180,7 @@ const XS_EXT = (() => {
         // 手动切题，看「当前题是不是还没作答」——切走的话下一题是未答的。
         // 以前直接拿扫描结果比一次，重绘瞬间读到空就静默放弃，按钮永远不点
         // （2026-12-14 用户反馈）。
+        const canContinueQuiz = quizActionGuard();
         let stable = [];
         for (let i = 0; i < 12; i++) {
           stable = scan(true);
@@ -40789,6 +44198,7 @@ const XS_EXT = (() => {
           if (card) { target = card; break; }
           await sleep(0.25);
         }
+        if (!canContinueQuiz()) return;
         if (!target) {
           log("雨课堂练习页：答案已填好，但没找到「下一题」按钮或下一题入口，当前可能是最后一题", "warning");
           try {
@@ -40855,7 +44265,7 @@ const XS_EXT = (() => {
         coolcollegeExamState.key = key;
         try { useSettingStore().tabIndex = "2"; } catch (_) {}
         log("酷学院：检测到考试页面，开始自动作答");
-        await start({ auto: true });
+        if (!(await start({ auto: true }))) return;
         const left = registry.filter((block, index) => !blockOkay(block, index)).length;
         if (left) {
           log(`酷学院：还有 ${left} 道题没填上，请手动处理后交卷`, "warning");
@@ -40938,7 +44348,8 @@ const XS_EXT = (() => {
       try {
         try { useSettingStore().tabIndex = "2"; } catch (e) {}
         log("网梯考试：检测到试卷页，开始自动填答案");
-        await start({ auto: true });
+        if (!(await start({ auto: true }))) return;
+        const canContinueQuiz = quizActionGuard();
         const left = registry.filter((block, index) => !blockOkay(block, index)).length;
         if (!document.querySelector("#paperSheet .sheet_nums li")) {
           // 没有答题卡的旧模板：按「下一页」顺序翻
@@ -40947,6 +44358,7 @@ const XS_EXT = (() => {
             webtrnExam.pageSig = sig;
             if (left) log(`网梯考试：本页还有 ${left} 道题没填上，先翻到下一页继续`, "warning");
             await new Promise((resolve) => setTimeout(resolve, 600));
+            if (!canContinueQuiz()) return;
             try { next.click(); } catch (e) {}
             return;
           }
@@ -40970,6 +44382,7 @@ const XS_EXT = (() => {
               if (!webtrnPendingItems().some((li) => webtrnItemPageSeq(li) === curSeq)) break;
             }
           }
+          if (!canContinueQuiz()) return;
           const rest = webtrnPendingItems();
           const other = rest.find((li) => webtrnItemPageSeq(li) && webtrnItemPageSeq(li) !== curSeq);
           if (other) {
@@ -40997,6 +44410,7 @@ const XS_EXT = (() => {
         try { submitBtn.click(); } catch (e) {}
         setTimeout(() => {
           try {
+            if (!canContinueQuiz() || !useSettingStore().config.examConfig.autoSubmit.value) return;
             const win = document.getElementById("submitConfirmWin");
             if (!win) return;
             const st = getComputedStyle(win);
@@ -41015,7 +44429,8 @@ const XS_EXT = (() => {
     // ===== 医学类继续教育考试（华医网 / 举名教育 / 河南继续医学教育）=====
     // 三家都走超星同款面板。华医、举名是整卷页面；河南是一屏一题，填完再点「下一题」。
     // 默认只填不交卷，用户在设置里打开「自动交卷」才会点交卷并确认弹窗。
-    const medQuiz = { busy: false, liveKey: "", fillKey: "", submitAt: 0, submitted: false, confirmAt: 0, startAt: 0, promptKey: "", promptFails: 0 };
+    const medQuiz = { busy: false, liveKey: "", fillKey: "", submitAt: 0, submitted: false, confirmAt: 0, startAt: 0, promptKey: "", promptFails: 0, redoRound: 0, redoAt: 0 };
+    const JUMING_MAX_REDO = 5;
     const medQuizHost = () => {
       try {
         const host = location.hostname || "";
@@ -41162,8 +44577,9 @@ const XS_EXT = (() => {
               medQuiz.fillKey = sig;
               medQuiz.submitted = false;
               medQuiz.submitAt = 0;
-              try { setItem(0, { status: "done", answer: valid.join(" "), msg: "已按平台参考答案修正" }); } catch (e) {}
-              try { syncStoreItem(0, { answer: { code: 1, answer: valid, src: "page", msg: "平台参考答案" } }); } catch (e) {}
+              rememberPanelOrigin(0, block, { src: "reference" });
+              try { setItem(0, { src: "reference", model: "", status: "done", answer: valid.join(" "), msg: "已按平台参考答案修正" }); } catch (e) {}
+              try { syncStoreItem(0, { answer: { code: 1, answer: valid, src: "reference", msg: "平台参考答案" } }); } catch (e) {}
               log(`医学考试：已按平台参考答案修正本题（${valid.join(",")}）`);
               state.status = `医学考试：已按参考答案修正为 ${valid.join(",")}，继续下一题`;
               return true;
@@ -41213,17 +44629,37 @@ const XS_EXT = (() => {
         medQuiz.submitted = false;
         medQuiz.submitAt = 0;
         medQuiz.confirmAt = 0;
+        medQuiz.redoRound = 0;
+        medQuiz.redoAt = 0;
       }
-      // 举名新考核「考核未通过」弹窗：提示用户点重新答题，别继续点提交
+      // 举名新考核「考核未通过」弹窗：自动点「重新答题」并换一组选项重答（有上限，避免无限刷）
       if (which === "juming") {
         const failBox = Array.from(document.querySelectorAll(".el-message-box,.el-dialog,[role=dialog],[role=alertdialog],.modal,.dialog,.popup"))
           .filter(medQuizVis)
           .find((el) => /考核未通过|重新答题/.test(medQuizText(el)));
         if (failBox) {
-          if (medQuiz.submitted) {
+          if (medQuiz.redoRound >= JUMING_MAX_REDO) {
+            state.status = `医学考试：考核未通过，已自动重答 ${JUMING_MAX_REDO} 次仍未通过，请手动点「重新答题」并检查答案`;
+            if (medQuiz.redoAt && Date.now() - medQuiz.redoAt < 5000) return;
+            medQuiz.redoAt = Date.now();
+            log(`举名教育：已自动重答 ${JUMING_MAX_REDO} 次仍未通过，停止自动重答，请手动处理`, "warning");
+            return;
+          }
+          if (Date.now() - medQuiz.redoAt < 3000) return;
+          const redoBtn = Array.from(failBox.querySelectorAll("button,.el-button,[role=button],a,input[type=button],input[type=submit]"))
+            .filter(medQuizVis)
+            .find((el) => /重新答题|再答一次|重新考试/.test(medQuizText(el)));
+          if (redoBtn) {
+            medQuiz.redoAt = Date.now();
             medQuiz.submitted = false;
             medQuiz.fillKey = "";
-            log("举名教育：考核未通过，请点弹窗里的「重新答题」，脚本会重新作答", "warning");
+            medQuiz.submitAt = 0;
+            medQuiz.confirmAt = 0;
+            medQuiz.redoRound += 1;
+            try { redoBtn.click(); } catch (e) {}
+            log(`举名教育：考核未通过，已自动点「重新答题」并换一组选项重答（第 ${medQuiz.redoRound} 次重答）`, "warning");
+            state.status = `医学考试：考核未通过，正在第 ${medQuiz.redoRound} 次自动重答（已避开上一轮选项）`;
+            return;
           }
           state.status = "医学考试：考核未通过，请点弹窗里的「重新答题」后再自动作答";
           return;
@@ -41249,6 +44685,7 @@ const XS_EXT = (() => {
       }
       // 交卷后确认弹窗：出现就点确认，别重复点交卷
       if (medQuiz.submitted) {
+        if (!medQuizAutoSubmitOn() || hasPendingManualPick()) return;
         if (Date.now() - medQuiz.confirmAt < 3000) return;
         const btn = medQuizDialogBtn(/^(继续交卷|确认交卷|确定交卷|确认提交|提交试卷|确认|确定|交卷)$/, /取消|关闭|返回/);
         if (!btn) return;
@@ -41268,7 +44705,7 @@ const XS_EXT = (() => {
         const sig = blocks.map((b) => String((b && b.title) || "")).join("|").slice(0, 300);
         if (medQuiz.fillKey !== sig) {
           log("医学考试：检测到试题，开始自动作答");
-          await start({ auto: true });
+          if (!(await start({ auto: true, redoRound: medQuiz.redoRound }))) return;
           medQuiz.fillKey = sig;
         }
         const left = registry.filter((block, index) => !blockOkay(block, index)).length;
@@ -41465,6 +44902,8 @@ const XS_EXT = (() => {
           log("浙江在线开放课程：答案已填好，请核对后手动点「提交/交卷」（需要自动提交请在设置里开启）");
           return false;
         }
+        const current = quizActionGuard();
+        if (!current()) return false;
         const single = isZjoocSingleQuestionPage();
         const blocks = scan(true);
         if (!blocks.length) return false;
@@ -41495,6 +44934,7 @@ const XS_EXT = (() => {
         }
         btn.click();
         await sleep(0.8);
+        if (!current() || !useSettingStore().config.examConfig.autoSubmit.value) return false;
         const box = document.querySelector(".el-message-box");
         const confirm = box && Array.from(box.querySelectorAll("button"))
           .find((el) => /^(确定|确认|确定提交|确认提交)$/.test(TEXT(el).replace(/\s+/g, "")));
@@ -41599,7 +45039,7 @@ const XS_EXT = (() => {
             zjoocSingle.lastLogAt = now;
             log("浙江在线开放课程：检测到作业作答页（单题模式），开始自动答题");
           }
-          await start({ auto: true });
+          if (!(await start({ auto: true }))) return true;
           const after = scan(true);
           if (!after.length || !isAnswered(after[0])) {
             zjoocSingle.failedKey = key;
@@ -41608,7 +45048,9 @@ const XS_EXT = (() => {
             log("浙江在线开放课程：当前题没填上答案，已停在这一题，请手动处理后继续", "warning");
             return true;
           }
+          const canContinueQuiz = quizActionGuard();
           await sleep(0.6);
+          if (!canContinueQuiz()) return true;
         }
         if (!isLast) {
           const nb = zjoocSingleNextBtn();
@@ -41664,7 +45106,7 @@ const XS_EXT = (() => {
         if (!blocks.length) return;
         try { useSettingStore().tabIndex = "2"; } catch (_) {}
         log("浙江在线开放课程：检测到作业/考试页面，开始自动答题");
-        await start({ auto: true });
+        if (!(await start({ auto: true }))) return;
         await zjoocSubmitNow();
       } catch (e) {
         log("浙江在线开放课程自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
@@ -41672,7 +45114,2079 @@ const XS_EXT = (() => {
         zjoocAutoBusy = false;
       }
     };
+    // ===== 湖北省专业技术人员继续教育平台（*.chinamde.cn / *.chinamde.net.cn）考试页 =====
+    // 页面路由 /exam?id=<examinationId>（Next.js + React + Arco Design），一屏一题：
+    // 题干 .Exam_current_title，题型 .Exam_more_chose（单选题/多选题/判断题），
+    // 选项 .Exam_chose_list 下每项是 div，文本 "keyName . value"，选中 class 含 answer_active；
+    // 点「下一题」调用 answerProcess 保存当前题答案（optionConf 的 value 用 -&- 连接）并加载下一题；
+    // 最后一题出现「交卷」按钮。默认只填不交卷，设置里开「自动交卷」才点交卷并确认。
+    const hubeiExam = {
+      key: "",
+      busy: false,
+      askingNum: 0,
+      total: 0,
+      records: {},
+      questions: [],
+      panelSig: "",
+      manual: false,
+      pendingSubmit: null,
+      submitWarnedAt: 0,
+      lastAdvanceAt: 0,
+      lastNum: 0,
+      lastModalClickAt: 0,
+      manualSubmitHinted: false,
+      warnAt: {}
+    };
+    const hubeiXWarn = (key, text, gap) => {
+      const now = Date.now();
+      if (now - (hubeiExam.warnAt[key] || 0) < (gap || 60000)) return;
+      hubeiExam.warnAt[key] = now;
+      log(text, "warning");
+    };
+    const hubeiXVis = (el) => {
+      try {
+        if (!el || !el.isConnected) return false;
+        if (!el.getClientRects().length) return false;
+        const st = getComputedStyle(el);
+        return st.display !== "none" && st.visibility !== "hidden" && Number(st.opacity) !== 0;
+      } catch (_) { return false; }
+    };
+    const hubeiXText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+    const hubeiXModal = () => {
+      let modals = [];
+      try {
+        modals = Array.from(document.querySelectorAll(".arco-modal")).filter(hubeiXVis);
+      } catch (_) { modals = []; }
+      for (const el of modals) {
+        let hiddenParent = false;
+        let parent = el.parentElement;
+        for (let i = 0; i < 4 && parent; i++, parent = parent.parentElement) {
+          try {
+            if (parent.style && (parent.style.display === "none" || parent.style.visibility === "hidden")) { hiddenParent = true; break; }
+          } catch (_) {}
+        }
+        if (hiddenParent) continue;
+        const text = hubeiXText(el);
+        const title = hubeiXText(el.querySelector(".arco-modal-title, [class*=modal-title]"));
+        const buttons = Array.from(el.querySelectorAll("button, [role=button], a"))
+          .filter(hubeiXVis)
+          .map((b) => ({ el: b, text: hubeiXText(b), disabled: !!b.disabled || String(b.getAttribute("aria-disabled") || "") === "true" }));
+        const full = title + " " + text;
+        if (/确定要交卷吗|确定交卷/.test(full)) return { type: "confirmSubmit", el, text, title, buttons };
+        if (/当前考试已经开启实时监控|实时监控/.test(full) && /我已知晓/.test(full)) return { type: "monitor", el, text, title, buttons };
+        if (/未检测到您的摄像头|考试过程需要人脸识别抓拍|人脸识别抓拍|请检查并打开您的摄像头/.test(full)) return { type: "camera", el, text, title, buttons };
+        if (/考试时间到|正在提交考试|正在提交试卷/.test(full)) return { type: "submitting", el, text, title, buttons };
+        if (/请先实名认证|需实名认证/.test(full)) return { type: "real", el, text, title, buttons };
+        if (/微信扫码验证|扫码验证/.test(full)) return { type: "qr", el, text, title, buttons };
+        return { type: "other", el, text, title, buttons };
+      }
+      return null;
+    };
+    const hubeiXOptionSelected = (el) => {
+      const cls = String((el && el.className) || "");
+      return /answer_active/i.test(cls) || /(^|[\s_-])(active|selected|checked)([\s_-]|$)/i.test(cls);
+    };
+    const hubeiXReadPage = () => {
+      let box = null;
+      try { box = document.querySelector('[class*="Exam_exam_box_center"]'); } catch (_) { box = null; }
+      if (!box) return null;
+      const titleWrap = box.querySelector('[class*="Exam_current_title"]');
+      if (!titleWrap) return null;
+      const typeEl = titleWrap.querySelector('[class*="Exam_more_chose"]');
+      const typeText = hubeiXText(typeEl);
+      let type = /多选/.test(typeText) ? "多选" : /判断/.test(typeText) ? "判断" : /单选/.test(typeText) ? "单选" : "";
+      let rawTitle = "";
+      for (const ch of Array.from(titleWrap.children)) {
+        if (ch === typeEl || /more_chose/.test(String(ch.className || ""))) continue;
+        const t = hubeiXText(ch);
+        if (t) rawTitle += (rawTitle ? " " : "") + t;
+      }
+      if (!rawTitle) {
+        try {
+          const clone = titleWrap.cloneNode(true);
+          clone.querySelectorAll('[class*="more_chose"]').forEach((n) => n.remove());
+          rawTitle = hubeiXText(clone);
+        } catch (_) { rawTitle = ""; }
+      }
+      let num = 0;
+      let title = rawTitle;
+      const m = rawTitle.match(/^(\d+)\s*[、.．]\s*([\s\S]+)$/);
+      if (m) { num = Number(m[1]); title = m[2].trim(); }
+      if (!num) {
+        try {
+          const active = document.querySelector('[class*="Exam_left"] [class*="Exam_active"]');
+          if (active) num = Number(hubeiXText(active).replace(/[^\d]/g, "")) || 0;
+        } catch (_) {}
+      }
+      if (!type) type = /多选|多项选择|不定项/.test(rawTitle) ? "多选" : /判断/.test(rawTitle) ? "判断" : "单选";
+      let optEls = [];
+      try {
+        optEls = Array.from(box.querySelectorAll('[class*="Exam_chose_list"] > div'));
+      } catch (_) { optEls = []; }
+      const options = optEls.map((el, idx) => {
+        const raw = String(el.textContent || "").trim();
+        let keyName = "";
+        let value = raw;
+        const sep = raw.match(/^([^\s.。]+)\s*[.．]\s*([\s\S]*)$/);
+        if (sep) { keyName = sep[1]; value = sep[2].trim(); }
+        const letter = /^[A-Za-z]$/.test(keyName) ? keyName.toUpperCase() : "";
+        return { el, idx, keyName, value, text: value || raw, raw, letter, selected: hubeiXOptionSelected(el) };
+      }).filter((o) => o.raw || o.text);
+      let total = 0;
+      try {
+        const top = document.querySelector('[class*="Exam_one_first"], [class*="Exam_exam_box_right"]');
+        const t = hubeiXText(top || document.body);
+        const tm = t.match(/本套试卷共\s*(\d+)\s*题/);
+        if (tm) total = Number(tm[1]);
+        if (!total) {
+          const bm = String((document.body && document.body.innerText) || "").match(/本套试卷共\s*(\d+)\s*题/);
+          if (bm) total = Number(bm[1]);
+        }
+      } catch (_) {}
+      let toolButtons = [];
+      try {
+        toolButtons = Array.from(document.querySelectorAll('[class*="Exam_tool_bar"] button, [class*="Exam_submit"]'));
+      } catch (_) { toolButtons = []; }
+      const findBtn = (re) => toolButtons.find((b) => hubeiXVis(b) && !b.disabled && re.test(hubeiXText(b))) || null;
+      const nextBtn = findBtn(/^下一题$/);
+      const prevBtn = findBtn(/^上一题$/);
+      const submitBtn = findBtn(/^交卷$/);
+      const answeredNums = new Set();
+      try {
+        for (const sp of Array.from(document.querySelectorAll('[class*="Exam_left"] [class*="Exam_item"] span'))) {
+          if (/isAnswered/i.test(String(sp.className || ""))) {
+            const n = Number(hubeiXText(sp).replace(/[^\d]/g, ""));
+            if (n > 0) answeredNums.add(n);
+          }
+        }
+      } catch (_) {}
+      const examName = hubeiXText(document.querySelector('[class*="Exam_exam_title"]'));
+      return {
+        box, num, title: title.slice(0, 800), rawTitle, type,
+        typeLabel: type === "多选" ? "多选题" : type === "判断" ? "判断题" : "单选题",
+        options, total, nextBtn, prevBtn, submitBtn, answeredNums,
+        isSaved: answeredNums.has(num), examName
+      };
+    };
+    const hubeiXPageBlock = (page, type) => ({
+      kind: "choice",
+      type,
+      controls: [],
+      options: (page.options || []).map((o) => ({
+        el: o.el, idx: o.idx, input: null, text: o.value || o.text, letter: o.letter || ""
+      }))
+    });
+    const hubeiXNormalizeRecord = (rec) => {
+      if (rec && rec.storeAnswer) return rec.storeAnswer;
+      return { code: -1, answer: [], msg: "" };
+    };
+    const hubeiXSyncPanel = (page, force) => {
+      const total = Math.max(hubeiExam.total || 0, page && page.total ? page.total : 0, page && page.num ? page.num : 0, 1);
+      hubeiExam.total = total;
+      let sig = String(total) + "|" + String(page ? page.num : 0) + "|";
+      for (let n = 1; n <= total; n++) {
+        const r = hubeiExam.records[n];
+        if (r) sig += n + ":" + answerSourceText(r.storeAnswer) + ":" + String(r.code) + ":" + (r.answer || []).join(",") + ":" + String((r.storeAnswer && r.storeAnswer.msg) || "") + ":" + ((r.storeAnswer && r.storeAnswer.candidates) ? r.storeAnswer.candidates.length : 0) + ";";
+        else sig += n + ":-;";
+      }
+      if (!force && sig === hubeiExam.panelSig) {
+        try { state.total = total; } catch (_) {}
+        return;
+      }
+      hubeiExam.panelSig = sig;
+      const store = useQuestionStore();
+      const list = [];
+      const questions = [];
+      const items = [];
+      for (let n = 1; n <= total; n++) {
+        const rec = hubeiExam.records[n];
+        const ans = rec ? hubeiXNormalizeRecord(rec) : { code: -1, answer: [], msg: "" };
+        list.push({
+          index: n - 1,
+          title: escapeHtml(rec && rec.title ? rec.title : `第 ${n} 题`),
+          titleText: rec && rec.title ? rec.title : "",
+          type: rec ? rec.typeLabel || rec.type || "" : "",
+          optionsText: rec ? (rec.optionsText || []) : [],
+          answer: Object.assign({}, ans)
+        });
+        const q = {
+          num: n,
+          title: rec ? rec.title : "",
+          type: rec ? rec.type : "",
+          optionsText: rec ? (rec.optionsText || []) : [],
+          answer: rec ? Object.assign({}, ans) : null
+        };
+        questions.push(q);
+        items.push({
+          index: n - 1,
+          title: q.title || `第 ${n} 题`,
+          type: q.type,
+          answer: (ans.answer || []).join(" "),
+          ...answerOrigin(ans),
+          status: ans.code === 1 ? "done" : ans.code === 0 ? "pick" : ans.code === 2 ? "warn" : "pending",
+          msg: ans.msg || ""
+        });
+      }
+      hubeiExam.questions = questions;
+      store.questionList = list;
+      store.currentQuestionIndex = page ? Math.max(1, Math.min(page.num || 1, total)) : 1;
+      store.accuracy = -1;
+      state.total = total;
+      state.items = items;
+      registerQuestionFillHook({
+        refreshesPanel: true,
+        questions,
+        fillQuestion: (question, index) => hubeiXFillFromHook(question, index)
+      });
+    };
+    const hubeiXApplyAnswer = async (rec, answer) => {
+      const generation = quizGeneration, route = location.href;
+      const current = () => quizGeneration === generation && route === location.href && hubeiExam.records[rec.num] === rec && (hubeiExam.manual || useSettingStore().config.basicConfig.autoAnswer.value);
+      let page = hubeiXReadPage();
+      if (!page || page.num !== rec.num) return { ok: false, reason: "页面已切换" };
+      const block = hubeiXPageBlock(page, rec.type);
+      const matched = pickOptions(block, answer);
+      if (matched.unmatched && matched.unmatched.length) {
+        return { ok: false, reason: `有 ${matched.unmatched.length} 个答案没对上选项`, unmatched: matched.unmatched };
+      }
+      let picked = matched.picked.filter(Boolean);
+      if (rec.type !== "多选") picked = picked.slice(0, 1);
+      if (!picked.length) return { ok: false, reason: "答案没匹配到任何选项", unmatched: matched.unmatched };
+      const want = Array.from(new Set(picked.map((o) => o.idx))).sort((a, b) => a - b);
+      const clickIdx = async (idx) => {
+        const fresh = hubeiXReadPage();
+        if (!fresh || fresh.num !== rec.num) return false;
+        const target = fresh.options.find((o) => o.idx === idx) || fresh.options[idx];
+        if (!target || !target.el) return false;
+        try { target.el.click(); return true; } catch (_) { return false; }
+      };
+      const currentSel = () => {
+        const fresh = hubeiXReadPage();
+        if (!fresh || fresh.num !== rec.num) return null;
+        return fresh.options.filter((o) => o.selected).map((o) => o.idx).sort((a, b) => a - b);
+      };
+      const sameSel = (sel) => !!sel && sel.length === want.length && sel.every((v, i) => v === want[i]);
+      const toggleTo = async () => {
+        // React 点选后会重渲染选项节点，每一步都重新读页面，不能拿旧节点连续点
+        for (let guard = 0; guard < 10; guard += 1) {
+          if (!current()) return false;
+          const fresh = hubeiXReadPage();
+          if (!fresh || fresh.num !== rec.num) return false;
+          const sel = fresh.options.filter((o) => o.selected).map((o) => o.idx).sort((a, b) => a - b);
+          if (sameSel(sel)) break;
+          let target = null;
+          if (rec.type === "多选") {
+            target = fresh.options.find((o) => want.includes(o.idx) !== o.selected) || null;
+          } else {
+            const wantOpt = fresh.options.find((o) => o.idx === want[0]);
+            if (wantOpt && !wantOpt.selected) target = wantOpt;
+            else if (!wantOpt && fresh.options.length && sel.length) target = fresh.options.find((o) => o.selected) || null;
+          }
+          if (!target) break;
+          await clickIdx(target.idx);
+          await sleep(0.22);
+        }
+        await sleep(0.12);
+        return sameSel(currentSel());
+      };
+      let ok = await toggleTo();
+      if (!ok) ok = await toggleTo();
+      if (!current()) return { cancelled: true };
+      if (!ok) {
+        const sel = currentSel();
+        return { ok: false, reason: sel === null ? "页面已切换" : "点了选项但页面没有选中", unmatched: [] };
+      }
+      return { ok: true, filled: want.length, unmatched: [] };
+    };
+    const hubeiXAskAndFill = async (rec, page) => {
+      hubeiExam.askingNum = rec.num;
+      rec.asked = true;
+      rec.askTries = (rec.askTries || 0) + 1;
+      rec.storeAnswer = searchingAnswer();
+      hubeiXSyncPanel(page, true);
+      state.status = `湖北继续教育：正在作答第 ${rec.num} 题`;
+      try {
+        const question = {
+          title: rec.title,
+          optionsText: rec.optionsText || [],
+          type: rec.typeLabel || "单选题",
+          context: "",
+          refer: location.href
+        };
+        const generation = quizGeneration;
+        const res = await askAnswer(question);
+        if (generation !== quizGeneration || (!hubeiExam.manual && !useSettingStore().config.basicConfig.autoAnswer.value)) return;
+        const data = res && res.data;
+        const candidates = (data && data.candidates) || [];
+        if (res && res.code === 1 && data && data.multimatch && candidates.length) {
+          if (getManualWaitMode() === "skip") {
+            rec.code = -1;
+            rec.answer = [];
+            rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过`;
+            rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+            log(`湖北继续教育：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+            state.status = `第 ${rec.num} 题有相似题，已跳过，请手动作答`;
+            hubeiXSyncPanel(page, true);
+            return;
+          }
+          rec.code = 0;
+          rec.answer = [];
+          rec.msg = `有 ${candidates.length} 道相似题，请选择后继续`;
+          rec.storeAnswer = { code: 0, answer: [], src: "pick", msg: rec.msg, candidates };
+          log(`湖北继续教育：第 ${rec.num} 题有 ${candidates.length} 道相似题，请在答题面板选择后继续`, "warning");
+          state.status = `第 ${rec.num} 题有相似题，请到答题面板选择`;
+          hubeiXSyncPanel(page, true);
+          return;
+        }
+        let answer = data && data.answer;
+        if (!Array.isArray(answer)) answer = answer == null ? [] : [answer];
+        answer = answer.map((x) => String(x == null ? "" : x)).filter((x) => x.trim());
+        if (!res || res.code !== 1 || !answer.length) {
+          rec.code = -1;
+          rec.answer = [];
+          rec.msg = (res && res.msg) || "未搜到答案";
+          rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+          log(`湖北继续教育：第 ${rec.num} 题未搜到答案${rec.msg ? "（" + String(rec.msg).slice(0, 40) + "）" : ""}`, "warning");
+          state.status = `第 ${rec.num} 题未搜到答案，请手动处理后继续`;
+          hubeiXSyncPanel(page, true);
+          return;
+        }
+        rec.answer = answer.slice();
+        rec.src = (data && data.src) || "bank";
+        const filled = await hubeiXApplyAnswer(rec, answer);
+        if (filled.cancelled) return;
+        if (!filled.ok) {
+          rec.code = -1;
+          rec.msg = filled.reason || "填写失败";
+          rec.storeAnswer = { code: -1, answer: answer.slice(), ...answerOrigin(data), msg: rec.msg };
+          log(`湖北继续教育：第 ${rec.num} 题${rec.msg}`, "warning");
+          state.status = `第 ${rec.num} 题${rec.msg}，请手动处理`;
+          hubeiXSyncPanel(page, true);
+          return;
+        }
+        const fromAI = isModelSource(rec.src);
+        rec.code = 1;
+        rec.msg = fromAI ? "AI 作答，建议核对" : "";
+        rec.storeAnswer = { ...panelAnswer(data, answer.slice()), msg: rec.msg };
+        rec.fillTriedAt = Date.now();
+        log(`湖北继续教育：第 ${rec.num} 题已作答：${answer.join(" ")}${rec.msg ? "（" + rec.msg + "）" : ""}`);
+        state.status = `第 ${rec.num} 题已填，准备进入下一题`;
+        hubeiXSyncPanel(page, true);
+      } catch (e) {
+        rec.code = -1;
+        rec.msg = String((e && e.message) || e).slice(0, 80);
+        rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+        log(`湖北继续教育：第 ${rec.num} 题作答出错：${rec.msg}`, "warning");
+        state.status = `第 ${rec.num} 题作答出错，请手动处理`;
+        hubeiXSyncPanel(page, true);
+      } finally {
+        hubeiExam.askingNum = 0;
+      }
+    };
+    const hubeiXFillFromHook = async (question, index) => {
+      const num = index + 1;
+      const rec = hubeiExam.records[num];
+      const page = hubeiXReadPage();
+      if (!rec || !page || page.num !== num) return false;
+      const answer = (question && question.answer && question.answer.answer) || [];
+      if (!answer.length) return false;
+      const filled = await hubeiXApplyAnswer(rec, answer);
+      if (filled.cancelled) return false;
+      if (!filled.ok) {
+        rec.code = 0;
+        rec.msg = filled.reason || "候选答案没点上去";
+        rec.storeAnswer = { ...rec.storeAnswer, code: 0, src: "pick", msg: rec.msg, picked: false };
+        hubeiXSyncPanel(page, true);
+        return false;
+      }
+      rec.answer = answer.slice();
+      rec.code = 1;
+      rec.src = question.answer.src;
+      rec.msg = "已按你选中的候选题填入答案";
+      rec.storeAnswer = { ...panelAnswer(question.answer, answer.slice()), msg: rec.msg, picked: true };
+      rec.fillTriedAt = Date.now();
+      hubeiXSyncPanel(page, true);
+      return true;
+    };
+    const hubeiXFinishManual = () => {
+      if (!hubeiExam.manual) return;
+      hubeiExam.manual = false;
+      state.running = false;
+    };
+    const hubeiXEnsureRecord = (page) => {
+      let rec = hubeiExam.records[page.num];
+      const selected = page.options.filter((o) => o.selected);
+      if (!rec) {
+        const picked = selected.map((o) => o.letter || o.value || o.text).filter(Boolean);
+        rec = {
+          num: page.num,
+          type: page.type,
+          typeLabel: page.typeLabel,
+          title: page.title,
+          optionsText: page.options.map((o) => o.value || o.text),
+          optionsMeta: page.options.map((o) => ({ keyName: o.keyName, value: o.value, letter: o.letter })),
+          answer: picked.slice(),
+          src: picked.length ? "page" : "",
+          code: picked.length ? 1 : -1,
+          msg: picked.length ? "页面已作答" : "",
+          storeAnswer: picked.length
+            ? { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" }
+            : { code: -1, answer: [], msg: "" },
+          selectedOnLoad: picked.length > 0,
+          asked: false,
+          askTries: 0,
+          fillTriedAt: 0,
+          advanceAt: 0,
+          advanceTries: 0
+        };
+        hubeiExam.records[page.num] = rec;
+      } else {
+        if (page.title) rec.title = page.title;
+        rec.type = page.type;
+        rec.typeLabel = page.typeLabel;
+        rec.optionsText = page.options.map((o) => o.value || o.text);
+        rec.optionsMeta = page.options.map((o) => ({ keyName: o.keyName, value: o.value, letter: o.letter }));
+      }
+      return rec;
+    };
+    const hubeiXStep = async () => {
+      if (hubeiExam.busy) return;
+      const cfg = useSettingStore().config;
+      const autoOn = !!(cfg.basicConfig.autoAnswer && cfg.basicConfig.autoAnswer.value);
+      if (hubeiExam.manual && !state.running) hubeiExam.manual = false;
+      if (!autoOn && !hubeiExam.manual) return;
+      if (hubeiExam.askingNum) return;
+      hubeiExam.busy = true;
+      try {
+        const modal = hubeiXModal();
+        if (modal) {
+          if (modal.type === "monitor") {
+            const btn = modal.buttons.find((b) => !b.disabled && /我已知晓/.test(b.text));
+            if (btn && Date.now() - hubeiExam.lastModalClickAt > 1500) {
+              hubeiExam.lastModalClickAt = Date.now();
+              try { btn.el.click(); log("湖北继续教育：已确认考试实时监控提示"); } catch (_) {}
+            }
+            state.status = "已确认考试提示";
+            return;
+          }
+          if (modal.type === "confirmSubmit") {
+            const pending = hubeiExam.pendingSubmit;
+            if (!pending) {
+              state.status = "湖北继续教育：请手动确认是否交卷";
+              return;
+            }
+            if (pending.mode === "clicked") {
+              const okBtn = modal.buttons.find((b) => !b.disabled && /^(确定|确认|交卷|提交)$/.test(b.text))
+                || modal.buttons.find((b) => !b.disabled && /确定|确认/.test(b.text) && !/取消/.test(b.text));
+              if (okBtn) {
+                try { okBtn.el.click(); } catch (_) {}
+                hubeiExam.pendingSubmit = { mode: "confirmed", at: Date.now() };
+                state.status = "湖北继续教育：已确认交卷，等待跳转";
+                log("湖北继续教育：已确认交卷");
+              } else {
+                state.status = "湖北继续教育：交卷弹窗没找到确认按钮，请手动确认";
+              }
+            } else if (pending.mode === "confirmed" && Date.now() - pending.at > 8000) {
+              hubeiXWarn("submitting", "湖北继续教育：已确认交卷但页面还没跳转，请手动查看是否提交成功", 30000);
+              hubeiExam.pendingSubmit = null;
+            }
+            return;
+          }
+          if (modal.type === "camera") {
+            state.status = "湖北继续教育：考试需要摄像头人脸识别抓拍，请先打开摄像头";
+            hubeiXWarn("camera", "湖北继续教育：考试需要摄像头人脸识别抓拍，未检测到摄像头，已暂停自动作答，请检查摄像头后手动重新进入", 120000);
+            hubeiXFinishManual();
+            return;
+          }
+          if (modal.type === "submitting") {
+            state.status = "湖北继续教育：平台正在提交试卷，请稍候";
+            return;
+          }
+          if (modal.type === "real") {
+            state.status = "湖北继续教育：请先完成实名认证";
+            hubeiXWarn("real", "湖北继续教育：考试要求先完成实名认证，已暂停自动作答", 120000);
+            hubeiXFinishManual();
+            return;
+          }
+          if (modal.type === "qr") {
+            state.status = "湖北继续教育：平台要求微信扫码验证，请本人扫码";
+            hubeiXWarn("qr", "湖北继续教育：考试要求微信扫码验证，请本人扫码后自动继续", 120000);
+            return;
+          }
+          state.status = "湖北继续教育：考试页面有弹窗，请手动查看";
+          return;
+        }
+        const page = hubeiXReadPage();
+        if (!page || !page.num) {
+          state.status = "湖北继续教育：等待考试题目加载";
+          return;
+        }
+        const examKey = String(location.pathname) + String(location.search) + "|" + (page.examName || "");
+        if (hubeiExam.key !== examKey) {
+          hubeiExam.key = examKey;
+          hubeiExam.records = {};
+          hubeiExam.questions = [];
+          hubeiExam.total = 0;
+          hubeiExam.panelSig = "";
+          hubeiExam.askingNum = 0;
+          hubeiExam.pendingSubmit = null;
+          hubeiExam.submitWarnedAt = 0;
+          hubeiExam.lastAdvanceAt = 0;
+          hubeiExam.lastNum = 0;
+          hubeiExam.manualSubmitHinted = false;
+          hubeiExam.warnAt = {};
+        }
+        if (hubeiExam.pendingSubmit && hubeiExam.pendingSubmit.mode === "confirmed") {
+          if (Date.now() - hubeiExam.pendingSubmit.at > 8000 && Date.now() - hubeiExam.submitWarnedAt > 30000) {
+            hubeiExam.submitWarnedAt = Date.now();
+            log("湖北继续教育：已确认交卷，但页面还没跳转，请手动查看是否提交成功", "warning");
+            state.status = "湖北继续教育：已确认交卷，请手动查看结果";
+            hubeiExam.pendingSubmit = null;
+          }
+          return;
+        }
+        const total = Math.max(hubeiExam.total || 0, page.total || 0, page.num);
+        hubeiExam.total = total;
+        const rec = hubeiXEnsureRecord(page);
+        if (page.num !== hubeiExam.lastNum) {
+          hubeiExam.lastNum = page.num;
+          hubeiExam.lastAdvanceAt = 0;
+          if (rec) rec.advanceAt = 0;
+          try { useSettingStore().tabIndex = "2"; } catch (_) {}
+        }
+        hubeiXSyncPanel(page, false);
+        state.total = total;
+        state.status = `湖北继续教育：正在作答第 ${page.num} / ${total} 题`;
+        // 相似题等待用户到答题面板点选候选
+        if (rec.code === 0 && rec.storeAnswer && rec.storeAnswer.src === "pick" && rec.storeAnswer.candidates) {
+          state.status = `第 ${page.num} 题有相似题，请在答题面板选择后继续`;
+          return;
+        }
+        if (rec.code !== 1) {
+          if (rec.code === -1 && rec.asked && !rec.selectedOnLoad) {
+            state.status = `第 ${page.num} 题未作答：${rec.msg || "请手动处理"}`;
+            hubeiXFinishManual();
+            return;
+          }
+          await hubeiXAskAndFill(rec, page);
+          return;
+        }
+        // 已拿到答案：核对页面当前选中是否与记录一致
+        const pageSelected = page.options.filter((o) => o.selected);
+        const block = hubeiXPageBlock(page, rec.type);
+        const matched = pickOptions(block, rec.answer);
+        let want = matched.picked.filter(Boolean);
+        if (rec.type !== "多选") want = want.slice(0, 1);
+        const wantIdx = want.map((o) => o.idx).sort((a, b) => a - b);
+        const selIdx = pageSelected.map((o) => o.idx).sort((a, b) => a - b);
+        const same = wantIdx.length > 0 && wantIdx.length === selIdx.length && wantIdx.every((v, i) => v === selIdx[i]);
+        if (!same) {
+          if (pageSelected.length > 0) {
+            // 用户手动改过选项，以页面为准，不抢回
+            const picked = pageSelected.map((o) => o.letter || o.value || o.text).filter(Boolean);
+            rec.answer = picked;
+            rec.src = "page";
+            rec.code = 1;
+            rec.msg = "页面已作答";
+            rec.storeAnswer = { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" };
+            hubeiXSyncPanel(page, true);
+          } else {
+            // 页面选中丢了（重渲染等），按已拿到的答案重新补选
+            const fixed = await hubeiXApplyAnswer(rec, rec.answer);
+            if (fixed.cancelled) return;
+            if (!fixed.ok) {
+              rec.code = -1;
+              rec.msg = fixed.reason || "页面选项没选上";
+              rec.storeAnswer = { code: -1, answer: rec.answer.slice(), ...answerOrigin(rec.storeAnswer, rec.src), msg: rec.msg };
+              log(`湖北继续教育：第 ${page.num} 题${rec.msg}`, "warning");
+              state.status = `第 ${page.num} 题${rec.msg}，请手动处理`;
+              hubeiXSyncPanel(page, true);
+              hubeiXFinishManual();
+              return;
+            }
+            hubeiXSyncPanel(page, true);
+            return;
+          }
+        }
+        const isLast = page.num >= total || (!page.nextBtn && !page.submitBtn);
+        if (!isLast) {
+          const now = Date.now();
+          if (rec.advanceAt && now - rec.advanceAt < 6000) {
+            state.status = `第 ${page.num} 题已填，正在保存并进入下一题`;
+            return;
+          }
+          if (!page.nextBtn) {
+            state.status = `第 ${page.num} 题已填，等待下一题加载`;
+            return;
+          }
+          rec.advanceAt = now;
+          hubeiExam.lastAdvanceAt = now;
+          rec.advanceTries = (rec.advanceTries || 0) + 1;
+          try { page.nextBtn.click(); } catch (_) {}
+          state.status = `第 ${page.num} 题已填，正在保存并进入下一题`;
+          return;
+        }
+        // 最后一题：确认整卷都已作答
+        let allAnswered = true;
+        for (let n = 1; n <= total; n++) {
+          if (n === page.num) {
+            if (rec.code !== 1) allAnswered = false;
+            continue;
+          }
+          if (page.answeredNums && page.answeredNums.has(n)) continue;
+          const r = hubeiExam.records[n];
+          if (!r || (r.code !== 1 && !r.selectedOnLoad)) allAnswered = false;
+          if (r && r.msg && r.msg.indexOf("AI 作答") >= 0) continue;
+        }
+        if (!allAnswered) {
+          state.status = "湖北继续教育：最后一题已填，但前面还有题目未作答，请检查后手动处理";
+          hubeiXWarn("last-missing", "湖北继续教育：最后一题已填，但前面还有题目未作答，未自动交卷，请手动检查", 120000);
+          hubeiXFinishManual();
+          return;
+        }
+        const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && autoOn;
+        if (!autoSubmitOn) {
+          state.status = "湖北继续教育：答案已全部填好，请核对后手动点「交卷」（需要自动交卷请在设置里开启）";
+          if (!hubeiExam.manualSubmitHinted) {
+            hubeiExam.manualSubmitHinted = true;
+            log("湖北继续教育：考试答案已全部填好，请核对后手动点「交卷」");
+          }
+          hubeiXFinishManual();
+          return;
+        }
+        if (!page.submitBtn) {
+          state.status = "湖北继续教育：答案已填好，没找到交卷按钮，请手动交卷";
+          return;
+        }
+        if (!hubeiExam.pendingSubmit) {
+          hubeiExam.pendingSubmit = { mode: "clicked", at: Date.now() };
+          try { page.submitBtn.click(); } catch (_) {}
+          state.status = "湖北继续教育：答案已全部填好，正在交卷…";
+          log("湖北继续教育：答案已全部填好，已点「交卷」");
+        } else if (hubeiExam.pendingSubmit.mode === "clicked") {
+          if (Date.now() - hubeiExam.pendingSubmit.at > 7000 && Date.now() - hubeiExam.submitWarnedAt > 10000) {
+            hubeiExam.submitWarnedAt = Date.now();
+            log("湖北继续教育：点交卷后没有出现确认弹窗，可能还有题目未作答或保存失败，请手动检查后交卷", "warning");
+            state.status = "湖北继续教育：交卷未弹出确认框，请手动检查后交卷";
+            hubeiExam.pendingSubmit = null;
+          }
+        }
+        return;
+      } catch (e) {
+        log("湖北继续教育考试自动作答出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+        hubeiXFinishManual();
+      } finally {
+        hubeiExam.busy = false;
+      }
+    };
+    // ===== 弘成学起Plus 作业/考试页（exam.chinaedu.net/oxer） =====
+    // 鲁东大学继续教育、武汉科技大学继续教育等平台的作业/考试都跳到这个页面：
+    // Avalon 的 page_VM.questionBack 里放着整卷所有题目和当前作答状态，整卷同时渲染。
+    // 默认只把答案填进页面，不点保存、不交卷；设置里开启「自动交卷」且整卷都已确认作答才交卷。
+    const otsExam = {
+      key: "",
+      order: [],
+      records: {},
+      questions: [],
+      panelSig: "",
+      manual: false,
+      busy: false,
+      asking: 0,
+      pendingSubmit: null,
+      submitWarnedAt: 0,
+      manualSubmitHinted: false,
+      submittedKey: "",
+      total: 0,
+      warnAt: {}
+    };
+    const otsWarn = (key, text, gap) => {
+      const now = Date.now();
+      if (now - (otsExam.warnAt[key] || 0) < (gap || 60000)) return;
+      otsExam.warnAt[key] = now;
+      log(text, "warning");
+    };
+    const otsCleanText = (value) => String(value == null ? "" : value).replace(/\s+/g, " ").trim();
+    const otsNodeText = (html) => {
+      const raw = String(html == null ? "" : html);
+      try {
+        const div = document.createElement("div");
+        div.innerHTML = raw;
+        return otsCleanText(div.textContent || "");
+      } catch (_) {
+        return otsCleanText(raw.replace(/<[^>]+>/g, " "));
+      }
+    };
+    const otsModeInfo = (mode) => {
+      if (mode === "SingleSelection") return { kind: "choice", type: "单选", typeLabel: "单选题" };
+      if (mode === "MultiSelection") return { kind: "choice", type: "多选", typeLabel: "多选题" };
+      if (mode === "Judgement") return { kind: "choice", type: "判断", typeLabel: "判断题" };
+      if (mode === "BlankFilling") return { kind: "blank", type: "填空", typeLabel: "填空题" };
+      const labels = {
+        JudgementCorrectsMistakes: "判断改错题", Composite: "复合题", SoundRecording: "录音题",
+        ShortAnswer: "简答题", Essay: "问答题", Calculate: "计算题"
+      };
+      return { kind: "unsupported", type: "", typeLabel: "暂不支持", modeLabel: labels[mode] || mode || "未知题型" };
+    };
+    const otsDomItem = (q) => {
+      try {
+        const id = String((q && q.questionId) == null ? "" : q.questionId);
+        if (!id) return null;
+        const items = Array.from(document.querySelectorAll(".queItemClass"));
+        return items.find((el) => String(el.id || "") === id) || null;
+      } catch (_) { return null; }
+    };
+    const otsReadPaper = () => {
+      const pvm = otsPageVm();
+      if (!pvm || !Array.isArray(pvm.questionBack)) return null;
+      const items = [];
+      let num = 0;
+      pvm.questionBack.forEach((sec) => {
+        const list = (sec && sec.paperQuestionList) || [];
+        if (!Array.isArray(list)) return;
+        list.forEach((q) => {
+          if (!q) return;
+          num += 1;
+          const mode = String(q.answerMode || "");
+          const info = otsModeInfo(mode);
+          const web = q.webData || {};
+          const area = q.answerArea || {};
+          const optList = Array.isArray(area.optionList) ? area.optionList : [];
+          const inputList = Array.isArray(area.inputAreaList) ? area.inputAreaList : [];
+          const rawStem = otsNodeText(q.stem);
+          const title = rawStem.replace(/^\s*\d+\s*[、.．)）]\s*/, "").trim() || rawStem || `第 ${num} 题`;
+          let options = [];
+          let blankValues = [];
+          let answered = false;
+          if (info.kind === "choice") {
+            const wAns = web.answer;
+            let selectedIds = [];
+            if (info.type === "多选") {
+              if (Array.isArray(wAns)) selectedIds = wAns.map((x) => String(x));
+              else if (wAns !== "" && wAns != null) selectedIds = [String(wAns)];
+            } else if (wAns !== "" && wAns != null) {
+              selectedIds = [String(wAns)];
+            }
+            options = optList.map((o, idx) => {
+              const oid = String(o && o.id != null ? o.id : idx);
+              const letter = String.fromCharCode(65 + idx);
+              let text = otsNodeText(o && (o.webContent || o.content));
+              if (info.type === "判断") {
+                const c = String((o && o.content) || "").trim().toUpperCase();
+                if (!text || /^[TF]$/i.test(text)) text = c === "T" ? "正确" : c === "F" ? "错误" : (idx === 0 ? "正确" : "错误");
+                if (/^(true|t|对|√)$/i.test(text)) text = "正确";
+                if (/^(false|f|错|×)$/i.test(text)) text = "错误";
+              }
+              if (!text) text = letter;
+              const chosen = info.type === "多选" ? (!!(o && o.chosen) || selectedIds.includes(oid)) : selectedIds.includes(oid);
+              return { idx, oid, letter, text, rawText: text, selected: chosen, opt: o };
+            });
+            answered = !!web.isAnswer || options.some((o) => o.selected);
+          } else if (info.kind === "blank") {
+            blankValues = inputList.map((it) => otsCleanText(it && it.content));
+            answered = !!web.isAnswer || blankValues.some(Boolean);
+          } else {
+            answered = !!web.isAnswer;
+          }
+          items.push({
+            num, qid: String(q.questionId == null ? "ots-q-" + num : q.questionId),
+            q, mode, kind: info.kind, type: info.type, typeLabel: info.typeLabel,
+            modeLabel: info.modeLabel || info.typeLabel, title, options, inputs: inputList,
+            blankValues, answered, optionsText: options.map((o) => o.text)
+          });
+        });
+      });
+      return { pvm, items, total: items.length };
+    };
+    const otsResetPaper = () => {
+      otsExam.key = "";
+      otsExam.order = [];
+      otsExam.records = {};
+      otsExam.questions = [];
+      otsExam.panelSig = "";
+      otsExam.asking = 0;
+      otsExam.pendingSubmit = null;
+      otsExam.submitWarnedAt = 0;
+      otsExam.manualSubmitHinted = false;
+      otsExam.total = 0;
+      otsExam.warnAt = {};
+    };
+    const otsPageTokens = (item) => {
+      if (item.kind === "choice") return item.options.filter((o) => o.selected).map((o) => o.letter);
+      if (item.kind === "blank") return item.blankValues.filter(Boolean);
+      return [];
+    };
+    const otsEnsurePaper = (paper) => {
+      if (!paper || !paper.total) return;
+      const firstQid = paper.items[0] ? paper.items[0].qid : "";
+      const key = String(location.pathname || "") + String(location.search || "") + "|" + paper.total + "|" + firstQid;
+      if (otsExam.key !== key) {
+        otsResetPaper();
+        otsExam.key = key;
+      }
+      const order = paper.items.map((it) => it.qid);
+      if (order.length !== otsExam.order.length || order.some((id, i) => id !== otsExam.order[i])) {
+        const oldRecords = otsExam.records;
+        const kept = {};
+        order.forEach((qid) => { if (oldRecords[qid]) kept[qid] = oldRecords[qid]; });
+        otsExam.records = kept;
+        otsExam.panelSig = "";
+      }
+      otsExam.order = order;
+      paper.items.forEach((item) => {
+        let rec = otsExam.records[item.qid];
+        if (!rec) {
+          const pageAns = otsPageTokens(item);
+          const answeredOnLoad = !!item.answered && (pageAns.length > 0 || item.answered);
+          rec = {
+            qid: item.qid,
+            num: item.num,
+            type: item.type,
+            typeLabel: item.typeLabel,
+            title: item.title,
+            optionsText: item.optionsText.slice(),
+            answer: pageAns.slice(),
+            src: answeredOnLoad ? "page" : "",
+            code: item.kind === "unsupported" ? -1 : (answeredOnLoad ? 1 : -1),
+            msg: item.kind === "unsupported" ? `暂不支持${item.modeLabel || "该"}题型` : (answeredOnLoad ? "页面已作答" : ""),
+            storeAnswer: item.kind === "unsupported"
+              ? { code: -1, answer: [], msg: `暂不支持${item.modeLabel || "该"}题型` }
+              : (answeredOnLoad ? { code: 1, answer: pageAns.slice(), src: "page", msg: "页面已作答" } : { code: -1, answer: [], msg: "" }),
+            selectedOnLoad: answeredOnLoad,
+            unsupported: item.kind === "unsupported",
+            asked: item.kind === "unsupported",
+            tries: 0,
+            lastTryAt: 0,
+            asking: false
+          };
+          otsExam.records[item.qid] = rec;
+        } else {
+          rec.num = item.num;
+          rec.type = item.type;
+          rec.typeLabel = item.typeLabel;
+          if (item.title) rec.title = item.title;
+          rec.optionsText = item.optionsText.slice();
+          rec.unsupported = item.kind === "unsupported";
+          if (rec.unsupported) {
+            rec.asked = true;
+            rec.code = -1;
+            rec.msg = `暂不支持${item.modeLabel || "该"}题型`;
+            rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+          }
+          if (item.answered && rec.code !== 1) {
+            const tokens = otsPageTokens(item);
+            rec.code = 1;
+            rec.answer = tokens.slice();
+            rec.src = "page";
+            rec.msg = "页面已作答";
+            rec.storeAnswer = { code: 1, answer: tokens.slice(), src: "page", msg: "页面已作答" };
+            rec.selectedOnLoad = true;
+          }
+        }
+      });
+    };
+    const otsSyncPanel = (paper, force) => {
+      const order = otsExam.order || [];
+      const total = Math.max(otsExam.total || 0, order.length, paper && paper.total ? paper.total : 0, 1);
+      otsExam.total = total;
+      let sig = String(total) + "|";
+      for (let n = 1; n <= total; n++) {
+        const qid = order[n - 1];
+        const rec = qid ? otsExam.records[qid] : null;
+        if (rec) sig += n + ":" + answerSourceText(rec.storeAnswer) + ":" + String(rec.code) + ":" + (rec.answer || []).join(",") + ":" + String((rec.storeAnswer && rec.storeAnswer.msg) || "") + ":" + ((rec.storeAnswer && rec.storeAnswer.candidates) ? rec.storeAnswer.candidates.length : 0) + ";";
+        else sig += n + ":-;";
+      }
+      if (!force && sig === otsExam.panelSig) {
+        try { state.total = total; } catch (_) {}
+        return;
+      }
+      otsExam.panelSig = sig;
+      const store = useQuestionStore();
+      const list = [];
+      const questions = [];
+      const items = [];
+      let currentIdx = 0;
+      let foundPending = false;
+      for (let n = 1; n <= total; n++) {
+        const qid = order[n - 1];
+        const rec = qid ? otsExam.records[qid] : null;
+        const ans = rec ? (rec.storeAnswer || { code: rec.code, answer: rec.answer || [], msg: rec.msg || "" }) : { code: -1, answer: [], msg: "" };
+        list.push({
+          index: n - 1,
+          title: escapeHtml(rec && rec.title ? rec.title : `第 ${n} 题`),
+          titleText: rec && rec.title ? rec.title : "",
+          type: rec ? rec.typeLabel || rec.type || "" : "",
+          optionsText: rec ? (rec.optionsText || []) : [],
+          answer: Object.assign({}, ans)
+        });
+        const q = {
+          num: n,
+          title: rec ? rec.title : "",
+          type: rec ? rec.type : "",
+          optionsText: rec ? (rec.optionsText || []) : [],
+          answer: rec ? Object.assign({}, ans) : null
+        };
+        questions.push(q);
+        if (!foundPending && rec && rec.code !== 1) { currentIdx = n - 1; foundPending = true; }
+        items.push({
+          index: n - 1,
+          title: q.title || `第 ${n} 题`,
+          type: q.type,
+          answer: (ans.answer || []).join(" "),
+          ...answerOrigin(ans, ans.src || (rec && rec.src) || ""),
+          status: ans.code === 1 ? "done" : ans.code === 0 ? "pick" : ans.code === 2 ? "warn" : "pending",
+          msg: ans.msg || (rec && rec.msg) || ""
+        });
+      }
+      otsExam.questions = questions;
+      store.questionList = list;
+      store.currentQuestionIndex = currentIdx;
+      store.accuracy = -1;
+      state.total = total;
+      state.items = items;
+      registerQuestionFillHook({
+        refreshesPanel: true,
+        questions,
+        fillQuestion: (question, index) => otsFillFromHook(question, index)
+      });
+    };
+    const otsOptionEls = (domItem, item) => {
+      if (!domItem) return [];
+      let dds = [];
+      try {
+        if (item.type === "多选") {
+          dds = Array.from(domItem.querySelectorAll("dl.Mutli > dd, dl.examMutli > dd"));
+          if (!dds.length) dds = Array.from(domItem.querySelectorAll("dl > dd"));
+        } else if (item.type === "判断") {
+          return Array.from(domItem.querySelectorAll(".JudgeBtn input[type=button], dl.judge input[type=button], input[type=button]"));
+        } else {
+          dds = Array.from(domItem.querySelectorAll("dl.singItem > dd, dl.examSing > dd"));
+          if (!dds.length) dds = Array.from(domItem.querySelectorAll("dl > dd"));
+        }
+      } catch (_) { dds = []; }
+      return dds.filter((el) => {
+        try { return !!el && (!isVisible || isVisible(el)); } catch (_) { return true; }
+      });
+    };
+    const otsApplyAnswer = async (rec, answer) => {
+      const generation = quizGeneration;
+      const route = location.href;
+      const current = () => quizGeneration === generation && location.href === route && otsExam.records[rec.qid] === rec &&
+        (otsExam.manual || useSettingStore().config.basicConfig.autoAnswer.value);
+      const freshPaper = otsReadPaper();
+      const item = freshPaper && freshPaper.items.find((it) => it.qid === rec.qid);
+      if (!item) return { ok: false, reason: "题目已不存在" };
+      if (item.kind === "unsupported") return { ok: false, reason: `暂不支持${item.modeLabel || "该"}题型` };
+      const answers = (Array.isArray(answer) ? answer : [answer]).map((x) => String(x == null ? "" : x).trim());
+      if (!answers.some(Boolean)) return { ok: false, reason: "答案为空" };
+      if (item.kind === "blank") {
+        const pvm = otsPageVm();
+        const q = item.q;
+        const inputList = q && q.answerArea && Array.isArray(q.answerArea.inputAreaList) ? q.answerArea.inputAreaList : [];
+        if (!inputList.length) return { ok: false, reason: "页面上没有找到填空输入框" };
+        const domItem = otsDomItem(q);
+        let domInputs = [];
+        if (domItem) {
+          domInputs = Array.from(domItem.querySelectorAll("textarea, input[type=text], input:not([type])")).filter((el) => {
+            try { return !el.disabled && !el.readOnly && !!isVisible(el); } catch (_) { return false; }
+          });
+        }
+        let filled = 0;
+        const count = Math.min(inputList.length, answers.length);
+        for (let i = 0; i < count; i++) {
+          const val = answers[i];
+          if (!val) continue;
+          const domEl = domInputs[i];
+          if (domEl) {
+            try { domEl.focus(); setInputValueNative(domEl, val); } catch (_) {}
+          }
+          try { inputList[i].content = val; } catch (_) {}
+          filled += 1;
+        }
+        try { if (pvm && typeof pvm.BlankFn_c === "function") pvm.BlankFn_c(q); } catch (_) {}
+        await sleep(0.3);
+        if (!current()) return { cancelled: true };
+        const after = otsReadPaper();
+        const afterItem = after && after.items.find((it) => it.qid === rec.qid);
+        if (!afterItem) return { ok: false, reason: "题目已不存在" };
+        const need = Math.max(1, Math.min(inputList.length, answers.filter(Boolean).length || 1));
+        const stillBlank = afterItem.blankValues.filter(Boolean).length;
+        if (filled > 0 && (afterItem.answered || stillBlank >= need)) return { ok: true, filled, unmatched: [] };
+        for (let i = 0; i < count; i++) {
+          const val = answers[i];
+          if (!val) continue;
+          const domEl = domInputs[i];
+          if (domEl) {
+            try { setInputValueNative(domEl, val); domEl.dispatchEvent(new Event("blur", { bubbles: true })); } catch (_) {}
+          }
+          try { inputList[i].content = val; } catch (_) {}
+        }
+        try { if (pvm && typeof pvm.BlankFn_c === "function") pvm.BlankFn_c(q); } catch (_) {}
+        await sleep(0.3);
+        const check = otsReadPaper();
+        const checkItem = check && check.items.find((it) => it.qid === rec.qid);
+        if (checkItem && checkItem.answered) return { ok: true, filled, unmatched: [] };
+        return { ok: false, reason: "填空没写进去", unmatched: [] };
+      }
+      const block = {
+        kind: "choice",
+        type: item.type,
+        controls: [],
+        options: item.options.map((o) => ({ idx: o.idx, oid: o.oid, letter: o.letter, text: o.text, el: null, input: null }))
+      };
+      const matched = pickOptions(block, answers);
+      if (matched.unmatched && matched.unmatched.length) {
+        return { ok: false, reason: `有 ${matched.unmatched.length} 个答案没对上选项`, unmatched: matched.unmatched };
+      }
+      let picked = matched.picked.filter(Boolean);
+      if (item.type !== "多选") picked = picked.slice(0, 1);
+      if (!picked.length) return { ok: false, reason: "答案没匹配到任何选项", unmatched: matched.unmatched };
+      const want = Array.from(new Set(picked.map((o) => o.idx))).sort((a, b) => a - b);
+      const clickTarget = async (idx) => {
+        const fresh = otsReadPaper();
+        const curItem = fresh && fresh.items.find((it) => it.qid === rec.qid);
+        if (!curItem) return false;
+        const opt = curItem.options.find((o) => o.idx === idx) || curItem.options[idx];
+        if (!opt) return false;
+        const domItem = otsDomItem(curItem.q);
+        let clicked = false;
+        if (domItem) {
+          const els = otsOptionEls(domItem, curItem);
+          let target = null;
+          if (curItem.type === "判断") {
+            target = els[idx] || null;
+            if (!target) target = els.find((el) => /正确/.test(opt.text) ? /正确/.test(otsCleanText(el.value)) : /错误/.test(otsCleanText(el.value))) || null;
+          } else {
+            target = els[idx] || null;
+            if (!target) {
+              const t = otsCleanText(opt.text).slice(0, 12);
+              if (t) target = els.find((el) => otsCleanText(el.textContent).includes(t)) || null;
+            }
+          }
+          if (target) {
+            try { target.click(); clicked = true; } catch (_) {}
+          }
+        }
+        if (!clicked) {
+          const pvm = otsPageVm();
+          const q = curItem.q;
+          const optObj = (q && q.answerArea && Array.isArray(q.answerArea.optionList) ? q.answerArea.optionList : []).find((o) => String(o && o.id) === String(opt.oid));
+          if (pvm && optObj) {
+            try {
+              if (curItem.type === "多选" && typeof pvm.MultiFn_c === "function") { pvm.MultiFn_c(q, optObj); clicked = true; }
+              else if (curItem.type === "判断" && typeof pvm.JudgeFn_c === "function") { pvm.JudgeFn_c(q, opt.oid); clicked = true; }
+              else if (curItem.type === "单选" && typeof pvm.SingleFn_c === "function") { pvm.SingleFn_c(q, opt.oid); clicked = true; }
+            } catch (_) {}
+          }
+        }
+        await sleep(0.22);
+        return clicked;
+      };
+      let lastTarget = -1;
+      let sameTargetTries = 0;
+      for (let guard = 0; guard < 12; guard += 1) {
+        if (!current()) return { cancelled: true };
+        const fresh = otsReadPaper();
+        const curItem = fresh && fresh.items.find((it) => it.qid === rec.qid);
+        if (!curItem) return { ok: false, reason: "页面已切换" };
+        const sel = curItem.options.filter((o) => o.selected).map((o) => o.idx).sort((a, b) => a - b);
+        if (sel.length === want.length && sel.every((v, i) => v === want[i])) break;
+        let targetIdx = null;
+        if (curItem.type === "多选") {
+          const diff = curItem.options.find((o) => want.includes(o.idx) !== o.selected);
+          targetIdx = diff ? diff.idx : null;
+        } else {
+          const wantOpt = curItem.options.find((o) => o.idx === want[0]);
+          if (wantOpt && !wantOpt.selected) targetIdx = wantOpt.idx;
+          else if (!wantOpt && sel.length) targetIdx = want[0];
+        }
+        if (targetIdx == null) break;
+        if (targetIdx === lastTarget) {
+          sameTargetTries += 1;
+          if (sameTargetTries >= 3) break;
+        } else {
+          lastTarget = targetIdx;
+          sameTargetTries = 1;
+        }
+        await clickTarget(targetIdx);
+      }
+      if (!current()) return { cancelled: true };
+      const finalPaper = otsReadPaper();
+      const finalItem = finalPaper && finalPaper.items.find((it) => it.qid === rec.qid);
+      if (!finalItem) return { ok: false, reason: "页面已切换" };
+      const sel = finalItem.options.filter((o) => o.selected).map((o) => o.idx).sort((a, b) => a - b);
+      const ok = sel.length === want.length && sel.every((v, i) => v === want[i]) && finalItem.answered;
+      if (!ok) return { ok: false, reason: "点了选项但页面没有选中", unmatched: [] };
+      return { ok: true, filled: want.length, unmatched: [] };
+    };
+    const otsFailRecord = (rec, msg, opts) => {
+      rec.code = opts && opts.pick ? 0 : -1;
+      rec.msg = msg || "";
+      rec.storeAnswer = opts && opts.storeAnswer
+        ? opts.storeAnswer
+        : { code: opts && opts.pick ? 0 : -1, answer: (rec.answer || []).slice(), msg: rec.msg };
+      rec.lastTryAt = Date.now();
+    };
+    const otsAskAndFill = async (rec) => {
+      if (!rec || rec.asking) return;
+      rec.asking = true;
+      rec.asked = true;
+      rec.tries = (rec.tries || 0) + 1;
+      rec.lastTryAt = Date.now();
+      otsExam.asking += 1;
+      rec.storeAnswer = searchingAnswer();
+      try { otsSyncPanel(otsReadPaper(), true); } catch (_) {}
+      state.status = `弘成学起Plus：正在作答第 ${rec.num} 题`;
+      try {
+        const question = {
+          title: rec.title,
+          optionsText: rec.optionsText || [],
+          type: rec.typeLabel || "单选题",
+          context: "",
+          refer: location.href
+        };
+        const generation = quizGeneration;
+        const res = await askAnswer(question);
+        if (generation !== quizGeneration || (!otsExam.manual && !useSettingStore().config.basicConfig.autoAnswer.value)) return;
+        const data = res && res.data;
+        const candidates = (data && data.candidates) || [];
+        if (res && res.code === 1 && data && data.multimatch && candidates.length) {
+          if (getManualWaitMode() === "skip") {
+            otsFailRecord(rec, `有 ${candidates.length} 道相似题，已按设置跳过`);
+            log(`弘成学起Plus：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+            state.status = `第 ${rec.num} 题有相似题，已跳过，请手动作答`;
+            otsSyncPanel(otsReadPaper(), true);
+            return;
+          }
+          rec.code = 0;
+          rec.answer = [];
+          rec.msg = `有 ${candidates.length} 道相似题，请选择后继续`;
+          rec.storeAnswer = { code: 0, answer: [], src: "pick", msg: rec.msg, candidates };
+          log(`弘成学起Plus：第 ${rec.num} 题有 ${candidates.length} 道相似题，请在答题面板选择后继续`, "warning");
+          state.status = `第 ${rec.num} 题有相似题，请到答题面板选择`;
+          otsSyncPanel(otsReadPaper(), true);
+          return;
+        }
+        let answer = data && data.answer;
+        if (!Array.isArray(answer)) answer = answer == null ? [] : [answer];
+        answer = answer.map((x) => String(x == null ? "" : x)).filter((x) => x.trim());
+        if (!res || res.code !== 1 || !answer.length) {
+          otsFailRecord(rec, (res && res.msg) || "未搜到答案");
+          log(`弘成学起Plus：第 ${rec.num} 题未搜到答案${rec.msg ? "（" + String(rec.msg).slice(0, 40) + "）" : ""}`, "warning");
+          state.status = `第 ${rec.num} 题未搜到答案，继续下一题`;
+          otsSyncPanel(otsReadPaper(), true);
+          return;
+        }
+        rec.answer = answer.slice();
+        rec.src = (data && data.src) || "bank";
+        const filled = await otsApplyAnswer(rec, answer);
+        if (filled.cancelled) return;
+        if (!filled.ok) {
+          otsFailRecord(rec, filled.reason || "填写失败", {
+            storeAnswer: { code: -1, answer: answer.slice(), ...answerOrigin(data), msg: filled.reason || "填写失败" }
+          });
+          log(`弘成学起Plus：第 ${rec.num} 题${rec.msg}`, "warning");
+          state.status = `第 ${rec.num} 题${rec.msg}，继续下一题`;
+          otsSyncPanel(otsReadPaper(), true);
+          return;
+        }
+        const fromAI = isModelSource(rec.src);
+        rec.code = 1;
+        rec.msg = fromAI ? "AI 作答，建议核对" : "";
+        rec.storeAnswer = { ...panelAnswer(data, answer.slice()), msg: rec.msg };
+        log(`弘成学起Plus：第 ${rec.num} 题已作答：${answer.join(" ")}${rec.msg ? "（" + rec.msg + "）" : ""}`);
+        state.status = `第 ${rec.num} 题已填`;
+        otsSyncPanel(otsReadPaper(), true);
+      } catch (e) {
+        otsFailRecord(rec, String((e && e.message) || e).slice(0, 80));
+        log(`弘成学起Plus：第 ${rec.num} 题作答出错：${rec.msg}`, "warning");
+        state.status = `第 ${rec.num} 题作答出错，继续下一题`;
+        otsSyncPanel(otsReadPaper(), true);
+      } finally {
+        rec.asking = false;
+        otsExam.asking = Math.max(0, otsExam.asking - 1);
+      }
+    };
+    const otsFillFromHook = async (question, index) => {
+      const qid = (otsExam.order || [])[index];
+      const rec = qid ? otsExam.records[qid] : null;
+      if (!rec) return false;
+      const answer = (question && question.answer && question.answer.answer) || [];
+      if (!answer.length) return false;
+      const filled = await otsApplyAnswer(rec, answer);
+      if (filled.cancelled) return false;
+      if (!filled.ok) {
+        rec.code = 0;
+        rec.msg = filled.reason || "候选答案没点上去";
+        rec.storeAnswer = { ...(rec.storeAnswer || {}), code: 0, src: "pick", msg: rec.msg, picked: false };
+        otsSyncPanel(otsReadPaper(), true);
+        return false;
+      }
+      rec.answer = answer.slice();
+      rec.code = 1;
+      rec.src = (question.answer && question.answer.src) || "bank";
+      rec.msg = "已按你选中的候选题填入答案";
+      rec.storeAnswer = { ...panelAnswer(question.answer, answer.slice()), msg: rec.msg, picked: true };
+      rec.tries = (rec.tries || 0) + 1;
+      rec.lastTryAt = Date.now();
+      otsSyncPanel(otsReadPaper(), true);
+      return true;
+    };
+    const otsDialog = () => {
+      try {
+        const el = document.querySelector("#confirm_dialog");
+        if (!el || !isVisible(el)) return null;
+        const titleEl = el.querySelector(".IsDel_Title");
+        const title = otsCleanText(titleEl ? titleEl.textContent : "");
+        const text = otsCleanText(el.textContent || "");
+        const okBtn = Array.from(el.querySelectorAll("#btn_ok, .btn_ok")).find((b) => isVisible(b)) || null;
+        const cancelBtn = Array.from(el.querySelectorAll("#btn_cancel, .btn_cancel")).find((b) => isVisible(b)) || null;
+        return { el, title, text, okBtn, cancelBtn };
+      } catch (_) { return null; }
+    };
+    const otsFinishManual = () => {
+      if (!otsExam.manual) return;
+      otsExam.manual = false;
+      state.running = false;
+    };
+    const otsFindSubmitBtn = () => {
+      try {
+        const buttons = Array.from(document.querySelectorAll(".tika_foot .submitBtn, .tika_foot span, .submitBtn"));
+        return buttons.find((b) => {
+          if (!isVisible(b)) return false;
+          const text = otsCleanText(b.textContent || b.value || "");
+          return /^交卷$/.test(text);
+        }) || null;
+      } catch (_) { return null; }
+    };
+    const otsStep = async () => {
+      if (otsExam.busy || otsExam.asking) return;
+      const cfg = useSettingStore().config;
+      const autoOn = !!(cfg.basicConfig.autoAnswer && cfg.basicConfig.autoAnswer.value);
+      if (otsExam.manual && !state.running) otsExam.manual = false;
+      if (!autoOn && !otsExam.manual) return;
+      if (otsExam.submittedKey && otsExam.submittedKey === location.href) return;
+      otsExam.busy = true;
+      try {
+        const dialog = otsDialog();
+        if (dialog) {
+          const full = dialog.title + " " + dialog.text;
+          if (/提交成功|试卷提交成功|已经提交|提交完成/.test(full)) {
+            otsExam.pendingSubmit = null;
+            otsExam.submittedKey = location.href;
+            state.status = "弘成学起Plus：试卷已提交成功";
+            log("弘成学起Plus：试卷已提交成功");
+            otsFinishManual();
+            return;
+          }
+          if (/提交失败|提交无效|本次提交无效|保存失败/.test(full)) {
+            otsExam.pendingSubmit = null;
+            state.status = "弘成学起Plus：平台提示提交失败，请手动检查后处理";
+            otsWarn("submit-fail", "弘成学起Plus：平台提示提交失败或本次提交无效，请手动检查试卷后处理", 30000);
+            return;
+          }
+          if (/未答试题|未答/.test(full) && !/交卷后不能/.test(full)) {
+            if (otsExam.pendingSubmit) {
+              if (dialog.cancelBtn) { try { dialog.cancelBtn.click(); } catch (_) {} }
+              otsExam.pendingSubmit = null;
+              log("弘成学起Plus：平台提示还有未答试题，已取消自动交卷，请手动检查", "warning");
+            }
+            state.status = "弘成学起Plus：还有未答试题，已停止自动交卷，请手动检查";
+            otsFinishManual();
+            return;
+          }
+          if (/交卷后不能对试卷进行修改|确认交卷|确定交卷/.test(full)) {
+            const pending = otsExam.pendingSubmit;
+            if (!pending) {
+              state.status = "弘成学起Plus：请手动确认是否交卷";
+              return;
+            }
+            if (pending.mode === "clicked") {
+              if (dialog.okBtn) {
+                try { dialog.okBtn.click(); } catch (_) {}
+                otsExam.pendingSubmit = { mode: "confirmed", at: Date.now() };
+                state.status = "弘成学起Plus：已确认交卷，正在提交…";
+                log("弘成学起Plus：已确认交卷");
+              } else {
+                state.status = "弘成学起Plus：交卷弹窗没找到确认按钮，请手动确认";
+              }
+            }
+            return;
+          }
+          if (otsExam.pendingSubmit) {
+            state.status = "弘成学起Plus：交卷后出现提示弹窗，请手动查看";
+            return;
+          }
+          state.status = "弘成学起Plus：页面有弹窗，请手动查看";
+          return;
+        }
+        if (otsExam.pendingSubmit) {
+          const pending = otsExam.pendingSubmit;
+          const wait = Date.now() - pending.at;
+          if (pending.mode === "clicked" && wait > 6000) {
+            otsExam.pendingSubmit = null;
+            otsWarn("no-confirm", "弘成学起Plus：点了「交卷」但没出现确认弹窗，可能还有题目未作答，请手动检查后交卷", 30000);
+            state.status = "弘成学起Plus：交卷没弹出确认框，请手动检查";
+            return;
+          }
+          if (pending.mode === "confirmed" && wait > 10000) {
+            otsExam.pendingSubmit = null;
+            otsWarn("submit-slow", "弘成学起Plus：已确认交卷但还没看到结果，请手动查看是否提交成功", 30000);
+            state.status = "弘成学起Plus：已确认交卷，请手动查看结果";
+            return;
+          }
+          state.status = "弘成学起Plus：等待交卷结果…";
+          return;
+        }
+        const photo = document.querySelector("#takePictur");
+        if (photo && isVisible(photo)) {
+          state.status = "弘成学起Plus：需要人脸拍照校验，请本人完成";
+          otsWarn("photo", "弘成学起Plus：平台要求人脸拍照校验，已暂停自动作答，请本人完成校验后再继续", 120000);
+          otsFinishManual();
+          return;
+        }
+        const faceFail = document.querySelector("#yanzAgain");
+        if (faceFail && isVisible(faceFail)) {
+          state.status = "弘成学起Plus：人脸验证未通过，请本人处理";
+          otsWarn("face", "弘成学起Plus：平台提示人脸验证未通过，已暂停自动作答，请本人完成验证", 120000);
+          otsFinishManual();
+          return;
+        }
+        const netErr = document.querySelector("#duanWang");
+        if (netErr && isVisible(netErr)) {
+          state.status = "弘成学起Plus：页面提示网络异常，等待恢复";
+          otsWarn("net", "弘成学起Plus：页面提示断网/网络异常，请检查网络，恢复后会自动继续", 60000);
+          return;
+        }
+        const paper = otsReadPaper();
+        if (!paper || !paper.total) {
+          state.status = "弘成学起Plus：等待试卷加载";
+          return;
+        }
+        otsEnsurePaper(paper);
+        const fresh = otsReadPaper() || paper;
+        otsEnsurePaper(fresh);
+        otsSyncPanel(fresh, false);
+        state.total = fresh.total;
+        const records = (otsExam.order || []).map((qid) => otsExam.records[qid]).filter(Boolean);
+        const total = records.length;
+        const answered = records.filter((r) => r.code === 1).length;
+        const pickPending = records.filter((r) => r.code === 0 && r.storeAnswer && r.storeAnswer.src === "pick");
+        const unasked = records.find((r) => !r.unsupported && r.code !== 1 && !r.asked && !r.asking);
+        if (unasked) {
+          state.status = `弘成学起Plus：正在作答第 ${unasked.num} / ${total} 题（已填 ${answered} 题）`;
+          await otsAskAndFill(unasked);
+          return;
+        }
+        const retry = records.find((r) => !r.unsupported && r.code !== 1 && r.code !== 0 && !r.asking &&
+          (r.tries || 0) < 2 && Date.now() - (r.lastTryAt || 0) >= 30000);
+        if (retry) {
+          state.status = `弘成学起Plus：重试第 ${retry.num} 题（已填 ${answered} 题）`;
+          await otsAskAndFill(retry);
+          return;
+        }
+        if (pickPending.length) {
+          state.status = `弘成学起Plus：有 ${pickPending.length} 题有相似题，请在答题面板选择后继续`;
+          return;
+        }
+        const left = records.filter((r) => !r.unsupported && r.code !== 1);
+        if (left.length) {
+          const waitingRetry = left.filter((r) => r.code !== 0 && (r.tries || 0) < 2);
+          if (waitingRetry.length) {
+            state.status = `弘成学起Plus：已填 ${answered} / ${total} 题，剩余 ${left.length} 题稍后自动重试`;
+            return;
+          }
+          state.status = `弘成学起Plus：还有 ${left.length} 题未作答，请手动处理后交卷`;
+          otsWarn("left", `弘成学起Plus：还有 ${left.length} 题未填上，请手动处理后交卷`, 120000);
+          return;
+        }
+        const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && (autoOn || otsExam.manual);
+        if (!autoSubmitOn) {
+          state.status = "弘成学起Plus：答案已全部填好，请核对后手动点「交卷」（需要自动交卷请在设置里开启）";
+          if (!otsExam.manualSubmitHinted) {
+            otsExam.manualSubmitHinted = true;
+            log("弘成学起Plus：答案已全部填好，请核对后手动点「交卷」");
+          }
+          otsFinishManual();
+          return;
+        }
+        const submitBtn = otsFindSubmitBtn();
+        if (!submitBtn) {
+          state.status = "弘成学起Plus：答案已填好，没找到交卷按钮，请手动交卷";
+          return;
+        }
+        if (!otsExam.pendingSubmit) {
+          otsExam.pendingSubmit = { mode: "clicked", at: Date.now() };
+          try { submitBtn.click(); } catch (_) {}
+          state.status = "弘成学起Plus：答案已全部填好，正在交卷…";
+          log("弘成学起Plus：答案已全部填好，已点「交卷」");
+        }
+      } catch (e) {
+        log("弘成学起Plus自动作答出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+        otsFinishManual();
+      } finally {
+        otsExam.busy = false;
+      }
+    };
+    // ===== 呼伦贝尔市专业技术人员继续教育（hlbe.chinahrt.cn）考试页 =====
+    // 整卷一次填完：原生 radio/checkbox 每题一个 name（qAnswer...），点击即由页面脚本
+    // 记录到 postData，离开页面时由页面 POST ajExam.2.0.asp 保存；
+    // 默认只填不交卷，设置里开「自动交卷」才会点交卷按钮并确认。
+    const chinahrtExam = { autoKey: "", busy: false, submitting: false, submittedKey: "" };
+    const chinahrtExamBtnText = (el) => {
+      const tag = String((el && el.tagName) || "").toLowerCase();
+      return tag === "input" ? String(el.value || "") : TEXT(el);
+    };
+    const chinahrtExamSubmitBtn = () => {
+      try {
+        return Array.from(document.querySelectorAll("input[type=submit], input[type=button], button, a, [role=button]"))
+          .find((el) => {
+            if (!isVisibleEl(el) || el.disabled) return false;
+            const text = chinahrtExamBtnText(el);
+            return /交\s*卷|提交试[卷题]|完成考试|结束考试/.test(text);
+          }) || null;
+      } catch (_) { return null; }
+    };
+    const chinahrtExamSubmit = async () => {
+      if (!useSettingStore().config.examConfig.autoSubmit.value || !useSettingStore().config.basicConfig.autoAnswer.value) return false;
+      if (chinahrtExam.submitting) return false;
+      const key = location.href;
+      if (chinahrtExam.submittedKey === key) return false;
+      const left = registry.filter((block, index) => !blockOkay(block, index)).length;
+      if (!registry.length || left) {
+        log("呼伦贝尔继续教育：还有 " + Math.max(left, 1) + " 道题没填完整，先不自动交卷", "warning");
+        return false;
+      }
+      const btn = chinahrtExamSubmitBtn();
+      if (!btn) {
+        log("呼伦贝尔继续教育：没找到交卷按钮，请手动交卷", "warning");
+        return false;
+      }
+      chinahrtExam.submitting = true;
+      chinahrtExam.submittedKey = key;
+      const pw = _unsafeWindow || window;
+      let origConfirm = null;
+      try {
+        if (typeof pw.confirm === "function") {
+          origConfirm = pw.confirm;
+          pw.confirm = (msg) => {
+            log("呼伦贝尔继续教育：已确认交卷提示「" + String(msg || "").slice(0, 30) + "」");
+            return true;
+          };
+        }
+        btn.click();
+        log("呼伦贝尔继续教育：所有题目已作答，已点击交卷");
+      } catch (_) {}
+      let confirmed = false;
+      for (let i = 0; i < 12; i++) {
+        await sleep(0.4);
+        try {
+          const layers = Array.from(document.querySelectorAll(".layui-layer, .modal, [role=dialog], .dialog"))
+            .filter((el) => isVisibleEl(el) && /交卷|提交|确定|确认/.test(TEXT(el)));
+          const dlg = layers.sort((a, b) => TEXT(a).length - TEXT(b).length)[0] || null;
+          if (!dlg) continue;
+          const ok = Array.from(dlg.querySelectorAll("a, button, input[type=button], input[type=submit], [role=button]"))
+            .find((el) => {
+              if (!isVisibleEl(el)) return false;
+              const text = chinahrtExamBtnText(el);
+              return /确定|确认|提交|交卷/.test(text) && !/取消|关闭/.test(text);
+            });
+          if (ok) {
+            ok.click();
+            confirmed = true;
+            log("呼伦贝尔继续教育：已确认交卷");
+            break;
+          }
+        } catch (_) {}
+      }
+      await sleep(1.5);
+      try { if (origConfirm) pw.confirm = origConfirm; } catch (_) {}
+      chinahrtExam.submitting = false;
+      const still = chinahrtExamSubmitBtn() && registry.some((block) => block.el && block.el.isConnected);
+      if (still && !confirmed) log("呼伦贝尔继续教育：已点交卷，若页面弹出确认框请手动确认", "warning");
+      return true;
+    };
+    const chinahrtExamTick = async () => {
+      const basic = useSettingStore().config.basicConfig;
+      if (!basic.autoAnswer || !basic.autoAnswer.value) return;
+      if (chinahrtExam.busy || state.running || state.scanning || state.pick) return;
+      const key = location.href;
+      if (chinahrtExam.autoKey === key) return;
+      chinahrtExam.autoKey = key;
+      chinahrtExam.busy = true;
+      try {
+        const blocks = scan(true);
+        if (!blocks.length) return;
+        try { useSettingStore().tabIndex = "2"; } catch (_) {}
+        log("呼伦贝尔继续教育：检测到考试页面，开始自动答题");
+        await start({ auto: true });
+        if (useSettingStore().config.examConfig.autoSubmit.value) {
+          await chinahrtExamSubmit();
+        }
+      } catch (e) {
+        log("呼伦贝尔继续教育自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+      } finally {
+        chinahrtExam.busy = false;
+      }
+    };
+    // ===== 四川干部网络学院 H5 考试页（web.scgb.gov.cn/h5/evaluation?id=<paperId>&classId=...）=====
+    // Vue2 + Vant，一屏一题（所有 .evaluation-top 都在 DOM 里，v-show 切换显示）。
+    // 题型：1 单选 / 2 多选 / 3 判断；选项 .option-item 内 .check-text，点它选中/取消。
+    // 提交由页面右上角「提交答案」调用 SubmitPaperAnswerForApp，默认只填不交卷，
+    // 设置里开「自动交卷」才点提交。交卷后弹出成绩页，不重复提交。
+    const scgbExam = {
+      key: "",
+      busy: false,
+      askingNum: 0,
+      total: 0,
+      records: {},
+      questions: [],
+      panelSig: "",
+      manual: false,
+      pendingSubmit: null,
+      submitWarnedAt: 0,
+      lastAdvanceAt: 0,
+      lastNum: 0,
+      manualSubmitHinted: false,
+      submitted: false,
+      warnAt: {}
+    };
+    const scgbXWarn = (key, text, gap) => {
+      const now = Date.now();
+      if (now - (scgbExam.warnAt[key] || 0) < (gap || 60000)) return;
+      scgbExam.warnAt[key] = now;
+      log(text, "warning");
+    };
+    const scgbXVis = (el) => {
+      try {
+        if (!el || !el.isConnected) return false;
+        const st = getComputedStyle(el);
+        return st.display !== "none" && st.visibility !== "hidden" && Number(st.opacity) !== 0;
+      } catch (_) { return false; }
+    };
+    const scgbXText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+    const scgbXReadPage = () => {
+      let box = null;
+      try { box = document.querySelector(".view-box"); } catch (_) { box = null; }
+      if (!box) return null;
+      const tops = Array.from(box.querySelectorAll(".evaluation-top"));
+      if (!tops.length) return null;
+      let total = tops.length;
+      let current = 0;
+      const counter = scgbXText(box.querySelector(".eva-util-c"));
+      const cm = counter.match(/(\d+)\s*\/\s*(\d+)/);
+      if (cm) {
+        current = Number(cm[1]) || 1;
+        total = Math.max(Number(cm[2]) || total, tops.length);
+      }
+      if (!current || current < 1 || current > tops.length) {
+        const visIdx = tops.findIndex(scgbXVis);
+        current = (visIdx >= 0 ? visIdx : 0) + 1;
+      }
+      const block = tops[current - 1] || tops.find(scgbXVis) || tops[0];
+      if (!block) return null;
+      const titleEl = block.querySelector(".title");
+      let rawTitle = scgbXText(titleEl);
+      let title = rawTitle;
+      const tm = rawTitle.match(/^\d+\s*[.、．]\s*([\s\S]+)$/);
+      if (tm) title = tm[1].trim();
+      const typeText = scgbXText(block.querySelector(".desc"));
+      let type = /多选/.test(typeText) ? "多选" : /判断/.test(typeText) ? "判断" : /单选/.test(typeText) ? "单选" : "";
+      if (!type) type = /多选|多项选择|不定项/.test(rawTitle) ? "多选" : /判断/.test(rawTitle) ? "判断" : "单选";
+      const typeLabel = type === "多选" ? "多选题" : type === "判断" ? "判断题" : "单选题";
+      let optEls = [];
+      try { optEls = Array.from(block.querySelectorAll(".option-box .option-item")); } catch (_) { optEls = []; }
+      const options = optEls.map((opt, idx) => {
+        const textEl = opt.querySelector(".check-text") || opt;
+        const text = scgbXText(textEl);
+        const cls = String(opt.className || "") + " " + Array.from(opt.querySelectorAll("*")).map((n) => String(n.className || "")).join(" ");
+        const aria = opt.getAttribute("aria-checked") === "true" || !!opt.querySelector('[aria-checked="true"]');
+        const selected = aria || /van-(radio|checkbox)__icon--checked|van-(radio|checkbox)--checked/.test(cls);
+        let letter = "";
+        const lm = text.match(/^\s*([A-Za-z])[.、．)）:：]\s*/);
+        if (lm) letter = lm[1].toUpperCase();
+        else letter = String.fromCharCode(65 + idx);
+        const body = text.replace(/^\s*[A-Za-z][.、．)）:：]\s*/, "").trim() || text;
+        return {
+          el: opt,
+          clickEl: textEl || opt,
+          idx,
+          text: body,
+          raw: text,
+          letter,
+          selected
+        };
+      }).filter((o) => o.raw || o.text);
+      const nextBtn = Array.from(box.querySelectorAll(".eva-util-r")).find(scgbXVis) || null;
+      const prevBtn = Array.from(box.querySelectorAll(".eva-util-l")).find(scgbXVis) || null;
+      const submitBtn = Array.from(box.querySelectorAll(".nav-bar-right-text")).find((el) => scgbXVis(el) && /提交答案/.test(scgbXText(el))) || null;
+      const resultShown = Array.from(box.querySelectorAll(".ap-suc-wrap")).some(scgbXVis);
+      const selected = options.filter((o) => o.selected);
+      return {
+        box, block, num: current, total, title: title.slice(0, 800), rawTitle,
+        type, typeLabel, options, selected, nextBtn, prevBtn, submitBtn, resultShown
+      };
+    };
+    const scgbXPageBlock = (page, type) => ({
+      kind: "choice",
+      type,
+      controls: [],
+      options: (page.options || []).map((o) => ({
+        el: o.clickEl,
+        idx: o.idx,
+        input: null,
+        text: o.raw || o.text,
+        letter: o.letter || ""
+      }))
+    });
+    const scgbXNormalizeRecord = (rec) => {
+      if (rec && rec.storeAnswer) return rec.storeAnswer;
+      return { code: -1, answer: [], msg: "" };
+    };
+    const scgbXSyncPanel = (page, force) => {
+      const total = Math.max(scgbExam.total || 0, page && page.total ? page.total : 0, page && page.num ? page.num : 0, 1);
+      scgbExam.total = total;
+      let sig = String(total) + "|" + String(page ? page.num : 0) + "|";
+      for (let n = 1; n <= total; n++) {
+        const r = scgbExam.records[n];
+        if (r) sig += n + ":" + answerSourceText(r.storeAnswer) + ":" + String(r.code) + ":" + (r.answer || []).join(",") + ":" + String((r.storeAnswer && r.storeAnswer.msg) || "") + ":" + ((r.storeAnswer && r.storeAnswer.candidates) ? r.storeAnswer.candidates.length : 0) + ";";
+        else sig += n + ":-;";
+      }
+      if (!force && sig === scgbExam.panelSig) {
+        try { state.total = total; } catch (_) {}
+        return;
+      }
+      scgbExam.panelSig = sig;
+      const store = useQuestionStore();
+      const list = [];
+      const questions = [];
+      const items = [];
+      for (let n = 1; n <= total; n++) {
+        const rec = scgbExam.records[n];
+        const ans = rec ? scgbXNormalizeRecord(rec) : { code: -1, answer: [], msg: "" };
+        list.push({
+          index: n - 1,
+          title: escapeHtml(rec && rec.title ? rec.title : `第 ${n} 题`),
+          titleText: rec && rec.title ? rec.title : "",
+          type: rec ? rec.typeLabel || rec.type || "" : "",
+          optionsText: rec ? (rec.optionsText || []) : [],
+          answer: Object.assign({}, ans)
+        });
+        const q = {
+          num: n,
+          title: rec ? rec.title : "",
+          type: rec ? rec.type : "",
+          optionsText: rec ? (rec.optionsText || []) : [],
+          answer: rec ? Object.assign({}, ans) : null
+        };
+        questions.push(q);
+        items.push({
+          index: n - 1,
+          title: q.title || `第 ${n} 题`,
+          type: q.type,
+          answer: (ans.answer || []).join(" "),
+          ...answerOrigin(ans),
+          status: ans.code === 1 ? "done" : ans.code === 0 ? "pick" : ans.code === 2 ? "warn" : "pending",
+          msg: ans.msg || ""
+        });
+      }
+      scgbExam.questions = questions;
+      store.questionList = list;
+      store.currentQuestionIndex = page ? Math.max(1, Math.min(page.num || 1, total)) : 1;
+      store.accuracy = -1;
+      state.total = total;
+      state.items = items;
+      registerQuestionFillHook({
+        refreshesPanel: true,
+        questions,
+        fillQuestion: (question, index) => scgbXFillFromHook(question, index)
+      });
+    };
+    const scgbXApplyAnswer = async (rec, answer) => {
+      const generation = quizGeneration, route = location.href;
+      const current = () => quizGeneration === generation && route === location.href && scgbExam.records[rec.num] === rec && (scgbExam.manual || useSettingStore().config.basicConfig.autoAnswer.value);
+      let page = scgbXReadPage();
+      if (!page || page.num !== rec.num) return { ok: false, reason: "页面已切换" };
+      const block = scgbXPageBlock(page, rec.type);
+      const matched = pickOptions(block, answer);
+      if (matched.unmatched && matched.unmatched.length) {
+        return { ok: false, reason: `有 ${matched.unmatched.length} 个答案没对上选项`, unmatched: matched.unmatched };
+      }
+      let picked = matched.picked.filter(Boolean);
+      if (rec.type !== "多选") picked = picked.slice(0, 1);
+      if (!picked.length) return { ok: false, reason: "答案没匹配到任何选项", unmatched: matched.unmatched };
+      const want = Array.from(new Set(picked.map((o) => o.idx))).sort((a, b) => a - b);
+      const clickIdx = async (idx) => {
+        const fresh = scgbXReadPage();
+        if (!fresh || fresh.num !== rec.num) return false;
+        const target = fresh.options.find((o) => o.idx === idx) || fresh.options[idx];
+        if (!target || !target.clickEl) return false;
+        try { target.clickEl.click(); return true; } catch (_) { return false; }
+      };
+      const currentSel = () => {
+        const fresh = scgbXReadPage();
+        if (!fresh || fresh.num !== rec.num) return null;
+        return fresh.options.filter((o) => o.selected).map((o) => o.idx).sort((a, b) => a - b);
+      };
+      const sameSel = (sel) => !!sel && sel.length === want.length && sel.every((v, i) => v === want[i]);
+      const toggleTo = async () => {
+        for (let guard = 0; guard < 10; guard += 1) {
+          if (!current()) return false;
+          const fresh = scgbXReadPage();
+          if (!fresh || fresh.num !== rec.num) return false;
+          const sel = fresh.options.filter((o) => o.selected).map((o) => o.idx).sort((a, b) => a - b);
+          if (sameSel(sel)) break;
+          let target = null;
+          if (rec.type === "多选") {
+            target = fresh.options.find((o) => want.includes(o.idx) !== o.selected) || null;
+          } else {
+            const wantOpt = fresh.options.find((o) => o.idx === want[0]);
+            if (wantOpt && !wantOpt.selected) target = wantOpt;
+          }
+          if (!target) break;
+          await clickIdx(target.idx);
+          await sleep(0.22);
+        }
+        await sleep(0.12);
+        return sameSel(currentSel());
+      };
+      let ok = await toggleTo();
+      if (!ok) ok = await toggleTo();
+      if (!current()) return { cancelled: true };
+      if (!ok) {
+        const sel = currentSel();
+        return { ok: false, reason: sel === null ? "页面已切换" : "点了选项但页面没有选中", unmatched: [] };
+      }
+      return { ok: true, filled: want.length, unmatched: [] };
+    };
+    const scgbXAskAndFill = async (rec, page) => {
+      scgbExam.askingNum = rec.num;
+      rec.asked = true;
+      rec.askTries = (rec.askTries || 0) + 1;
+      rec.storeAnswer = searchingAnswer();
+      scgbXSyncPanel(page, true);
+      state.status = `四川干部网络学院：正在作答第 ${rec.num} 题`;
+      try {
+        const question = {
+          title: rec.title,
+          optionsText: rec.optionsText || [],
+          type: rec.typeLabel || "单选题",
+          context: "",
+          refer: location.href
+        };
+        const generation = quizGeneration;
+        const res = await askAnswer(question);
+        if (generation !== quizGeneration || (!scgbExam.manual && !useSettingStore().config.basicConfig.autoAnswer.value)) return;
+        const data = res && res.data;
+        const candidates = (data && data.candidates) || [];
+        if (res && res.code === 1 && data && data.multimatch && candidates.length) {
+          if (getManualWaitMode() === "skip") {
+            rec.code = -1;
+            rec.answer = [];
+            rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过`;
+            rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+            log(`四川干部网络学院：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+            state.status = `第 ${rec.num} 题有相似题，已跳过，请手动作答`;
+            scgbXSyncPanel(page, true);
+            return;
+          }
+          rec.code = 0;
+          rec.answer = [];
+          rec.msg = `有 ${candidates.length} 道相似题，请选择后继续`;
+          rec.storeAnswer = { code: 0, answer: [], src: "pick", msg: rec.msg, candidates };
+          log(`四川干部网络学院：第 ${rec.num} 题有 ${candidates.length} 道相似题，请在答题面板选择后继续`, "warning");
+          state.status = `第 ${rec.num} 题有相似题，请到答题面板选择`;
+          scgbXSyncPanel(page, true);
+          return;
+        }
+        let answer = data && data.answer;
+        if (!Array.isArray(answer)) answer = answer == null ? [] : [answer];
+        answer = answer.map((x) => String(x == null ? "" : x)).filter((x) => x.trim());
+        if (!res || res.code !== 1 || !answer.length) {
+          rec.code = -1;
+          rec.answer = [];
+          rec.msg = (res && res.msg) || "未搜到答案";
+          rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+          log(`四川干部网络学院：第 ${rec.num} 题未搜到答案${rec.msg ? "（" + String(rec.msg).slice(0, 40) + "）" : ""}`, "warning");
+          state.status = `第 ${rec.num} 题未搜到答案，请手动处理后继续`;
+          scgbXSyncPanel(page, true);
+          return;
+        }
+        rec.answer = answer.slice();
+        rec.src = (data && data.src) || "bank";
+        const filled = await scgbXApplyAnswer(rec, answer);
+        if (filled.cancelled) return;
+        if (!filled.ok) {
+          rec.code = -1;
+          rec.msg = filled.reason || "填写失败";
+          rec.storeAnswer = { code: -1, answer: answer.slice(), ...answerOrigin(data), msg: rec.msg };
+          log(`四川干部网络学院：第 ${rec.num} 题${rec.msg}`, "warning");
+          state.status = `第 ${rec.num} 题${rec.msg}，请手动处理`;
+          scgbXSyncPanel(page, true);
+          return;
+        }
+        const fromAI = isModelSource(rec.src);
+        rec.code = 1;
+        rec.msg = fromAI ? "AI 作答，建议核对" : "";
+        rec.storeAnswer = { ...panelAnswer(data, answer.slice()), msg: rec.msg };
+        rec.fillTriedAt = Date.now();
+        log(`四川干部网络学院：第 ${rec.num} 题已作答：${answer.join(" ")}${rec.msg ? "（" + rec.msg + "）" : ""}`);
+        state.status = `第 ${rec.num} 题已填，准备进入下一题`;
+        scgbXSyncPanel(page, true);
+      } catch (e) {
+        rec.code = -1;
+        rec.msg = String((e && e.message) || e).slice(0, 80);
+        rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+        log(`四川干部网络学院：第 ${rec.num} 题作答出错：${rec.msg}`, "warning");
+        state.status = `第 ${rec.num} 题作答出错，请手动处理`;
+        scgbXSyncPanel(page, true);
+      } finally {
+        scgbExam.askingNum = 0;
+      }
+    };
+    const scgbXFillFromHook = async (question, index) => {
+      const num = index + 1;
+      const rec = scgbExam.records[num];
+      const page = scgbXReadPage();
+      if (!rec || !page || page.num !== num) return false;
+      const answer = (question && question.answer && question.answer.answer) || [];
+      if (!answer.length) return false;
+      const filled = await scgbXApplyAnswer(rec, answer);
+      if (filled.cancelled) return false;
+      if (!filled.ok) {
+        rec.code = 0;
+        rec.msg = filled.reason || "候选答案没点上去";
+        rec.storeAnswer = { ...rec.storeAnswer, code: 0, src: "pick", msg: rec.msg, picked: false };
+        scgbXSyncPanel(page, true);
+        return false;
+      }
+      rec.answer = answer.slice();
+      rec.code = 1;
+      rec.src = question.answer.src;
+      rec.msg = "已按你选中的候选题填入答案";
+      rec.storeAnswer = { ...panelAnswer(question.answer, answer.slice()), msg: rec.msg, picked: true };
+      rec.fillTriedAt = Date.now();
+      scgbXSyncPanel(page, true);
+      return true;
+    };
+    const scgbXFinishManual = () => {
+      if (!scgbExam.manual) return;
+      scgbExam.manual = false;
+      state.running = false;
+    };
+    const scgbXEnsureRecord = (page) => {
+      let rec = scgbExam.records[page.num];
+      const selected = page.options.filter((o) => o.selected);
+      const picked = selected.map((o) => (page.type === "判断" ? o.text : (o.letter || o.text))).filter(Boolean);
+      if (!rec) {
+        rec = {
+          num: page.num,
+          type: page.type,
+          typeLabel: page.typeLabel,
+          title: page.title,
+          optionsText: page.options.map((o) => o.text),
+          optionsMeta: page.options.map((o) => ({ letter: o.letter, text: o.text })),
+          answer: picked.slice(),
+          src: picked.length ? "page" : "",
+          code: picked.length ? 1 : -1,
+          msg: picked.length ? "页面已作答" : "",
+          storeAnswer: picked.length
+            ? { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" }
+            : { code: -1, answer: [], msg: "" },
+          selectedOnLoad: picked.length > 0,
+          asked: false,
+          askTries: 0,
+          fillTriedAt: 0,
+          advanceAt: 0,
+          advanceTries: 0
+        };
+        scgbExam.records[page.num] = rec;
+      } else {
+        if (page.title) rec.title = page.title;
+        rec.type = page.type;
+        rec.typeLabel = page.typeLabel;
+        rec.optionsText = page.options.map((o) => o.text);
+        rec.optionsMeta = page.options.map((o) => ({ letter: o.letter, text: o.text }));
+      }
+      return rec;
+    };
+    const scgbXStep = async () => {
+      if (scgbExam.busy) return;
+      const cfg = useSettingStore().config;
+      const autoOn = !!(cfg.basicConfig.autoAnswer && cfg.basicConfig.autoAnswer.value);
+      if (scgbExam.manual && !state.running) scgbExam.manual = false;
+      if (!autoOn && !scgbExam.manual) return;
+      if (scgbExam.askingNum) return;
+      scgbExam.busy = true;
+      try {
+        const page = scgbXReadPage();
+        if (!page || !page.num) {
+          state.status = "四川干部网络学院：等待考试题目加载";
+          return;
+        }
+        if (page.resultShown) {
+          if (!scgbExam.submitted) {
+            scgbExam.submitted = true;
+            log("四川干部网络学院：试卷已提交，已显示成绩");
+          }
+          state.status = "四川干部网络学院：试卷已提交";
+          return;
+        }
+        const examKey = String(location.pathname) + String(location.search);
+        if (scgbExam.key !== examKey) {
+          scgbExam.key = examKey;
+          scgbExam.records = {};
+          scgbExam.questions = [];
+          scgbExam.total = 0;
+          scgbExam.panelSig = "";
+          scgbExam.askingNum = 0;
+          scgbExam.pendingSubmit = null;
+          scgbExam.submitWarnedAt = 0;
+          scgbExam.lastAdvanceAt = 0;
+          scgbExam.lastNum = 0;
+          scgbExam.manualSubmitHinted = false;
+          scgbExam.submitted = false;
+          scgbExam.warnAt = {};
+        }
+        const total = Math.max(scgbExam.total || 0, page.total || 0, page.num);
+        scgbExam.total = total;
+        const rec = scgbXEnsureRecord(page);
+        if (page.num !== scgbExam.lastNum) {
+          scgbExam.lastNum = page.num;
+          scgbExam.lastAdvanceAt = 0;
+          if (rec) rec.advanceAt = 0;
+          try { useSettingStore().tabIndex = "2"; } catch (_) {}
+        }
+        scgbXSyncPanel(page, false);
+        state.total = total;
+        state.status = `四川干部网络学院：正在作答第 ${page.num} / ${total} 题`;
+        if (rec.code === 0 && rec.storeAnswer && rec.storeAnswer.src === "pick" && rec.storeAnswer.candidates) {
+          state.status = `第 ${page.num} 题有相似题，请在答题面板选择后继续`;
+          return;
+        }
+        if (rec.code !== 1) {
+          if (rec.code === -1 && rec.asked && !rec.selectedOnLoad) {
+            state.status = `第 ${page.num} 题未作答：${rec.msg || "请手动处理"}`;
+            scgbXFinishManual();
+            return;
+          }
+          await scgbXAskAndFill(rec, page);
+          return;
+        }
+        // 已拿到答案：核对页面当前选中是否与记录一致
+        const pageSelected = page.options.filter((o) => o.selected);
+        const block = scgbXPageBlock(page, rec.type);
+        const matched = pickOptions(block, rec.answer);
+        let want = matched.picked.filter(Boolean);
+        if (rec.type !== "多选") want = want.slice(0, 1);
+        const wantIdx = want.map((o) => o.idx).sort((a, b) => a - b);
+        const selIdx = pageSelected.map((o) => o.idx).sort((a, b) => a - b);
+        const same = wantIdx.length > 0 && wantIdx.length === selIdx.length && wantIdx.every((v, i) => v === selIdx[i]);
+        if (!same) {
+          if (pageSelected.length > 0) {
+            // 用户手动改过选项，以页面为准，不抢回
+            const picked = pageSelected.map((o) => (rec.type === "判断" ? o.text : (o.letter || o.text))).filter(Boolean);
+            rec.answer = picked;
+            rec.src = "page";
+            rec.code = 1;
+            rec.msg = "页面已作答";
+            rec.storeAnswer = { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" };
+            scgbXSyncPanel(page, true);
+          } else {
+            const fixed = await scgbXApplyAnswer(rec, rec.answer);
+            if (fixed.cancelled) return;
+            if (!fixed.ok) {
+              rec.code = -1;
+              rec.msg = fixed.reason || "页面选项没选上";
+              rec.storeAnswer = { code: -1, answer: rec.answer.slice(), ...answerOrigin(rec.storeAnswer, rec.src), msg: rec.msg };
+              log(`四川干部网络学院：第 ${page.num} 题${rec.msg}`, "warning");
+              state.status = `第 ${page.num} 题${rec.msg}，请手动处理`;
+              scgbXSyncPanel(page, true);
+              scgbXFinishManual();
+              return;
+            }
+            scgbXSyncPanel(page, true);
+            return;
+          }
+        }
+        const isLast = page.num >= total;
+        if (!isLast) {
+          const now = Date.now();
+          if (rec.advanceAt && now - rec.advanceAt < 6000) {
+            state.status = `第 ${page.num} 题已填，正在保存并进入下一题`;
+            return;
+          }
+          if (!page.nextBtn) {
+            state.status = `第 ${page.num} 题已填，等待下一题加载`;
+            return;
+          }
+          rec.advanceAt = now;
+          scgbExam.lastAdvanceAt = now;
+          rec.advanceTries = (rec.advanceTries || 0) + 1;
+          try { page.nextBtn.click(); } catch (_) {}
+          state.status = `第 ${page.num} 题已填，正在进入下一题`;
+          return;
+        }
+        // 最后一题：确认整卷都已作答
+        let allAnswered = true;
+        for (let n = 1; n <= total; n++) {
+          const r = scgbExam.records[n];
+          if (!r || r.code !== 1) allAnswered = false;
+        }
+        if (!allAnswered) {
+          state.status = "四川干部网络学院：最后一题已填，但前面还有题目未作答，请检查后手动处理";
+          scgbXWarn("last-missing", "四川干部网络学院：最后一题已填，但前面还有题目未作答，未自动交卷，请手动检查", 120000);
+          scgbXFinishManual();
+          return;
+        }
+        const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && autoOn;
+        if (!autoSubmitOn) {
+          state.status = "四川干部网络学院：答案已全部填好，请核对后手动点右上角「提交答案」（需要自动交卷请在设置里开启）";
+          if (!scgbExam.manualSubmitHinted) {
+            scgbExam.manualSubmitHinted = true;
+            log("四川干部网络学院：考试答案已全部填好，请核对后手动点右上角「提交答案」");
+          }
+          scgbXFinishManual();
+          return;
+        }
+        if (!page.submitBtn) {
+          state.status = "四川干部网络学院：答案已填好，没找到「提交答案」按钮，请手动提交";
+          return;
+        }
+        if (scgbExam.pendingSubmit) {
+          if (Date.now() - scgbExam.pendingSubmit.at > 8000 && Date.now() - scgbExam.submitWarnedAt > 30000) {
+            scgbExam.submitWarnedAt = Date.now();
+            log("四川干部网络学院：已点提交答案，但页面还没显示成绩，请手动查看是否提交成功", "warning");
+            state.status = "四川干部网络学院：已提交，请手动查看结果";
+            scgbExam.pendingSubmit = null;
+          }
+          return;
+        }
+        scgbExam.pendingSubmit = { at: Date.now() };
+        try {
+          page.submitBtn.click();
+          log("四川干部网络学院：所有题目已作答，已点击「提交答案」");
+          state.status = "四川干部网络学院：已提交答案，等待成绩";
+        } catch (_) {}
+      } catch (e) {
+        log("四川干部网络学院自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+      } finally {
+        scgbExam.busy = false;
+      }
+    };
+
     const autoExamTick = async () => {
+      if (stoppedPage === location.href) return;
+      stoppedPage = "";
+      // 弘成学起Plus 作业/考试页：整卷逐题搜索并填入
+      if (isOtsExamPage()) {
+        await otsStep();
+        return;
+      }
+      // 湖北省专业技术人员继续教育平台：考试页 /exam 一屏一题，逐题作答
+      if (isHubeiExamPage()) {
+        await hubeiXStep();
+        return;
+      }
       // 浙江在线开放课程（zjooc.cn）作业/测验/考试：单题页逐题作答、整卷页整卷作答、作业列表自动进入未交作业
       if (isZjoocSingleQuestionPage()) {
         await zjoocSingleTick();
@@ -41720,7 +47234,7 @@ const XS_EXT = (() => {
           const preAllDone = blocks.every((block) => isAnswered(block));
           try { useSettingStore().tabIndex = "2"; } catch (_) {}
           log("U 校园：检测到作业页面，开始自动答题");
-          await start({ auto: true });
+          if (!(await start({ auto: true }))) return;
           // 还有题没答出来：停在本题，不翻页也不提交；否则先看是不是最后一题（有「提 交」），
           // 不是最后一题就自动点「下一题」继续答（用户反馈一页一题时脚本答完就卡住）
           const left = (state.items || []).filter((it) => it.status !== "done").length;
@@ -41852,6 +47366,16 @@ const XS_EXT = (() => {
         await xtzxQuizTick();
         return;
       }
+      // 呼伦贝尔继续教育考试页：整卷一次填完，默认只填不交卷
+      if (isChinahrtExamPage()) {
+        await chinahrtExamTick();
+        return;
+      }
+      // 四川干部网络学院 H5 考试页：一屏一题，逐题作答，默认只填不交卷
+      if (isScgbEvaluationRoute()) {
+        await scgbXStep();
+        return;
+      }
       if (examBusy || state.running || state.pick) return;
       // 国开测验入口页：先点「开始答题」进入作答页，还没进作答页就等下一轮
       if (isOuchnHost()) {
@@ -41925,8 +47449,10 @@ const XS_EXT = (() => {
           // 考试页自动作答时把面板切到「答题」，答案和进度直接展示出来
           try { useSettingStore().tabIndex = "2"; } catch (_) {}
           log("检测到考试页面，开始自动作答");
-          await start({ auto: true, reportSummary: isFinalTry });
+          const run = quizGeneration + 1;
+          if (!(await start({ auto: true, reportSummary: isFinalTry }))) return;
           // 还有题没填完整就隔一分钟再来一轮；登录/密钥问题重试也没用，别反复打扰
+          if (run !== quizGeneration || stoppedPage === location.href || !useSettingStore().config.basicConfig.autoAnswer.value) return;
           const left = registry.filter((block, index) => !blockOkay(block, index)).length;
           const authFail = (state.items || []).some((it) => /登录|密钥/.test(it.msg || ""));
           // 中间轮（isFinalTry=false）走到任何「不再重试」的分支，这轮就是收尾，小结在这里补发；
@@ -41997,6 +47523,7 @@ const XS_EXT = (() => {
           done: "var(--t-success, #12b76a)", warn: "var(--t-warning, #dc6803)", fail: "var(--t-danger, #d92d20)"
         };
         const statusText = { pending: "待答", running: "作答中", pick: "选答", done: "已答", warn: "核对", fail: "失败" };
+        const filledCount = state.items.filter((item) => (item.status === "done" || item.status === "warn") && !item.issue).length;
         const rows = state.items.map((item) => h("div", {
           key: item.index,
           style: { display: "flex", gap: "8px", padding: "6px 0", borderBottom: "1px dashed var(--t-border)" }
@@ -42004,6 +47531,7 @@ const XS_EXT = (() => {
           h("span", { style: { flex: "0 0 34px", color: statusColor[item.status] || "var(--t-text3)", fontSize: "12px" } }, statusText[item.status] || ""),
           h("div", { style: { flex: "1", minWidth: 0 } }, [
             h("div", { style: { color: "var(--t-text)", fontSize: "12.5px", lineHeight: 1.6, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, item.title),
+            item.answer && answerSourceText(item) ? h("div", { style: { color: "var(--t-text2)", fontSize: "12px", overflowWrap: "anywhere" } }, answerSourceText(item)) : null,
             item.answer ? h("div", { style: { color: "var(--t-primary)", fontSize: "12px" } }, item.answer) : null,
             item.msg ? h("div", { style: { color: "var(--t-text3)", fontSize: "11.5px" } }, item.msg) : null,
             // 相似题候选：点哪条就用哪条的答案填本题
@@ -42019,7 +47547,7 @@ const XS_EXT = (() => {
             }, [
               h("div", { style: { color: "var(--t-text3)", fontSize: "11.5px" } },
                 cand.source === "ai" ? `AI 参考答案${cand.model ? `（${cand.model}）` : ""}` : `候选 ${ci + 1}${cand.score != null ? `（相似度 ${cand.score}%）` : ""}`),
-              h("div", { style: { color: "var(--t-text)", fontSize: "12px", lineHeight: 1.5, maxHeight: "58px", overflow: "hidden" }, innerHTML: String(cand.question || "") }),
+              h("div", { style: { color: "var(--t-text)", fontSize: "12px", lineHeight: 1.5, maxHeight: "58px", overflow: "hidden" }, innerHTML: panelHtml(String(cand.question || "")) }),
               h("div", { style: { color: "var(--t-primary)", fontSize: "12px" } },
                 "答案：" + (Array.isArray(cand.answer) ? cand.answer.join(" ") : String(cand.answer == null ? "" : cand.answer)))
             ]))) : null
@@ -42030,7 +47558,7 @@ const XS_EXT = (() => {
           h("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between" } }, [
             h("div", { style: { fontSize: "15px", fontWeight: 600 } }, "自动答题"),
             h("div", { style: { color: "var(--t-text3)", fontSize: "12px" } },
-              state.total ? `识别到 ${state.total} 题，已完成 ${state.done}` : "未识别到题目")
+              state.total ? `识别到 ${state.total} 题，已填写 ${filledCount}` : "未识别到题目")
           ]),
           h("div", { style: { color: "var(--t-text3)", fontSize: "12px", lineHeight: 1.7 } },
             useSettingStore().config.examConfig.autoSubmit.value
@@ -42105,6 +47633,15 @@ const XS_EXT = (() => {
       keyword: "",
       tab: "0",
       logic: () => {
+        const host = location.hostname;
+        if (/(^|\.)ludong\.tv$/i.test(host) || /(^|\.)jsgccj\.sccchina\.net$/i.test(host)) {
+          try { xsWatch.attachChildBridge(); } catch (e) {}
+        }
+        if (/(^|\.)cjstudent\.wust\.edu\.cn$/i.test(host) || /(^|\.)jsgccj\.sccchina\.net$/i.test(host)) {
+          try { xsWatch.openWustEntry(); } catch (e) {}
+          setTimeout(() => { try { xsWatch.openWustEntry(); } catch (e) {} }, 1800);
+          setTimeout(() => { try { xsWatch.openWustEntry(); } catch (e) {} }, 4200);
+        }
         xsWatch.autoStart();
         // 作业、考试页先扫一遍有没有题目，有就显示在「答题」页
         xsQuiz.boot();
@@ -42146,34 +47683,14 @@ const XS_EXT = (() => {
     {
       key: "cx",
       name: "超星学习通",
-      domains: [
-        "chaoxing.com",
-        "edu.cn",
-        "org.cn",
-        "xueyinonline.com",
-        "hnsyu.net",
-        "qutjxjy.cn",
-        "ynny.cn",
-        "hnvist.cn",
-        "fjlecb.cn",
-        "gdhkmooc.com",
-        "cugbonline.cn",
-        "zjelib.cn",
-        "cqrspx.cn",
-        "neauce.com",
-        "zhihui-yun.com",
-        "cqie.cn",
-        "ccqmxx.com",
-        "jxgmxy.com",
-        "sslibrary.com"
-      ],
+      domains: PANEL_PLATFORM_HOSTS.cx,
       routes: cxRoutes,
       showAi: true
     },
     {
       key: "zhs",
       name: "智慧树",
-      domains: ["zhihuishu.com", "polymas.com"],
+      domains: PANEL_PLATFORM_HOSTS.zhs,
       routes: zhsRoutes,
       showAi: false,
       queueAdapter: zhsCourseQueueAdapter
@@ -42181,7 +47698,7 @@ const XS_EXT = (() => {
     {
       key: "jdz",
       name: "景德镇艺术职业学院",
-      domains: ["o-learn.cn"],
+      domains: PANEL_PLATFORM_HOSTS.jdz,
       routes: oLearnRoutes,
       showAi: false,
       watchSite: true
@@ -42189,14 +47706,14 @@ const XS_EXT = (() => {
     {
       key: "qs",
       name: "青书学堂",
-      domains: ["qingshuxuetang.com"],
+      domains: PANEL_PLATFORM_HOSTS.qs,
       routes: XS_EXT.qsRoutes,
       showAi: true
     },
     {
       key: "ct",
       name: "出头科技",
-      domains: ["web2.superchutou.com"],
+      domains: PANEL_PLATFORM_HOSTS.ct,
       routes: XS_EXT.ctRoutes,
       showAi: true
     },
@@ -42204,7 +47721,7 @@ const XS_EXT = (() => {
     {
       key: "ykt",
       name: "雨课堂",
-      domains: ["yuketang.cn"],
+      domains: PANEL_PLATFORM_HOSTS.ykt,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42212,7 +47729,7 @@ const XS_EXT = (() => {
     {
       key: "mskt",
       name: "云班课",
-      domains: ["mosoteach.cn"],
+      domains: PANEL_PLATFORM_HOSTS.mskt,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42220,7 +47737,7 @@ const XS_EXT = (() => {
     {
       key: "icve",
       name: "智慧职教",
-      domains: ["icve.com.cn"],
+      domains: PANEL_PLATFORM_HOSTS.icve,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42228,7 +47745,7 @@ const XS_EXT = (() => {
     {
       key: "ouchn",
       name: "国家开放大学",
-      domains: ["ouchn.cn", "ouchn.edu.cn"],
+      domains: PANEL_PLATFORM_HOSTS.ouchn,
       routes: xsWatchRoutes,
       // 学习网考试页支持题目解析与自动作答，答题相关设置对国开同样生效
       showAi: true,
@@ -42237,7 +47754,7 @@ const XS_EXT = (() => {
     {
       key: "mooc",
       name: "中国大学MOOC",
-      domains: ["icourse163.org"],
+      domains: PANEL_PLATFORM_HOSTS.mooc,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42245,7 +47762,7 @@ const XS_EXT = (() => {
     {
       key: "uschool",
       name: "U 校园",
-      domains: ["unipus.cn"],
+      domains: PANEL_PLATFORM_HOSTS.uschool,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42253,7 +47770,7 @@ const XS_EXT = (() => {
     {
       key: "xtzx",
       name: "学堂在线",
-      domains: ["xuetangx.com"],
+      domains: PANEL_PLATFORM_HOSTS.xtzx,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42261,7 +47778,7 @@ const XS_EXT = (() => {
     {
       key: "ytccr",
       name: "绎通云",
-      domains: ["ytccr.com"],
+      domains: PANEL_PLATFORM_HOSTS.ytccr,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42269,7 +47786,7 @@ const XS_EXT = (() => {
     {
       key: "sdzj",
       name: "山东专技",
-      domains: ["treewises.com"],
+      domains: PANEL_PLATFORM_HOSTS.sdzj,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42277,7 +47794,7 @@ const XS_EXT = (() => {
     {
       key: "xczx",
       name: "西财在线",
-      domains: ["swufe-online.com"],
+      domains: PANEL_PLATFORM_HOSTS.xczx,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42285,7 +47802,7 @@ const XS_EXT = (() => {
     {
       key: "wlxy",
       name: "成都职业培训网络学院",
-      domains: ["wlxy.org.cn"],
+      domains: PANEL_PLATFORM_HOSTS.wlxy,
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
@@ -42293,7 +47810,7 @@ const XS_EXT = (() => {
     {
       key: "ulearning",
       name: "优学院",
-      domains: ["ulearning.cn"],
+      domains: PANEL_PLATFORM_HOSTS.ulearning,
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
@@ -42304,7 +47821,7 @@ const XS_EXT = (() => {
       // 视频学习与结课考试自动答题（只填不交卷）都已接。
       key: "weiban",
       name: "安全微伴",
-      domains: ["weiban.mycourse.cn", "mcwk.mycourse.cn"],
+      domains: PANEL_PLATFORM_HOSTS.weiban,
       routes: weibanRoutes,
       showAi: true,
       watchSite: true
@@ -42314,7 +47831,7 @@ const XS_EXT = (() => {
       // 考试默认只填不交卷，设置里开「自动交卷」才提交。
       key: "coolcollege",
       name: "酷学院",
-      domains: ["coolcollege.cn"],
+      domains: PANEL_PLATFORM_HOSTS.coolcollege,
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
@@ -42325,7 +47842,7 @@ const XS_EXT = (() => {
       // 由 webtrnExamTick 分页自动填答案，默认只填不交卷。
       key: "webtrn",
       name: "网梯",
-      domains: ["webtrn.cn"],
+      domains: PANEL_PLATFORM_HOSTS.webtrn,
       routes: xsWatchRoutes,
       showAi: false,
       watchSite: true
@@ -42335,7 +47852,7 @@ const XS_EXT = (() => {
       // 考试页自动填答案，默认只填不交卷，设置里开「自动交卷」才提交。
       key: "huayi",
       name: "华医网",
-      domains: ["91huayi.com"],
+      domains: PANEL_PLATFORM_HOSTS.huayi,
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
@@ -42344,7 +47861,7 @@ const XS_EXT = (() => {
       // 举名教育（jumingedu.com）：视频 + 签到 + 考核；考核默认只填不交卷。
       key: "juming",
       name: "举名教育",
-      domains: ["jumingedu.com"],
+      domains: PANEL_PLATFORM_HOSTS.juming,
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
@@ -42353,7 +47870,7 @@ const XS_EXT = (() => {
       // 河南省继续医学教育学习平台（yuancheng.henanyixue.com）：视频 + 考试。
       key: "henanyixue",
       name: "河南继续医学教育",
-      domains: ["henanyixue.com"],
+      domains: PANEL_PLATFORM_HOSTS.henanyixue,
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
@@ -42364,405 +47881,235 @@ const XS_EXT = (() => {
       // 默认只填不交卷，设置里开「自动交卷」才提交。
       key: "zjooc",
       name: "浙江在线开放课程",
-      domains: ["zjooc.cn"],
+      domains: PANEL_PLATFORM_HOSTS.zjooc,
+      routes: xsWatchRoutes,
+      showAi: true,
+      watchSite: true
+    },
+    {
+      // 湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn，同系列 hlj/hbzjcs.chinamde.net.cn）：
+      // 视频学习页由 xsWatch 的 hubeiTick 自动播放、2 倍速、播完切下一个未完成课件；
+      // 考试页（/exam）一屏一题，由答题助手逐题作答，默认只填不交卷，开启「自动交卷」才提交。
+      key: "hubeizj",
+      name: "湖北省专业技术人员继续教育",
+      domains: PANEL_PLATFORM_HOSTS.hubeizj,
+      routes: xsWatchRoutes,
+      showAi: true,
+      watchSite: true
+    },
+    {
+      // 鲁东大学继续教育平台（cjm.ludong.tv，弘成学起Plus）：视频内容在
+      // ludongcjcdn.sccchina.net 的跨域 iframe 里，由 ludongTick 自动播放/切节；
+      // 作业/考试在 exam.chinaedu.net 的学起Plus OTS 页面，由 ots 答题模块处理。
+      key: "ludong",
+      name: "鲁东大学继续教育平台",
+      domains: PANEL_PLATFORM_HOSTS.ludong,
+      routes: xsWatchRoutes,
+      showAi: true,
+      watchSite: true
+    },
+    {
+      // 武汉科技大学继续教育平台（cjstudent.wust.edu.cn，弘成学起Plus）：
+      // 视频在 mooc.zhichenghz.com 的第三方课件页，由 wustTick 自动播放/切节；
+      // 作业/考试同样在 exam.chinaedu.net 的学起Plus OTS 页面。
+      key: "wust",
+      name: "武汉科技大学继续教育平台",
+      domains: PANEL_PLATFORM_HOSTS.wust,
+      routes: xsWatchRoutes,
+      showAi: true,
+      watchSite: true
+    },
+    {
+      // 弘成学起Plus OTS 作业/考试页（exam.chinaedu.net，鲁东/武科大继教共用）：
+      // 整卷题目在 avalon page_VM.questionBack，由答题助手同款面板自动填答案，
+      // 默认只填不交卷，设置里开「自动交卷」才提交。
+      key: "hongcheng",
+      name: "弘成学起Plus（在线作业/考试）",
+      domains: PANEL_PLATFORM_HOSTS.hongcheng,
+      routes: xsWatchRoutes,
+      showAi: true
+    },
+    {
+      // 江苏工程职业技术学院继续教育学院（www.jsgccj.sccchina.net，弘成科技）：
+      // 学生平台/视频外框页 videolearning.html 负责校方计时；课件 iframe 有两条线：
+      // mooc.zhichenghz.com（复用 wustTick）和 rspcourse.chinaedu.net（复用 ludongTick 旧模板）；
+      // 作业/考试走 exam.chinaedu.net/oxer（复用 hongcheng OTS 答题）。
+      key: "jsgccj",
+      name: "江苏工程职业技术学院继续教育",
+      domains: PANEL_PLATFORM_HOSTS.jsgccj,
+      routes: xsWatchRoutes,
+      showAi: true,
+      watchSite: true
+    },
+    {
+      // 呼伦贝尔市专业技术人员继续教育在线学习平台（hlbe.chinahrt.cn，老 ASP 平台）：
+      // 视频页 onlineVideo.asp 由 xsWatch 的 chinahrtTick 自动播放、倍速、播完切章、
+      // 课件学完回课件列表开下一个；考试页由答题助手处理，默认只填不交卷。
+      key: "chinahrt",
+      name: "呼伦贝尔市专业技术人员继续教育",
+      domains: PANEL_PLATFORM_HOSTS.chinahrt,
+      routes: xsWatchRoutes,
+      showAi: true,
+      watchSite: true
+    },
+    {
+      // 四川干部网络学院（web.scgb.gov.cn）：课程页 #/course 由 xsWatch 的 scgbTick 自动播放、
+      // 固定 1 倍速、播完切下一节、跳过已完成；考试在手机端 /h5/evaluation，由答题助手逐题作答。
+      key: "scgb",
+      name: "四川干部网络学院",
+      domains: PANEL_PLATFORM_HOSTS.scgb,
       routes: xsWatchRoutes,
       showAi: true,
       watchSite: true
     }
   ];
 
-  // wlxy.org.cn 同时命中 cx 的 org.cn 大后缀，按配置顺序会被识别成超星；
-  // 这里先单独放行成都职业培训，其它平台仍按原有顺序匹配，避免影响已有平台。
+  const isOuchnEducationViewOnly = (hostname) => panelHostMatches(hostname, "ouchn.edu.cn");
+  const ouchnEducationPanel = { key: "ouchn", name: "国家开放大学", panelOnly: true };
   function findPlatformConfig(hostname) {
     const host = hostname || (typeof location !== "undefined" ? location.hostname : "");
-    if (host === "wlxy.org.cn" || host.endsWith(".wlxy.org.cn")) {
-      const wlxy = platformConfigs.find((item) => item.key === "wlxy");
-      if (wlxy) return wlxy;
-    }
-    return platformConfigs.find((item) => item.domains.some((domain) => host === domain || host.endsWith("." + domain))) || null;
+    if (isOuchnEducationViewOnly(host)) return ouchnEducationPanel;
+    return platformConfigs.find((item) => item.domains.some((domain) => panelHostMatches(host, domain))) || null;
   }
-
-  // 设置页要按当前平台决定显示哪些项
   function resolvePlatformKey(hostname) {
     const found = findPlatformConfig(hostname);
     return found ? found.key : null;
   }
 
-  // ===== 未支持平台的作业数据回传（2026-11-21）=====
-  // U校园这类平台目前只做视频助手、不做作业答题，而作业题目是页面加载后从接口拉回来的，
-  // 页面 DOM 里没有题干（上报 text_len 一直为 0），想适配也无从下手。
-  // 这里在作业/考试页轻量记录接口返回的题目 JSON，随「未支持平台」异常一起回传后台；
-  // 拿到真实结构后就能照着写解析，再支持这个平台的答题。
-  // 只读：不改请求、不改响应、只匹配题目类接口，不做任何自动操作。
-  (function installUnsupportedPageCapture() {
-    try {
-      const host = location.hostname || "";
-      const plat = findPlatformConfig(host);
-      // 只对「只做视频助手」的平台启用；已支持答题的平台不抓。
-      // 2026-11-23：以前只看 watchSite，国开（watchSite + showAi）也被算进来，
-      // 用户正常答 50 道题的同时还在刷「未支持平台」异常（yxlnzjbs 13 条）。
-      // 2026-11-24：景德镇 o-learn、学堂在线已支持答题，但 showAi=false + watchSite=true，
-      // 作业页会被当成未支持平台反复回传（闲云野鹤 6.1.10 两条），这里按平台 key 排掉。
-      // 2026-12-03：安全微伴的视频助手在做了，考试页暂时按已知结构适配，不再回传未支持样本。
-      // 2026-12-09：网梯（webtrn）已是支持平台，学习页视频/文档都走助手；它的视频页、
-      // 目录页仍被当成「未支持平台」反复回传（6.3.0 两天 26 条），这里按平台 key 排掉。
-      if (!plat || !plat.watchSite || plat.showAi || plat.key === "jdz" || plat.key === "xtzx" || plat.key === "uschool" || plat.key === "weiban" || plat.key === "webtrn") return;
-      const path = String(location.pathname || "") + String(location.hash || "") + String(location.search || "");
-      // 智慧职教 MOOC 学院（mooc.icve.com.cn / icve-mooc.icve.com.cn）的课程页路径
-      // 不一定带 homework/exam 字样，先按域名放开，是否真的回传仍由「有题目接口 +
-      // 页面有答题控件」把关，普通视频页不会产生记录
-      const isIcveMoocHost = plat.key === "icve" && /(^|\.)mooc\.icve\.com\.cn$|^icve-mooc\.icve\.com\.cn$/i.test(host);
-      // 只在作业/考试/测验页面抓，普通课程播放页不抓
-      if (!isIcveMoocHost && !/(homework|exam|test|quiz|paper|exercise|\/do\/|\/work)/i.test(path)) return;
-      // 已经支持自动答题的页面不再回传「未支持平台」：智慧职教作业/考试页（ai 版和
-      // MOOC 学院同一套 examination-paper 结构，URL 和 DOM 双保险）、云班课测验页
-      if (plat.key === "icve" && (/(preview|review)-exam/i.test(path)
-        || /\/spocjobTest/i.test(path)
-        || document.querySelector(".examination-paper .content-item"))) return;
-      if (plat.key === "mskt" && /\/act\//i.test(path)) return;
-      // 雨课堂新版作业浮层（6.1.23 起支持自动填题）已经能自动作答，不再当未支持平台回传；
-      // 6.1.23 上线后仍收到 6 条 iframe-exercise 上报，就是这里没排掉。
-      // AI 工作台自测题（problem-common 明文结构）本次起也支持自动填题，一并排掉
-      if (plat.key === "ykt" && (/iframe-exercise/i.test(path) || /ai-workspace|self-test/i.test(path)
-        || document.querySelector(".container-problem, .subject-item, body.iframe-homework-overlay-managed, .problem-common__main"))) return;
-      const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
-      if (pageWin.__xsPageCaptureInstalled) return;
-      pageWin.__xsPageCaptureInstalled = 1;
-
-      const MAX_RECORDS = 10;
-      // 整卷 JSON 常上万字符：8000 只够看到前一两题，18 题的作业后半截的题型/字段全丢。
-      // 后端单条样本允许 12 万字符，这里放到 2 万，够看到多题型结构，又不会让回传体积失控。
-      const MAX_SAMPLE = 20000;
-      const records = [];
-      const seenUrls = new Set();
-      const TOPIC_RE = /(question|subject|exercise|homework|paper|answer|item|题目|试题|作业|选项)/i;
-      // 接口里可能夹登录态/学号/手机号：回传前先抹掉，只留题目结构
-      const sensitiveRe = /("(?:token|access_token|refresh_token|password|passwd|pwd|phone|mobile|email|idcard|id_card|studentNo|student_no|cookie|sessionId)"\s*:\s*")[^"]*"/gi;
-      const clean = (text) => String(text).replace(sensitiveRe, "$1***");
-
-      // 整卷 JSON 常有上万字符，原始样本截 3000 只能看到前两题。
-      // 结构提纲把字段名、类型、数组长度抽出来，整卷字段都能覆盖到而体积很小。
-      const jsonOutline = (text) => {
+  const supportsNativeMute = isDeclaredPanelHost;
+  const createNativeMuteController = (root, win, Observer = win.MutationObserver) => {
+    // 一个控制器、一个 DOM 观察器；只处理前台可访问文档内的原生 video。
+    const docs = new Map(), owned = new Map();
+    let quietChoice = new WeakMap(), enabled = false, observer = null;
+    let origin;
+    try { origin = new URL(root.URL).origin; } catch (_) { origin = null; }
+    const events = ["play", "volumechange", "emptied", "loadstart", "load"];
+    const sourceOf = (v) => ({ url: v.getAttribute?.("src") || v.querySelector?.("source")?.getAttribute?.("src") || v.currentSrc || "", object: v.srcObject || null });
+    const sameSource = (a, b) => !!a && !!b && a.url === b.url && a.object === b.object;
+    const isVideo = (v) => v?.tagName === "VIDEO" && v.isConnected === true && docs.has(v.ownerDocument);
+    const shown = (el) => {
+      try {
+        if (!el || el.isConnected !== true || el.hidden || el.closest?.("[hidden], [inert], [aria-hidden='true']")) return false;
+        const style = el.ownerDocument?.defaultView?.getComputedStyle?.(el);
+        return style?.display !== "none" && style?.visibility !== "hidden" && style?.visibility !== "collapse" && el.getClientRects?.().length > 0;
+      } catch (_) { return false; }
+    };
+    const release = (video) => {
+      if (!owned.delete(video)) return;
+      try { if (video.muted === true) video.muted = false; } catch (_) {}
+    };
+    const apply = (video) => {
+      if (!enabled || !isVideo(video) || !shown(video) || owned.has(video)) return;
+      try {
+        if (video.ended || video.muted !== false) return;
+        if (video.paused) return;
+        const source = sourceOf(video);
+        if (sameSource(quietChoice.get(video), source)) return;
+        video.muted = true;
+        if (video.muted === true) owned.set(video, source);
+      } catch (_) {}
+    };
+    const collect = () => {
+      const next = new Map();
+      const visit = (doc, depth) => {
+        if (!doc || !doc.documentElement || next.has(doc) || next.size >= 24) return;
         try {
-          const data = JSON.parse(text);
-          const out = [];
-          const walk = (node, depth, path) => {
-            if (out.length >= 80 || depth > 6) return;
-            if (node === null || typeof node !== "object") {
-              out.push(path + "=" + String(node).slice(0, 60));
-              return;
+          if (new URL(doc.URL).origin !== origin) return;
+          next.set(doc, { url: doc.URL, element: doc.documentElement });
+          if (depth >= 3) return;
+          for (const frame of doc.querySelectorAll("iframe")) {
+            if (next.size >= 24) break;
+            if (shown(frame)) {
+              try { visit(frame.contentDocument, depth + 1); } catch (_) {}
             }
-            if (Array.isArray(node)) {
-              out.push(path + "[" + node.length + "]");
-              if (node.length) {
-                // 整卷题型混合（选择、填空、判断字段不一样）：合并前 3 题的字段，别只看第一题
-                const objs = node.slice(0, 3).filter((x) => x && typeof x === "object" && !Array.isArray(x));
-                if (objs.length > 1) {
-                  const merged = [];
-                  objs.forEach((o) => Object.keys(o).forEach((k) => { if (merged.indexOf(k) < 0) merged.push(k); }));
-                  out.push(path + "[*]{" + merged.slice(0, 24).join(",") + "}");
-                  merged.slice(0, 10).forEach((k) => walk(objs[0][k], depth + 1, path + "[*]." + k));
-                } else {
-                  walk(node[0], depth + 1, path + "[0]");
-                }
-              }
-              return;
-            }
-            const keys = Object.keys(node);
-            out.push(path + "{" + keys.slice(0, 24).join(",") + "}");
-            keys.slice(0, 10).forEach((k) => walk(node[k], depth + 1, path + "." + k));
-          };
-          walk(data, 0, "$");
-          return out.join("\n").slice(0, 5000);
-        } catch (_) {
-          return "";
-        }
-      };
-
-      // 请求体以前只认字符串：axios 用 FormData 提交时 req 是空的，保存/交卷参数就抓不到。
-      // 这里把表单对象、URLSearchParams、普通对象也转成文本，文件只记文件名和大小。
-      const reqBodyText = (body) => {
-        try {
-          if (body == null) return "";
-          if (typeof body === "string") return body;
-          const tag = Object.prototype.toString.call(body);
-          if (tag === "[object URLSearchParams]") return body.toString();
-          if (tag === "[object FormData]") {
-            const out = [];
-            try {
-              body.forEach((value, key) => {
-                const isFile = value && typeof value === "object" && (value.name || value.size);
-                out.push(key + "=" + (isFile
-                  ? "[文件 " + String(value.name || "blob") + " " + String(value.size || 0) + "B]"
-                  : String(value)));
-              });
-            } catch (_) {
-            }
-            return out.join("&");
-          }
-          if (tag === "[object Object]") {
-            const json = JSON.stringify(body);
-            return typeof json === "string" ? json : "";
-          }
-        } catch (_) {
-        }
-        return "";
-      };
-      const record = (url, body, method, reqBody) => {
-        if (records.length >= MAX_RECORDS) return;
-        const text = String(body || "");
-        if (text.length < 40) return;
-        const u = String(url || "").slice(0, 200);
-        // 雨课堂 AI 工作台的讨论区/帖子页不是作业页，接口里的课程信息也不含题目，
-        // 不进样本采集（2026-12-08 讨论区页面 36 条无效回传）。
-        if (/ai-workspace\/[^/]+\/forum\//i.test(u)) return;
-        if (!TOPIC_RE.test(u + text.slice(0, 800))) return;
-        // 2026-11-23：只看关键词会把「课程学习权限」这类接口也收进来（正文里带
-        // hasEndHomework 就命中了 homework），回传的数据完全没法用来适配。
-        // 要求响应体里真的出现题目类字段（options/question/stem/choices…），
-        // 抓到的样本才对「照着写解析」有用。
-        // 视频学习项、学习时长、考试列表这类接口里没有题目字段：以前用 "type"/"content"
-        // 泛匹配，webtrn 的 queryLearningItem（"type":"video"）被当成作业数据回传
-        // （2026-12-07 haha01 一天 25 条）。排掉视频/进度/考试列表接口，并收紧到真正的题目字段。
-        // 中国大学 MOOC 的 AI 学习助手聊天记录带 "answer" 字段但不是题目（2026-12-07 Dynamic 样本），也排掉
-        if (/queryLearningItem|learningTime|saveVideoLearn|videoLearn|playRecord|studyRecord|getExamList|getImageSettingInfo|SettingInfo|moocAiChat|AiChatAndChatRecordList|getAiChat/i.test(u)) return;
-        const questionBodyRe = /(?:^|[{,]\s*)"(?:options?|optionList|option_list|questionContent|questionTitle|subjects?|stem|choices?)"\s*:/i;
-        // "questions" 必须是数组/对象才算题目数据：雨课堂课程信息里
-        // settings.questions 只是一个布尔开关（true），旧正则会把整段课程信息当题目回传，
-        // 讨论区页面刷出几十条「未支持平台已回传题目数据」（2026-12-08 lv/haha01 36 条）。
-        const questionListRe = /(?:^|[{,]\s*)"questions?"\s*:\s*[\[{]/i;
-        if (!questionBodyRe.test(text.slice(0, 4000)) && !questionListRe.test(text.slice(0, 4000))) return;
-        // 配置类响应（用户协议、隐私政策、课程权限）不是题目：mooc/mskt 这类平台常在
-        // 非答题页误触发（2026-11-25~28 上报里抓到过 eula 和 getLearnModeRightsDto）
-        if (/(AGREEMENT|eula|privacy|用户协议|隐私政策)/i.test(text.slice(0, 2000))) return;
-        // 只做视频助手的平台再要求页面真的有作答控件，避免把课程播放页的接口当作业数据
-        if ((plat.key === "mooc" || plat.key === "mskt" || plat.key === "uschool")
-          && document.querySelectorAll('input:not([type="hidden"]), textarea, [contenteditable="true"]').length < 3) return;
-        const key = u.split("?")[0];
-        if (seenUrls.has(key)) return;
-        seenUrls.add(key);
-        // method/req 也要带回：适配时要照着原来的请求方式和参数取整卷、翻页
-        records.push({
-          url: u,
-          method: String(method || "GET").toUpperCase().slice(0, 8),
-          req: clean(reqBodyText(reqBody)).slice(0, 2000),
-          sample: clean(text).slice(0, MAX_SAMPLE),
-          schema: jsonOutline(text),
-        });
-      };
-      // 保存/交卷请求：读题只解决一半，答案怎么交上去也得有样本。
-      // 这类请求的响应常常是空的，所以不走上面的「响应里必须有题目字段」；
-      // 只认 POST/PUT/PATCH，且地址里带 submit/save/answer/交卷 等字样。
-      // 2026-12-07：光按地址字样匹配太宽，「保存学习时长」「保存视频学习记录」
-      // （learningTime_saveLearningTime.action、saveVideoLearnDetailRecord.action）
-      // 和答题页配置（learnAnswer/getImageSettingInfo.json）全被当成交卷请求回传，
-      // haha01 一天刷出 10 条噪音（2026-12-07）。这里先排掉进度/配置类接口，
-      // 再要求请求体或响应里真的出现答案字段，否则记下来的只是一个没用的网址。
-      const SUBMIT_NOISE_RE = /learningTime|learnTime|saveVideo|videoLearn|playRecord|studyRecord|queryLearningItem|getImageSettingInfo|SettingInfo|saveStudyTime/i;
-      const ANSWERISH_RE = /"?(answers?|options?|answerId|optionId|questionId|questionIds|rightAnswer|studentAnswer|score|timu|examPaperId|assignmentId)"?\s*[:=]/i;
-      const recordSubmit = (url, body, method, reqBody) => {
-        if (records.length >= MAX_RECORDS) return;
-        const m = String(method || "GET").toUpperCase();
-        if (m === "GET" || m === "HEAD" || m === "OPTIONS") return;
-        const u = String(url || "").slice(0, 200);
-        if (!/(submit|save|answer|commit|handin|hand-in|交卷|交题)/i.test(u)) return;
-        if (SUBMIT_NOISE_RE.test(u)) return;
-        const text = String(body || "");
-        const reqText = clean(reqBodyText(reqBody)).slice(0, 2000);
-        // 地址里带 submit/commit/交卷 的直接算交卷；其余必须真的带答案字段
-        const strongUrl = /(submit|commit|handin|hand-in|交卷|交题)/i.test(u);
-        if (!strongUrl && !ANSWERISH_RE.test(reqText) && !ANSWERISH_RE.test(text)) return;
-        const key = "submit:" + u.split("?")[0];
-        if (seenUrls.has(key)) return;
-        seenUrls.add(key);
-        records.push({
-          url: u,
-          method: m.slice(0, 8),
-          req: reqText,
-          sample: clean(text).slice(0, MAX_SAMPLE) || "(响应为空)",
-          schema: jsonOutline(text),
-        });
-        // 交卷往往发生在页面稳定很久之后，原来的几个定时上报点已经过了，补报一次
-        setTimeout(() => {
-          try { reportCapture(); } catch (_) {}
-        }, 1500);
-      };
-
-      const origFetch = pageWin.fetch;
-      if (typeof origFetch === "function") {
-        pageWin.fetch = function (...args) {
-          const first = args[0];
-          const init = args[1] || {};
-          const reqUrl = typeof first === "string" ? first : (first && first.url) || "";
-          const reqMethod = (first && first.method) || init.method || "GET";
-          const reqBody = reqBodyText(init.body);
-          const p = origFetch.apply(this, args);
-          try {
-            p.then((res) => {
-              try {
-                const ct = (res && res.headers && res.headers.get && res.headers.get("content-type")) || "";
-                if (ct && !/json|text|javascript/i.test(ct)) return;
-                res.clone().text().then((t) => {
-                  record(reqUrl, t, reqMethod, reqBody);
-                  recordSubmit(reqUrl, t, reqMethod, reqBody);
-                }).catch(() => {});
-              } catch (_) {}
-            }).catch(() => {});
-          } catch (_) {}
-          return p;
-        };
-      }
-
-      const XHR = pageWin.XMLHttpRequest;
-      if (XHR && XHR.prototype) {
-        const origOpen = XHR.prototype.open;
-        const origSend = XHR.prototype.send;
-        XHR.prototype.open = function (method, url) {
-          this.__xsCaptureUrl = url;
-          this.__xsCaptureMethod = method;
-          return origOpen.apply(this, arguments);
-        };
-        XHR.prototype.send = function (body) {
-          try {
-            const reqBody = reqBodyText(body);
-            this.addEventListener("load", () => {
-              try {
-                if (this.responseType && this.responseType !== "text") return;
-                record(this.__xsCaptureUrl, this.responseText, this.__xsCaptureMethod, reqBody);
-                recordSubmit(this.__xsCaptureUrl, this.responseText, this.__xsCaptureMethod, reqBody);
-              } catch (_) {}
-            });
-          } catch (_) {}
-          return origSend.apply(this, arguments);
-        };
-      }
-
-      window.__XSGetPageCapture = () => records.slice();
-      // 接口只解决「读题」，填答案还得看页面控件长什么样。
-      // 整块 outerHTML 截 1200 字符只会看到开头（表头、导航），平台用 hash 类名时
-      // 连容器都选不中；改成「结构骨架 + 关键区域局部样本」：
-      //   骨架：每层 tag#id.class，标注控件数和文字长度，能看全答题区的层级
-      //   题干/选项/输入/提交：各取一小段外层 HTML，确定具体的填写和点击方式
-      const pageStructure = () => {
-        try {
-          const squash = (s, n) => String(s || "").replace(/\s+/g, " ").replace(/>\s+</g, "><").slice(0, n || 800);
-          const ctrlSel = 'input:not([type="hidden"]), textarea, [contenteditable="true"]';
-          let best = null;
-          let bestCount = 0;
-          document.querySelectorAll('form, [class*="question"], [class*="exam"], [class*="homework"], [class*="paper"], [class*="paper"], main, section').forEach((el) => {
-            if (!el.querySelectorAll) return;
-            const n = el.querySelectorAll(ctrlSel).length;
-            if (n > bestCount) { bestCount = n; best = el; }
-          });
-          if (!best) best = document.body;
-          if (!best) return null;
-
-          // 结构骨架：跳过脚本/样式/图标，只走有控件或文字的分支，避免导航页脚占满配额
-          const skeleton = (() => {
-            const lines = [];
-            const walk = (el, depth) => {
-              if (!el || lines.length >= 120 || depth > 8) return;
-              const tag = String(el.tagName || "").toLowerCase();
-              if (!tag || ["script", "style", "svg", "noscript", "link", "meta"].indexOf(tag) >= 0) return;
-              const id = el.id ? "#" + el.id : "";
-              const cls = typeof el.className === "string" ? el.className.trim().split(/\s+/).filter(Boolean).slice(0, 4).join(".") : "";
-              const textLen = String(el.textContent || "").replace(/\s+/g, "").length;
-              const ctrl = el.querySelectorAll ? el.querySelectorAll("input, textarea, [contenteditable=\"true\"]").length : 0;
-              if (depth > 0 && !textLen && !ctrl) return;
-              lines.push("  ".repeat(depth) + tag + id + (cls ? "." + cls : "") + (ctrl ? " [控件" + ctrl + "]" : "") + (textLen ? " (字" + textLen + ")" : ""));
-              Array.from(el.children || []).slice(0, 20).forEach((child) => {
-                if (lines.length >= 120) return;
-                walk(child, depth + 1);
-              });
-            };
-            walk(best, 0);
-            return lines.join("\n").slice(0, 4000);
-          })();
-
-          // 题干：答题区里文字最多的一块（通常就是题面）
-          const stem = (() => {
-            let pick = null;
-            let bestLen = 0;
-            Array.from(best.querySelectorAll("div, p, span, h1, h2, h3, h4")).slice(0, 300).forEach((el) => {
-              const len = String(el.textContent || "").replace(/\s+/g, "").length;
-              if (len > bestLen && len < 2000) { bestLen = len; pick = el; }
-            });
-            return pick ? squash(pick.outerHTML, 800) : "";
-          })();
-
-          // 选项：答题区里第一个选项节点（label / li / 带 option·choice 类名）
-          const optionEl = best.querySelector('label, li, [role="radio"], [role="checkbox"], [class*="option"], [class*="choice"]');
-          const optionsBox = optionEl && optionEl.parentElement ? optionEl.parentElement : null;
-
-          // 输入控件：第一个可见输入框的外层结构
-          const inputEl = best.querySelector(ctrlSel);
-
-          // 提交按钮：文字含「提交/交卷/保存」
-          let submitEl = null;
-          Array.from(document.querySelectorAll("button, a, input[type=submit]")).slice(0, 200).some((el) => {
-            const t = String(el.textContent || el.value || "").replace(/\s+/g, "");
-            if (/提交|交卷|保存|submit|save/i.test(t)) { submitEl = el; return true; }
-            return false;
-          });
-
-          return {
-            controls: bestCount,
-            container: best ? squash(best.outerHTML, 1200) : "",
-            skeleton: skeleton,
-            stem: stem,
-            option: optionEl ? squash(optionEl.outerHTML, 800) : "",
-            option_list: optionsBox ? squash(optionsBox.outerHTML, 1000) : "",
-            input: inputEl ? squash(inputEl.outerHTML, 500) : "",
-            submit: submitEl ? squash(submitEl.outerHTML, 500) : "",
-          };
-        } catch (_) {
-          return null;
-        }
-      };
-      // 页面上有答题控件、又真抓到了题目接口数据：主动回传。
-      // 这类平台没有答题流程可等，只能页面稳定后自己报；题目可能分页/懒加载，
-      // 抓到新接口就再报一次（后台 60 秒内同签名会去重，不会刷屏）。
-      let reportedCount = 0;
-      let captureNoticeShown = false;
-      const reportCapture = () => {
-        try {
-          if (!records.length || records.length <= reportedCount) return;
-          const controls = document.querySelectorAll('input:not([type="hidden"]), textarea, [contenteditable="true"]').length;
-          if (controls < 3) return;
-          reportedCount = records.length;
-          const dom = pageStructure();
-          window.__XSReportPageIssue && window.__XSReportPageIssue({
-            page_type: plat.key || "unknown",
-            stage: "capture",
-            reason_code: "unsupported_platform_capture",
-            selector: "题目接口返回",
-            expected: "未支持平台的作业数据结构（用于后续适配）",
-            found: { records: records.length, controls, platform: plat.key },
-            capture: records,
-            dom_sample: dom,
-            nodes: []
-          });
-          // 雨课堂已经能自动作答（只差交卷接口），再提示「未适配、去申请」会误导用户；
-          // 数据照常回传，只是不再显示这条引导
-          if (!captureNoticeShown && plat.key !== "ykt") {
-            captureNoticeShown = true;
-            const siteUrl = location.origin + location.pathname;
-            const adaptUrl = "https://xs.openget.cn/user?section=adapt&adapt_site_name=" +
-              encodeURIComponent(plat.name || plat.key || location.hostname) +
-              "&adapt_site_url=" + encodeURIComponent(siteUrl);
-            useLogStore().insertLog(
-              "检测到「" + (plat.name || plat.key || location.hostname) + "」的作业页，脚本暂未适配。" +
-              '<a href="' + adaptUrl + '" target="_blank" style="color:var(--t-primary);text-decoration:underline">点这里申请适配</a>'
-            );
           }
         } catch (_) {}
       };
-      setTimeout(reportCapture, 8000);
-      setTimeout(reportCapture, 20000);
-      setTimeout(reportCapture, 45000);
-      setTimeout(reportCapture, 90000);
-    } catch (_) {}
-  })();
+      visit(root, 0);
+      return next;
+    };
+    const disconnect = (doc) => {
+      for (const type of events) doc.removeEventListener(type, onEvent, true);
+    };
+    const refresh = () => {
+      if (!enabled) return;
+      const next = collect();
+      const oldRoot = docs.get(root);
+      const rootMoved = oldRoot && oldRoot.url !== next.get(root)?.url;
+      let topologyChanged = next.size !== docs.size;
+      for (const [doc, state] of docs) {
+        const nextState = next.get(doc);
+        if (!nextState) { disconnect(doc); topologyChanged = true; }
+        else if (nextState.element !== state.element) topologyChanged = true;
+      }
+      for (const [video, previousSource] of owned) {
+        const doc = video.ownerDocument, state = next.get(doc);
+        if (rootMoved || !state || docs.get(doc)?.url !== state.url || !video.isConnected || !shown(video)) release(video);
+        else {
+          try {
+            if (video.muted === false) {
+              owned.delete(video);
+              quietChoice.set(video, previousSource);
+            } else if (!sameSource(previousSource, sourceOf(video))) release(video);
+          } catch (_) { release(video); }
+        }
+      }
+      for (const doc of next.keys()) {
+        if (!docs.has(doc)) {
+          topologyChanged = true;
+          for (const type of events) doc.addEventListener(type, onEvent, true);
+        }
+      }
+      if (rootMoved) quietChoice = new WeakMap();
+      docs.clear();
+      for (const [doc, state] of next) docs.set(doc, state);
+      if (topologyChanged && observer) {
+        observer.disconnect();
+        for (const { element } of docs.values()) {
+          try { observer.observe(element, { childList: true, subtree: true, attributes: true, attributeFilter: ["src", "hidden", "aria-hidden", "inert", "style"] }); } catch (_) {}
+        }
+      }
+    };
+    function onEvent(event) {
+      if (!enabled || event.isTrusted !== true) return;
+      const video = event.target;
+      refresh();
+      if (!isVideo(video)) return;
+      if (event.type === "play") apply(video);
+      else if (event.type === "emptied" || event.type === "loadstart") {
+        release(video);
+        quietChoice.delete(video);
+      }
+    }
+    const navigate = () => refresh();
+    const setEnabled = (next) => {
+      if (enabled === (next === true)) return;
+      enabled = next === true && !!origin && origin !== "null";
+      if (!enabled) {
+        observer?.disconnect();
+        observer = null;
+        for (const video of owned.keys()) release(video);
+        for (const doc of docs.keys()) disconnect(doc);
+        docs.clear();
+        quietChoice = new WeakMap();
+        win.removeEventListener("popstate", navigate);
+        win.removeEventListener("hashchange", navigate);
+        win.navigation?.removeEventListener?.("currententrychange", navigate);
+        return;
+      }
+      if (Observer) observer = new Observer(refresh);
+      win.addEventListener("popstate", navigate);
+      win.addEventListener("hashchange", navigate);
+      win.navigation?.addEventListener?.("currententrychange", navigate);
+      refresh();
+      for (const doc of docs.keys()) {
+        try { for (const video of doc.querySelectorAll("video")) apply(video); } catch (_) {}
+      }
+    };
+    return { setEnabled, dispose: () => setEnabled(false) };
+  };
+
+  // 不采集未支持页面的网络请求或 DOM 快照。
 
   // 面板内容兜底：某个页签渲染出错时显示原因，不再整块空白
   const PanelBoundary = {
@@ -42778,7 +48125,10 @@ const XS_EXT = (() => {
     },
     render() {
       if (this.error) {
-        return vue.h("div", { class: "tab-content", style: "padding:14px;font-size:12px;line-height:1.7;color:var(--t-text);white-space:pre-wrap;word-break:break-all" }, ["面板渲染出错：" + this.error]);
+        return vue.h("div", { class: "tab-content", role: "alert", style: "padding:14px" }, [
+          vue.h("p", null, "此页签暂时无法显示，其他页签仍可使用。"),
+          vue.h("button", { type: "button", onClick: () => { this.error = ""; } }, "重试此页签")
+        ]);
       }
       return vue.h("div", { style: "display:contents" }, this.$slots.default ? this.$slots.default() : []);
     }
@@ -42797,6 +48147,9 @@ const XS_EXT = (() => {
       const messageStore = useMessageStore();
       const currentPlatform = findPlatformConfig(hostname) ?? null;
       const settingTabKey = "4";
+      const UnsupportedCoursePanel = { render() {
+        return vue.h("p", { role: "status", style: "padding:10px" }, "国家开放大学：此站点只显示通用面板，不启动课程助手。请在原网页手动学习或答题。");
+      }};
       // 智慧树的「答题」和「掌握度满分」本质是同一件事，合并成一个页签：
       // 页面在答题 / 考试 / 测验就显示答题，停在掌握度相关页面才显示掌握度，不额外放切换按钮
       const isZhsMasteryPage = () => {
@@ -42828,6 +48181,7 @@ const XS_EXT = (() => {
       // 答题面板的组件要随页面切换实时决定（同一平台可能先停在视频页、再进考试页），
       // 所以业务数据放 computed，末尾再拼出 contentMap，避免首帧定死成简化列表。
       const answerTabComponent = vue.computed(() => {
+        if (currentPlatform?.panelOnly) return UnsupportedCoursePanel;
         const key = currentPlatform?.key;
         // 读一下扫描结果：isStoreQuizPage() 是靠读页面 DOM 判断的，不会自己触发重算，
         // 用它依赖 scan() 写入的 state.total，页面变化后这里能跟着重新求值。
@@ -42841,7 +48195,7 @@ const XS_EXT = (() => {
         try {
           if (xsQuiz.isStoreQuizPage && xsQuiz.isStoreQuizPage()) return xsQuiz.OuchnPanel;
         } catch (e) {}
-        const storePlatforms = ["ouchn", "xtzx", "jdz", "uschool", "ulearning", "mooc", "ykt", "mskt", "wlxy", "coolcollege"];
+        const storePlatforms = ["ouchn", "xtzx", "jdz", "uschool", "ulearning", "mooc", "ykt", "mskt", "wlxy", "coolcollege", "hubeizj", "ludong", "wust", "hongcheng", "jsgccj", "chinahrt", "scgb"];
         if (storePlatforms.includes(key)) return xsQuiz.OuchnPanel;
         // 智慧职教整个平台（含职教云 zjy2/zyk、MOOC 学院考试页）都统一超星面板
         if (key === "icve") return xsQuiz.OuchnPanel;
@@ -42884,8 +48238,7 @@ const XS_EXT = (() => {
         {
           key: "download",
           tab: "下载",
-          component: XsDownloadPanel,
-          hidden: !(setting.config.basicConfig.docDownload && setting.config.basicConfig.docDownload.value && (currentPlatform?.key === "cx" || currentPlatform?.key === "ykt"))
+          component: XsDownloadPanel
         },
         {
           key: settingTabKey,
@@ -42903,12 +48256,12 @@ const XS_EXT = (() => {
           component: BuyPanel
         }
       ];
-      const availableKeys = contentMap.map((item) => item.key);
-      const normalizeTabKey = (tabKey) => availableKeys.includes(tabKey) ? tabKey : "0";
-      const activeKey = vue.ref(normalizeTabKey(setting.tabIndex));
-      const visibleContentMap = vue.computed(() => contentMap.filter((item) => !item.hidden));
+      const visibleContentMap = vue.computed(() => contentMap.filter((item) => item.key !== "download" ||
+        (setting.config.basicConfig.docDownload?.value === true && (currentPlatform?.key === "cx" || currentPlatform?.key === "ykt"))));
+      const normalizeTabKey = (tabKey) => visibleContentMap.value.some((item) => item.key === tabKey) ? tabKey : "0";
+      const activeKey = vue.computed(() => normalizeTabKey(setting.tabIndex));
       const currentContent = vue.computed(() => {
-        const found = contentMap.find((item) => item.key === activeKey.value);
+        const found = visibleContentMap.value.find((item) => item.key === activeKey.value);
         if (!found) return found;
         // 「答题」页的组件是 computed（随页面实时切换），这里统一解包成真实组件
         const comp = vue.isRef(found.component) ? found.component.value : found.component;
@@ -42955,6 +48308,10 @@ const XS_EXT = (() => {
       };
       const chooseLogicByUrl = () => {
         var _a;
+        if (currentPlatform?.panelOnly) {
+          isShow.value = true;
+          return;
+        }
         const platformRoutes = currentPlatform == null ? void 0 : currentPlatform.routes;
         if (!platformRoutes) {
           isShow.value = false;
@@ -42989,12 +48346,36 @@ const XS_EXT = (() => {
           setting.tabIndex = route.tab;
           if (route.log) log.insertLog(route.log);
           let routeRunning = false;
+          let routeCleanup = null;
+          let routeGeneration = 0;
+          let routeResume = false;
+          let routeStarted = false;
           const runRouteLogic = async () => {
             if (!route.logic || routeRunning) return;
             routeRunning = true;
-            try { await route.logic(); }
+            const generation = ++routeGeneration;
+            try {
+              const cleanup = await route.logic();
+              if (typeof cleanup === "function") {
+                if (generation === routeGeneration) routeCleanup = cleanup;
+                else { try { cleanup(); } catch (_) {} }
+              }
+            }
             catch (error) { log.insertLog("当前操作失败：" + (error.message || error), "warning"); }
-            finally { routeRunning = false; }
+            finally {
+              routeRunning = false;
+              if (routeResume && (!assistKind || assistValue())) {
+                routeResume = false;
+                runRouteLogic();
+              }
+            }
+          };
+          const stopRouteLogic = () => {
+            routeGeneration += 1;
+            if (routeCleanup) {
+              try { routeCleanup(); } catch (_) {}
+              routeCleanup = null;
+            }
           };
           // 助手开关只管智慧树：路由上带 assist 的页面，开关关着就先挂起，等用户打开再开始
           const assistKind = route.assist || "";
@@ -43004,25 +48385,34 @@ const XS_EXT = (() => {
             : setting.config.basicConfig.assistAnswer.value;
           if (assistKind) {
             vue.watch(assistValue, (enabled) => {
-              if (enabled) return;
-              log.insertLog(`${assistLabel}已关闭，当前页面不再开始新任务`, "warning");
+              if (enabled) {
+                if (!routeStarted) {
+                  routeStarted = true;
+                  log.insertLog(`${assistLabel}已开启，开始执行当前页面的任务`);
+                  runRouteLogic();
+                } else if (!routeRunning && !routeCleanup) {
+                  log.insertLog(`${assistLabel}已开启，开始执行当前页面的任务`);
+                  runRouteLogic();
+                } else if (routeRunning) {
+                  routeResume = true;
+                }
+                return;
+              }
+              stopRouteLogic();
+              routeResume = false;
+              log.insertLog(`${assistLabel}已关闭，已停止当前自动任务`, "warning");
               if (assistKind === "video") {
                 document.querySelectorAll("video, audio").forEach((media) => media.pause());
               }
             });
           }
-          const startRoute = async () => {
+          const startRoute = () => {
             if (assistKind && !assistValue()) {
               log.insertLog(`${assistLabel}未开启，开启后将自动开始当前页面的任务`, "warning");
-              await new Promise((resolve) => {
-                const stop = vue.watch(assistValue, (enabled) => {
-                  if (!enabled) return;
-                  stop();
-                  resolve();
-                });
-              });
-              log.insertLog(`${assistLabel}已开启，开始执行当前页面的任务`);
+              return;
             }
+            if (routeStarted) return;
+            routeStarted = true;
             runRouteLogic();
           };
           startRoute();
@@ -43079,12 +48469,17 @@ const XS_EXT = (() => {
           history[name] = wrapped;
         });
       };
+      let quotaGeneration = 0;
       const updateTokenInfo = () => {
-        if (setting.config.basicConfig.token.value) {
+        const quotaRequest = ++quotaGeneration;
+        const accountStamp = panelRecordScope.generation();
+        if (!panelAccountSessionIsCurrent(accountStamp)) return;
+        const key = setting.config.basicConfig.token.value;
+        if (key) {
           getTokenInfo().then((res) => {
+            if (!panelAccountSessionIsCurrent(accountStamp) || quotaRequest !== quotaGeneration || key !== setting.config.basicConfig.token.value) return;
             if (res.code && res.code === 1) {
               const { count, usedCount, remainCount } = res.data;
-              console.log("getTokenInfo", res.data);
               setting.userInfo.remainCount = remainCount !== void 0 ? formatLocalRemainCount(remainCount) : formatLocalRemainCount(count - usedCount);
             } else {
               setting.userInfo.remainCount = "密钥无效";
@@ -43093,73 +48488,21 @@ const XS_EXT = (() => {
                 "warning"
               );
             }
-          });
+          }).catch(() => { /* 不把失败的旧请求记到当前账号 */ });
         } else {
           setting.userInfo.remainCount = "密钥未配置";
         }
       };
-      const changeTabIndex = (newActiveKey) => {
-        const nextTabKey = normalizeTabKey(newActiveKey);
-        activeKey.value = nextTabKey;
-        setting.tabIndex = nextTabKey;
-      };
-      vue.watch(
-        () => setting.tabIndex,
-        (newVal) => {
-          const nextTabKey = normalizeTabKey(newVal);
-          activeKey.value = nextTabKey;
-          if (nextTabKey === settingTabKey) {
-            updateTokenInfo();
-          }
-        }
-      );
-      const getPageContexts = () => {
-        const contexts = [{ document, window }];
-        const collectIframeContexts = (rootDocument) => {
-          const iframes = Array.from(rootDocument.querySelectorAll("iframe"));
-          for (const iframe of iframes) {
-            try {
-              if (iframe.contentDocument && iframe.contentWindow) {
-                contexts.push({
-                  document: iframe.contentDocument,
-                  window: iframe.contentWindow
-                });
-                collectIframeContexts(iframe.contentDocument);
-              }
-            } catch (error) {
-              console.warn("读取页面框架失败", error);
-            }
-          }
-        };
-        collectIframeContexts(document);
-        return contexts;
-      };
-      const tryChangeNewVersion = () => {
-        var _a;
-        for (const pageContext of getPageContexts()) {
-          const changeBtn = pageContext.document.querySelector("a.experience");
-          if (!changeBtn) continue;
-          const onclickText = changeBtn.getAttribute("onclick") || "";
-          const isNewVersionBtn = ((_a = changeBtn.textContent) == null ? void 0 : _a.trim().includes("体验新版")) || onclickText.includes("toNewFyCourseList");
-          if (!isNewVersionBtn) continue;
-          const pageWindow = pageContext.window;
-          if (typeof pageWindow.toNewFyCourseList === "function") {
-            pageWindow.toNewFyCourseList();
-          } else if (typeof changeBtn.onclick === "function") {
-            changeBtn.onclick.call(changeBtn);
-          } else {
-            changeBtn.click();
-          }
-          return true;
-        }
-        return false;
-      };
-      const changeNewVersion = async () => {
-        for (let i = 0; i < 10; i++) {
-          if (tryChangeNewVersion()) return;
-          await sleep(0.5);
-        }
-      };
+      vue.onUnmounted(() => { quotaGeneration++; });
+      const changeTabIndex = (newActiveKey) => { setting.tabIndex = normalizeTabKey(newActiveKey); };
+      vue.watch([() => setting.tabIndex, visibleContentMap], ([tabKey]) => {
+        const nextTabKey = normalizeTabKey(tabKey);
+        if (tabKey !== nextTabKey) setting.tabIndex = nextTabKey;
+      }, { immediate: true });
+      vue.watch(activeKey, (tabKey) => {
+        if (tabKey === settingTabKey) updateTokenInfo();
+        else quotaGeneration++;
+      });
       const autoRefreshPage = () => {
         clearInterval(refreshTimer.value);
         refreshTimer.value = null;
@@ -43167,15 +48510,17 @@ const XS_EXT = (() => {
         if (timerStatus) {
           canRefreshStudyPage(document);
           refreshTimer.value = setInterval(() => {
-            if (!setting.config.basicConfig.autoRefresh.value || !canRefreshStudyPage(document)) return;
+            const path = String(location.pathname || "") + String(location.hash || "");
+            if (!setting.config.basicConfig.autoRefresh.value || /exam|quiz|test|answer|work|submit/i.test(path) || xsQuiz.state.running || !canRefreshStudyPage(document)) return;
+            const selected = document.activeElement?.shadowRoot?.activeElement;
+            if (selected?.matches?.("input, textarea, select, [contenteditable]")) return;
             log.insertLog("定时刷新已开启：页面空闲或视频长期无进展，执行恢复刷新");
             window.location.reload();
           }, 18e5);
         }
       };
-      vue.watch(() => setting.config.basicConfig.autoRefresh.value, autoRefreshPage);
+      vue.watch(() => setting.config.basicConfig.autoRefresh.value, () => { if (!currentPlatform?.panelOnly) autoRefreshPage(); });
       vue.onUnmounted(() => clearInterval(refreshTimer.value));
-      changeNewVersion();
       chooseLogicByUrl();
       installZhsRouteWatcher();
       emit("customEvent", isShow.value);
@@ -43183,9 +48528,9 @@ const XS_EXT = (() => {
         const _component_a_tab_pane = vue.resolveComponent("a-tab-pane");
         const _component_a_tabs = vue.resolveComponent("a-tabs");
         return vue.openBlock(), vue.createElementBlock("div", _hoisted_1$1, [
+          currentPlatform?.panelOnly ? vue.createElementVNode("p", { role: "status", style: "margin:4px 10px;color:var(--t-text2)" }, "国家开放大学 · 仅通用面板") : vue.createCommentVNode("", true),
           vue.createVNode(_component_a_tabs, {
             activeKey: activeKey.value,
-            "onUpdate:activeKey": _cache[0] || (_cache[0] = ($event) => activeKey.value = $event),
             onChange: changeTabIndex
           }, {
             default: vue.withCtx(() => [
@@ -43198,7 +48543,7 @@ const XS_EXT = (() => {
             ]),
             _: 1
           }, 8, ["activeKey"]),
-          currentContent.value ? (vue.openBlock(), vue.createBlock(PanelBoundary, { key: 0 }, {
+          currentContent.value ? (vue.openBlock(), vue.createBlock(PanelBoundary, { key: activeKey.value }, {
             default: vue.withCtx(() => [
               (vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(currentContent.value.component), {
                 class: "tab-content",
@@ -43436,7 +48781,7 @@ const XS_EXT = (() => {
     ];
     pages.forEach((page, index) => {
       const slideXml = head + '<p:sld xmlns:a="' + xsDlPptxNsA + '" xmlns:r="' + xsDlPptxNsR + '" xmlns:p="' + xsDlPptxNsP + '"><p:cSld><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr><p:pic><p:nvPicPr><p:cNvPr id="2" name="Slide ' + (index + 1) + '"/><p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr><p:nvPr/></p:nvPicPr><p:blipFill><a:blip r:embed="rId1"/><a:stretch><a:fillRect/></a:stretch></p:blipFill><p:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="' + cx + '" cy="' + cy + '"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></p:spPr></p:pic></p:spTree></p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sld>';
-      const slideRels = head + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="' + xsDlPptxRel + '/image" Target="../media/image' + (index + 1) + '.jpeg"/></Relationships>';
+      const slideRels = head + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="' + xsDlPptxRel + '/image" Target="../media/image' + (index + 1) + '.jpeg"/><Relationship Id="rId2" Type="' + xsDlPptxRel + '/slideLayout" Target="../slideLayouts/slideLayout1.xml"/></Relationships>';
       entries.push({ path: "ppt/slides/slide" + (index + 1) + ".xml", data: new TextEncoder().encode(slideXml) });
       entries.push({ path: "ppt/slides/_rels/slide" + (index + 1) + ".xml.rels", data: new TextEncoder().encode(slideRels) });
       entries.push({ path: "ppt/media/image" + (index + 1) + ".jpeg", data: new Uint8Array(page.jpeg) });
@@ -43570,6 +48915,7 @@ const XS_EXT = (() => {
             name: filename,
             saveAs: false,
             onload: resolve,
+            ontimeout: () => { ok = false; resolve(); },
             onerror: () => { ok = false; resolve(); }
           });
         } catch (error) { ok = false; resolve(); }
@@ -43676,9 +49022,10 @@ const XS_EXT = (() => {
   };
   const xsDlChaoxingStatus = (fileId) => new Promise((resolve) => {
     try {
+      const ananasHost = /(^|\.)smjyxy\.cn$/i.test(location.hostname || "") ? "https://mooc1.smjyxy.cn" : "https://mooc1.chaoxing.com";
       GM_xmlhttpRequest({
         method: "GET",
-        url: "https://mooc1.chaoxing.com/ananas/status/" + fileId + "?flag=normal",
+        url: ananasHost + "/ananas/status/" + fileId + "?flag=normal",
         headers: { Referer: location.href, Accept: "application/json" },
         timeout: 15000,
         onload: (response) => {
@@ -43828,10 +49175,8 @@ const XS_EXT = (() => {
     if (!presentationIds.length) return { slides: [] };
     const data = await xsDlFetchJson("/api/v3/classroom-report/student/ppt?lesson_id=" + lessonId + "&presentationId=" + presentationIds[0]);
     if (data.code !== 0) throw new Error(data.msg || "课堂课件读取失败");
-    const slides = ((data.data && data.data.slideList) || [])
-      .map((slide) => ({ index: slide.index, cover: slide.cover }))
-      .filter((slide) => !!slide.cover);
-    return { slides: slides };
+    const slides = (data.data?.slideList || []).map((slide) => ({ index: slide?.index, cover: slide?.cover }));
+    return { slides };
   };
   const xsDlFetchClassReplay = async (lessonId) => {
     const data = await xsDlFetchJson("/api/v3/classroom-report/replay?lesson_id=" + lessonId + "&canFakeLive=1");
@@ -43840,21 +49185,49 @@ const XS_EXT = (() => {
     const live = (info.live || []).find((item) => item && item.url) || null;
     return { audioUrl: live ? live.url : "", durationMs: info.lessonDuration || (live && live.duration) || 0 };
   };
+  const xsDlSlideImage = async (url) => {
+    let buffer = await xsDlFetchBinary(url);
+    let size = xsDlJpegSize(buffer);
+    if (!size) {
+      const bitmap = await createImageBitmap(new Blob([buffer]));
+      try {
+        const canvas = document.createElement("canvas");
+        canvas.width = bitmap.width;
+        canvas.height = bitmap.height;
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(bitmap, 0, 0);
+        const jpeg = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.95));
+        if (!jpeg) throw new Error("课件图片转换失败");
+        buffer = await jpeg.arrayBuffer();
+        size = xsDlJpegSize(buffer);
+      } finally { bitmap.close(); }
+    }
+    if (!size?.width || !size?.height) throw new Error("课件图片无效");
+    return { buffer, ...size };
+  };
+  const xsDlPageNumbers = (values) => {
+    const numbers = values.map((value) => String(value ?? "").trim() === "" ? NaN : Number(value));
+    if (numbers.some((n) => !Number.isSafeInteger(n) || n < 0) || new Set(numbers).size !== numbers.length) {
+      return values.map((_, index) => index + 1);
+    }
+    return numbers.includes(0) ? numbers.map((n) => n + 1) : numbers;
+  };
   const xsDlCollectSlides = async (classroomId, coursewareId, reporter) => {
     const detail = await xsDlFetchDetlist(classroomId, coursewareId);
-    const slides = (detail.Slides || []).filter((slide) => slide.Cover);
+    const slides = detail.Slides || [];
+    const numbers = xsDlPageNumbers(slides.map((slide) => slide?.PageIndex));
     if (!slides.length) throw new Error("该课件没有可抓取的幻灯片");
     const results = [];
     let done = 0;
-    const queue = slides.slice();
+    const queue = slides.map((slide, i) => ({ cover: slide?.Cover, pageIndex: numbers[i] }));
     const workers = Array.from({ length: Math.min(XS_DL_SLIDE_CONCURRENCY, queue.length) }, async () => {
       while (queue.length) {
-        const slide = queue.shift();
-        const pageIndex = slide.PageIndex || (slide.index + 1);
+        const { cover, pageIndex } = queue.shift();
         try {
-          const buffer = await xsDlFetchBinary(slide.Cover);
-          const size = xsDlJpegSize(buffer) || { width: 960, height: 720, components: 3 };
-          results.push({ pageIndex: pageIndex, buffer: buffer, width: size.width, height: size.height, components: size.components });
+          if (!cover) throw new Error("缺少课件图片");
+          results.push({ pageIndex, ...await xsDlSlideImage(cover) });
         } catch (error) { console.warn("[xs-dl] 第 " + pageIndex + " 页失败", error); }
         done += 1;
         if (typeof reporter === "function") reporter({ stage: "下载幻灯片", current: done, total: slides.length, detail: "第 " + pageIndex + " 页" });
@@ -43863,6 +49236,7 @@ const XS_EXT = (() => {
     await Promise.all(workers);
     results.sort((a, b) => a.pageIndex - b.pageIndex);
     if (!results.length) throw new Error("课件图片全部下载失败");
+    if (results.length !== slides.length) throw new Error(`有 ${slides.length - results.length}/${slides.length} 页获取失败，未生成缺页文件，请重试`);
     return { pages: results, meta: detail };
   };
   const xsDlCollectClassSlides = async (lessonId, reporter) => {
@@ -43870,14 +49244,14 @@ const XS_EXT = (() => {
     if (!slides.length) throw new Error("这节课没有可抓取的课件");
     const results = [];
     let done = 0;
-    const queue = slides.slice();
+    const numbers = xsDlPageNumbers(slides.map((slide) => slide.index));
+    const queue = slides.map((slide, i) => ({ ...slide, index: numbers[i] }));
     const workers = Array.from({ length: Math.min(XS_DL_SLIDE_CONCURRENCY, queue.length) }, async () => {
       while (queue.length) {
         const slide = queue.shift();
         try {
-          const buffer = await xsDlFetchBinary(slide.cover);
-          const size = xsDlJpegSize(buffer) || { width: 1280, height: 960, components: 3 };
-          results.push({ pageIndex: slide.index, buffer: buffer, width: size.width, height: size.height, components: size.components });
+          if (!slide.cover) throw new Error("缺少课堂课件图片");
+          results.push({ pageIndex: slide.index, ...await xsDlSlideImage(slide.cover) });
         } catch (error) { console.warn("[xs-dl] 课堂第 " + slide.index + " 页失败", error); }
         done += 1;
         if (typeof reporter === "function") reporter({ stage: "下载课堂课件", current: done, total: slides.length, detail: "第 " + slide.index + " 页" });
@@ -43886,6 +49260,7 @@ const XS_EXT = (() => {
     await Promise.all(workers);
     results.sort((a, b) => a.pageIndex - b.pageIndex);
     if (!results.length) throw new Error("课堂课件全部下载失败");
+    if (results.length !== slides.length) throw new Error(`有 ${slides.length - results.length}/${slides.length} 页获取失败，未生成缺页文件，请重试`);
     const first = results[0];
     return { pages: results, meta: { Width: first.width, Height: first.height } };
   };
@@ -43973,6 +49348,7 @@ const XS_EXT = (() => {
     let doneCount = 0;
     if (deckJobs.length) {
       const entries = [];
+      const usedNames = new Set();
       for (let index = 0; index < deckJobs.length; index += 1) {
         const job = deckJobs[index];
         const stage = (job.kind === "classppt" ? "课堂" : "PPT") + " " + (index + 1) + "/" + deckJobs.length + "：" + job.title;
@@ -43981,7 +49357,10 @@ const XS_EXT = (() => {
           const collected = job.kind === "classppt"
             ? await xsDlCollectClassSlides(job.id, reporter)
             : await xsDlCollectSlides(classroomId, job.id, reporter);
-          const safe = xsDlSafeName(job.title) || ("课件" + (index + 1));
+          const baseName = xsDlSafeName(job.title) || ("课件" + (index + 1));
+          let safe = baseName;
+          for (let suffix = 2; usedNames.has(safe.toLowerCase()); suffix++) safe = `${baseName} (${suffix})`;
+          usedNames.add(safe.toLowerCase());
           if (format === "zip") {
             for (const page of collected.pages) entries.push({ path: safe + "/" + String(page.pageIndex).padStart(3, "0") + ".jpg", data: new Uint8Array(page.buffer) });
           } else {
@@ -44287,7 +49666,18 @@ const XS_EXT = (() => {
           return getLocalBackendToken() || getRememberedLogin().token || "";
         }
       };
-      const api = (path, data) => localBackendJson("https://xs.openget.cn" + path, data, tokenNow());
+      const api = (path, data, token = tokenNow()) => localBackendJson("https://xs.openget.cn" + path, data, token);
+      let feedbackClosed = false, feedbackGeneration = 0, listGeneration = 0;
+      const feedbackOwner = () => ({ token: tokenNow(), generation: feedbackGeneration });
+      const isFeedbackCurrent = (owner) => !feedbackClosed && owner.generation === feedbackGeneration && owner.token === tokenNow();
+      vue.onUnmounted(() => { feedbackClosed = true; feedbackGeneration++; });
+      vue.watch(tokenNow, () => {
+        feedbackGeneration++;
+        list.value = []; pending.value = []; newFiles.value = []; replyText.value = "";
+        form.title = ""; form.content = "";
+        activeId.value = 0; view.value = "list"; busy.value = false; uploading.value = 0; notice.value = "";
+        void loadList();
+      });
       const active = vue.computed(() => list.value.find((x) => x.id === activeId.value) || null);
       const fmtTime = (s) => String(s || "").replace("T", " ").substring(5, 16);
       const fmtSize = (n) => {
@@ -44306,14 +49696,18 @@ const XS_EXT = (() => {
         });
       };
       const loadList = async () => {
-        if (!tokenNow()) { list.value = []; return; }
+        const owner = feedbackOwner(), id = ++listGeneration;
+        if (!owner.token) { list.value = []; loading.value = false; return; }
         loading.value = true;
         try {
-          const res = await api("/api/user/feedback");
-          if (res.code === 200) list.value = Array.isArray(res.feedback) ? res.feedback : [];
-          else flash(res.msg || "反馈加载失败");
+          const res = await api("/api/user/feedback", null, owner.token);
+          if (!isFeedbackCurrent(owner) || id !== listGeneration) return;
+          if (res?.code === 200) list.value = Array.isArray(res.feedback) ? res.feedback : [];
+          else flash(res?.msg || "反馈加载失败");
+        } catch (_) {
+          if (isFeedbackCurrent(owner) && id === listGeneration) flash("反馈加载失败");
         } finally {
-          loading.value = false;
+          if (isFeedbackCurrent(owner) && id === listGeneration) loading.value = false;
         }
       };
       const openTicket = (f) => {
@@ -44325,6 +49719,7 @@ const XS_EXT = (() => {
         scrollChat();
       };
       const backToList = () => {
+        if (busy.value) return;
         view.value = "list";
         activeId.value = 0;
         pending.value = [];
@@ -44347,6 +49742,7 @@ const XS_EXT = (() => {
         input.click();
       };
       const addFiles = (files) => {
+        if (busy.value || feedbackClosed) return;
         for (const f of Array.from(files || [])) {
           if (!f || !f.size) continue;
           if (f.size > 15 * 1024 * 1024) { flash("单个文件不能超过 15MB"); continue; }
@@ -44356,6 +49752,7 @@ const XS_EXT = (() => {
         newFiles.value = newFiles.value.slice();
       };
       const removeNewFile = (i) => {
+        if (busy.value) return;
         const arr = newFiles.value.slice();
         arr.splice(i, 1);
         newFiles.value = arr;
@@ -44374,10 +49771,10 @@ const XS_EXT = (() => {
           addFiles(files);
         }
       };
-      const uploadOne = (fid, file, asMessage) => new Promise((resolve) => {
+      const uploadOne = (fid, file, asMessage, token) => new Promise((resolve) => {
         const name = file.name || ("粘贴图片-" + Date.now() + ".png");
         const headers = {
-          "Authorization": "Bearer " + tokenNow(),
+          "Authorization": "Bearer " + token,
           "Content-Type": file.type || "application/octet-stream",
           "X-Feedback-Id": String(fid),
           "X-File-Name": encodeURIComponent(name)
@@ -44401,81 +49798,84 @@ const XS_EXT = (() => {
         });
       });
       const submitNew = async () => {
-        if (busy.value) return;
-        if (!form.title.trim()) return flash("请填写问题标题");
-        if (!form.content.trim()) return flash("请填写问题描述");
+        const owner = feedbackOwner();
+        if (busy.value || !owner.token || !isFeedbackCurrent(owner)) return;
+        const draft = { category: form.category, title: form.title.trim(), content: form.content.trim() };
+        if (!draft.title) return flash("请填写问题标题");
+        if (!draft.content) return flash("请填写问题描述");
+        const files = newFiles.value.slice(), failed = [];
         busy.value = true;
         try {
-          const res = await api("/api/user/feedback", { category: form.category, title: form.title.trim(), content: form.content.trim() });
-          if (res.code !== 200) { flash(res.msg || "提交失败"); return; }
+          const res = await api("/api/user/feedback", draft, owner.token);
+          if (!isFeedbackCurrent(owner)) return;
+          if (res?.code !== 200) return flash(res?.msg || "提交失败");
           const fid = Number(res.feedback_id || 0);
-          let failed = 0;
-          if (fid && newFiles.value.length) {
-            for (let i = 0; i < newFiles.value.length; i++) {
-              uploading.value = i + 1;
-              const r = await uploadOne(fid, newFiles.value[i], true);
-              if (r.code !== 200) failed += 1;
-            }
+          if (!fid) failed.push(...files);
+          else for (let i = 0; i < files.length; i++) {
+            uploading.value = i + 1;
+            const response = await uploadOne(fid, files[i], true, owner.token);
+            if (!isFeedbackCurrent(owner)) return;
+            if (response?.code !== 200) failed.push(files[i]);
           }
-          uploading.value = 0;
-          newFiles.value = [];
           await loadList();
+          if (!isFeedbackCurrent(owner)) return;
           const target = list.value.find((x) => x.id === fid);
-          if (target) openTicket(target);
-          else backToList();
-          flash(failed ? "已提交，" + failed + " 个附件上传失败" : "反馈提交成功");
+          form.title = ""; form.content = "";
+          if (target) { openTicket(target); newFiles.value = failed; }
+          else { view.value = "list"; newFiles.value = []; }
+          flash(failed.length ? (target ? "已提交反馈，未上传的附件可在此重试。" : "已提交反馈；有附件未上传，请重新打开反馈后添加。") : "反馈提交成功");
+        } catch (_) {
+          if (isFeedbackCurrent(owner)) flash("反馈处理未能完整确认，请先刷新列表核对，避免重复提交。");
         } finally {
-          busy.value = false;
-          uploading.value = 0;
+          if (isFeedbackCurrent(owner)) { busy.value = false; uploading.value = 0; }
         }
       };
       const sendReply = async () => {
-        if (!active.value || busy.value) return;
-        if (!replyText.value.trim() && !pending.value.length && !newFiles.value.length) return flash("请输入内容或添加附件");
+        const owner = feedbackOwner(), fid = active.value?.id;
+        if (!fid || busy.value || !owner.token || !isFeedbackCurrent(owner)) return;
+        const content = replyText.value.trim(), files = newFiles.value.slice(), attachments = pending.value.slice(), failed = [];
+        if (!content && !attachments.length && !files.length) return flash("请输入内容或添加附件");
+        const current = () => isFeedbackCurrent(owner) && activeId.value === fid;
         busy.value = true;
         try {
-          let failed = 0;
-          if (newFiles.value.length) {
-            for (let i = 0; i < newFiles.value.length; i++) {
-              uploading.value = i + 1;
-              const r = await uploadOne(active.value.id, newFiles.value[i], false);
-              if (r.code === 200 && r.attachment) pending.value.push(r.attachment);
-              else failed += 1;
-            }
-            newFiles.value = [];
-            uploading.value = 0;
+          for (let i = 0; i < files.length; i++) {
+            uploading.value = i + 1;
+            const res = await uploadOne(fid, files[i], false, owner.token);
+            if (!current()) return;
+            if (res?.code === 200 && res.attachment) attachments.push(res.attachment);
+            else failed.push(files[i]);
           }
-          if (!replyText.value.trim() && !pending.value.length) {
-            flash("附件没有上传成功，请重试");
-            return;
-          }
-          const res = await api("/api/user/feedback/reply", {
-            feedback_id: active.value.id,
-            content: replyText.value.trim(),
-            attachment_ids: pending.value.map((a) => a.id)
-          });
-          if (res.code === 200) {
-            replyText.value = "";
-            await loadList();
-            const target = list.value.find((x) => x.id === activeId.value);
-            if (target) openTicket(target);
-            flash(failed ? "已发送，" + failed + " 个附件没传上去" : "发送成功");
-          } else {
-            flash(res.msg || "发送失败");
-          }
+          pending.value = attachments; newFiles.value = failed; uploading.value = 0;
+          if (!content && !attachments.length) return flash("附件没有上传成功，请重试。");
+          const res = await api("/api/user/feedback/reply", { feedback_id: fid, content, attachment_ids: attachments.map((a) => a.id) }, owner.token);
+          if (!current()) return;
+          if (res?.code !== 200) return flash(res?.msg || "发送失败");
+          replyText.value = ""; pending.value = [];
+          await loadList();
+          if (!current()) return;
+          const target = list.value.find((x) => x.id === fid);
+          if (target) { openTicket(target); newFiles.value = failed; }
+          flash(failed.length ? "已发送；未上传附件仍可重试。" : "发送成功");
+        } catch (_) {
+          if (current()) flash("未能确认回复已发送，请刷新工单核对。");
         } finally {
-          busy.value = false;
-          uploading.value = 0;
+          if (isFeedbackCurrent(owner)) { busy.value = false; uploading.value = 0; }
         }
       };
       const downloadAtt = (a) => {
+        const owner = feedbackOwner();
+        if (!owner.token || !isFeedbackCurrent(owner)) return;
         GM_xmlhttpRequest({
           url: "https://xs.openget.cn/api/user/feedback/attachment/" + a.id + "/download",
           method: "GET",
-          headers: { "Authorization": "Bearer " + tokenNow() },
+          headers: { "Authorization": "Bearer " + owner.token },
           responseType: "arraybuffer",
           timeout: 60000,
+          onerror: () => { if (isFeedbackCurrent(owner)) flash("附件下载失败"); },
+          ontimeout: () => { if (isFeedbackCurrent(owner)) flash("附件下载超时"); },
           onload: (res) => {
+            if (!isFeedbackCurrent(owner)) return;
+            if (res.status < 200 || res.status >= 300 || !res.response?.byteLength) return flash("无法下载该附件");
             try {
               const blob = new Blob([res.response], { type: a.mime || "application/octet-stream" });
               const url = URL.createObjectURL(blob);
@@ -44570,7 +49970,7 @@ const XS_EXT = (() => {
         pending.value.forEach((a, i) => chips.push(vue.h("span", { class: "xs-fb-file-chip", title: a.filename || "附件" }, [
           ico("file", 12),
           vue.h("b", null, a.filename || "附件"),
-          vue.h("button", { class: "xs-fb-x", type: "button", onClick: () => { const arr = pending.value.slice(); arr.splice(i, 1); pending.value = arr; } }, "×")
+          vue.h("button", { class: "xs-fb-x", type: "button", disabled: busy.value, onClick: () => { if (busy.value) return; const arr = pending.value.slice(); arr.splice(i, 1); pending.value = arr; } }, "×")
         ])));
         newFiles.value.forEach((f, i) => chips.push(vue.h("span", { class: "xs-fb-file-chip", title: f.name || "截图" }, [
           ico("file", 12),
@@ -44670,7 +50070,7 @@ const XS_EXT = (() => {
         const st = STATUS[f.status] || STATUS.pending;
         return vue.h("div", { class: "xs-fb", onPaste }, [
           vue.h("div", { class: "xs-fb-head" }, [
-            iconBtn("back", backToList, "返回列表"),
+            iconBtn("back", backToList, "返回列表", busy.value),
             vue.h("div", { class: "xs-fb-title" }, f.title || "反馈详情"),
             chip(st[0], st[1])
           ]),
@@ -44682,6 +50082,7 @@ const XS_EXT = (() => {
               chips.length ? vue.h("div", { class: "xs-fb-files" }, chips) : null,
               vue.h("textarea", {
                 value: replyText.value,
+                disabled: busy.value,
                 rows: 2,
                 maxlength: 2000,
                 placeholder: "输入追问内容…",
@@ -44704,7 +50105,7 @@ const XS_EXT = (() => {
         const len = (form.content || "").length;
         return vue.h("div", { class: "xs-fb", onPaste }, [
           vue.h("div", { class: "xs-fb-head" }, [
-            iconBtn("back", backToList, "返回列表"),
+            iconBtn("back", backToList, "返回列表", busy.value),
             vue.h("div", { class: "xs-fb-title" }, "提交问题反馈"),
             vue.h("div", { class: "xs-fb-head-spacer" })
           ]),
@@ -45050,6 +50451,7 @@ const XS_EXT = (() => {
           loginMsg.value = "请填写用户名/邮箱和密码";
           return;
         }
+        const generation = ++loginGeneration;
         loginBusy.value = true;
         loginMsg.value = "正在登录用户中心...";
         try {
@@ -45058,13 +50460,16 @@ const XS_EXT = (() => {
             username: loginUser.value.trim(),
             password_hash
           });
+          if (generation !== loginGeneration) return;
           if (loginRes.code !== 200 || !loginRes.token) {
             loginMsg.value = loginRes.msg || "登录失败";
             return;
           }
-          const syncRes = await syncLoginTokenToScriptKey(setting, loginRes.token);
+          const syncRes = await syncLoginTokenToScriptKey(setting, loginRes.token, generation, () => rememberLogin.value);
+          if (generation !== loginGeneration) return;
           if (syncRes.ok) {
             if (rememberLogin.value) {
+              sessionLogin = null;
               setRememberedLogin({
                 remember: true,
                 username: loginUser.value.trim(),
@@ -45073,27 +50478,32 @@ const XS_EXT = (() => {
                 savedAt: Date.now()
               });
             } else {
+              sessionLogin = { remember: false, username: loginUser.value.trim(), token: loginRes.token, user: loginRes.user || {} };
               setRememberedLogin({ remember: false, username: loginUser.value.trim() });
             }
             // 同步内存里的登录记忆，马上点「套餐/用户中心」也能直接免登录
+            persistSettingState(setting, !rememberLogin.value);
+            loginPwd.value = "";
             remembered.token = loginRes.token;
             remembered.user = loginRes.user || {};
             isAutoLoggedIn.value = true;
-            loginMsg.value = syncRes.usedManual ? "登录成功，当前仍使用手动密钥" : "登录成功，已记住登录状态并同步密钥";
+            loginMsg.value = syncRes.usedManual ? "登录成功，当前仍使用手动密钥" : rememberLogin.value ? "登录成功，已记住登录状态并同步密钥" : "登录成功，仅当前页面有效";
           } else {
             loginMsg.value = syncRes.msg || "登录成功，但脚本密钥获取失败，请点用户中心手动复制";
           }
         } catch (e) {
-          loginMsg.value = "登录失败，请检查本地后端是否运行";
+          if (generation === loginGeneration) loginMsg.value = "登录失败，请检查本地后端是否运行";
         } finally {
-          loginBusy.value = false;
+          if (generation === loginGeneration) loginBusy.value = false;
         }
       };
       const autoLoginByRememberedToken = async () => {
         if (!remembered.token) return;
+        const generation = ++loginGeneration;
         loginBusy.value = true;
         loginMsg.value = "正在恢复上次登录状态...";
         const profile = await localBackendJson("https://xs.openget.cn/api/user/profile", null, remembered.token);
+        if (generation !== loginGeneration) return;
         if (profile.code === 401 || profile.code === 403) {
           // 403 带后端原因（如封禁）时原样提示，避免一律说「过期」误导用户
           loginMsg.value = profile.code === 403 && profile.msg ? profile.msg : "登录状态已过期，请重新登录";
@@ -45105,7 +50515,7 @@ const XS_EXT = (() => {
             setActiveKeySource(setting, "account");
             setting.userInfo.remainCount = "密钥未配置";
           }
-          persistSettingState(setting);
+          persistSettingState(setting, true);
           isAutoLoggedIn.value = false;
           loginBusy.value = false;
           return;
@@ -45124,11 +50534,26 @@ const XS_EXT = (() => {
           loginBusy.value = false;
           return;
         }
-        const syncRes = await syncLoginTokenToScriptKey(setting, remembered.token);
+        const syncRes = await syncLoginTokenToScriptKey(setting, remembered.token, generation);
+        if (generation !== loginGeneration) return;
         loginMsg.value = syncRes.ok ? (syncRes.usedManual ? "已恢复登录，当前仍使用手动密钥" : "已恢复登录状态并同步密钥") : syncRes.msg || "自动登录失败";
         loginBusy.value = false;
       };
       const clearRememberedLogin = (logoutAccount) => {
+        if (logoutAccount) {
+          markLocalPanelAccountChange();
+          loginGeneration++;
+          loginBusy.value = false;
+          sessionLogin = null;
+          remembered.token = "";
+          remembered.user = {};
+          loginPwd.value = "";
+          if (abcCloudSaveTimer) clearTimeout(abcCloudSaveTimer);
+          pendingCloud = null;
+        } else if (remembered.token || setting.keyVault?.accountToken) {
+          sessionLogin = { ...remembered, remember: false };
+          persistSettingState(setting, true);
+        }
         setRememberedLogin({ remember: logoutAccount ? rememberLogin.value : false, username: loginUser.value.trim() });
         if (!logoutAccount) {
           loginMsg.value = ensureKeyVault(setting).accountToken ? "已关闭记住登录，本次登录仍保持" : "已关闭记住登录";
@@ -45142,7 +50567,7 @@ const XS_EXT = (() => {
           setActiveKeySource(setting, "account");
           setting.userInfo.remainCount = "密钥未配置";
         }
-        persistSettingState(setting);
+        persistSettingState(setting, true);
         isAutoLoggedIn.value = false;
         loginMsg.value = manualActive ? "已退出登录，手动密钥继续生效" : "已退出登录";
       };
@@ -45269,16 +50694,82 @@ const XS_EXT = (() => {
           setting.tabIndex = "record";
         }
       };
-      vue.watch(
-        setting,
-        (newVal) => {
-          GM_setValue("setting", JSON.stringify(newVal));
-          const vault = setting.keyVault || {};
-          const activeToken = setting.config && setting.config.basicConfig && setting.config.basicConfig.token && setting.config.basicConfig.token.value;
-          scheduleSaveAbcCloudConfig(setting, vault.accountToken || activeToken);
-        },
-        { deep: true }
-      );
+      const recordStore = useAnswerRecordStore();
+      const accountIsStale = vue.ref("");
+      let accountSignalQueued = false;
+      const markRemotePanelAccountChange = (reason) => {
+        if (panelRemoteSessionStale) return;
+        panelRemoteSessionStale = true;
+        accountIsStale.value = reason === "unavailable" ? "账号状态无法安全同步。本页已关闭账号面板，请检查脚本管理器或手动刷新。" : "其他标签页已切换账号或退出。本页已关闭账号面板，请手动刷新后继续。";
+        loginGeneration++;
+        loginPwd.value = "";
+        if (abcCloudSaveTimer) clearTimeout(abcCloudSaveTimer);
+        pendingCloud = null;
+        resetScopedPanelState();
+      };
+      const accountBoundary = createPanelAccountBoundary(window, {
+        get: typeof GM_getValue === "function" ? GM_getValue : null,
+        set: typeof GM_setValue === "function" ? GM_setValue : null,
+        add: typeof GM_addValueChangeListener === "function" ? GM_addValueChangeListener : null,
+        remove: typeof GM_removeValueChangeListener === "function" ? GM_removeValueChangeListener : null
+      }, markRemotePanelAccountChange);
+      panelAccountSignal = accountBoundary;
+      window.addEventListener("pageshow", accountBoundary.sync);
+      document.addEventListener("visibilitychange", accountBoundary.sync);
+      let nativeMute = null;
+      const syncNativeMute = () => nativeMute?.setEnabled(supportsNativeMute(window.location.hostname) && setting.config.basicConfig.mutePlayback?.value === true);
+      const suspendNativeMute = () => nativeMute?.setEnabled(false);
+      vue.watch(() => setting.config.basicConfig.mutePlayback?.value, syncNativeMute);
+      vue.onMounted(() => {
+        nativeMute = createNativeMuteController(document, window);
+        window.addEventListener("pageshow", syncNativeMute);
+        window.addEventListener("pagehide", suspendNativeMute);
+        window.addEventListener("hashchange", panelRecordScope.syncView);
+        window.addEventListener("popstate", panelRecordScope.syncView);
+        window.navigation?.addEventListener?.("currententrychange", panelRecordScope.syncView);
+        syncNativeMute();
+      });
+      vue.onUnmounted(() => {
+        window.removeEventListener("pageshow", syncNativeMute);
+        window.removeEventListener("pagehide", suspendNativeMute);
+        window.removeEventListener("hashchange", panelRecordScope.syncView);
+        window.removeEventListener("popstate", panelRecordScope.syncView);
+        window.navigation?.removeEventListener?.("currententrychange", panelRecordScope.syncView);
+        nativeMute?.dispose();
+        nativeMute = null;
+      });
+      function resetScopedPanelState() {
+        panelRecordScope.revoke();
+        recordStore.historyVerified = false;
+        recordStore.clearRecords();
+        const questions = useQuestionStore();
+        questions.clearQuestion();
+        questions.clearFuzzySearchResult();
+        questions.searchText = "";
+        questions.currentQuestionIndex = 0;
+        questions.accuracy = -1;
+        useLogStore().logList = [];
+      }
+      const markLocalPanelAccountChange = () => {
+        resetScopedPanelState();
+        if (accountSignalQueued || panelRemoteSessionStale) return;
+        accountSignalQueued = true;
+        // 同一轮账号、密钥来源更新只发一次；让已排队的本地设置保存先完成。
+        Promise.resolve().then(() => vue.nextTick(() => { accountSignalQueued = false; accountBoundary.publish(); }));
+      };
+      vue.watch(panelAccountWatchSources(setting), markLocalPanelAccountChange, { flush: "sync" });
+      vue.onUnmounted(() => {
+        window.removeEventListener("pageshow", accountBoundary.sync);
+        document.removeEventListener("visibilitychange", accountBoundary.sync);
+        accountBoundary.dispose();
+        if (panelAccountSignal === accountBoundary) panelAccountSignal = null;
+        resetScopedPanelState();
+      });
+      vue.watch(setting, () => { if (!panelRemoteSessionStale) persistSettingState(setting); }, { deep: true });
+      vue.watch(() => JSON.stringify(serializeAbcCloudConfig(setting)), (after, before) => {
+        const token = setting.keyVault?.accountToken || setting.config.basicConfig.token.value;
+        scheduleSaveAbcCloudConfig(setting, token, JSON.parse(before), JSON.parse(after));
+      }, { flush: "sync" });
       const position = vue.ref({
         right: setting.position.right || "0px",
         top: setting.position.top || "0px"
@@ -45306,7 +50797,7 @@ const XS_EXT = (() => {
           checkAndFixPosition();
         });
       };
-      const miniBallStatus = vue.ref({ text: "待命中", icon: "" });
+      const miniBallStatus = vue.ref({ text: "任务状态未知", icon: "" });
       const miniBallLogSummary = vue.ref("暂无日志");
       const updateMiniBallInfo = () => {
         let lastLogText = "";
@@ -45324,26 +50815,11 @@ const XS_EXT = (() => {
           miniBallLogSummary.value = "暂无日志";
         }
         try {
-          if (/视频|播放|倍速|video/.test(lastLogText)) {
-            miniBallStatus.value = { text: "视频播放中", icon: "" };
-          } else if (/答题|测验|作业|考试|交卷|提交答案|quiz|homework|exam/.test(lastLogText)) {
-            miniBallStatus.value = { text: "答题中", icon: "" };
-          } else if (/直播|live|zhibo/.test(lastLogText)) {
-            miniBallStatus.value = { text: "直播中", icon: "" };
-          } else if (/阅读|PPT|电子书|document|ebook/.test(lastLogText)) {
-            miniBallStatus.value = { text: "阅读中", icon: "" };
-          } else {
-            const url = location.href;
-            if (/zhibo\.chaoxing\.com/.test(url)) {
-              miniBallStatus.value = { text: "直播中", icon: "" };
-            } else if (/chaoxing\.com/.test(url)) {
-              miniBallStatus.value = { text: "学习中", icon: "" };
-            } else {
-              miniBallStatus.value = { text: "待命中", icon: "" };
-            }
-          }
-        } catch (e) {
-          miniBallStatus.value = { text: "待命中", icon: "" };
+          const playing = Array.from(document.querySelectorAll("video, audio")).some((el) => !el.paused && !el.ended && el.readyState >= 3);
+          const text = xsQuiz.state.running ? "答题任务运行中" : playing ? "检测到媒体播放" : "未检测到活动任务";
+          miniBallStatus.value = { text, icon: "" };
+        } catch (_) {
+          miniBallStatus.value = { text: "任务状态未知", icon: "" };
         }
       };
       let miniBallTimer = null;
@@ -45454,10 +50930,8 @@ const XS_EXT = (() => {
         const vault = setting.keyVault || {};
         const activeToken = setting.config && setting.config.basicConfig && setting.config.basicConfig.token && setting.config.basicConfig.token.value;
         const token = vault.accountToken || activeToken;
-        if (token) {
-          abcCloudApplying = true;
-          await fetchAndApplyAbcCloudConfig(setting, token);
-          abcCloudApplying = false;
+        if (token && !remembered.token) {
+          try { await fetchAndApplyAbcCloudConfig(setting, token); } catch (_) {}
         }
         updateBoxSize();
         syncPositionWithRect();
@@ -45479,6 +50953,9 @@ const XS_EXT = (() => {
         const _component_a_menu_item = vue.resolveComponent("a-menu-item");
         const _component_a_menu = vue.resolveComponent("a-menu");
         const _component_a_dropdown = vue.resolveComponent("a-dropdown");
+        if (accountIsStale.value) return vue.h("div", { class: "main-wrap", style: { top: "12px", right: "12px", pointerEvents: "auto" }, role: "status" }, [
+          vue.h("p", null, accountIsStale.value)
+        ]);
         return isShow.value ? (vue.openBlock(), vue.createElementBlock("div", {
           key: 0,
           class: vue.normalizeClass(["main-wrap", themeClass.value]),
@@ -45490,9 +50967,10 @@ const XS_EXT = (() => {
             key: 3,
             class: "glass-aura"
           })) : vue.createCommentVNode("", true),
-          isMini.value ? (vue.openBlock(), vue.createElementBlock("div", {
+          (vue.openBlock(), vue.createElementBlock("div", {
             key: 0,
             class: "mini-ball",
+            style: { display: isMini.value ? "" : "none" },
             onClick: vue.withModifiers(changeBoxSize, ["stop"]),
             onMousedown: _cache[2] || (_cache[2] = vue.withModifiers(startDrag, ["stop"]))
           }, [
@@ -45513,9 +50991,10 @@ const XS_EXT = (() => {
               vue.createElementVNode("i", null, " "),
               vue.createElementVNode("i", null, " ")
             ])
-          ], 32)) : (vue.openBlock(), vue.createElementBlock("div", {
+          ], 36)), (vue.openBlock(), vue.createElementBlock("div", {
             key: 1,
-            class: vue.normalizeClass(["main-box", themeClass.value])
+            class: vue.normalizeClass(["main-box", themeClass.value]),
+            style: { display: isMini.value ? "none" : "" }
           }, [
             vue.createElementVNode("div", {
               class: "box-header",
@@ -45615,6 +51094,12 @@ const XS_EXT = (() => {
                     onChange: ($event) => {
                       rememberLogin.value = $event.target.checked;
                       if (!rememberLogin.value) clearRememberedLogin();
+                      else if (sessionLogin?.token) {
+                        setRememberedLogin({ ...sessionLogin, remember: true, savedAt: Date.now() });
+                        sessionLogin = null;
+                        persistSettingState(setting);
+                        loginMsg.value = "已记住登录状态";
+                      }
                     }
                   }, null, 40, ["checked"]),
                   vue.createTextVNode("记住登录")
@@ -45673,7 +51158,7 @@ const XS_EXT = (() => {
               class: vue.normalizeClass(`box-content ${isMini.value ? "mini" : ""}`),
               onCustomEvent: _cache[8] || (_cache[8] = (newValue) => isShow.value = newValue)
             }, null, 8, ["class"])
-          ], 2)),
+          ], 6)),
           themeMenuOpen.value && !isMini.value ? (vue.openBlock(), vue.createElementBlock("div", {
             key: 2,
             class: "theme-menu",
@@ -45747,224 +51232,7 @@ const XS_EXT = (() => {
       return oldout.call(this, ...args);
     };
   };
-  /* ======================== 解除复制限制 ========================
-   * 在页面脚本运行前包装 addEventListener，让平台注册的
-   * copy/paste/cut/contextmenu/selectstart/dragstart 监听器注册不进去，
-   * 再配合 CSS 恢复选中、动态对抗、富文本编辑器处理。
-   * 开关 forceClipboard 控制；关闭时一切逻辑跳过（源头拦截需刷新页面才彻底生效）。
-   */
-  const XS_CLIPBOARD_EVENTS = ["paste", "copy", "cut", "contextmenu", "selectstart", "dragstart"];
-  const xsClipboardAllowed = (listener) => !!(listener && listener.__xsClipboardAllow);
-  const patchClipboardEventTarget = (win) => {
-    try {
-      if (!win || !win.EventTarget) return;
-      const proto = win.EventTarget.prototype;
-      const origAdd = proto.addEventListener;
-      if (origAdd.__xsPatched) return;
-      const patched = function(type, listener, options) {
-        if (typeof type === "string" &&
-            XS_CLIPBOARD_EVENTS.includes(type) &&
-            !xsClipboardAllowed(listener) &&
-            xsClipboardEnabled()) {
-          return;
-        }
-        return origAdd.call(this, type, listener, options);
-      };
-      patched.__xsPatched = true;
-      proto.addEventListener = patched;
-    } catch (_) {}
-  };
-  const xsClipboardEnabled = () => {
-    try {
-      if (typeof _GM_getValue === "function") {
-        const raw = _GM_getValue("setting");
-        if (raw) {
-          const parsed = typeof raw === "string" ? JSON.parse(raw) : raw;
-          const entry = parsed && parsed.config && parsed.config.basicConfig && parsed.config.basicConfig.forceClipboard;
-          return entry ? entry.value !== false : true;
-        }
-      }
-      return true;
-    } catch (_) {
-      return true;
-    }
-  };
-  const clearClipboardRestrictions = (element) => {
-    if (!element) return;
-    try {
-      XS_CLIPBOARD_EVENTS.concat("keydown").forEach((event) => {
-        try { element[`on${event}`] = null; element.removeAttribute(`on${event}`); } catch (_) {}
-      });
-      try { element.removeAttribute("readonly"); } catch (_) {}
-      try { element.removeAttribute("disabled"); } catch (_) {}
-      const style = element.style;
-      if (style) {
-        style.userSelect = "text";
-        style.webkitUserSelect = "text";
-        style.mozUserSelect = "text";
-        style.msUserSelect = "text";
-        style.pointerEvents = "auto";
-      }
-    } catch (_) {}
-  };
-  const cleanupClipboardFrame = (frame) => {
-    try {
-      const fdoc = frame.contentDocument;
-      if (fdoc) fdoc.querySelectorAll("input, textarea, [contenteditable]").forEach(clearClipboardRestrictions);
-    } catch (_) {}
-  };
-  const injectClipboardStyles = (doc) => {
-    try {
-      if (doc.__xsClipboardStyled) return;
-      doc.__xsClipboardStyled = true;
-      const style = doc.createElement("style");
-      style.textContent = `
-        * { -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; }
-        input, textarea, [contenteditable] { user-select: text !important; pointer-events: auto !important; }
-      `;
-      (doc.head || doc.documentElement).appendChild(style);
-    } catch (_) {}
-  };
-  const xsHandlePaste = (e) => {
-    try {
-      e.preventDefault();
-      e.stopPropagation();
-      const doc = e.target.ownerDocument || document;
-      const clipboardData = e.clipboardData || (e.view && e.view.clipboardData);
-      const items = clipboardData && clipboardData.items;
-      const imageItem = items && Array.from(items).find((item) => item.type && item.type.startsWith("image/"));
-      if (imageItem) {
-        const imageFile = imageItem.getAsFile();
-        const reader = new FileReader();
-        reader.onload = () => {
-          try {
-            const img = doc.createElement("img");
-            img.src = reader.result;
-            img.alt = "粘贴图片";
-            const selection = doc.getSelection();
-            if (selection && selection.rangeCount > 0) {
-              const range = selection.getRangeAt(0);
-              range.deleteContents();
-              range.insertNode(img);
-              range.setStartAfter(img);
-              selection.removeAllRanges();
-              selection.addRange(range);
-            } else {
-              (doc.body || doc.documentElement).appendChild(img);
-            }
-          } catch (_) {}
-        };
-        reader.readAsDataURL(imageFile);
-        return;
-      }
-      const text = (clipboardData && clipboardData.getData && clipboardData.getData("text/plain")) || "";
-      if (text) {
-        if (doc.execCommand && doc.execCommand("insertText", false, text)) return;
-        const selection = doc.getSelection();
-        if (selection && selection.rangeCount > 0) {
-          const range = selection.getRangeAt(0);
-          range.deleteContents();
-          range.insertNode(doc.createTextNode(text));
-          range.setStartAfter(range.endContainer);
-          selection.removeAllRanges();
-          selection.addRange(range);
-        } else {
-          (doc.body || doc.documentElement).appendChild(doc.createTextNode(text));
-        }
-      }
-    } catch (_) {}
-  };
-  const enablePasteOnElement = (el) => {
-    if (!el || el.__xsPasteEnabled) return;
-    el.__xsPasteEnabled = true;
-    clearClipboardRestrictions(el);
-    try {
-      const onPaste = xsHandlePaste;
-      onPaste.__xsClipboardAllow = true;
-      el.addEventListener("paste", onPaste, true);
-    } catch (_) {}
-  };
-  const processUeditorsIn = (win) => {
-    try {
-      if (!win || !win.UE || !win.UE.instants) return;
-      Object.values(win.UE.instants).forEach((instance) => {
-        try {
-          if (!instance || typeof instance !== "object") return;
-          if (instance.options) {
-            instance.options.pasteplain = false;
-            instance.options.readonly = false;
-            instance.options.disabled = false;
-          }
-          if (instance.setEnabled && instance.body) instance.setEnabled(true);
-          if (instance.body) enablePasteOnElement(instance.body);
-          if (instance.iframe && instance.iframe.contentDocument) enablePasteOnElement(instance.iframe.contentDocument.body);
-        } catch (_) {}
-      });
-    } catch (_) {}
-  };
-  const startClipboardUnrestriction = (topDoc) => {
-    if (!xsClipboardEnabled()) return;
-    patchClipboardEventTarget(window);
-    clearClipboardRestrictions(topDoc.body || topDoc.documentElement);
-    injectClipboardStyles(topDoc);
-    const processAll = (doc) => {
-      try {
-        doc.querySelectorAll("input, textarea, [contenteditable], iframe").forEach((el) => {
-          clearClipboardRestrictions(el);
-          if (el.tagName === "IFRAME") {
-            try { patchClipboardEventTarget(el.contentWindow); } catch (_) {}
-            cleanupClipboardFrame(el);
-            try { processUeditorsIn(el.contentWindow); } catch (_) {}
-          }
-        });
-      } catch (_) {}
-    };
-    processAll(topDoc);
-    try {
-      new MutationObserver((mutations) => {
-        if (!xsClipboardEnabled()) return;
-        for (const mutation of mutations) {
-          if (mutation.type === "attributes") {
-            clearClipboardRestrictions(mutation.target);
-            continue;
-          }
-          for (const node of mutation.addedNodes) {
-            if (node.nodeType !== 1) continue;
-            const targets = [];
-            if (node.matches && node.matches("input, textarea, [contenteditable], iframe")) targets.push(node);
-            if (node.querySelectorAll) {
-              try { node.querySelectorAll("input, textarea, [contenteditable], iframe").forEach((el) => targets.push(el)); } catch (_) {}
-            }
-            targets.forEach((el) => {
-              clearClipboardRestrictions(el);
-              if (el.tagName === "IFRAME") {
-                try { patchClipboardEventTarget(el.contentWindow); } catch (_) {}
-                cleanupClipboardFrame(el);
-                try { processUeditorsIn(el.contentWindow); } catch (_) {}
-              }
-            });
-          }
-        }
-      }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["onpaste", "oncopy", "oncut", "oncontextmenu", "onselectstart", "ondragstart", "onkeydown", "readonly", "disabled"] });
-    } catch (_) {}
-    let ueditorAttempts = 0;
-    const ueditorTimer = setInterval(() => {
-      if (!xsClipboardEnabled()) { clearInterval(ueditorTimer); return; }
-      ueditorAttempts++;
-      processUeditorsIn(window);
-      topDoc.querySelectorAll("iframe").forEach((iframe) => {
-        try { processUeditorsIn(iframe.contentWindow); } catch (_) {}
-      });
-      if (ueditorAttempts >= 40) clearInterval(ueditorTimer);
-    }, 500);
-    document.addEventListener("keydown", (e) => {
-      if (!xsClipboardEnabled()) return;
-      if (e.ctrlKey || e.metaKey) {
-        const key = (e.key || "").toLowerCase();
-        if (["c", "v", "x", "a"].includes(key)) e.stopImmediatePropagation();
-      }
-    }, true);
-  };
+  // 不修改网页的复制、粘贴、只读属性或事件注册。
   const url = _unsafeWindow.location.href;
   const isTopWindow = _unsafeWindow.self === _unsafeWindow.top;
   const ABC_LOADED_FLAG = "__xsLoaded";
@@ -46014,7 +51282,7 @@ const XS_EXT = (() => {
     // 顶层因为 document.domain 不一致读不到这个 iframe。这里在 iframe 内等目录加载完，
     // 自动点开第一个还有待完成任务点的章节，省得用户手动点章节后脚本才启动。
     try {
-      if (!isTopWindow && /(^|\.)chaoxing\.com$/i.test(location.hostname) && /\/mycourse\/studentcourse/.test(location.pathname)) {
+      if (!isTopWindow && /(^|\.)(chaoxing\.com|smjyxy\.cn)$/i.test(location.hostname) && /\/mycourse\/studentcourse/.test(location.pathname)) {
         (() => {
           let stopped = false;
           let attempts = 0;
@@ -46058,7 +51326,7 @@ const XS_EXT = (() => {
     // 学习页脚本还会走 window.ananas.pause()。在页面脚本之前用捕获阶段拦截，仅在视频/音频正在播放或脚本
     // 自动播放期间挡掉，不影响点击页面、手动暂停和弹窗。
     try {
-      if (/(^|\.)chaoxing\.com$/i.test(location.hostname || "")) {
+      if (/(^|\.)(chaoxing\.com|smjyxy\.cn)$/i.test(location.hostname || "")) {
         const guardWin = _unsafeWindow || window;
         if (!guardWin.__xsCxStayPlayGuard) {
           guardWin.__xsCxStayPlayGuard = true;
@@ -46134,10 +51402,6 @@ const XS_EXT = (() => {
         }
       }
     } catch (e) {}
-    // 解除复制限制：越早跑越好，抢在页面脚本注册拦截器之前
-    if (xsClipboardEnabled()) {
-      startClipboardUnrestriction(document);
-    }
     if (url.includes("zhihuishu.com") && isTopWindow) {
       guardExamDetection();
       watchExamDetection();
@@ -46148,12 +51412,12 @@ const XS_EXT = (() => {
       // 全站装一次，没命中接口就什么都不做，代价可以忽略
       installAnswerSheetHook();
     }
-    installQuestionApiRecorder();
+    if (!isOuchnEducationViewOnly(window.location.hostname)) installQuestionApiRecorder();
     // 安全微伴：课程视频在 mcwk.mycourse.cn 的跨域 iframe 里，顶层脚本碰不到它的播放器。
     // 这里在 iframe 内单独启动视频助手（自动播放 + 倍速），播完由课件页自己向平台上报完成。
     // 顶层窗口（isTopWindow）由 weibanRoutes 负责，不走这个分支。
     try {
-      if (!isTopWindow) {
+      if (!isTopWindow && panelHostMatches(location.hostname, "mcwk.mycourse.cn")) {
         const kickWeiban = () => {
           try {
             // 手动暂停后别再每 5 秒把它拉起来：只有暂停状态才跳过，正常学习中不受影响
@@ -46163,6 +51427,93 @@ const XS_EXT = (() => {
         };
         setTimeout(kickWeiban, 800);
         setInterval(kickWeiban, 5000);
+      }
+    } catch (e) {}
+    // 鲁东大学继续教育：课程列表页在 cjm.ludong.tv，视频课件在跨域 iframe（ludongcjcdn.sccchina.net）里。
+    // iframe 内单独启动内容帧视频助手，并通过 postMessage 把日志/状态同步给顶层面板。
+    try {
+      const host = location.hostname;
+      const forwardBridgeCmd = (data) => {
+        try {
+          for (let i = 0; i < window.frames.length; i++) {
+            try { window.frames[i].postMessage(data, "*"); } catch (_) {}
+          }
+        } catch (_) {}
+      };
+      if (!isTopWindow && /(^|\.)ludongcjcdn\.sccchina\.net$/i.test(host)) {
+        try {
+          window.addEventListener("message", (ev) => {
+            const data = ev && ev.data;
+            if (!data || data.__xsWatchBridge !== true) return;
+            if (data.cmd === "stop") {
+              try { xsWatch.stop("已暂停"); } catch (e) {}
+            } else if (data.cmd === "start") {
+              try { xsWatch.startLudongPlayer(); } catch (e) {}
+            }
+          });
+        } catch (e) {}
+        const kickLudong = () => {
+          try {
+            if (xsWatch && xsWatch.state && !xsWatch.state.running && /暂停/.test(String(xsWatch.state.status || ""))) return;
+            if (xsWatch && xsWatch.startLudongPlayer) xsWatch.startLudongPlayer();
+          } catch (e) {}
+        };
+        setTimeout(kickLudong, 800);
+        setInterval(kickLudong, 5000);
+      }
+      // 江苏工程职业技术学院继续教育：视频课件在多层跨域 iframe 里，
+      // 中间壳（fjshare）转发开始/暂停命令，rspcourse 旧模板与 mooc 第三方页各自启动视频助手
+      if (!isTopWindow && /(^|\.)fjshare\.chinaedu\.net$/i.test(host)) {
+        try {
+          window.addEventListener("message", (ev) => {
+            const data = ev && ev.data;
+            if (data && data.__xsWatchBridge === true && data.cmd) forwardBridgeCmd(data);
+          });
+        } catch (e) {}
+      }
+      if (!isTopWindow && /(^|\.)rspcourse\.chinaedu\.net$/i.test(host) && !(/\/com\/video\.html$/i.test(location.pathname))) {
+        try {
+          window.addEventListener("message", (ev) => {
+            const data = ev && ev.data;
+            if (!data || data.__xsWatchBridge !== true) return;
+            if (data.cmd === "stop") {
+              try { xsWatch.stop("已暂停"); } catch (e) {}
+            } else if (data.cmd === "start") {
+              try { xsWatch.startLudongPlayer(); } catch (e) {}
+            } else if (data.cmd) {
+              forwardBridgeCmd(data);
+            }
+          });
+        } catch (e) {}
+        const kickRsp = () => {
+          try {
+            if (xsWatch && xsWatch.state && !xsWatch.state.running && /暂停/.test(String(xsWatch.state.status || ""))) return;
+            if (xsWatch && xsWatch.startLudongPlayer) xsWatch.startLudongPlayer();
+          } catch (e) {}
+        };
+        setTimeout(kickRsp, 800);
+        setInterval(kickRsp, 5000);
+      }
+      if (!isTopWindow && /(^|\.)mooc\.zhichenghz\.com$/i.test(host)) {
+        try {
+          window.addEventListener("message", (ev) => {
+            const data = ev && ev.data;
+            if (!data || data.__xsWatchBridge !== true) return;
+            if (data.cmd === "stop") {
+              try { xsWatch.stop("已暂停"); } catch (e) {}
+            } else if (data.cmd === "start") {
+              try { xsWatch.startWustPlayer(); } catch (e) {}
+            }
+          });
+        } catch (e) {}
+        const kickWust = () => {
+          try {
+            if (xsWatch && xsWatch.state && !xsWatch.state.running && /暂停/.test(String(xsWatch.state.status || ""))) return;
+            if (xsWatch && xsWatch.startWustPlayer) xsWatch.startWustPlayer();
+          } catch (e) {}
+        };
+        setTimeout(kickWust, 800);
+        setInterval(kickWust, 5000);
       }
     } catch (e) {}
     const timer = setInterval(() => {
@@ -46214,8 +51565,8 @@ const XS_EXT = (() => {
         // 视频页原先一直不会自动开始，haha01 2026-12-15 反馈「进入视频后脚本不动」），
         // 面板挂载后兜底启动一次视频助手；刚挂载时设置可能还没读出来，没启动成功就隔一秒再试，最多约 20 秒。
         try {
-          const kickWatchHost = /(^|\.)(ouchn\.(cn|edu\.cn)|wlxy\.org\.cn|qingshuxuetang\.com)$/.test(location.hostname);
-          const kickQuizHost = /(^|\.)(ouchn\.(cn|edu\.cn)|wlxy\.org\.cn)$/.test(location.hostname);
+          const kickWatchHost = /(^|\.)(ouchn\.cn|wlxy\.org\.cn|qingshuxuetang\.com)$/.test(location.hostname);
+          const kickQuizHost = /(^|\.)(ouchn\.cn|wlxy\.org\.cn)$/.test(location.hostname);
           if (kickWatchHost) {
             let kickTries = 16;
             const kickAutoStart = () => {
@@ -46290,9 +51641,9 @@ const XS_EXT = (() => {
             removeAll();
           };
           var ensureBar = function() {
-            if (shadow.querySelector(".update-notify-bar")) return true;
             var mainBox = shadow.querySelector(".main-box");
-            if (!mainBox) return false;
+            if (!mainBox || !mainBox.getClientRects().length) return false;
+            if (mainBox.querySelector(".update-notify-bar")) return true;
             var bar = document.createElement("div");
             bar.className = "update-notify-bar";
             bar.innerHTML = '<span style="flex:1">发现新版本 v' + remoteInfo.version + '，点击右侧按钮更新</span>' +
@@ -46348,7 +51699,9 @@ const XS_EXT = (() => {
           };
           // 面板展开、收成迷你球、切页签都会动 DOM，跟着重新摆一次提示
           try {
-            new MutationObserver(scheduleRender).observe(shadow, { childList: true, subtree: true });
+            new MutationObserver(function(records) {
+              if (records.some(function(record) { return record.type === "childList" || record.target.classList?.contains("main-box"); })) scheduleRender();
+            }).observe(shadow, { childList: true, subtree: true, attributes: true, attributeFilter: ["style"] });
           } catch (e) {}
           var check = function() {
             try {
@@ -46372,7 +51725,7 @@ const XS_EXT = (() => {
                   try {
                     var data = JSON.parse(res.responseText);
                     var remote = data['xueshen-sc'];
-                    if (!remote || !remote.version) return;
+                    if (!remote || !/^\d+(?:\.\d+){1,3}$/.test(String(remote.version))) return;
                     var rv = String(remote.version).split(".").map(Number);
                     var lv = String(currentVersion).split(".").map(Number);
                     var newer = false;
@@ -46386,6 +51739,7 @@ const XS_EXT = (() => {
                       removeAll();
                       return;
                     }
+                    if (remoteInfo && remoteInfo.version !== remote.version) removeAll();
                     remoteInfo = remote;
                     try {
                       var settingStore = useSettingStore();
@@ -46416,11 +51770,10 @@ const XS_EXT = (() => {
     }, 100);
   }
 
-})(Vue, antd, Pinia, marked, rxjs, md5, DOMPurify);
 /* ==================== 景德镇艺术职业学院（o-learn.cn）课程助手 ==================== */
 (function () {
   'use strict';
-  if (!/o-learn\.cn$/i.test(location.hostname)) return;
+  if (!/(^|\.)o-learn\.cn$/i.test(location.hostname)) return;
 
 
     /* ======================== 配置 ======================== */
@@ -46442,7 +51795,7 @@ const XS_EXT = (() => {
     const STORE_KEY = 'jdz-art-settings-v4';
     let store = {
         account: { username: '', token: '', scriptKey: '' },
-        tasks: { exam: true, quiz: true, video: true },   // 任务开关：考试 / 答题 / 视频
+        tasks: { exam: true, quiz: true, video: true, examAutoSubmit: false },   // 任务开关：考试 / 答题 / 视频；自动交卷默认关闭
         speed: CONFIG.defaultSpeed,
         autoPlay: CONFIG.autoPlay,
         autoMute: CONFIG.autoMute,
@@ -46455,18 +51808,43 @@ const XS_EXT = (() => {
         } catch (e) { /* ignore */ }
     }
     function saveStore() {
-        try { GM_setValue(STORE_KEY, JSON.stringify(store)); } catch (e) { /* ignore */ }
+        try { GM_setValue(STORE_KEY, JSON.stringify({ ...store, account: { ...store.account, token: '' } })); } catch (e) { /* ignore */ }
+    }
+    // 普通配置从主面板共享存储同步，临时登录仅使用本页内存中的密钥。
+    function readMainSettingState() {
+        try {
+            let raw = '';
+            if (typeof GM_getValue === 'function') raw = GM_getValue('setting', '');
+            else if (typeof _GM_getValue === 'function') raw = _GM_getValue('setting');
+            if (!raw) return null;
+            const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
+            return parsed && parsed.config ? parsed : null;
+        } catch (e) {
+            return null;
+        }
     }
     // 面板统一到主面板后，倍速、自动切章、视频/答题助手都直接用主设置里的现成项，
     // 不再维护一份景德镇自己的设置界面，避免两套开关互相打架。
+    function legacyBasic() {
+        try { return useSettingStore().config.basicConfig; } catch (_) { return null; }
+    }
+    const legacyAnswersEnabled = () => {
+        const basic = legacyBasic();
+        return basic?.assistAnswer?.value === true && basic?.autoAnswer?.value === true;
+    };
+    const legacyVideoEnabled = () => legacyBasic()?.assistVideo?.value === true;
+    const legacyNavEnabled = () => legacyVideoEnabled() && legacyBasic()?.autoChangeChapter?.value === true;
+    const legacyVideoPage = new WeakMap();
+    const legacyVideoCurrent = (video) => legacyVideoEnabled() && !!video?.isConnected && legacyVideoPage.get(video) === location.href;
     function syncStoreFromMainSettings() {
-        let basic = null;
-        try { basic = useSettingStore().config.basicConfig; } catch (e) { basic = null; }
+        const root = readMainSettingState();
+        const basic = root && root.config && root.config.basicConfig;
         if (!basic) return;
-        const valueOf = (key) => basic[key] ? basic[key].value : undefined;
+        const valueOf = (key) => basic[key] && Object.prototype.hasOwnProperty.call(basic[key], 'value') ? basic[key].value : undefined;
         const speed = Number(valueOf('videoPlayrate'));
-        if (speed > 0) store.speed = speed;
+        if (Number.isFinite(speed) && speed > 0) store.speed = Math.min(16, Math.max(0.5, speed));
         if (basic.autoChangeChapter) store.autoNext = !!basic.autoChangeChapter.value;
+        if (basic.skipWatchDone) store.skipDone = !!basic.skipWatchDone.value;
         if (basic.assistVideo) {
             store.autoPlay = !!basic.assistVideo.value;
             store.tasks.video = !!basic.assistVideo.value;
@@ -46476,16 +51854,11 @@ const XS_EXT = (() => {
             const assistOn = basic.assistAnswer ? !!basic.assistAnswer.value : true;
             store.tasks.exam = store.tasks.quiz = autoOn && assistOn;
         }
-        // 考试交卷对应主设置的「考试设置」里的自动交卷，不能拿作业自动提交来套
-        try {
-            const examConfig = useSettingStore().config.examConfig;
-            if (examConfig && examConfig.autoSubmit) store.tasks.examAutoSubmit = !!examConfig.autoSubmit.value;
-        } catch (e) { /* ignore */ }
+        // 考试交卷对应主设置的「考试设置」里的自动交卷，不能拿作业自动提交来套；缺失时保持关闭
+        store.tasks.examAutoSubmit = false;
         // 主面板已经登录时把凭据同步过来；已有脚本密钥时不动，避免把密钥换成普通 token
-        try {
-            const token = valueOf('token');
-            if (token && !store.account.scriptKey) store.account.token = token;
-        } catch (e) { /* ignore */ }
+        const token = valueOf('token');
+        if (!store.account.scriptKey) store.account.token = sessionLogin ? useSettingStore().config.basicConfig.token.value : token || '';
     }
 
     /* ======================== 状态 ======================== */
@@ -46519,53 +51892,22 @@ const XS_EXT = (() => {
     }
 
     /* ======================== 学习记录 ======================== */
-    const RECORD_KEY = 'jdz-art-records';
-    let records = [];
-    function loadRecords() {
-        try { records = JSON.parse(localStorage.getItem(RECORD_KEY)) || []; }
-        catch (e) { records = []; }
+    // 记录仅归属当前已验证会话。旧版视频记录仍留在原位置，不读、不清空。
+    const videoHistoryLeases = new WeakMap();
+    function ensureRecord() {
+        const lease = panelRecordScope.capture();
+        if (!lease) return null;
+        const record = { key: 'video-' + ++panelRecordId, watched: 0, done: false, lastSeen: Date.now() };
+        videoHistoryLeases.set(record, lease);
+        return record;
     }
-    function saveRecords() {
-        try { localStorage.setItem(RECORD_KEY, JSON.stringify(records)); }
-        catch (e) { /* ignore */ }
-    }
-    function getRecordKey(video) {
-        return video.currentSrc || video.src || location.href;
-    }
-    function ensureRecord(video) {
-        const key = getRecordKey(video);
-        let rec = records.find(r => r.key === key);
-        if (!rec) {
-            rec = {
-                key,
-                title: document.title || key,
-                firstTime: Date.now(),
-                watched: 0,
-                done: false,
-                lastSeen: Date.now(),
-            };
-            records.unshift(rec);
-            saveRecords();
-        } else {
-            rec.lastSeen = Date.now();
-        }
-        return rec;
-    }
-    // 视频记录同步到主面板「记录」页，最多每 10 秒写一次，避免每秒播放都落一次存储
     function syncVideoRecordToPanel(rec, force) {
-        if (!rec || !rec.key) return;
+        const lease = rec && videoHistoryLeases.get(rec);
+        if (!panelRecordScope.isCurrent(lease)) return;
         const now = Date.now();
         if (!force && rec.__panelSyncedAt && now - rec.__panelSyncedAt < 10000) return;
         rec.__panelSyncedAt = now;
-        try {
-            useAnswerRecordStore().upsertVideoRecord({
-                key: rec.key,
-                title: rec.title,
-                watched: rec.watched,
-                done: rec.done,
-                lastSeen: rec.lastSeen || now,
-            });
-        } catch (e) { /* ignore */ }
+        try { useAnswerRecordStore().upsertVideoRecord(rec, lease); } catch (_) {}
     }
     function formatDuration(sec) {
         sec = Math.floor(sec);
@@ -46671,7 +52013,11 @@ const XS_EXT = (() => {
                         onload: (res) => {
                             try {
                                 const obj = JSON.parse(res.responseText || '{}');
-                                if (obj.code === 202) { poll(taskId, tries + 1); return; }
+                                if (obj.code === 202) {
+                                    if (tries < 120) { poll(taskId, tries + 1); return; }
+                                    resolve({ ok: false, msg: '后台任务长时间未完成，已停止等待' });
+                                    return;
+                                }
                                 finish(obj);
                             } catch (e) {
                                 resolve({ ok: false, msg: '后台任务响应解析失败' });
@@ -46745,7 +52091,7 @@ const XS_EXT = (() => {
 
     /* ======================== 倍速控制 ======================== */
     function applySpeed(video, rate) {
-        if (!video) return;
+        if (!legacyVideoCurrent(video)) return;
         try {
             if (video.__rateHijacked) restorePlaybackRate(video);
             video.playbackRate = rate;
@@ -46761,7 +52107,11 @@ const XS_EXT = (() => {
     function startSpeedLock(video) {
         stopSpeedLock();
         speedLockTimer = setInterval(() => {
-            if (!video || !state.currentVideo) return;
+            if (!legacyVideoCurrent(video) || video !== state.currentVideo) {
+                stopSpeedLock();
+                if (video) restorePlaybackRate(video);
+                return;
+            }
             try {
                 if (video.playbackRate !== Number(store.speed)) {
                     video.__realRate = store.speed;
@@ -46791,6 +52141,7 @@ const XS_EXT = (() => {
                 set: function (v) {
                     const numV = Number(v);
                     if (isNaN(numV)) return;
+                    if (!legacyVideoCurrent(video)) return desc.set.call(video, numV);
                     if (numV !== store.speed) {
                         log('🛡️ 网页想修改倍速，已保持为', store.speed + 'x');
                         if (desc && desc.set) desc.set.call(video, store.speed);
@@ -46821,7 +52172,7 @@ const XS_EXT = (() => {
         const originalPause = video.pause.bind(video);
         video.__originalPause = originalPause;
         video.pause = function () {
-            if (store.autoPlay && !video.ended && !video.__userPaused) {
+            if (legacyVideoCurrent(video) && store.autoPlay && !video.ended && !video.__userPaused) {
                 log('🛡️ 网页想暂停视频，已拦截，继续播放');
                 return;
             }
@@ -46834,11 +52185,11 @@ const XS_EXT = (() => {
 
     /* ======================== 自动播放 ======================== */
     function autoPlayVideo(video, fromUserGesture) {
-        if (!video || !store.autoPlay) return;
+        if (!legacyVideoCurrent(video) || !store.autoPlay) return;
         let retryCount = 0;
         const allowSound = fromUserGesture || store.autoMute === false;
         function attemptPlay() {
-            if (!store.autoPlay || !video || video.ended) return;
+            if (!legacyVideoCurrent(video) || !store.autoPlay || video.ended) return;
             if (retryCount >= CONFIG.playRetryMax) {
                 log('⚠️ 自动播放多次失败，请在页面上手动点击一次播放按钮');
                 return;
@@ -46859,11 +52210,12 @@ const XS_EXT = (() => {
                 .then(() => {
                     log('✅ 自动播放成功' + (allowSound ? '(带声)' : '(静音)'));
                     setTimeout(() => {
-                        if (allowSound) { video.muted = false; video.volume = 1; }
+                        if (legacyVideoCurrent(video) && allowSound) { video.muted = false; video.volume = 1; }
                     }, 500);
                     applySpeed(video, store.speed);
                 })
                 .catch((e) => {
+                    if (!legacyVideoCurrent(video)) return;
                     log(`❌ 浏览器阻止了自动播放，正在尝试其他方式...`);
                     if (video.__vjsPlayer) {
                         try {
@@ -46877,6 +52229,7 @@ const XS_EXT = (() => {
                     fallbackMuted();
                 });
             function fallbackMuted() {
+                if (!legacyVideoCurrent(video)) return;
                 if (!allowSound) { setTimeout(attemptPlay, CONFIG.playRetryDelay); return; }
                 video.muted = true;
                 video.volume = 0;
@@ -46891,12 +52244,12 @@ const XS_EXT = (() => {
         }
         const events = ['loadedmetadata', 'loadeddata', 'canplay', 'canplaythrough', 'durationchange'];
         const handler = (e) => {
-            if (store.autoPlay && video.paused) { log('▶️ 视频已就绪，自动开始播放'); attemptPlay(); }
+            if (legacyVideoCurrent(video) && store.autoPlay && video.paused) { log('▶️ 视频已就绪，自动开始播放'); attemptPlay(); }
         };
         events.forEach(evt => video.addEventListener(evt, handler));
         attemptPlay();
         const retryTimer = setInterval(() => {
-            if (video.ended || !store.autoPlay) { clearInterval(retryTimer); return; }
+            if (!legacyVideoCurrent(video) || video.ended || !store.autoPlay) { clearInterval(retryTimer); return; }
             if (video.paused && video.readyState >= 2) { attemptPlay(); }
             else if (!video.paused) { clearInterval(retryTimer); }
         }, CONFIG.playRetryDelay);
@@ -46924,25 +52277,24 @@ const XS_EXT = (() => {
     }
 
     function bindVideo(video) {
-        if (video.__bound) return;
+        if (!legacyVideoEnabled() || !video?.isConnected || video.__bound) return;
         video.__bound = true;
+        legacyVideoPage.set(video, location.href);
         state.currentVideo = video;
         video.__vjsPlayer = getVjsPlayer(video);
-        video.__record = ensureRecord(video);
+        video.__record = ensureRecord();
         syncVideoRecordToPanel(video.__record, true);
         log('🎬 发现视频，开始接管', video.__vjsPlayer ? '' : '', `时长=${video.duration ? formatDuration(video.duration) : '未知'}`);
-        video.autoplay = true;
-        video.preload = 'auto';
         hijackPause(video);
         hijackPlaybackRate(video);
         applySpeed(video, store.speed);
         startSpeedLock(video);
         if (store.autoPlay) autoPlayVideo(video);
         video.addEventListener('pause', () => {
-            if (store.autoPlay && !video.ended && !video.__userPaused) {
+            if (legacyVideoCurrent(video) && store.autoPlay && !video.ended && !video.__userPaused) {
                 log('🔄 视频被暂停了，马上自动恢复播放');
                 setTimeout(() => {
-                    if (store.autoPlay && !video.ended) {
+                    if (legacyVideoCurrent(video) && store.autoPlay && !video.ended) {
                         video.muted = true;
                         video.play().catch(() => {});
                     }
@@ -46950,15 +52302,16 @@ const XS_EXT = (() => {
             }
         });
         video.addEventListener('ended', () => {
+            if (!legacyVideoCurrent(video)) return;
             log('🏁 视频播放结束');
             if (video.__record) {
                 video.__record.done = true;
-                saveRecords();
                 syncVideoRecordToPanel(video.__record, true);
             }
             if (store.autoNext) gotoNextCourseware();
         });
         video.addEventListener('ratechange', () => {
+            if (!legacyVideoCurrent(video)) return;
             if (video.__realRate !== store.speed) {
                 log('🔁 网页改了播放速度，已自动改回', store.speed + 'x');
                 applySpeed(video, store.speed);
@@ -47033,6 +52386,7 @@ const XS_EXT = (() => {
         return '';
     }
     async function jdzSpaGoNext() {
+        if (!legacyNavEnabled()) return false;
         const cid = jdzSpaCourseId();
         const itemId = jdzSpaItemId();
         if (!cid || !itemId) {
@@ -47042,8 +52396,9 @@ const XS_EXT = (() => {
         const before = location.hash;
         // 平台开了连播时，播完会自己先切；等几秒，页面已经切了就不再重复跳
         await new Promise((resolve) => setTimeout(resolve, 3500));
-        if (location.hash !== before) return true;
+        if (!legacyNavEnabled() || location.hash !== before) return false;
         const items = await jdzSpaItems();
+        if (!legacyNavEnabled() || location.hash !== before) return false;
         const at = items.findIndex((item) => item.id === itemId);
         if (at < 0) {
             log('大纲里没有找到当前任务点，无法自动切换');
@@ -47066,7 +52421,7 @@ const XS_EXT = (() => {
     let jdzSpaSkipCourse = '';
     // 已完成任务自动跳过：只认接口的 completeStatus=2，不看大纲里的 99%（那是学时比例）
     async function jdzSpaSkipDone(video) {
-        if (!isJdzSpaHost() || !video) return;
+        if (!legacyNavEnabled() || !legacyVideoCurrent(video) || !isJdzSpaHost()) return;
         const cid = jdzSpaCourseId();
         const itemId = jdzSpaItemId();
         if (!cid || !itemId) return;
@@ -47076,19 +52431,23 @@ const XS_EXT = (() => {
         }
         if (jdzSpaSkipped.has(itemId)) return;
         jdzSpaSkipped.add(itemId);
-        let skipDone = true;
-        let autoNext = true;
+        let skipDone = store.skipDone !== undefined ? !!store.skipDone : true;
+        let autoNext = store.autoNext !== undefined ? !!store.autoNext : true;
         try {
-            const basic = useSettingStore().config.basicConfig;
-            if (basic.skipWatchDone) skipDone = !!basic.skipWatchDone.value;
-            if (basic.autoChangeChapter) autoNext = !!basic.autoChangeChapter.value;
-            if (basic.assistVideo) skipDone = skipDone && !!basic.assistVideo.value;
+            const root = readMainSettingState();
+            const basic = root && root.config && root.config.basicConfig;
+            if (basic) {
+                if (basic.skipWatchDone) skipDone = !!basic.skipWatchDone.value;
+                if (basic.autoChangeChapter) autoNext = !!basic.autoChangeChapter.value;
+                if (basic.assistVideo) skipDone = skipDone && !!basic.assistVideo.value;
+            }
         } catch (e) { /* ignore */ }
         if (!skipDone || !autoNext || !store.autoPlay) return;
         const data = await jdzSpaPost('/courseware/video/app/user/student/video/queryUserVideoCoursewareDetail', {
             courseId: cid,
             itemId: itemId
         });
+        if (!legacyNavEnabled() || !legacyVideoCurrent(video) || jdzSpaItemId() !== itemId || jdzSpaCourseId() !== cid) return;
         const record = data && data.courseware && data.courseware.learnRecordObj;
         if (record && String(record.completeStatus) === '2') {
             log('本节已经完成，自动跳到下一节');
@@ -47143,6 +52502,7 @@ const XS_EXT = (() => {
 
     /* ======================== 自动下一节 ======================== */
     function gotoNextCourseware() {
+        if (!legacyNavEnabled()) return;
         if (isJdzSpaHost()) { void jdzSpaGoNext(); return; }
         log('🔜 视频播完了，正在自动进入下一节...');
         const nextTexts = ['下一节', '下一个', '下一页', '下一章', 'next', 'Next', '继续学习'];
@@ -47482,78 +52842,10 @@ const XS_EXT = (() => {
         };
     }
 
-    /* ---- 一卷一报：本场答题小结 ----
-       这里读不到主脚本的 pinia / 日志队列，所以自带一份，走同一个 /api/script-logs。
-       字段口径与主脚本的 buildAnswerSummary 保持一致，后台按这两个拼一起统计。 */
-    async function reportAnswerSummary(rows) {
-        try {
-            const list = rows || [];
-            if (!list.length) return false;
-            const token = store.account.scriptKey || store.account.token;
-            if (!token) return false;
-            let filled = 0;
-            let skippedQuota = 0;
-            const src = { bank: 0, cache: 0, ai: 0, unknown: 0 };
-            const unanswered = [];
-            const isQuota = (msg) => /余额不足|题数不足|点数不足|insufficient.?quota|请到用户中心购买|请联系您的服务方/i.test(String(msg || ''));
-            for (const row of list) {
-                if (row.ok) {
-                    filled += 1;
-                    if (row.src === 'bank' || row.src === 'cache' || row.src === 'ai') src[row.src] += 1;
-                    else src.unknown += 1;
-                    continue;
-                }
-                if (isQuota(row.reason) || Number(row.code) === 402) {
-                    skippedQuota += 1;
-                    continue;
-                }
-                // 指纹逐题 await 一次 sha256，而后台只吃前 40 条：到量就停，
-                // 别让一场全卡住的整卷在答完之后再排几百次哈希。total/filled 另算，不受影响。
-                if (unanswered.length >= 40) continue;
-                unanswered.push({
-                    type: String(row.type || '').slice(0, 20),
-                    hash: await sha256Text(JSON.stringify({ title: row.title || '', type: row.type || '' })).catch(() => ''),
-                    code: Number(row.code) || 0,
-                    reason: String(row.reason || (Number(row.code) === 0 ? '答案拿到了但没点上去' : '')).slice(0, 80),
-                    title: String(row.title || '').replace(/\s+/g, ' ').trim().slice(0, 60)
-                });
-            }
-            const total = list.length - skippedQuota;
-            if (!total) return false;
-            const version = (typeof GM_info !== 'undefined' && GM_info.script && GM_info.script.version) || '';
-            const res = await backendRequest('/api/script-logs', {
-                method: 'POST',
-                token,
-                data: {
-                    logs: [{
-                        event_type: 'answer_summary',
-                        level: 'info',
-                        message: `[答题小结] olearn 共${total}题 填上${filled}题`.slice(0, 4000),
-                        page_url: location.href,
-                        extra: {
-                            platform: 'olearn',
-                            time: new Date().toTimeString().slice(0, 8),
-                            script_version: version,
-                            total,
-                            filled,
-                            unfilled: Math.max(0, total - filled),
-                            src,
-                            unanswered: unanswered.slice(0, 40),
-                            accuracy: Math.round(filled / Math.max(total, 1) * 1000) / 10,
-                            threshold: 0,
-                            // 平台交卷后不回吐分数，判对率采不到；留 null，后台也不显示分数
-                            score: null
-                        },
-                        timestamp: Date.now()
-                    }]
-                }
-            });
-            return !!(res && res.code === 200);
-        } catch (e) {
-            return false;
-        }
+    function reportAnswerSummary(rows) {
+        const list = Array.isArray(rows) ? rows : [];
+        if (list.length) log("本轮处理 " + list.length + " 项；请在页面人工核对，脚本不会代为交卷。");
     }
-
     /* ---- 整页图片试卷模式 ----
        试卷题干是整页大图（#docImagesViewArea 下 .cont > img），一张图含多道题。
        逐张图调用后端视觉模型，返回 JSON: [{"num":1,"answer":"A"}, ...]，再逐题填答。
@@ -47608,7 +52900,7 @@ const XS_EXT = (() => {
         return Object.keys(map).length ? map : null;
     }
 
-    async function answerImagePages() {
+    async function answerImagePages(current) {
         const pages = extractImagePages();
         if (!pages.length) return false;
         log(`🖼️ 检测到整页图片型试卷，共 ${pages.length} 张整页图，开始识别...`);
@@ -47629,8 +52921,10 @@ const XS_EXT = (() => {
         let filledCount = 0;
         const summaryRows = [];
         for (let p = 0; p < pages.length; p++) {
+            if (!current()) return false;
             log(`🖼️ [第${p + 1}/${pages.length}张图] 下载并识别...`);
             const dataUrl = await downloadImageAsDataURL(pages[p]);
+            if (!current()) return false;
             if (!dataUrl) { log(`❌ 第${p + 1}张图下载失败`); summaryRows.push({ ok: false, type: '整页图片', title: '第' + (p + 1) + '张', reason: '图片下载失败' }); continue; }
             const payload = {
                 question: '请识别这张试卷图片中的全部题目（题干、选项），并按题号逐题给出答案。只输出 JSON 数组，格式：[{"num":1,"answer":"A"},{"num":2,"answer":"B,C"},...]。判断题用"正确"或"错误"。不要输出其他任何内容。',
@@ -47640,12 +52934,14 @@ const XS_EXT = (() => {
                 refer: location.href,
             };
             const res = await callAnswer(payload, { u: store.account.username || '' });
+            if (!current()) return false;
             if (!res.ok) { log(`❌ 第${p + 1}张图识别失败: ${res.msg}`); summaryRows.push({ ok: false, type: '整页图片', title: '第' + (p + 1) + '张', reason: res.msg }); continue; }
             const answers = parseImagePageAnswers(res.data.answer);
             if (!answers) { log(`⚠️ 第${p + 1}张图返回无法解析: ${String(res.data.answer).slice(0, 120)}`); summaryRows.push({ ok: false, type: '整页图片', title: '第' + (p + 1) + '张', reason: '模型返回无法解析' }); continue; }
             const nums = Object.keys(answers).map(Number);
             log(`✅ 第${p + 1}张图识别出 ${nums.length} 题答案 (${res.msg})`);
             for (const num of nums) {
+                if (!current()) return false;
                 const q = byNum[num];
                 if (!q) { log(`⚠️ 题${num}未在页面中找到选项，跳过`); continue; }
                 const ok = fillExamAnswer(q, answers[num]);
@@ -47661,25 +52957,32 @@ const XS_EXT = (() => {
         return filledCount > 0;
     }
 
+    const legacyExamRuns = new Set();
     async function runExamAutoAnswer() {
-        if (state.examStarted) return;
+        const page = location.href;
+        const current = () => legacyAnswersEnabled() && page === location.href && !isJdzSpaTestingPage();
+        if (!current() || state.examStarted || legacyExamRuns.has(page)) return;
         state.examStarted = true;
+        legacyExamRuns.add(page);
+        try { await runLegacyExamPass(current); }
+        catch (_) { log('本轮异常停止，请在页面手动核对。'); }
+        finally { state.examStarted = false; }
+    }
+    async function runLegacyExamPass(current) {
         log('📖 检测到考试页面，开始自动答题');
         // 整页图片型试卷优先处理
         if (extractImagePages().length) {
-            const ok = await answerImagePages();
-            state.examStarted = false;
-            if (ok && store.tasks.examAutoSubmit) {
-                setTimeout(() => { trySubmitExam(); }, 2000);
-            }
+            await answerImagePages(current);
             return;
         }
         // 等待题目渲染
         for (let i = 0; i < 10; i++) {
+            if (!current()) return;
             const qs = getExamQuestions();
             if (qs.length >= 1) break;
             await new Promise(r => setTimeout(r, 1000));
         }
+        if (!current()) return;
         const questions = getExamQuestions();
         if (!questions.length) {
             log('⚠️ 未解析到题目，可能是整页图片型试卷，跳过');
@@ -47690,11 +52993,13 @@ const XS_EXT = (() => {
         const summaryRows = [];
         for (let i = 0; i < questions.length; i++) {
             const q = questions[i];
+            if (!current()) return;
             const answered = q.mode === 'B'
                 ? (q.isJudge ? q.judges.some(j => j.el && /r_on|selected|checked/.test(j.el.className || '')) : q.opts.some(o => o.checked || (o.el && /r_on|selected|checked/.test(o.el.className || ''))))
                 : q.opts.some(o => o.checked);
             if (answered) continue;
             let res = await answerExamQuestion(q, i);
+            if (!current()) return;
             if (!res.ok) {
                 log(`❌ [${q.num}题] 获取失败: ${res.msg}`);
                 summaryRows.push({ ok: false, type: q.type, title: q.stemText || q.title, reason: res.msg });
@@ -47704,6 +53009,7 @@ const XS_EXT = (() => {
             if (!ok) {
                 log(`⚠️ [${q.num}题] 题库答案未能填写，改走模型`);
                 const res2 = await answerExamQuestion(q, i, { skipBank: true });
+                if (!current()) return;
                 if (res2.ok) {
                     res = res2;
                     ok = fillExamAnswer(q, res.answer);
@@ -47717,28 +53023,7 @@ const XS_EXT = (() => {
         }
         reportAnswerSummary(summaryRows);
         state.examStarted = false;
-        log('🏁 考试自动答题完成');
-        if (store.tasks.examAutoSubmit) {
-            setTimeout(() => { trySubmitExam(); }, 2000);
-        }
-    }
-
-    function trySubmitExam() {
-        const links = document.querySelectorAll('a, button');
-        for (const el of links) {
-            const t = (el.textContent || '').trim();
-            if (t === '交卷') {
-                log('📤 自动点击交卷');
-                el.click();
-                setTimeout(() => {
-                    document.querySelectorAll('button').forEach(b => {
-                        const bt = (b.textContent || '').trim();
-                        if (bt === '交卷') b.click();
-                    });
-                }, 1000);
-                return;
-            }
-        }
+        log('本轮已结束。请人工核对答案并自行交卷。');
     }
 
     function setupExamWatcher() {
@@ -47777,15 +53062,28 @@ const XS_EXT = (() => {
         return questions;
     }
 
+    const legacyWorkRuns = new Set();
+    let legacyWorkBusy = false;
     async function runWorkAutoAnswer() {
+        const page = location.href;
+        const current = () => legacyAnswersEnabled() && page === location.href;
+        if (!current() || legacyWorkBusy || legacyWorkRuns.has(page) || isExamPage()) return;
+        legacyWorkBusy = true;
+        try { await runLegacyWorkPass(current, page); }
+        catch (_) { log('本轮异常停止，请在页面手动核对。'); }
+        finally { legacyWorkBusy = false; }
+    }
+    async function runLegacyWorkPass(current, page) {
         // 新版学习页的作业由 xsQuiz 里的景德镇模块负责，这里不能再跑旧 DOM 逻辑；
         // 考试/自测页还没适配，也先别让旧逻辑乱点
         if (isJdzSpaHomeworkPage() || isJdzSpaTestingPage()) return;
         const questions = extractWorkQuestions();
-        if (!questions.length) return;
+        if (!questions.length || !current()) return;
+        legacyWorkRuns.add(page);
         log(`📝 检测到作业/测验 ${questions.length} 个题目容器`);
         for (let i = 0; i < questions.length; i++) {
             const q = questions[i];
+            if (!current()) return;
             const opts = q.opts;
             if (!opts.length) continue;
             const already = opts.some(o => o.input && o.input.checked);
@@ -47794,6 +53092,7 @@ const XS_EXT = (() => {
             log(`📝 作业第${i + 1}题 调后端...`);
             const payload = { question: q.text.slice(0, 300), options: opts.map(o => o.text), type: hasCheckbox ? 'multiple' : 'single' };
             const res = await callAnswer(payload, { u: store.account.username || '' });
+            if (!current()) return;
             if (!res.ok) { log(`❌ 作业第${i + 1}题失败: ${res.msg}`); continue; }
             const raw = String(res.data.answer || '').trim();
             let targets = [];
@@ -47854,7 +53153,7 @@ const XS_EXT = (() => {
     }
 
     function scanForVideos() {
-        if (!store.tasks.video) return;
+        if (!legacyVideoEnabled() || !store.tasks.video) return;
         let videos = findVideosInShadow(document);
         document.querySelectorAll('iframe').forEach((iframe) => {
             try {
@@ -47928,7 +53227,7 @@ const XS_EXT = (() => {
     /* ======================== Page Visibility ======================== */
     function setupVisibilityHandler() {
         document.addEventListener('visibilitychange', () => {
-            if (!document.hidden && store.autoPlay && state.currentVideo) {
+            if (!document.hidden && store.autoPlay && legacyVideoCurrent(state.currentVideo)) {
                 if (state.currentVideo.paused && !state.currentVideo.ended) {
                     log('🔄 回到页面了，恢复播放');
                     state.currentVideo.__userPaused = false;
@@ -47942,7 +53241,7 @@ const XS_EXT = (() => {
     /* ======================== 用户交互解锁 ======================== */
     function setupUserInteractionUnlock() {
         const unlock = () => {
-            if (store.autoPlay && state.currentVideo && state.currentVideo.paused) {
+            if (store.autoPlay && legacyVideoCurrent(state.currentVideo) && state.currentVideo.paused) {
                 log('✅ 检测到你的操作，开始播放');
                 state.currentVideo.play().catch(() => {});
             }
@@ -47955,10 +53254,9 @@ const XS_EXT = (() => {
     function startUIRefresh() {
         setInterval(() => {
             const video = state.currentVideo;
-            if (!video || video.paused || video.ended || !video.__record) return;
+            if (!legacyVideoCurrent(video) || video.paused || video.ended || !video.__record) return;
             video.__record.watched += 1;
             video.__record.lastSeen = Date.now();
-            saveRecords();
             syncVideoRecordToPanel(video.__record);
         }, 1000);
     }
@@ -47968,7 +53266,6 @@ const XS_EXT = (() => {
         loadStore();
         syncStoreFromMainSettings();
         setInterval(syncStoreFromMainSettings, 3000);
-        loadRecords();
         log('景德镇艺术-学习助手 v4.1.0 启动');
 
         setupExamWatcher();
@@ -48001,24 +53298,7 @@ const XS_EXT = (() => {
         else document.addEventListener('DOMContentLoaded', start);
     }
 
-  const __jdzInit = init;
-  init = function () {
-    try {
-      if (!store.account.token && !store.account.scriptKey) {
-        const raw = GM_getValue('localBackendLogin', '');
-        if (raw) {
-          const saved = JSON.parse(raw);
-          if (saved && saved.token) {
-            store.account.username = saved.username || '';
-            store.account.token = saved.token;
-            saveStore();
-            log('🔑 已同步 XS 网课助手登录态，可直接答题');
-          }
-        }
-      }
-    } catch (e) {}
-    __jdzInit();
-  };
   init();
 })();
+})(Vue, antd, Pinia, marked, rxjs, md5, DOMPurify);
 

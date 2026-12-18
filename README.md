@@ -1,32 +1,38 @@
-# 学神助手
+# XS 网课助手 - 项目说明
 
-帮大学生从网课里解放出来的油猴脚本。视频自动播放、自动切换任务点，作业和考试用题库加 AI 兜底作答，覆盖超星学习通、知到智慧树、雨课堂等 16 个网课平台。
+开发仓库在腾讯云 CNB：https://cnb.cool/ipyiwei/XS  
+GitHub 只发布油猴脚本：https://github.com/byyiwei/xueshen-helper
 
-官网：https://xs.openget.cn/
+**发版、版本号、服务器更新看这里：** [docs/仓库与发版说明.md](docs/仓库与发版说明.md)
 
-## 关于这个仓库
+## 项目结构
 
-本仓库只开源**油猴脚本本身**和**脚本介绍**，不包含学神助手的网站、后端和管理后台。
+```
+├── src/
+│   ├── backend.py          # 后端主程序（HTTP服务、API、AI调用、支付）
+│   ├── database.py         # 数据库操作（MySQL、自动迁移）
+│   └── run_backend.py      # 后端启动入口
+├── config/
+│   ├── config.json         # 管理后台配置（已被.gitignore排除，不提交）
+│   ├── config.example.json # 配置文件模板
+│   ├── providers.json      # AI提供商配置（已被.gitignore排除，不提交）
+│   ├── providers.example.json # AI提供商配置模板
+│   ├── xs.openget.cn.conf  # Nginx 配置文件
+│   └── jwt_secret.key      # JWT 密钥文件
+├── scripts/
+│   ├── xueshen-gf.js       # 油猴脚本 - GreasyFork版本
+│   └── xueshen-sc.js       # 油猴脚本 - ScriptCat版本
+├── static/
+│   ├── admin.html          # 管理后台页面
+│   ├── user.html           # 用户中心页面
+│   ├── vue.global.js       # Vue.js运行时
+│   └── icon.jpg            # 脚本图标
+├── libs/                   # 前端依赖库（本地托管）
+├── intro/
+│   └── index.html          # 项目首页
+├── publish_materials/      # 发布素材
+├── docs/                   # 项目文档
+├── .env.example            # 环境变量模板
+└── README.md               # 项目说明
+```
 
-- `scripts/xueshen-gf.js`：油猴 / GreasyFork 版
-- `scripts/xueshen-sc.js`：脚本猫（ScriptCat）版
-- `scripts/version.json`：版本清单，脚本内部检查更新用
-- `docs/script-intro.md`：脚本完整介绍、支持平台与更新日志
-- `docs/scriptcat-intro.md`：脚本猫平台用的精简介绍
-
-另外两个学校门户的辅助脚本：
-
-- `scripts/jdz-art-study-helper.user.js`
-- `scripts/jiangxi-open-university-helper.user.js`
-
-## 安装
-
-到官网 https://xs.openget.cn/ 按提示安装；也可以把 `scripts/` 里的脚本文件拖进油猴（Tampermonkey）或脚本猫。
-
-## 更新
-
-脚本头部有 `@updateURL` 和 `@downloadURL`，指向本仓库 `main` 分支的脚本文件，油猴和脚本猫会自动检查更新；GreasyFork 也会从这里自动同步。
-
-## 说明
-
-脚本仅供学习交流使用，请遵守所在平台的服务条款。
