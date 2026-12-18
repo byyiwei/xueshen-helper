@@ -12743,12 +12743,19 @@ const textMatches = strictMatches.length === 1 ? strictMatches
 // 选项正文忽略大小写后可能撞在一起（s / S / M / m 的秒题，答案 s 同时命中 s 和 S），
 // 所以先按大小写完全一致找唯一一项；找不到再走原来的包含/字母逻辑。
 // 只影响「答案和选项正文都是单个字母」的题，普通选择题不受影响（2026-11-29）。
+// 答案和选项正文带同样有意义的符号时（如 C 语言指针选项 *p 和 p），先按保留符号的原文精确比对，
+// 避免 cleanChoiceAnswer 去掉 * 之后把 *p 当成 p，或两个选项都被抹成同一个正文而判不出（2026-12-18 用户 ry）
+const signBody = (k) => this.removeHtml(String(k || "")).normalize("NFKC").trim()
+.replace(/^[A-Za-z][.、．)）:：\s]+/, "").trim().replace(/\s+/g, "").toLowerCase();
+const rawSign = String(answer == null ? "" : answer).normalize("NFKC").replace(/\s+/g, "").trim().toLowerCase();
+const signMatches = rawSign ? optionKeys.filter((k) => signBody(k) === rawSign) : [];
 const exactCaseMatches = optionKeys.filter((k) => {
 const body = this.removeHtml(String(k || "")).normalize("NFKC").trim()
 .replace(/^[A-Za-z][.、．)）:：\s]+/, "").trim();
 return body && body === text;
 });
-if (exactCaseMatches.length === 1) matches = exactCaseMatches;
+if (signMatches.length === 1) matches = signMatches;
+else if (exactCaseMatches.length === 1) matches = exactCaseMatches;
 else if (textMatches.length === 1 && (letters.length > 1 || strictMatches.length === 1)) matches = textMatches;
 else if (/^[A-Z]+$/.test(letters)) {
 const validLetters = [...letters].filter(c => c.charCodeAt(0) - 65 < optionKeys.length);
@@ -22871,7 +22878,6 @@ return false;
 };
 const profile = await getActiveProfile();
 if (!profile) {
-log.insertLog("未识别到支持的题目区域，请确认页面已加载完成..", "warning");
 let probeCounts = {};
 let probeSample = "";
 try {
@@ -22881,6 +22887,16 @@ try { probeCounts[sel] = document.querySelectorAll(sel).length; } catch (_) {}
 const sample = document.querySelector(".questionBox, .question-area-content, .questionContent, .exam-item, [class*='question'], [class*='subject']");
 if (sample) probeSample = String(sample.outerHTML || "").replace(/\s+/g, " ").slice(0, 1500);
 } catch (_) {}
+// 页面只剩空壳（正文很短、只有 iframe）：通常是考试已结束、正在跳转或内容还没出来，
+// 不是站点结构变了，不当作页面异常上报，避免「未匹配到站点配置」误报（2026-12-18 智慧树 /exam）
+const bodyTextLen = String(document.body && document.body.innerText || "").trim().length;
+const iframeCount = document.querySelectorAll("iframe").length;
+const hasQuestionLike = Object.values(probeCounts).some((n) => Number(n) > 0) || !!probeSample;
+if (!hasQuestionLike && bodyTextLen < 80) {
+log.insertLog(iframeCount ? "页面没有加载出题目内容（可能正在跳转或本页已结束），请刷新页面后再试.." : "未识别到支持的题目区域，请确认页面已加载完成..", "warning");
+return;
+}
+log.insertLog("未识别到支持的题目区域，请确认页面已加载完成..", "warning");
 window.__XSReportPageIssue && window.__XSReportPageIssue({
 page_type: window.__XSGuessIssuePageType ? window.__XSGuessIssuePageType(null) : "unknown",
 stage: "parse",
@@ -44135,6 +44151,9 @@ return out;
 };
 const yktExerciseNavReported = {};
 const yktExerciseTick = async () => {
+// 答题过程中 SPA 可能已经切回视频页/上一级页面，异步回来时页面已不是练习页，
+// 不能再按练习页找「下一题」或上报异常（2026-12-18 用户 772287270 在视频页误报）
+if (!isYktAiExercisePage()) return;
 if (yktExerciseState.busy) return;
 if (state.running || state.scanning || state.pick) return;
 if (yktHandleAutoDialog()) return;
@@ -44164,6 +44183,7 @@ if (unanswered.length) {
 try { useSettingStore().tabIndex = "2"; } catch (_) {}
 log("雨课堂练习页：开始自动填写当前题目");
 if (!(await start({ auto: true }))) return;
+if (!isYktAiExercisePage()) return;
 const left = scan(true).filter((block) => !isAnswered(block));
 if (left.length) {
 log("雨课堂练习页：有 " + left.length + " 道题没自动填上（可能没搜到答案），请手动选择后保存", "warning");
@@ -44187,10 +44207,12 @@ if (stable.length) break;
 await sleep(0.25);
 }
 if (stable.length && stable.some((block) => !isAnswered(block))) return;
+if (!isYktAiExercisePage()) return;
 // 按钮也可能随重绘重新挂载，给它 3 秒；找不到再退回左侧题号
 let target = null;
 let fromButton = false;
 for (let i = 0; i < 12; i++) {
+if (!isYktAiExercisePage()) return;
 const btn = yktExerciseNextButton();
 if (btn) { target = btn; fromButton = true; break; }
 const card = yktExerciseNextCard();
@@ -44198,6 +44220,7 @@ if (card) { target = card; break; }
 await sleep(0.25);
 }
 if (!canContinueQuiz()) return;
+if (!isYktAiExercisePage()) return;
 if (!target) {
 log("雨课堂练习页：答案已填好，但没找到「下一题」按钮或下一题入口，当前可能是最后一题", "warning");
 try {
