@@ -2241,9 +2241,167 @@ if (result.code !== 200) throw new Error("写入失败");
 }).catch(() => { if (valid()) useLogStore().insertLog("设置已保存到本机，云端同步失败", "warning"); });
 }, 800);
 };
-// 日志仅在本页面显示；不采集或上传自动诊断、成绩、答题内容和页面数据。
-const enqueueScriptEvent = () => Promise.resolve(false);
-
+// 页面异常、图片/填充现场与答题小结上传到后台；未登录（无脚本密钥）时不上报。
+let scriptLogQueue = [];
+let scriptLogFlushTimer = null;
+const plainLogText = (text) => {
+const div = document.createElement("div");
+div.innerHTML = String(text || "");
+return (div.textContent || div.innerText || String(text || "")).slice(0, 4000);
+};
+const getScriptLogToken = () => {
+try {
+const setting = useSettingStore();
+const scriptKey = setting.config && setting.config.basicConfig && setting.config.basicConfig.token && setting.config.basicConfig.token.value || "";
+if (scriptKey) return scriptKey;
+const remembered = getRememberedLogin();
+if (remembered && remembered.token) return remembered.token;
+return "";
+} catch (_) {
+try {
+const remembered = getRememberedLogin();
+if (remembered && remembered.token) return remembered.token;
+} catch (e2) {}
+// 面板没挂载时（比如超星答题 iframe）没有 pinia，读不到设置 store；
+// 设置每次都落盘在 GM 的 "setting" 里，直接读里面的脚本密钥。
+try {
+const saved = JSON.parse(_GM_getValue("setting") || "{}");
+const savedToken = saved && saved.config && saved.config.basicConfig && saved.config.basicConfig.token && saved.config.basicConfig.token.value;
+if (savedToken) return savedToken;
+} catch (e3) {}
+return "";
+}
+};
+let scriptLogOwner = "";
+let flushingScriptLogs = false;
+const flushScriptLogs = async () => {
+const token = getScriptLogToken();
+if (flushingScriptLogs || !token || token !== scriptLogOwner || !scriptLogQueue.length) return;
+flushingScriptLogs = true;
+try {
+while (scriptLogQueue.length && token === scriptLogOwner && token === getScriptLogToken()) {
+const logs = scriptLogQueue.splice(0, 80);
+const res = await localBackendJson("https://xs.openget.cn/api/script-logs", { logs }, token).catch(() => null);
+if (!res || res.code !== 200) {
+if (token === scriptLogOwner && token === getScriptLogToken()) scriptLogQueue = logs.concat(scriptLogQueue).slice(-200);
+break;
+}
+}
+} finally {
+flushingScriptLogs = false;
+if (scriptLogQueue.length && token !== scriptLogOwner) void flushScriptLogs();
+}
+};
+const logPageUrl = (value) => {
+try {
+const url = new URL(value, location.href);
+url.username = url.password = "";
+const privateKey = /^(?:token|access_token|refresh_token|password|passwd|pwd|ticket|code|enc|openc|authorization|sessionid|script_key)$/i;
+for (const key of [...url.searchParams.keys()]) if (privateKey.test(key)) url.searchParams.delete(key);
+if (url.hash) url.hash = url.hash.replace(/([?#&])([^=&#?]+)=([^&#]*)/g, (entry, sep, key) => privateKey.test(key) ? sep + key + "=" : entry);
+return url.href;
+} catch (_) { return location.origin + location.pathname; }
+};
+const enqueueScriptLog = (logItem) => {
+const owner = getScriptLogToken();
+if (owner !== scriptLogOwner) {
+scriptLogQueue = [];
+scriptLogOwner = owner;
+}
+if (!owner) return;
+scriptLogQueue.push({
+event_type: logItem.type === "warning" ? "warning" : "log",
+level: logItem.type === "warning" ? "warning" : "info",
+message: plainLogText(logItem.text),
+page_url: logPageUrl(location.href),
+extra: {
+tabIndex: logItem.tabIndex,
+time: logItem.time,
+script_version: getScriptInfo().version,
+raw_html: String(logItem.text || "").slice(0, 1000)
+},
+timestamp: Date.now()
+});
+if (scriptLogQueue.length > 200) scriptLogQueue = scriptLogQueue.slice(-200);
+if (!scriptLogFlushTimer) scriptLogFlushTimer = setTimeout(() => {
+scriptLogFlushTimer = null;
+void flushScriptLogs();
+}, 1200);
+};
+// 一场答题一条小结。不进 scriptLogQueue：那条队列有 200 条上限、还等 1200ms debounce，
+// 交卷后页面马上跳走，小结会被普通日志挤掉。这里单独直发。
+const enqueueScriptEvent = (extra, opts = {}) => {
+const token = getScriptLogToken();
+if (!token) return Promise.resolve(false);
+const item = {
+event_type: opts.eventType || "answer_summary",
+level: "info",
+message: String(opts.message || "").slice(0, 4000),
+// 页面异常只传路径，不带 cpi/enc 这些参数；答题小结仍用完整地址
+page_url: logPageUrl(opts.pageUrl || location.href),
+extra: Object.assign({
+time: getDateTime(),
+script_version: getScriptInfo().version
+}, extra || {}),
+timestamp: Date.now()
+};
+return localBackendJson("https://xs.openget.cn/api/script-logs", { logs: [item] }, token).then(
+(res) => Boolean(res && res.code === 200)
+);
+};
+// ===== 页面结构快照 =====
+// 识别不出页面、题目类型不认识、答案拿到了点不上、图片下不下来时上报。
+// 只传结构摘要（选择器、计数、几个关键节点），绝不传整页 HTML；后端还会再钳一次。
+const PAGE_ISSUE_DEDUP = /* @__PURE__ */ new Map();
+const summarizeIssueNode = (el) => {
+if (!el || !el.tagName) return null;
+let path = "";
+try {
+const parts = [];
+let node = el;
+for (let depth = 0; node && node.nodeType === 1 && depth < 5; depth += 1) {
+let seg = String(node.tagName || "").toLowerCase();
+if (node.id) seg += "#" + node.id;
+else if (typeof node.className === "string" && node.className.trim()) {
+seg += "." + node.className.trim().split(/\s+/).slice(0, 3).join(".");
+}
+parts.unshift(seg);
+node = node.parentElement;
+}
+path = parts.join(" > ");
+} catch (_) {}
+const clean = (s, n) => String(s == null ? "" : s).replace(/\s+/g, " ").trim().slice(0, n);
+// 「返回的页面结构不清晰」时，光有 tag/class 只能猜：带上外层 HTML 片段、
+// 一层子节点摘要、以及「像选项的节点」数量，后台才能一眼看出是换了 class
+// 还是整块换成了别的容器。
+// 2026-11-23：新版单元测试页断在 readComprehensionQu 正好看不到选项结构，
+// 截断长度从 500 提到 4000（后端同步放宽），只传节点片段，仍不传整页。
+let html = "", childTags = "", optionLike = 0;
+try { html = clean(el.outerHTML, 4000); } catch (_) {}
+try {
+childTags = [...(el.children || [])].slice(0, 6).map((child) => {
+const tag = String(child.tagName || "").toLowerCase();
+const id = child.id ? "#" + child.id : "";
+const cls = !id && typeof child.className === "string" && child.className.trim()
+? "." + child.className.trim().split(/\s+/).slice(0, 2).join(".")
+: "";
+return tag + id + cls;
+}).join(" > ").slice(0, 200);
+} catch (_) {}
+try {
+optionLike = el.querySelectorAll('li, [class*="before-after"], .answerBg, .stem_answer, [onclick*="addChoice"], [role="radio"], [role="checkbox"], input[type="radio"], input[type="checkbox"], textarea, [contenteditable="true"]').length;
+} catch (_) {}
+return {
+tag: String(el.tagName || "").toLowerCase(),
+id: String(el.id || ""),
+classes: typeof el.className === "string" ? el.className : "",
+text: clean(el.innerText || el.textContent || "", 160),
+path,
+html,
+child_tags: childTags,
+option_like: optionLike
+};
+};
 const guessIssuePageType = (question) => {
 const wt = question && question.workType;
 if (wt) return wt === "zhs" ? "zhs-web" : "cx-" + wt;
@@ -2256,12 +2414,322 @@ if (/(^|\.)ulearning\.cn$/i.test(host)) return "ulearning";
 if (/(^|\.)(weiban|mcwk)\.mycourse\.cn$/i.test(host)) return "weiban";
 return "unknown";
 };
-const reportPageIssue = () => Promise.resolve(false);
-const reportImageDiagnostic = () => Promise.resolve(false);
-const collectFillDiagnostic = () => ({});
+const reportPageIssue = (payload) => {
+try {
+if (!payload || (!payload.reason_code && !payload.stage)) return Promise.resolve(false);
+const extra = Object.assign({
+page_type: "unknown",
+stage: "other",
+reason_code: "",
+selector: "",
+expected: "",
+found: {},
+nodes: [],
+page_title: String(document.title || "").slice(0, 80),
+url_path: String(location.pathname || "").slice(0, 200)
+}, payload || {});
+extra.script_version = getScriptInfo().version;
+// 「答案没匹配上选项」不是页面问题：题库/AI 回了一个页面里没有的写法，整卷会同一原因反复触发，
+// 后台「页面异常」会被刷满（2026-11-27 清掉过一批）。这类失败在答题小结和本地日志里都有记录。
+if (/^(answer_not_matched|answer_partial_match|answer_ambiguous|answer_invalid)$/.test(String(extra.reason_code || ""))) {
+return Promise.resolve(false);
+}
+extra.nodes = (Array.isArray(extra.nodes) ? extra.nodes : [])
+.slice(0, 6)
+.map((n) => (n && n.nodeType === 1 ? summarizeIssueNode(n) : n))
+.filter(Boolean);
+// 页面级结构摘要：页面改版时后台最想知道的是「这些选择器现在还剩几个」。
+// 比如 .answerBg 从 40 变 0、但 li 还有 40 个，就是换了容器而不是题目没渲染。
+// 只放计数，字符串很短，和以前一样不传页面内容。
+if (!extra.found || typeof extra.found !== "object") extra.found = {};
+try {
+const doc = document;
+const cnt = (sel) => {
+try { return doc.querySelectorAll(sel).length; } catch (_) { return 0; }
+};
+const pairs = [
+[".TiMu", cnt(".TiMu")],
+[".questionLi", cnt(".questionLi")],
+[".answerBg", cnt(".answerBg")],
+["before-after", cnt('[class*="before-after"]')],
+[".stem_answer", cnt(".stem_answer")],
+["addChoice", cnt('[onclick*="addChoice"]')],
+["li", cnt("li")],
+["input", cnt("input")],
+["textarea", cnt("textarea")],
+["iframe", cnt("iframe")],
+["role-opt", cnt('[role="radio"],[role="checkbox"]')],
+// 优学院：页面改版时这几个计数最能看出是容器没了还是选项没了
+["question-wrapper", cnt(".question-wrapper")],
+["choice-item", cnt(".choice-item")],
+["btn-submit", cnt(".btn-submit")],
+["xs-question-id", cnt("[id^='question']")]
+].filter(([, n]) => n > 0);
+if (pairs.length) extra.found.dom = pairs.map(([k, n]) => k + ":" + n).join(" ").slice(0, 200);
+const bodyCls = String((document.body && document.body.className) || "").trim();
+if (bodyCls) extra.found.body_cls = bodyCls.slice(0, 120);
+} catch (_) {}
+const sig = [extra.page_type, extra.stage, extra.reason_code, extra.selector, extra.signature || ""].join("|");
+const now = Date.now();
+if (now - (PAGE_ISSUE_DEDUP.get(sig) || 0) < 6e4) return Promise.resolve(false);
+PAGE_ISSUE_DEDUP.set(sig, now);
+if (PAGE_ISSUE_DEDUP.size > 80) {
+for (const [key, at] of PAGE_ISSUE_DEDUP) {
+if (now - at > 6e5) PAGE_ISSUE_DEDUP.delete(key);
+}
+}
+return Promise.resolve(enqueueScriptEvent(extra, { eventType: "page_snapshot", pageUrl: extra.url_path }))
+.catch(() => false);
+} catch (_) {
+return Promise.resolve(false);
+}
+};
+// 图片类失败专门留一份可分析的现场：整页 HTML、题目节点 DOM、iframe 内容、
+// 以及页面题目接口的原始返回。只在图片下载失败时发，不参与正常答题。
+const clipDiagText = (value, limit) => String(value == null ? "" : value).slice(0, limit);
+const collectImageDiagnosticPayload = (question, reason, info) => {
+const infoObj = info || {};
+const doc = document;
+let pageHtml = "";
+try { pageHtml = doc.documentElement ? doc.documentElement.outerHTML : ""; } catch (_) {}
+let questionDom = "";
+try { questionDom = (question && question.element && question.element.outerHTML) || ""; } catch (_) {}
+const iframeHtml = [];
+try {
+Array.from(doc.querySelectorAll("iframe")).forEach((frame) => {
+if (iframeHtml.length >= 3) return;
+try {
+const idoc = frame.contentDocument;
+if (!idoc || !idoc.documentElement) return;
+iframeHtml.push({
+src: clipDiagText(frame.getAttribute("src") || frame.src || "", 300),
+html: clipDiagText(idoc.documentElement.outerHTML, 50000)
+});
+} catch (_) {}
+});
+} catch (_) {}
+const capture = [];
+try {
+const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
+const readSamples = (win) => {
+try { return win.__xsExamApiSamples || win.__xsQuestionApiSamples || []; } catch (_) { return []; }
+};
+let raw = readSamples(pageWin).slice();
+try {
+for (let fi = 0; fi < pageWin.frames.length; fi += 1) {
+raw = raw.concat(readSamples(pageWin.frames[fi]));
+}
+} catch (_) {}
+const seenUrls = new Set();
+raw = raw.filter((row) => {
+const url = String((row && row.url) || "");
+if (!url || seenUrls.has(url)) return false;
+seenUrls.add(url);
+return true;
+});
+raw.slice(-5).forEach((item) => {
+const body = clipDiagText(item && (item.body || item.sample), 8000);
+if (!body) return;
+capture.push({
+url: clipDiagText(item.url || "", 200),
+method: clipDiagText(item.method || "", 8),
+req: clipDiagText(item.req || "", 2000),
+sample: body,
+schema: ""
+});
+});
+} catch (_) {}
+const domCount = (sel) => {
+try { return doc.querySelectorAll(sel).length; } catch (_) { return 0; }
+};
+return {
+page_type: guessIssuePageType(question),
+stage: /empty_question/.test(String(reason || "")) ? "parse" : "image",
+reason_code: reason || "image_download_failed",
+selector: "题干/选项图片",
+expected: "题目图片能正常下载并交给模型",
+found: {
+images: Number(infoObj.images || 0),
+downloaded: Number(infoObj.downloaded || 0),
+text_len: Number(infoObj.text_len || 0),
+source: clipDiagText(infoObj.source || "", 40),
+dom: "li:" + domCount("li") + " img:" + domCount("img") + " iframe:" + domCount("iframe"),
+body_cls: clipDiagText((doc.body && doc.body.className) || "", 120),
+image_sources: clipDiagText((infoObj.image_sources || []).join(" | "), 1200),
+http_status: clipDiagText(infoObj.http_status || "", 1200),
+error: clipDiagText(infoObj.error || "", 300)
+},
+nodes: question && question.element ? [question.element] : [],
+page_html: clipDiagText(pageHtml, 120000),
+question_dom: clipDiagText(questionDom, 30000),
+iframe_html: iframeHtml,
+capture
+};
+};
+const reportImageDiagnostic = (question, reason, info) => {
+try {
+return reportPageIssue(collectImageDiagnosticPayload(question, reason, info));
+} catch (_) {
+return Promise.resolve(false);
+}
+};
+// 填题失败现场：整页 HTML、题目 DOM、iframe、题目接口原文、控件与选项状态全部带回去。
+// 只在上报填题失败时调用，正常答题不做额外采集。
+const collectFillDiagnostic = (question) => {
+try {
+const doc = document;
+const el = question && question.element;
+const safePageUrl = clipDiagText(logPageUrl(location.href), 600);
+let pageHtml = "";
+try { pageHtml = clipDiagText(doc.documentElement && doc.documentElement.outerHTML, 300000); } catch (_) {}
+let questionDom = "";
+try { questionDom = clipDiagText(el && el.outerHTML, 60000); } catch (_) {}
+const iframeHtml = [];
+try {
+Array.from(doc.querySelectorAll("iframe")).forEach((frame) => {
+if (iframeHtml.length >= 3) return;
+try {
+const idoc = frame.contentDocument;
+if (!idoc || !idoc.documentElement) return;
+iframeHtml.push({
+src: clipDiagText(frame.getAttribute("src") || frame.src || "", 300),
+html: clipDiagText(idoc.documentElement.outerHTML, 100000)
+});
+} catch (_) {}
+});
+} catch (_) {}
+const readSamples = (win) => {
+const out = [];
+try { if (Array.isArray(win.__xsExamApiSamples)) out.push(...win.__xsExamApiSamples); } catch (_) {}
+try { if (Array.isArray(win.__xsQuestionApiSamples)) out.push(...win.__xsQuestionApiSamples); } catch (_) {}
+return out;
+};
+const apiSamples = [];
+try {
+const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
+let raw = readSamples(pageWin);
+try {
+for (let fi = 0; fi < pageWin.frames.length; fi += 1) raw = raw.concat(readSamples(pageWin.frames[fi]));
+} catch (_) {}
+const seen = new Set();
+raw = raw.filter((row) => {
+const url = String((row && row.url) || "");
+if (!url || seen.has(url)) return false;
+seen.add(url);
+return true;
+});
+raw.slice(-5).forEach((item) => {
+const body = clipDiagText(item && (item.body || item.sample), 120000);
+if (!body) return;
+apiSamples.push({
+url: clipDiagText(item.url || "", 300),
+method: clipDiagText(item.method || "", 8),
+req: clipDiagText(item.req || "", 4000),
+sample: body,
+schema: clipDiagText(item.schema || "", 5000)
+});
+});
+} catch (_) {}
+const controlRows = [];
+const optionRows = [];
+try {
+const root = el || doc;
+Array.from(root.querySelectorAll('input, textarea, select, [contenteditable="true"]')).slice(0, 60).forEach((node, index) => {
+let cs = {};
+try { cs = node.ownerDocument.defaultView.getComputedStyle(node); } catch (_) {}
+let rect = "";
+try {
+const r = node.getBoundingClientRect();
+rect = [r.x | 0, r.y | 0, r.width | 0, r.height | 0].join(",");
+} catch (_) {}
+controlRows.push({
+index,
+tag: String(node.tagName || "").toLowerCase(),
+type: String(node.type || ""),
+name: String(node.name || ""),
+id: String(node.id || ""),
+class: typeof node.className === "string" ? node.className : "",
+value: clipDiagText(node.value, 300),
+checked: !!node.checked,
+disabled: !!node.disabled,
+readOnly: !!node.readOnly,
+display: String(cs.display || ""),
+visibility: String(cs.visibility || ""),
+rect,
+html: clipDiagText(node.outerHTML, 2000)
+});
+});
+} catch (_) {}
+try {
+const seenOpt = new Set();
+const addOpt = (node) => {
+if (!node || node.nodeType !== 1 || optionRows.length >= 60 || seenOpt.has(node)) return;
+seenOpt.add(node);
+optionRows.push({
+index: optionRows.length,
+tag: String(node.tagName || "").toLowerCase(),
+class: typeof node.className === "string" ? node.className : "",
+text: clipDiagText(node.innerText || node.textContent || "", 200),
+role: String((node.getAttribute && node.getAttribute("role")) || ""),
+onclick: clipDiagText((node.getAttribute && node.getAttribute("onclick")) || "", 300),
+aria_checked: String((node.getAttribute && node.getAttribute("aria-checked")) || ""),
+html: clipDiagText(node.outerHTML, 2000)
+});
+};
+Object.values((question && question.options) || {}).forEach(addOpt);
+const root = el || doc;
+Array.from(root.querySelectorAll('li, [class*="option"], [class*="choice"], [role="radio"], [role="checkbox"], label')).forEach(addOpt);
+} catch (_) {}
+const counts = (sel) => {
+try { return doc.querySelectorAll(sel).length; } catch (_) { return 0; }
+};
+return {
+page_html: pageHtml,
+question_dom: questionDom,
+iframe_html: iframeHtml,
+capture: apiSamples,
+url_path: safePageUrl,
+page_title: clipDiagText(doc.title || "", 200),
+fill_diagnostic: {
+generated_at: new Date().toISOString(),
+page_url: safePageUrl,
+page_title: clipDiagText(doc.title || "", 200),
+ready_state: String(doc.readyState || ""),
+viewport: window.innerWidth + "x" + window.innerHeight,
+user_agent: clipDiagText(navigator.userAgent || "", 400),
+question: {
+type: String((question && question.type) || ""),
+title: clipDiagText(question && question.title, 1000),
+options_text: clipDiagText(((question && question.optionsText) || []).join(" | "), 4000),
+answer: clipDiagText(((question && question.answer && question.answer.answer) || []).join(" | "), 1000),
+answer_code: Number((question && question.answer && question.answer.code) || 0),
+answer_msg: clipDiagText(question && question.answer && question.answer.msg, 500),
+fill_reason: String((question && question.__xsFillReason) || ""),
+html: questionDom
+},
+controls: controlRows,
+options: optionRows,
+dom_counts: {
+li: counts("li"),
+input: counts("input"),
+textarea: counts("textarea"),
+iframe: counts("iframe"),
+option_role: counts('[role="radio"],[role="checkbox"]'),
+add_choice: counts('[onclick*="addChoice"]'),
+answer_bg: counts(".answerBg")
+},
+api_samples: apiSamples,
+iframes: iframeHtml
+}
+};
+} catch (_) {
+return {};
+}
+};
 // 答题逻辑分散在不同的闭包里，用全局桥接，调用点只写一行，拿不到也不报错
 try {
 window.__XSReportPageIssue = reportPageIssue;
+window.__XSSummarizeIssueNode = summarizeIssueNode;
 window.__XSGuessIssuePageType = guessIssuePageType;
 } catch (_) {}
 // 「一卷一报」：本场共几题、几题真填上了、答案分别来自题库/缓存/模型、哪几题没填上。
@@ -2299,7 +2767,88 @@ answer_incomplete: "答案比空少，部分空没填",
 blank_partial: "部分空未填上"
 };
 const describeFillReason = (reason) => XS_FILL_REASON_TEXT[String(reason || "")] || "";
-const reportAnswerSummary = () => Promise.resolve(false);
+const normalizeAnswerSummaryText = (value = "") => String(value).replace(/\s+/g, " ").trim();
+const normalizeAnswerSummaryOptions = (options = []) => [...Array.isArray(options) ? options : []].map((item) => normalizeAnswerSummaryText(item)).filter(Boolean).sort();
+const createAnswerSummaryCacheKey = (question) => JSON.stringify({
+title: normalizeAnswerSummaryText(question == null ? void 0 : question.title),
+type: normalizeAnswerSummaryText(question == null ? void 0 : question.type),
+optionsText: normalizeAnswerSummaryOptions(question == null ? void 0 : question.optionsText)
+});
+const buildAnswerSummary = async (platform, questions) => {
+const list = Array.isArray(questions) ? questions : [];
+let filled = 0;
+let skippedQuota = 0;
+const src = { bank: 0, cache: 0, ai: 0, unknown: 0 };
+// 填上的题是靠什么确认的：state=读到选中标记、icon=只看到图标变化、skipped=本来就已选中
+const verified = { state: 0, icon: 0, skipped: 0, unknown: 0 };
+const unanswered = [];
+for (const question of list) {
+const ans = question && question.answer || {};
+// code 1=题库直答、2=模型答，两者都代表填充后回读确认过；填不上时上面已改成 0
+if (panelFilled(ans)) {
+filled += 1;
+if (ans.src === "bank" || ans.src === "cache" || ans.src === "ai") src[ans.src] += 1;
+else src.unknown += 1;
+String(question && question.__xsVerifiedBy || "").split(",").forEach((mode) => {
+if (Object.prototype.hasOwnProperty.call(verified, mode)) verified[mode] += 1;
+});
+continue;
+}
+// 余额不足：整题不进 total / unanswered
+if (isQuotaFailReason(ans.msg) || Number(ans.code) === 402) {
+skippedQuota += 1;
+continue;
+}
+// code -1 = 该题型脚本还不支持：压根没去点，但它确实没填上。
+// 留在卡点清单里，后台才拼得平「没填上」的数；否则填充率掉了一块却查不到原因。
+// 指纹要逐题 await 一次 sha256：一场 200 题全卡住的整卷，不设上限就是答完再排 200 次哈希，
+// 而后台只吃前 40 条，到量就停——total/filled 另有算法，不受这里影响。
+if (unanswered.length >= ANSWER_SUMMARY_LIMIT) continue;
+unanswered.push({
+type: String(question && question.type || "").slice(0, 20),
+// code 是排查用的原始状态：0=拿到了但点不上，-1004=题库没答案，其它=后端报错码
+code: Number(ans.code) || 0,
+// -1004 既可能是「题库没收录」也可能是「额度用尽/超时」，只有 msg 分得开
+reason: String(ans.msg || describeFillReason(question && question.__xsFillReason) || (Number(ans.code) === 0 ? "答案拿到了但没点上去" : `code:${Number(ans.code) || 0}`)).slice(0, 80),
+// 题干前 60 字：后台看到「这道题卡了 37 次」得能认出是哪道题，纯 hash 没人查得动
+title: String(question && question.title || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 60),
+// 客户端指纹，仅用于「同一道题反复点不上」的归类；与后端 bank_call_logs.question_hash
+// 不是同一算法，不能拿来 join
+hash: await sha256Text(createAnswerSummaryCacheKey(question)).catch(() => "")
+});
+}
+const total = list.length - skippedQuota;
+let threshold = 0;
+try {
+threshold = Number(useSettingStore().config.basicConfig.accuracy.value) || 0;
+} catch (_) {
+}
+return {
+platform: String(platform || "unknown").slice(0, 20),
+total,
+filled,
+unfilled: Math.max(0, total - filled),
+src,
+verified,
+unanswered,
+accuracy: Number((filled / Math.max(total, 1) * 100).toFixed(1)),
+threshold,
+score: null
+};
+};
+// 不 await：答题刚结束就可能自动交卷，为一行日志把交卷卡住不值当。
+const reportAnswerSummary = (platform, questions) => {
+return buildAnswerSummary(platform, questions).then((summary) => {
+// 整场都是余额不足时 total=0，不写库
+if (!summary.total) return false;
+return enqueueScriptEvent(summary, {
+message: `[答题小结] ${summary.platform} 共${summary.total}题 填上${summary.filled}题`
+});
+}).catch((error) => {
+console.warn("answer summary report failed", error);
+return false;
+});
+};
 const formatDateTime = (dt) => {
 dt.getFullYear();
 dt.getMonth() + 1;
@@ -2331,6 +2880,7 @@ type,
 tabIndex
 };
 this.logList.push(logItem);
+enqueueScriptLog(logItem);
 }
 }
 });
@@ -48128,7 +48678,344 @@ try { for (const video of doc.querySelectorAll("video")) apply(video); } catch (
 return { setEnabled, dispose: () => setEnabled(false) };
 };
 
-// 不采集未支持页面的网络请求或 DOM 快照。
+// ===== 未支持平台的作业数据回传（2026-11-21，2026-12-18 恢复精简版）=====
+// 在作业/考试页只读记录题目接口返回的 JSON 与页面作答区结构，随「未支持平台」异常回传后台，
+// 方便照着真实结构做适配。只读：不改请求、不改响应；不采集保存/交卷类接口；敏感字段脱敏。
+(function installUnsupportedPageCapture() {
+try {
+const host = location.hostname || "";
+const plat = findPlatformConfig(host);
+// 只对「只做视频助手」的平台启用；已支持答题的平台不抓。
+// 2026-11-23：以前只看 watchSite，国开（watchSite + showAi）也被算进来，
+// 用户正常答 50 道题的同时还在刷「未支持平台」异常（yxlnzjbs 13 条）。
+// 2026-11-24：景德镇 o-learn、学堂在线已支持答题，但 showAi=false + watchSite=true，
+// 作业页会被当成未支持平台反复回传（闲云野鹤 6.1.10 两条），这里按平台 key 排掉。
+// 2026-12-03：安全微伴的视频助手在做了，考试页暂时按已知结构适配，不再回传未支持样本。
+// 2026-12-09：网梯（webtrn）已是支持平台，学习页视频/文档都走助手；它的视频页、
+// 目录页仍被当成「未支持平台」反复回传（6.3.0 两天 26 条），这里按平台 key 排掉。
+if (!plat || !plat.watchSite || plat.showAi || plat.key === "jdz" || plat.key === "xtzx" || plat.key === "uschool" || plat.key === "weiban" || plat.key === "webtrn") return;
+const path = String(location.pathname || "") + String(location.hash || "") + String(location.search || "");
+// 智慧职教 MOOC 学院（mooc.icve.com.cn / icve-mooc.icve.com.cn）的课程页路径
+// 不一定带 homework/exam 字样，先按域名放开，是否真的回传仍由「有题目接口 +
+// 页面有答题控件」把关，普通视频页不会产生记录
+const isIcveMoocHost = plat.key === "icve" && /(^|\.)mooc\.icve\.com\.cn$|^icve-mooc\.icve\.com\.cn$/i.test(host);
+// 只在作业/考试/测验页面抓，普通课程播放页不抓
+if (!isIcveMoocHost && !/(homework|exam|test|quiz|paper|exercise|\/do\/|\/work)/i.test(path)) return;
+// 已经支持自动答题的页面不再回传「未支持平台」：智慧职教作业/考试页（ai 版和
+// MOOC 学院同一套 examination-paper 结构，URL 和 DOM 双保险）、云班课测验页
+if (plat.key === "icve" && (/(preview|review)-exam/i.test(path)
+|| /\/spocjobTest/i.test(path)
+|| /\/coursePreview\/(jobTest|keepTest)/i.test(path)
+|| document.querySelector(".examination-paper .content-item, .subjectDet"))) return;
+if (plat.key === "mskt" && /\/act\//i.test(path)) return;
+// 雨课堂新版作业浮层（6.1.23 起支持自动填题）已经能自动作答，不再当未支持平台回传；
+// 6.1.23 上线后仍收到 6 条 iframe-exercise 上报，就是这里没排掉。
+// AI 工作台自测题（problem-common 明文结构）本次起也支持自动填题，一并排掉
+if (plat.key === "ykt" && (/iframe-exercise/i.test(path) || /ai-workspace|self-test/i.test(path)
+|| document.querySelector(".container-problem, .subject-item, body.iframe-homework-overlay-managed, .problem-common__main"))) return;
+const pageWin = (typeof unsafeWindow !== "undefined" && unsafeWindow) || window;
+if (pageWin.__xsPageCaptureInstalled) return;
+pageWin.__xsPageCaptureInstalled = 1;
+
+const MAX_RECORDS = 10;
+// 整卷 JSON 常上万字符：8000 只够看到前一两题，18 题的作业后半截的题型/字段全丢。
+// 后端单条样本允许 12 万字符，这里放到 2 万，够看到多题型结构，又不会让回传体积失控。
+const MAX_SAMPLE = 20000;
+const records = [];
+const seenUrls = new Set();
+const TOPIC_RE = /(question|subject|exercise|homework|paper|answer|item|题目|试题|作业|选项)/i;
+// 接口里可能夹登录态/学号/手机号：回传前先抹掉，只留题目结构
+const sensitiveRe = /("(?:token|access_token|refresh_token|password|passwd|pwd|phone|mobile|email|idcard|id_card|studentNo|student_no|cookie|sessionId|session_id|jsessionid|authorization|script_key|scriptKey|ticket|openid|unionid|userCode|user_code)"\s*:\s*")[^"]*"/gi;
+const sensitiveQueryRe = /([?&](?:token|access[_-]?token|refresh[_-]?token|password|passwd|pwd|ticket|code|enc|openc|authorization|session[_-]?id|sessionid|jsessionid|script[_-]?key|cookie|sid|sign|signature)=)[^&#]*/gi;
+const clean = (text) => String(text).replace(sensitiveRe, "$1***").replace(sensitiveQueryRe, "$1***");
+// 采集到的接口地址也要去掉登录态参数，只保留路径和业务参数
+const cleanUrl = (url) => String(url || "").replace(sensitiveQueryRe, "$1***").slice(0, 240);
+
+// 整卷 JSON 常有上万字符，原始样本截 3000 只能看到前两题。
+// 结构提纲把字段名、类型、数组长度抽出来，整卷字段都能覆盖到而体积很小。
+const jsonOutline = (text) => {
+try {
+const data = JSON.parse(text);
+const out = [];
+const walk = (node, depth, path) => {
+if (out.length >= 80 || depth > 6) return;
+if (node === null || typeof node !== "object") {
+out.push(path + "=" + String(node).slice(0, 60));
+return;
+}
+if (Array.isArray(node)) {
+out.push(path + "[" + node.length + "]");
+if (node.length) {
+// 整卷题型混合（选择、填空、判断字段不一样）：合并前 3 题的字段，别只看第一题
+const objs = node.slice(0, 3).filter((x) => x && typeof x === "object" && !Array.isArray(x));
+if (objs.length > 1) {
+const merged = [];
+objs.forEach((o) => Object.keys(o).forEach((k) => { if (merged.indexOf(k) < 0) merged.push(k); }));
+out.push(path + "[*]{" + merged.slice(0, 24).join(",") + "}");
+merged.slice(0, 10).forEach((k) => walk(objs[0][k], depth + 1, path + "[*]." + k));
+} else {
+walk(node[0], depth + 1, path + "[0]");
+}
+}
+return;
+}
+const keys = Object.keys(node);
+out.push(path + "{" + keys.slice(0, 24).join(",") + "}");
+keys.slice(0, 10).forEach((k) => walk(node[k], depth + 1, path + "." + k));
+};
+walk(data, 0, "$");
+return out.join("\n").slice(0, 5000);
+} catch (_) {
+return "";
+}
+};
+
+// 请求体以前只认字符串：axios 用 FormData 提交时 req 是空的，保存/交卷参数就抓不到。
+// 这里把表单对象、URLSearchParams、普通对象也转成文本，文件只记文件名和大小。
+const reqBodyText = (body) => {
+try {
+if (body == null) return "";
+if (typeof body === "string") return body;
+const tag = Object.prototype.toString.call(body);
+if (tag === "[object URLSearchParams]") return body.toString();
+if (tag === "[object FormData]") {
+const out = [];
+try {
+body.forEach((value, key) => {
+const isFile = value && typeof value === "object" && (value.name || value.size);
+out.push(key + "=" + (isFile
+? "[文件 " + String(value.name || "blob") + " " + String(value.size || 0) + "B]"
+: String(value)));
+});
+} catch (_) {
+}
+return out.join("&");
+}
+if (tag === "[object Object]") {
+const json = JSON.stringify(body);
+return typeof json === "string" ? json : "";
+}
+} catch (_) {
+}
+return "";
+};
+const record = (url, body, method, reqBody) => {
+if (records.length >= MAX_RECORDS) return;
+const text = String(body || "");
+if (text.length < 40) return;
+const u = cleanUrl(url);
+// 只抓读题接口；保存/交卷类接口不采集
+if (/(submit|save|commit|handin|hand-in|交卷|交题)/i.test(u)) return;
+// 雨课堂 AI 工作台的讨论区/帖子页不是作业页，接口里的课程信息也不含题目，
+// 不进样本采集（2026-12-08 讨论区页面 36 条无效回传）。
+if (/ai-workspace\/[^/]+\/forum\//i.test(u)) return;
+if (!TOPIC_RE.test(u + text.slice(0, 800))) return;
+// 2026-11-23：只看关键词会把「课程学习权限」这类接口也收进来（正文里带
+// hasEndHomework 就命中了 homework），回传的数据完全没法用来适配。
+// 要求响应体里真的出现题目类字段（options/question/stem/choices…），
+// 抓到的样本才对「照着写解析」有用。
+// 视频学习项、学习时长、考试列表这类接口里没有题目字段：以前用 "type"/"content"
+// 泛匹配，webtrn 的 queryLearningItem（"type":"video"）被当成作业数据回传
+// （2026-12-07 haha01 一天 25 条）。排掉视频/进度/考试列表接口，并收紧到真正的题目字段。
+// 中国大学 MOOC 的 AI 学习助手聊天记录带 "answer" 字段但不是题目（2026-12-07 Dynamic 样本），也排掉
+if (/queryLearningItem|learningTime|saveVideoLearn|videoLearn|playRecord|studyRecord|getExamList|getImageSettingInfo|SettingInfo|moocAiChat|AiChatAndChatRecordList|getAiChat/i.test(u)) return;
+const questionBodyRe = /(?:^|[{,]\s*)"(?:options?|optionList|option_list|questionContent|questionTitle|subjects?|stem|choices?)"\s*:/i;
+// "questions" 必须是数组/对象才算题目数据：雨课堂课程信息里
+// settings.questions 只是一个布尔开关（true），旧正则会把整段课程信息当题目回传，
+// 讨论区页面刷出几十条「未支持平台已回传题目数据」（2026-12-08 lv/haha01 36 条）。
+const questionListRe = /(?:^|[{,]\s*)"questions?"\s*:\s*[\[{]/i;
+if (!questionBodyRe.test(text.slice(0, 4000)) && !questionListRe.test(text.slice(0, 4000))) return;
+// 配置类响应（用户协议、隐私政策、课程权限）不是题目：mooc/mskt 这类平台常在
+// 非答题页误触发（2026-11-25~28 上报里抓到过 eula 和 getLearnModeRightsDto）
+if (/(AGREEMENT|eula|privacy|用户协议|隐私政策)/i.test(text.slice(0, 2000))) return;
+// 只做视频助手的平台再要求页面真的有作答控件，避免把课程播放页的接口当作业数据
+if ((plat.key === "mooc" || plat.key === "mskt" || plat.key === "uschool")
+&& document.querySelectorAll('input:not([type="hidden"]), textarea, [contenteditable="true"]').length < 3) return;
+const key = u.split("?")[0];
+if (seenUrls.has(key)) return;
+seenUrls.add(key);
+// method/req 也要带回：适配时要照着原来的请求方式和参数取整卷、翻页
+records.push({
+url: u,
+method: String(method || "GET").toUpperCase().slice(0, 8),
+req: clean(reqBodyText(reqBody)).slice(0, 2000),
+sample: clean(text).slice(0, MAX_SAMPLE),
+schema: jsonOutline(text),
+});
+};
+const origFetch = pageWin.fetch;
+if (typeof origFetch === "function") {
+pageWin.fetch = function (...args) {
+const first = args[0];
+const init = args[1] || {};
+const reqUrl = typeof first === "string" ? first : (first && first.url) || "";
+const reqMethod = (first && first.method) || init.method || "GET";
+const reqBody = reqBodyText(init.body);
+const p = origFetch.apply(this, args);
+try {
+p.then((res) => {
+try {
+const ct = (res && res.headers && res.headers.get && res.headers.get("content-type")) || "";
+if (ct && !/json|text|javascript/i.test(ct)) return;
+res.clone().text().then((t) => {
+record(reqUrl, t, reqMethod, reqBody);
+}).catch(() => {});
+} catch (_) {}
+}).catch(() => {});
+} catch (_) {}
+return p;
+};
+}
+
+const XHR = pageWin.XMLHttpRequest;
+if (XHR && XHR.prototype) {
+const origOpen = XHR.prototype.open;
+const origSend = XHR.prototype.send;
+XHR.prototype.open = function (method, url) {
+this.__xsCaptureUrl = url;
+this.__xsCaptureMethod = method;
+return origOpen.apply(this, arguments);
+};
+XHR.prototype.send = function (body) {
+try {
+const reqBody = reqBodyText(body);
+this.addEventListener("load", () => {
+try {
+if (this.responseType && this.responseType !== "text") return;
+record(this.__xsCaptureUrl, this.responseText, this.__xsCaptureMethod, reqBody);
+} catch (_) {}
+});
+} catch (_) {}
+return origSend.apply(this, arguments);
+};
+}
+
+window.__XSGetPageCapture = () => records.slice();
+// 接口只解决「读题」，填答案还得看页面控件长什么样。
+// 整块 outerHTML 截 1200 字符只会看到开头（表头、导航），平台用 hash 类名时
+// 连容器都选不中；改成「结构骨架 + 关键区域局部样本」：
+//   骨架：每层 tag#id.class，标注控件数和文字长度，能看全答题区的层级
+//   题干/选项/输入/提交：各取一小段外层 HTML，确定具体的填写和点击方式
+const pageStructure = () => {
+try {
+const squash = (s, n) => String(s || "").replace(/\s+/g, " ").replace(/>\s+</g, "><").slice(0, n || 800);
+const ctrlSel = 'input:not([type="hidden"]), textarea, [contenteditable="true"]';
+let best = null;
+let bestCount = 0;
+document.querySelectorAll('form, [class*="question"], [class*="exam"], [class*="homework"], [class*="paper"], [class*="paper"], main, section').forEach((el) => {
+if (!el.querySelectorAll) return;
+const n = el.querySelectorAll(ctrlSel).length;
+if (n > bestCount) { bestCount = n; best = el; }
+});
+if (!best) best = document.body;
+if (!best) return null;
+
+// 结构骨架：跳过脚本/样式/图标，只走有控件或文字的分支，避免导航页脚占满配额
+const skeleton = (() => {
+const lines = [];
+const walk = (el, depth) => {
+if (!el || lines.length >= 120 || depth > 8) return;
+const tag = String(el.tagName || "").toLowerCase();
+if (!tag || ["script", "style", "svg", "noscript", "link", "meta"].indexOf(tag) >= 0) return;
+const id = el.id ? "#" + el.id : "";
+const cls = typeof el.className === "string" ? el.className.trim().split(/\s+/).filter(Boolean).slice(0, 4).join(".") : "";
+const textLen = String(el.textContent || "").replace(/\s+/g, "").length;
+const ctrl = el.querySelectorAll ? el.querySelectorAll("input, textarea, [contenteditable=\"true\"]").length : 0;
+if (depth > 0 && !textLen && !ctrl) return;
+lines.push("  ".repeat(depth) + tag + id + (cls ? "." + cls : "") + (ctrl ? " [控件" + ctrl + "]" : "") + (textLen ? " (字" + textLen + ")" : ""));
+Array.from(el.children || []).slice(0, 20).forEach((child) => {
+if (lines.length >= 120) return;
+walk(child, depth + 1);
+});
+};
+walk(best, 0);
+return lines.join("\n").slice(0, 4000);
+})();
+
+// 题干：答题区里文字最多的一块（通常就是题面）
+const stem = (() => {
+let pick = null;
+let bestLen = 0;
+Array.from(best.querySelectorAll("div, p, span, h1, h2, h3, h4")).slice(0, 300).forEach((el) => {
+const len = String(el.textContent || "").replace(/\s+/g, "").length;
+if (len > bestLen && len < 2000) { bestLen = len; pick = el; }
+});
+return pick ? squash(pick.outerHTML, 800) : "";
+})();
+
+// 选项：答题区里第一个选项节点（label / li / 带 option·choice 类名）
+const optionEl = best.querySelector('label, li, [role="radio"], [role="checkbox"], [class*="option"], [class*="choice"]');
+const optionsBox = optionEl && optionEl.parentElement ? optionEl.parentElement : null;
+
+// 输入控件：第一个可见输入框的外层结构
+const inputEl = best.querySelector(ctrlSel);
+
+// 提交按钮：文字含「提交/交卷/保存」
+let submitEl = null;
+Array.from(document.querySelectorAll("button, a, input[type=submit]")).slice(0, 200).some((el) => {
+const t = String(el.textContent || el.value || "").replace(/\s+/g, "");
+if (/提交|交卷|保存|submit|save/i.test(t)) { submitEl = el; return true; }
+return false;
+});
+
+return {
+controls: bestCount,
+container: best ? squash(best.outerHTML, 1200) : "",
+skeleton: skeleton,
+stem: stem,
+option: optionEl ? squash(optionEl.outerHTML, 800) : "",
+option_list: optionsBox ? squash(optionsBox.outerHTML, 1000) : "",
+input: inputEl ? squash(inputEl.outerHTML, 500) : "",
+submit: submitEl ? squash(submitEl.outerHTML, 500) : "",
+};
+} catch (_) {
+return null;
+}
+};
+// 页面上有答题控件、又真抓到了题目接口数据：主动回传。
+// 这类平台没有答题流程可等，只能页面稳定后自己报；题目可能分页/懒加载，
+// 抓到新接口就再报一次（后台 60 秒内同签名会去重，不会刷屏）。
+let reportedCount = 0;
+let captureNoticeShown = false;
+const reportCapture = () => {
+try {
+if (!records.length || records.length <= reportedCount) return;
+const controls = document.querySelectorAll('input:not([type="hidden"]), textarea, [contenteditable="true"]').length;
+if (controls < 3) return;
+reportedCount = records.length;
+const dom = pageStructure();
+window.__XSReportPageIssue && window.__XSReportPageIssue({
+page_type: plat.key || "unknown",
+stage: "capture",
+reason_code: "unsupported_platform_capture",
+selector: "题目接口返回",
+expected: "未支持平台的作业数据结构（用于后续适配）",
+found: { records: records.length, controls, platform: plat.key },
+capture: records,
+dom_sample: dom,
+nodes: []
+});
+// 雨课堂已经能自动作答（只差交卷接口），再提示「未适配、去申请」会误导用户；
+// 数据照常回传，只是不再显示这条引导
+if (!captureNoticeShown && plat.key !== "ykt") {
+captureNoticeShown = true;
+const siteUrl = location.origin + location.pathname;
+const adaptUrl = "https://xs.openget.cn/user?section=adapt&adapt_site_name=" +
+encodeURIComponent(plat.name || plat.key || location.hostname) +
+"&adapt_site_url=" + encodeURIComponent(siteUrl);
+useLogStore().insertLog(
+"检测到「" + (plat.name || plat.key || location.hostname) + "」的作业页，脚本暂未适配。" +
+'<a href="' + adaptUrl + '" target="_blank" style="color:var(--t-primary);text-decoration:underline">点这里申请适配</a>'
+);
+}
+} catch (_) {}
+};
+setTimeout(reportCapture, 8000);
+setTimeout(reportCapture, 20000);
+setTimeout(reportCapture, 45000);
+setTimeout(reportCapture, 90000);
+} catch (_) {}
+})();
 
 // 面板内容兜底：某个页签渲染出错时显示原因，不再整块空白
 const PanelBoundary = {
