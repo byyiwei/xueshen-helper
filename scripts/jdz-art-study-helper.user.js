@@ -1278,7 +1278,11 @@
                             <input type="checkbox" id="olvh-mute-playback" aria-describedby="olvh-mute-playback-help" ${store.mutePlayback ? 'checked' : ''} ${supportsPlaybackMute() ? '' : 'disabled'}>
                         </label>
                         <div class="olvh-task-desc" id="olvh-mute-playback-help">只在你播放时静音，不会自动播放或切章；仅支持当前页面可访问的原生视频，不操作内嵌播放器。</div>
-                        <div class="olvh-hint">播放、音量与倍速请使用页面原播放器。脚本不会交卷，请自行检查后在原页面手动交卷。</div>
+                        <div class="olvh-hint">播放、音量与倍速请使用页面原播放器。</div>
+                    </div>
+                    <div class="olvh-section">
+                        <div class="olvh-title-row">自动提交 / 自动交卷</div>
+                        <div class="olvh-hint">已停用，请在原页面核对答案后手动提交或交卷。</div>
                     </div>
                 </div>
             </div>

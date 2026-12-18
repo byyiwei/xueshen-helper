@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.3.6
+// @version      6.3.7
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,11 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.7 (2026-12-18)
+// @changelog    1. 修复悬浮面板拖到课程页面 iframe 区域松手后卡住、无法移动的问题
+// @changelog    2. 修复拖动卡住或页面拦截键盘按键时，登录用户名/密码等输入框无法点击和输入的问题
+// @changelog    3. 修复拖动迷你悬浮球后误触发展开，以及固定位置异常、窗口最小化时位置写死的问题
+// @changelog    4. 恢复自动提交/自动交卷设置开关：勾选后按原有逻辑自动提交/交卷，旧配置不再强制关闭，一键关闭可按原样恢复
 // @changelog    v6.3.6 (2026-12-18)
 // @changelog    1. 新增呼伦贝尔市专业技术人员继续教育（hlbe.chinahrt.cn / chinahrt.cn）：视频自动静音播放、按设置倍速（最高 4 倍）、播完自动切章并跳过已完成，自动处理学习确认弹窗；考试自动填答案，默认只填不交卷
 // @changelog    2. 新增四川干部网络学院（web.scgb.gov.cn）：课程页视频固定 1 倍速按真实时长记学时、自动确认续播弹窗、学习行为异常弹窗提示、学时不足自动重播补足；手机端 H5 考试自动填答案，默认只填不交卷
@@ -1988,8 +1993,7 @@
   let loginGeneration = 0;
   let lastSettingSnapshot = null;
   const retiredPanelFields = new Set([
-    "basicConfig.forceClipboard", "basicConfig.autoSubmit", "examConfig.autoSubmit",
-    "basicConfig.moocAutoSubmit", "basicConfig.uschoolAutoSubmit", "basicConfig.ulAutoSubmit", "basicConfig.yktAutoSubmit"
+    "basicConfig.forceClipboard"
   ]);
   const startSettingSnapshot = (setting) => {
     for (const path of retiredPanelFields) {
@@ -3803,6 +3807,7 @@
         const fieldOf = (sectionName, name) => {
           if (!settingAllowedForPanel(sectionName, name)) return null;
           if (retiredPanelFields.has(sectionName + "." + name) || (sectionName === "examConfig" && !examAllowed)) return null;
+          if (!platformKey && sectionName === "examConfig" && name === "autoSubmit") return null;
           const field = setting.config[sectionName] && setting.config[sectionName][name];
           if (!field || typeof field !== "object" || name === "token") return null;
           if (Array.isArray(field.platforms) && !field.platforms.includes(platformKey)) return null;
@@ -4044,14 +4049,6 @@
         ["basicConfig", "ulAutoSubmit"],
         ["basicConfig", "yktAutoSubmit"]
       ];
-      const AUTO_SUBMIT_KEYS = new Set([
-        "basicConfig.autoSubmit",
-        "examConfig.autoSubmit",
-        "basicConfig.moocAutoSubmit",
-        "basicConfig.uschoolAutoSubmit",
-        "basicConfig.ulAutoSubmit",
-        "basicConfig.yktAutoSubmit"
-      ]);
       const autoFieldOf = (section, key) => {
         try {
           const group = setting.config && setting.config[section];
@@ -4069,19 +4066,19 @@
         if (fields.some((item) => item.field.value === true)) {
           panelAutoSnapshots.set(setting, { platform, token, generation: loginGeneration, values: new Map(fields.map((item) => [item.id, item.field.value === true])) });
           fields.forEach((item) => { item.field.value = false; });
-          useLogStore().insertLog("已关闭自动操作；恢复不会开启提交或交卷。");
+          useLogStore().insertLog("已关闭自动操作（已记下原来的开启项，再次点击可恢复）");
           return;
         }
         const snapshot = panelAutoSnapshots.get(setting);
         panelAutoSnapshots.delete(setting);
         if (!snapshot || snapshot.platform !== platform || snapshot.token !== token || snapshot.generation !== loginGeneration) {
-          useLogStore().insertLog("当前自动操作已关闭，没有可安全恢复的设置。");
+          useLogStore().insertLog("当前自动操作已关闭，没有可恢复的设置。");
           return;
         }
         fields.forEach((item) => {
-          item.field.value = !AUTO_SUBMIT_KEYS.has(item.id) && snapshot.values.get(item.id) === true;
+          item.field.value = snapshot.values.get(item.id) === true;
         });
-        useLogStore().insertLog("已恢复原先开启的非提交设置；提交和交卷仍关闭。");
+        useLogStore().insertLog("已恢复一键关闭前的自动操作设置");
       };
       const renderGroupShell = (key, label, defOpen, content, forceOpen, hidden) => {
         const open = forceOpen || groupOpen(key, defOpen);
@@ -50677,7 +50674,15 @@ const XS_EXT = (() => {
         const hit = THEME_OPTIONS.find((t) => t.value === themeMode.value);
         return hit ? hit.icon : "☾";
       });
-      const isPinned = vue.ref(GM_getValue("isPinned") || false);
+      const savedPinned = (() => {
+        try {
+          const value = GM_getValue("isPinned");
+          return value === true || value === "true";
+        } catch (_) {
+          return false;
+        }
+      })();
+      const isPinned = vue.ref(savedPinned);
       const togglePin = () => {
         isPinned.value = !isPinned.value;
         GM_setValue("isPinned", isPinned.value);
@@ -50776,6 +50781,32 @@ const XS_EXT = (() => {
       });
       const isDragging = vue.ref(false);
       const dragOffset = vue.ref({ x: 0, y: 0 });
+      let dragShield = null;
+      let dragFromMini = false;
+      let dragMoved = false;
+      let dragStartPoint = { x: 0, y: 0 };
+      let suppressMiniClick = false;
+      let suppressMiniClickTimer = null;
+      let positionResizeObserver = null;
+      const removeDragShield = () => {
+        if (dragShield && dragShield.parentNode) dragShield.parentNode.removeChild(dragShield);
+        dragShield = null;
+      };
+      const ensureDragShield = () => {
+        removeDragShield();
+        const wrap = mainWrapRef.value;
+        const root = wrap && wrap.getRootNode ? wrap.getRootNode() : null;
+        const host = root && root.nodeType === 11 ? root : document.body;
+        if (!host) return;
+        const shield = document.createElement("div");
+        shield.setAttribute("data-xs-drag-shield", "");
+        shield.style.cssText = "position:fixed;left:0;top:0;right:0;bottom:0;width:100vw;height:100vh;z-index:99998;background:transparent;cursor:move;pointer-events:auto;touch-action:none";
+        host.appendChild(shield);
+        dragShield = shield;
+      };
+      const onDragVisibility = () => {
+        if (document.hidden) endDrag();
+      };
       const persistPosition = () => {
         setting.position.right = position.value.right;
         setting.position.top = position.value.top;
@@ -50796,6 +50827,17 @@ const XS_EXT = (() => {
           updateBoxSize();
           checkAndFixPosition();
         });
+      };
+      const handleMiniBallClick = () => {
+        if (suppressMiniClick) {
+          suppressMiniClick = false;
+          if (suppressMiniClickTimer) {
+            clearTimeout(suppressMiniClickTimer);
+            suppressMiniClickTimer = null;
+          }
+          return;
+        }
+        changeBoxSize();
       };
       const miniBallStatus = vue.ref({ text: "任务状态未知", icon: "" });
       const miniBallLogSummary = vue.ref("暂无日志");
@@ -50829,6 +50871,13 @@ const XS_EXT = (() => {
       });
       vue.onUnmounted(() => {
         if (miniBallTimer) clearInterval(miniBallTimer);
+        if (suppressMiniClickTimer) clearTimeout(suppressMiniClickTimer);
+        suppressMiniClickTimer = null;
+        if (positionResizeObserver) {
+          try { positionResizeObserver.disconnect(); } catch (_) {}
+          positionResizeObserver = null;
+        }
+        endDrag();
         window.removeEventListener("resize", checkAndFixPosition);
       });
       const miniBallRemainCount = vue.computed(() => {
@@ -50844,44 +50893,74 @@ const XS_EXT = (() => {
       });
       const startDrag = (event) => {
         if (isPinned.value) return;
+        if (typeof event.button === "number" && event.button !== 0) return;
         event.preventDefault();
         if (!mainWrapRef.value) return;
+        if (isDragging.value) endDrag();
         const rect = mainWrapRef.value.getBoundingClientRect();
         boxSize.value = { width: rect.width, height: rect.height };
         isDragging.value = true;
+        dragFromMini = !!(event.target && event.target.closest && event.target.closest(".mini-ball"));
+        dragMoved = false;
+        dragStartPoint = { x: event.clientX, y: event.clientY };
         dragOffset.value = {
           x: rect.right - event.clientX,
           y: event.clientY - rect.top
         };
-        document.addEventListener("mousemove", drag);
-        document.addEventListener("mouseup", endDrag);
+        ensureDragShield();
+        window.addEventListener("mousemove", drag, true);
+        window.addEventListener("mouseup", endDrag, true);
+        window.addEventListener("blur", endDrag);
+        document.addEventListener("visibilitychange", onDragVisibility);
       };
       const drag = (e) => {
         if (!isDragging.value) return;
+        if (typeof e.buttons === "number" && e.buttons === 0) {
+          endDrag();
+          return;
+        }
+        if (Math.abs(e.clientX - dragStartPoint.x) > 3 || Math.abs(e.clientY - dragStartPoint.y) > 3) {
+          dragMoved = true;
+        }
         let newRight = window.innerWidth - e.clientX - dragOffset.value.x;
         let newY = e.clientY - dragOffset.value.y;
-        if (newRight < 0) {
-          newRight = 0;
-        }
-        if (newRight + boxSize.value.width > window.innerWidth) {
-          newRight = window.innerWidth - boxSize.value.width;
-        }
-        if (newY < 0) {
-          newY = 0;
-        }
-        if (newY + boxSize.value.height > window.innerHeight) {
-          newY = window.innerHeight - boxSize.value.height;
-        }
+        const maxRight = Math.max(0, window.innerWidth - boxSize.value.width);
+        const maxTop = Math.max(0, window.innerHeight - boxSize.value.height);
+        if (newRight < 0) newRight = 0;
+        if (newRight > maxRight) newRight = maxRight;
+        if (newY < 0) newY = 0;
+        if (newY > maxTop) newY = maxTop;
         position.value = {
           right: newRight + "px",
           top: newY + "px"
         };
       };
       const endDrag = () => {
+        if (!isDragging.value) {
+          removeDragShield();
+          window.removeEventListener("mousemove", drag, true);
+          window.removeEventListener("mouseup", endDrag, true);
+          window.removeEventListener("blur", endDrag);
+          document.removeEventListener("visibilitychange", onDragVisibility);
+          return;
+        }
         isDragging.value = false;
+        if (dragFromMini && dragMoved) {
+          suppressMiniClick = true;
+          if (suppressMiniClickTimer) clearTimeout(suppressMiniClickTimer);
+          suppressMiniClickTimer = setTimeout(() => {
+            suppressMiniClick = false;
+            suppressMiniClickTimer = null;
+          }, 0);
+        }
+        dragFromMini = false;
+        dragMoved = false;
         persistPosition();
-        document.removeEventListener("mousemove", drag);
-        document.removeEventListener("mouseup", endDrag);
+        removeDragShield();
+        window.removeEventListener("mousemove", drag, true);
+        window.removeEventListener("mouseup", endDrag, true);
+        window.removeEventListener("blur", endDrag);
+        document.removeEventListener("visibilitychange", onDragVisibility);
       };
       const updateBoxSize = () => {
         if (mainWrapRef.value) {
@@ -50894,14 +50973,20 @@ const XS_EXT = (() => {
       };
       const checkAndFixPosition = () => {
         if (!mainWrapRef.value) return;
+        const vw = Number(window.innerWidth) || 0;
+        const vh = Number(window.innerHeight) || 0;
+        if (vw <= 0 || vh <= 0) return;
         const rect = mainWrapRef.value.getBoundingClientRect();
+        if (rect.width <= 0 || rect.height <= 0) return;
         const currentRight = parseInt(position.value.right) || 0;
         const currentTop = parseInt(position.value.top) || 0;
         let needFix = false;
         let newRight = currentRight;
         let newTop = currentTop;
-        if (currentRight + rect.width > window.innerWidth) {
-          newRight = Math.max(0, window.innerWidth - rect.width);
+        const maxRight = Math.max(0, vw - rect.width);
+        const maxTop = Math.max(0, vh - rect.height);
+        if (currentRight > maxRight) {
+          newRight = maxRight;
           needFix = true;
         }
         if (currentRight < 0) {
@@ -50912,8 +50997,8 @@ const XS_EXT = (() => {
           newTop = 0;
           needFix = true;
         }
-        if (currentTop + rect.height > window.innerHeight) {
-          newTop = Math.max(0, window.innerHeight - rect.height);
+        if (currentTop > maxTop) {
+          newTop = maxTop;
           needFix = true;
         }
         if (needFix) {
@@ -50937,13 +51022,13 @@ const XS_EXT = (() => {
         syncPositionWithRect();
         persistPosition();
         checkAndFixPosition();
-        if (window.ResizeObserver) {
-          const resizeObserver = new ResizeObserver(() => {
+        if (window.ResizeObserver && !positionResizeObserver) {
+          positionResizeObserver = new ResizeObserver(() => {
             updateBoxSize();
             checkAndFixPosition();
           });
           if (mainWrapRef.value) {
-            resizeObserver.observe(mainWrapRef.value);
+            positionResizeObserver.observe(mainWrapRef.value);
           }
         }
         window.addEventListener("resize", checkAndFixPosition);
@@ -50971,7 +51056,7 @@ const XS_EXT = (() => {
             key: 0,
             class: "mini-ball",
             style: { display: isMini.value ? "" : "none" },
-            onClick: vue.withModifiers(changeBoxSize, ["stop"]),
+            onClick: vue.withModifiers(handleMiniBallClick, ["stop"]),
             onMousedown: _cache[2] || (_cache[2] = vue.withModifiers(startDrag, ["stop"]))
           }, [
             vue.createElementVNode("div", { class: "mini-ball-icon" }, [
@@ -51526,6 +51611,15 @@ const XS_EXT = (() => {
         container.style.cssText = "all:initial!important;position:static!important;display:block!important;width:0!important;height:0!important;overflow:visible!important;opacity:1!important;visibility:visible!important;transform:none!important;filter:none!important;pointer-events:none!important";
         document.body.appendChild(container);
         const shadow = container.attachShadow({ mode: "open" });
+        const keepPanelInputKeys = (event) => {
+          const path = typeof event.composedPath === "function" ? event.composedPath() : [];
+          const origin = path && path[0];
+          if (!origin || !origin.matches || !origin.matches("input, textarea, select, [contenteditable='true']")) return;
+          event.stopPropagation();
+        };
+        ["keydown", "keypress", "keyup", "beforeinput", "input", "paste", "copy", "cut", "compositionstart", "compositionupdate", "compositionend"].forEach((type) => {
+          shadow.addEventListener(type, keepPanelInputKeys);
+        });
         const resetStyle = document.createElement("style");
         resetStyle.textContent = [
           ":host{all:initial!important;display:block!important}",
@@ -51855,7 +51949,9 @@ const XS_EXT = (() => {
             store.tasks.exam = store.tasks.quiz = autoOn && assistOn;
         }
         // 考试交卷对应主设置的「考试设置」里的自动交卷，不能拿作业自动提交来套；缺失时保持关闭
-        store.tasks.examAutoSubmit = false;
+        const examConfig = root.config.examConfig;
+        if (examConfig && examConfig.autoSubmit) store.tasks.examAutoSubmit = !!examConfig.autoSubmit.value;
+        else store.tasks.examAutoSubmit = false;
         // 主面板已经登录时把凭据同步过来；已有脚本密钥时不动，避免把密钥换成普通 token
         const token = valueOf('token');
         if (!store.account.scriptKey) store.account.token = sessionLogin ? useSettingStore().config.basicConfig.token.value : token || '';
@@ -52972,7 +53068,10 @@ const XS_EXT = (() => {
         log('📖 检测到考试页面，开始自动答题');
         // 整页图片型试卷优先处理
         if (extractImagePages().length) {
-            await answerImagePages(current);
+            const ok = await answerImagePages(current);
+            if (ok && current() && store.tasks.examAutoSubmit) {
+                setTimeout(() => { trySubmitExam(); }, 2000);
+            }
             return;
         }
         // 等待题目渲染
@@ -53024,6 +53123,27 @@ const XS_EXT = (() => {
         reportAnswerSummary(summaryRows);
         state.examStarted = false;
         log('本轮已结束。请人工核对答案并自行交卷。');
+        if (current() && store.tasks.examAutoSubmit) {
+            setTimeout(() => { trySubmitExam(); }, 2000);
+        }
+    }
+
+    function trySubmitExam() {
+        const links = document.querySelectorAll('a, button');
+        for (const el of links) {
+            const t = (el.textContent || '').trim();
+            if (t === '交卷') {
+                log('📤 自动点击交卷');
+                el.click();
+                setTimeout(() => {
+                    document.querySelectorAll('button').forEach(b => {
+                        const bt = (b.textContent || '').trim();
+                        if (bt === '交卷') b.click();
+                    });
+                }, 1000);
+                return;
+            }
+        }
     }
 
     function setupExamWatcher() {
