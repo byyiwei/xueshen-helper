@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.3.7
+// @version      6.3.8
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,15 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.8 (2026-12-19)
+// @changelog    1. 学习通：修复连线题左右配对内容未随题发送导致模型无法作答的问题；修复选项文字夹带多余标号、加密字体偶发整页假字、纯图片或空标签页被判加载中卡住
+// @changelog    2. 学习通：讨论任务未完成时默认停在当前章节等待手动回复，设置新增讨论任务停留开关，可切换为跳过继续
+// @changelog    3. 鲁东大学继续教育：适配新版学起Plus学习窗口连续播放，起播后保留用户手动开启的声音
+// @changelog    4. 弘成学起Plus：详情页只读提取作答记录并存为本机答案，二次答题优先按题干和选项文字匹配；设置页支持查看、导出导入 CSV 与清空
+// @changelog    5. 面板与设置：修复设置页下拉框被遮挡、下拉菜单未跟随面板主题、弹窗关闭按钮位置异常；迷你悬浮球缩小，点击版本号可检查更新，面板被移除后自动恢复
+// @changelog    6. 平板与移动端：改用指针事件修复触摸拖动面板和迷你球、输入框无法点击和输入的问题，固定状态拖动迷你球可解除固定
+// @changelog    7. 稳定性与异常反馈：修复定时刷新防卡死开启后长期不触发、详情页误识别考试作答页；修复雨课堂视频页与智慧树空壳页误报、符号选项答案匹配；后台支持同 IP 多用户检测与用户版本展示
+// @changelog    8. 安全加固：加强接口防刷、账号级限流、任务预扣与失败退点，补全注销记录，恢复页面异常上报与未适配平台只读采集
 // @changelog    v6.3.7 (2026-12-18)
 // @changelog    1. 修复悬浮面板拖到课程页面 iframe 区域松手后卡住、无法移动的问题
 // @changelog    2. 修复拖动卡住或页面拦截键盘按键时，登录用户名/密码等输入框无法点击和输入的问题
@@ -246,14 +255,14 @@
 // @tag          学神助手
 // ==/UserScript==
 
-(e=>{globalThis.__abcCSS=e})(' .theme-light{--t-bg:#f5f6f8;--t-surface:#fff;--t-surface2:#f0f2f5;--t-border:#e2e5ea;--t-border2:#d1d5db;--t-text:#1a1a2e;--t-text2:#4b5563;--t-text3:#6b7280;--t-primary:#2563eb;--t-primary-bg:#eff6ff;--t-primary-border:#bfdbfe;--t-primary-2:#1d4ed8;--t-accent:#1d4ed8;--t-success:#16a34a;--t-warning:#b45309;--t-danger:#dc2626;--t-info:#0891b2;--t-pink:#db2777;--t-shadow:rgba(0,0,0,.08);--t-shadow2:rgba(0,0,0,.04)}.theme-dark{--t-bg:#0d1117;--t-surface:#161b22;--t-surface2:#1c2330;--t-border:#30363d;--t-border2:#484f58;--t-text:#e6edf3;--t-text2:#9198a1;--t-text3:#6e7681;--t-primary:#3b82f6;--t-primary-bg:rgba(59,130,246,.1);--t-primary-border:rgba(59,130,246,.3);--t-primary-2:#2563eb;--t-accent:#2563eb;--t-success:#3fb950;--t-warning:#d29922;--t-danger:#f85149;--t-info:#22d3ee;--t-pink:#f472b6;--t-shadow:rgba(0,0,0,.3);--t-shadow2:rgba(0,0,0,.15)}.theme-graphite{--t-bg:#1c1c1e;--t-surface:#2c2c2e;--t-surface2:#3a3a3c;--t-border:#3d3d41;--t-border2:#545458;--t-text:#f2f2f7;--t-text2:#a1a1aa;--t-text3:#98989f;--t-primary:#0a84ff;--t-primary-bg:rgba(10,132,255,.16);--t-primary-border:rgba(10,132,255,.4);--t-primary-2:#0060df;--t-accent:#0060df;--t-success:#30d158;--t-warning:#ff9f0a;--t-danger:#ff453a;--t-info:#64d2ff;--t-pink:#ff375f;--t-shadow:rgba(0,0,0,.5);--t-shadow2:rgba(0,0,0,.3)}.theme-mist{--t-bg:#eef2f8;--t-surface:#ffffff;--t-surface2:#e7edf6;--t-border:#dbe3ee;--t-border2:#c7d2e0;--t-text:#1d2733;--t-text2:#4d5a6a;--t-text3:#64707f;--t-primary:#2f6fd0;--t-primary-bg:#e9f0fc;--t-primary-border:#c4daf6;--t-primary-2:#2459ab;--t-accent:#2459ab;--t-success:#1f9d55;--t-warning:#b26a00;--t-danger:#d02f2f;--t-info:#0f7f9e;--t-pink:#c73d7a;--t-shadow:rgba(23,42,71,.12);--t-shadow2:rgba(23,42,71,.06)}.theme-sand{--t-bg:#f6f2ea;--t-surface:#fffdf9;--t-surface2:#f2ebe0;--t-border:#e7ded0;--t-border2:#d8ccb9;--t-text:#2a251e;--t-text2:#5a5348;--t-text3:#7c7264;--t-primary:#a4632c;--t-primary-bg:#f7ede2;--t-primary-border:#e6cfb5;--t-primary-2:#8a4f1f;--t-accent:#8a4f1f;--t-success:#3f7d4e;--t-warning:#a86a00;--t-danger:#b23a2f;--t-info:#2f7f8a;--t-pink:#b04a6d;--t-shadow:rgba(74,58,36,.14);--t-shadow2:rgba(74,58,36,.07)}.theme-glass{--t-bg:rgba(248,249,251,.55);--t-surface:rgba(255,255,255,.55);--t-surface2:rgba(243,245,249,.6);--t-border:rgba(255,255,255,.6);--t-border2:rgba(0,0,0,.1);--t-text:#1d1d1f;--t-text2:#4b4b52;--t-text3:#6e6e75;--t-primary:#0071e3;--t-primary-bg:rgba(0,113,227,.1);--t-primary-border:rgba(0,113,227,.28);--t-primary-2:#0058b8;--t-accent:#0058b8;--t-success:#248a3d;--t-warning:#b45f00;--t-danger:#d70015;--t-info:#0a7ea4;--t-pink:#d6336c;--t-shadow:rgba(0,0,0,.16);--t-shadow2:rgba(0,0,0,.06)}.main-box.theme-graphite{border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06)}.main-box.theme-mist{border-radius:12px;box-shadow:0 14px 38px rgba(23,42,71,.12),0 0 0 1px rgba(255,255,255,.9)}.main-box.theme-sand{border-radius:12px;box-shadow:0 14px 38px rgba(74,58,36,.16),0 0 0 1px rgba(255,253,247,.9)}.main-box.theme-glass{position:relative;z-index:1;background:radial-gradient(130% 90% at 0% 0%,rgba(255,255,255,.6),rgba(255,255,255,0) 62%),linear-gradient(165deg,rgba(252,254,255,.52),rgba(236,243,252,.38));-webkit-backdrop-filter:blur(34px) saturate(190%);backdrop-filter:blur(34px) saturate(190%);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.2),0 0 0 1px rgba(255,255,255,.55),inset 0 1px 0 rgba(255,255,255,.85)}.main-box.theme-glass:hover{box-shadow:0 24px 60px rgba(0,0,0,.24),0 0 0 1px rgba(255,255,255,.7),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass .box-header{background:rgba(255,255,255,.34);border-bottom:1px solid rgba(255,255,255,.6);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .login-bar{background:rgba(255,255,255,.32)!important;border-bottom-color:rgba(255,255,255,.6)!important}.main-box.theme-glass .ant-tabs{background:rgba(238,244,255,.44)!important;border-right:1px solid rgba(255,255,255,.55)!important;-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .ant-tabs-tab{border-radius:8px!important}.main-box.theme-glass .ant-tabs-tab-active{background:rgba(0,113,227,.12)!important}.main-box.theme-glass .ant-tabs-tab-active:after{display:none}.theme-menu{position:absolute;top:38px;right:8px;z-index:100002;min-width:140px;padding:6px;border-radius:12px;background:var(--t-surface);border:1px solid var(--t-border);box-shadow:0 14px 36px var(--t-shadow);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}.theme-menu-title{padding:4px 10px 6px;font-size:11px;color:var(--t-text3);letter-spacing:.4px}.theme-menu-item{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;font-size:12px;color:var(--t-text);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}.theme-menu-item:hover{background:var(--t-primary-bg);color:var(--t-primary)}.theme-menu-item.active{background:var(--t-primary-bg);color:var(--t-primary);font-weight:600}.theme-menu-item .dot{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid var(--t-border2)}.theme-menu-item .dot-dark{background:#0d1117;border-color:rgba(255,255,255,.35)}.theme-menu-item .dot-light{background:#fff;border-color:rgba(0,0,0,.14)}.theme-menu-item .dot-glass{background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(170,200,240,.85))}.theme-menu-item .dot-graphite{background:#3c3c3e;border-color:#9a9aa0}.theme-menu-item .dot-mist{background:#dbe6f4;border-color:#c7d2e0}.theme-menu-item .dot-sand{background:#f3e7d3;border-color:#d8ccb9}.theme-glass .theme-menu{background:rgba(255,255,255,.72);border-color:rgba(255,255,255,.7);box-shadow:0 16px 40px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass.theme-glass-flat{background:linear-gradient(165deg,#f7faff,#e4edfa);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 16px 42px rgba(28,58,110,.18),0 0 0 1px rgba(255,255,255,.9),inset 0 1px 0 #fff}.main-box.theme-glass.theme-glass-flat .box-header{background:#eaf1fb;border-bottom-color:#dbe6f4}.main-box.theme-glass.theme-glass-flat .login-bar{background:#f0f5fd!important;border-bottom-color:#dbe6f4!important}.main-box.theme-glass.theme-glass-flat .ant-tabs{background:#e3ecf9!important;border-right-color:#dbe6f4!important;-webkit-backdrop-filter:none;backdrop-filter:none}.theme-glass.theme-glass-flat .theme-menu{background:#f8fbff;border-color:#e3ecf9}.glass-aura{position:absolute;inset:-10px;z-index:0;border-radius:22px;pointer-events:none;opacity:.85;filter:blur(26px);background:radial-gradient(56% 50% at 14% 6%,rgba(122,184,255,.4),rgba(122,184,255,0) 70%),radial-gradient(44% 42% at 92% 20%,rgba(168,150,255,.26),rgba(168,150,255,0) 72%),radial-gradient(58% 54% at 78% 98%,rgba(120,225,210,.3),rgba(120,225,210,0) 74%);animation:glassAuraDrift 18s ease-in-out infinite alternate}@keyframes glassAuraDrift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(0,-8px,0) scale(1.05)}}.theme-glass-flat .glass-aura{display:none}.log-wrap{font:13px "Segoe UI",system-ui,-apple-system,sans-serif}.log-wrap{display:flex;flex-direction:column;height:100%}.log-wrap .console{flex:none;height:340px;min-height:200px;max-height:min(340px,calc(100vh - 140px));width:100%;box-sizing:border-box;overflow-y:scroll;background:var(--t-surface2);padding:10px 12px;color:var(--t-text2);font-size:12px;border-radius:8px;border:1px solid var(--t-border)}.log-wrap .console>div{padding:3px 0;line-height:1.6}.log-wrap .console>div>span:first-child{color:var(--t-text3);font-variant-numeric:tabular-nums}.log-wrap .console>div>span:nth-child(2){font-size:11px;letter-spacing:.2px}.log-wrap .console div span{margin:0 3px}.log-wrap .console div span .module{background:var(--t-primary);color:#fff;padding:1px 5px;border-radius:3px;font-size:10px;font-weight:600;cursor:pointer}.log-wrap .console .log{color:var(--t-text2)}.log-wrap .console .warning{color:var(--t-warning);font-weight:600}.log-wrap .log-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}.log-wrap .log-filters{display:flex;gap:2px;padding:2px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.log-wrap .log-filter{height:26px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer;transition:background .15s,color .15s}.log-wrap .log-filter:hover{color:var(--t-text)}.log-wrap .log-filter.on{background:var(--t-surface);color:var(--t-text);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.log-wrap .log-clear{height:30px;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer}.log-wrap .log-clear:hover{color:var(--t-danger);border-color:var(--t-danger)}.log-wrap .log-body{position:relative;min-height:0}.log-wrap .log-jump{position:absolute;right:14px;bottom:14px;height:28px;padding:0 12px;border:1px solid var(--t-primary-border);border-radius:999px;background:var(--t-surface);color:var(--t-primary);font-size:11px;font-weight:600;cursor:pointer;box-shadow:0 4px 12px var(--t-shadow);align-items:center;gap:4px}.home-wrap[data-v-137ea562]{font:14px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text)}.home-wrap a{color:var(--t-primary);text-decoration:none}.home-wrap a:hover{text-decoration:underline}.home-wrap ol li{line-height:26px;list-style-type:decimal;list-style-position:inside;color:var(--t-text2)}.home-wrap .tips ul li span{color:var(--t-warning)}.home-wrap .hero{padding:16px 14px;margin:8px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff;text-align:center}.home-wrap .hero .hero-title{font-size:18px;font-weight:700;margin-bottom:4px}.home-wrap .hero .hero-sub{font-size:12px;opacity:.85}.home-wrap .home-section{margin:8px;padding:12px 14px;background:var(--t-surface);border:1px solid var(--t-border);border-radius:8px}.home-wrap .home-section .section-title{font-size:13px;font-weight:700;color:var(--t-text);margin-bottom:8px;display:flex;align-items:center;gap:4px}.home-wrap .home-section ul{list-style:none;padding:0;margin:0}.home-wrap .home-section ul li{list-style:none;padding:4px 0;color:var(--t-text2);font-size:12px;line-height:1.6}.collapsible-section{cursor:pointer;user-select:none;transition:background .15s}.collapsible-section:hover{background:var(--t-surface2)}.collapsible-section .section-title{justify-content:space-between;gap:8px;margin-bottom:0}.collapse-icon{font-size:14px;color:var(--t-text3);font-weight:700;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:4px;background:var(--t-surface2);transition:all .15s}.collapsible-section:hover .collapse-icon{background:var(--t-primary-bg);color:var(--t-primary)}.home-card-btn{display:block;margin-top:8px;padding:10px 12px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff!important;text-align:center;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;transition:opacity .15s,transform .15s}.home-card-btn:hover{opacity:.9;transform:translateY(-1px);color:#fff!important}.home-wrap .login-box{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.home-wrap .login-box input{height:30px;width:140px;padding:0 8px;border:1px solid var(--t-border2);border-radius:4px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.home-wrap .login-box input:focus{border-color:var(--t-primary)}.home-wrap .login-box button{height:30px;padding:0 12px;border:none;border-radius:4px;font-size:12px;cursor:pointer;font-weight:500;transition:opacity .15s}.home-wrap .login-box button:hover{opacity:.85}.home-wrap .login-box .btn-primary{background:var(--t-primary);color:#fff}.home-wrap .login-box .btn-ghost{background:var(--t-surface2);color:var(--t-text2);border:1px solid var(--t-border2)}.home-wrap .login-box .btn-outline{background:transparent;color:var(--t-primary);border:1px solid var(--t-primary)}.home-wrap .login-meta{display:flex;gap:8px;align-items:center;margin-top:6px;color:var(--t-text3);font-size:11px;flex-wrap:wrap}.home-wrap .login-msg{margin-top:6px;font-size:12px}.answer-wrap{--answer-bank:#15803d;--answer-ai:#1d4ed8}.answer-wrap .answer-source{display:block;font-size:12px;line-height:1.5;color:var(--t-text2);overflow-wrap:anywhere;margin-bottom:3px}.answer-wrap .search-info{-webkit-user-select:none;user-select:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:6px;border:1px solid var(--t-border2);margin-right:4px;font-weight:600;font-size:11px;background:var(--t-surface2);color:var(--t-text3);flex-shrink:0}.answer-wrap .search-info.default{box-shadow:none}.answer-wrap .search-info.page-answer{background:var(--t-text2);color:var(--t-surface);border:0}.answer-wrap .search-info.searching{box-shadow:0 0 6px 1px var(--t-primary-border);border-color:var(--t-primary);color:var(--t-primary);animation:pulse 1.2s ease infinite}.answer-wrap .search-info.success{color:#fff;border:0;background:var(--answer-bank)}.answer-wrap .search-info.ai-success{color:#fff;border:0;background:var(--answer-ai)}.answer-wrap .search-info.warning{color:var(--t-warning);border:1px solid var(--t-warning)}.answer-wrap .answer-tips{font-size:12px;color:var(--t-text3)}.answer-wrap .answer-tips span{margin-right:4px}.answer-wrap .answer-tips .box-tips{display:flex;align-items:center;flex-wrap:wrap;row-gap:4px}.answer-wrap .answer-tips .box-tips div{margin:0 4px 0 0!important}.answer-wrap .answer-tips .box-tips span{margin-right:8px}.answer-wrap .answer-list{flex-wrap:wrap;color:var(--t-text);display:flex}.answer-wrap .answer-list .search-info{cursor:pointer!important}.answer-wrap .answer-list div{margin:0 8px 8px 0!important;cursor:pointer!important}.answer-wrap .answer-detail{position:relative;max-height:200px;overflow-y:scroll;scroll-behavior:smooth}.answer-wrap .answer-detail .answer-item{margin-bottom:8px}.answer-wrap .answer-detail .answer-content{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary);font-size:13px}.answer-wrap .answer-detail .answer-content .module{padding:1px 4px;border-radius:3px;color:var(--t-text3);border:1px solid var(--t-border2);font-size:10px;cursor:pointer}.ant-tooltip,.ant-select-dropdown{z-index:99999!important}.config-wrap{min-width:420px!important;width:420px!important;max-width:480px;color:var(--t-text);font-size:13px;padding:10px 16px;box-sizing:border-box}.config-wrap .config{margin-bottom:14px;display:flex;align-items:flex-start;gap:12px;min-height:32px}.config-wrap .config .config-name{display:flex;align-items:flex-start;width:120px;flex-shrink:0;font-size:12px;color:var(--t-text2);line-height:1.5;padding-top:7px}.config-wrap .config .config-input{flex:1;display:flex;align-items:center;justify-content:flex-start;gap:6px;min-width:0;padding-top:2px}.config-wrap .config .config-input .ant-select{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input-number{width:100px!important}.config-wrap .config .config-input .ant-slider{flex:1;max-width:180px!important;margin:0 10px 0 0}.config-wrap .config-input .ant-input,.config-wrap .config-input .ant-input-affix-wrapper,.config-wrap .config-input .ant-input-number,.config-wrap .config-input .ant-select-selector{height:30px;box-sizing:border-box}.config-wrap .config-input .ant-input-number-input{height:28px}.config-wrap .buy-btn{background:var(--t-primary);padding:5px 12px;border-radius:4px;height:28px;color:#fff;cursor:pointer;font-weight:600;border:none;font-size:12px;white-space:nowrap}.config-wrap .buy-btn a{color:#fff}.config-wrap .switch-item{display:inline-flex!important;width:calc(50% - 6px)!important;margin-right:12px;margin-bottom:12px!important;vertical-align:top;box-sizing:border-box;gap:8px}.config-wrap .switch-item .config-name{flex:1;width:auto!important;padding-top:0;line-height:1.5;word-break:break-word}.config-wrap .switch-item .config-input{width:auto!important;flex:none;padding-top:0}.config-wrap .switch-item .ant-switch{margin-top:0!important}.config-wrap .switch-item:nth-of-type(2n){margin-right:0}.ant-message{z-index:999999!important}.online-search-wrap{color:var(--t-text);width:420px;box-sizing:border-box}.online-search-wrap .config{padding:8px 10px 4px;display:flex}.online-search-wrap .config .config-name{width:150px}.online-search-wrap .config .config-input{display:flex;justify-content:right;flex:1}.online-search-wrap .searth-input-wrap{padding:8px 10px 4px;display:flex}.online-search-wrap .searth-input-wrap .title{padding-top:5px}.online-search-wrap .searth-input-wrap .searth-input{margin-left:16px;flex:1}.online-search-wrap .search-btn{padding-right:10px;display:flex;justify-content:right}.online-search-wrap .result-list{margin-top:8px;max-height:calc(100vh - 200px);overflow:auto}.online-search-wrap .result-list .result-item{margin-bottom:10px}.online-search-wrap .result-list .result-item em{font-weight:600;color:var(--t-warning)}.online-search-wrap .result-list .result-answer{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary)}div{margin:0}.ai-wrapper{width:420px}.ai-message-role-avatar{margin:0}.ai-message-content{margin:0;padding:9px 11px;border-radius:8px;background:var(--t-surface2);font-size:14px;-webkit-user-select:text;user-select:text;word-break:break-word;border:1px solid var(--t-border);position:relative;transition:all .2s ease}.ai-message-content pre{white-space:pre-wrap;background:var(--t-bg);color:var(--t-text);padding:10px;border-radius:4px;border:1px solid var(--t-border);font-size:13px}.ai-message-container{display:flex;flex-direction:column;align-items:flex-start}.ai-message-container.user-message{align-items:flex-end}.ai-message-list{height:calc(100vh - 160px);max-height:360px;min-height:200px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}.ai-message-item{width:100%}.user-avatar{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-primary-bg);margin-bottom:4px;font-size:13px}.ai-input-wrapper{padding:8px;margin-top:8px;border-radius:6px;border:1px solid var(--t-border);display:flex;align-items:center;justify-content:center;background:var(--t-surface)}.ai-input-wrapper textarea{flex:1;height:46px;border:none;margin-right:8px;background:transparent;color:var(--t-text);resize:none;outline:none}.send-message-btn{display:flex;align-items:center;justify-content:center;height:34px;border-radius:4px;border:none;padding:0 12px;background:var(--t-primary);color:#fff;cursor:pointer!important;gap:4px;font-weight:600;font-size:13px}.send-message-btn:hover{opacity:.85}.loading-container{display:flex;align-items:center;justify-content:center;gap:4px}.record-wrap{padding-bottom:6px}.record-empty{padding:22px 8px;text-align:center;color:var(--t-text3);font-size:12px;box-sizing:border-box}.compact-tip{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;margin:2px 0 8px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px;font-size:12px;color:var(--t-text2);box-sizing:border-box}.compact-tip a{color:var(--t-primary);font-weight:600;text-decoration:none;white-space:nowrap}.compact-tip .buy-btn{height:24px;padding:3px 10px;font-size:11px}.setting-warn{font-size:11px;color:var(--t-text3);margin:0 0 12px;padding:0 2px}.quota-buy-bar{display:flex;align-items:center;justify-content:center;gap:6px;margin:0 0 10px;padding:8px 10px;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.25);border-radius:8px;color:#ef4444;font-size:12px;font-weight:600;text-decoration:none;box-sizing:border-box}.quota-buy-bar:hover{background:rgba(239,68,68,.14)}.record-tip{display:flex;align-items:center;justify-content:space-between;padding:0 8px 6px;color:var(--t-text3);font-size:11px}.record-filter{display:flex;gap:6px;padding:0 8px 8px;flex-wrap:wrap}.record-search-wrap{padding:0 8px 8px}.record-search{display:block;width:100%;box-sizing:border-box;padding:6px 10px;font-size:12px;color:var(--t-text);background:var(--t-surface);border:1px solid var(--t-border2);border-radius:6px;outline:none;transition:border-color .15s,box-shadow .15s}.record-search::placeholder{color:var(--t-text3)}.record-search:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.filter-btn{padding:4px 10px;color:var(--t-text2);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:6px;cursor:pointer;transition:all .15s ease;font-size:11px}.filter-btn:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.filter-btn.active{color:var(--t-primary);border-color:var(--t-primary);background:var(--t-primary-bg)}.record-list{display:flex;flex-direction:column;gap:8px;padding:0 8px 6px;max-height:min(460px,calc(100vh - 240px));overflow-y:auto}.clear-btn{color:var(--t-text2);border-color:var(--t-border);background:var(--t-surface2);border-radius:3px;font-size:12px}.clear-btn:hover,.clear-btn:focus{color:var(--t-danger);border-color:var(--t-danger);background:rgba(220,38,38,.06)}.record-item{padding:9px 11px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);transition:border-color .15s}.record-item:hover{border-color:var(--t-border2)}.record-row{display:flex;align-items:flex-start;line-height:20px;font-size:12px}.record-label{width:60px;flex-shrink:0;color:var(--t-primary);font-weight:600;font-size:11px}.record-value{flex:1;color:var(--t-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tab-content{flex:1!important;min-width:420px!important;width:420px!important;min-height:320px;max-width:480px;max-height:min(640px,calc(100vh - 96px));overflow-y:auto;padding:8px 12px;box-sizing:border-box}.ant-tabs-nav-operations{display:none!important}.box-content{min-width:300px;display:flex!important;flex-direction:row!important;gap:0!important}.separator{display:flex;align-items:center;padding:16px 0 10px;font-size:13px;font-weight:700;color:var(--t-text);border-top:1px solid var(--t-border);margin-top:6px}.separator:first-child{border-top:none;margin-top:0}.tips{padding:10px 12px;background:rgba(217,119,6,.06);border:1px solid rgba(217,119,6,.15);border-radius:8px;width:-webkit-fill-available;margin:4px 0 14px;line-height:22px;letter-spacing:.2px;color:var(--t-warning);font-size:12px;box-sizing:border-box}.theme-dark .tips,.theme-graphite .tips{background:rgba(255,159,10,.1);border-color:rgba(255,159,10,.26)}.theme-glass .tips{background:rgba(180,95,0,.07);border-color:rgba(180,95,0,.2)}.tips button{background:var(--t-warning)!important;border-color:var(--t-warning)!important;color:#fff!important}.tips a{color:var(--t-primary);text-decoration:underline}.backend-dropdown-overlay{z-index:100001!important}.ant-dropdown-menu{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;padding:4px 0!important}.ant-dropdown-menu-item{color:var(--t-text)!important;font-size:12px!important;padding:6px 12px!important}.ant-dropdown-menu-item:hover{background:var(--t-primary-bg)!important;color:var(--t-primary)!important}.ant-dropdown-menu-item-divider{background-color:var(--t-border)!important}.main-wrap{position:fixed;top:0;z-index:99999!important;user-select:none;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;pointer-events:auto}.message-container{margin-bottom:4px;position:absolute;bottom:100%;left:50%;width:100%;transform:translate(-50%);min-width:280px}.main-box{padding:0;font:13px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text);background:var(--t-bg);box-shadow:0 8px 32px var(--t-shadow),0 0 0 1px var(--t-border);border-radius:8px;letter-spacing:0;overflow:hidden;transition:box-shadow .2s;display:flex;flex-direction:column;max-height:calc(100vh - 60px)}.main-box:hover{box-shadow:0 12px 32px var(--t-shadow),0 0 0 1px var(--t-border2)}.main-box .box-header{display:flex;justify-content:space-between;align-items:center;height:36px;cursor:move;padding:0 10px;background:var(--t-surface);border-bottom:1px solid var(--t-border);flex-shrink:0}.main-box .box-header div{margin:0}.main-box .box-header .header-left{display:flex;align-items:center;gap:8px}.main-box .box-header .header-left .xs-brand-badge{width:22px;height:22px;border-radius:6px;background:#211539;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 2px 6px rgba(33,21,57,.25)}.main-box .box-header .header-left .xs-brand-badge img{width:16px;height:16px;object-fit:contain;display:block}.main-box .box-header .xs-ver-pill{font-size:10px;font-weight:600;line-height:1;padding:3px 6px;border-radius:999px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);letter-spacing:.2px}.config.xs-group-row.xs-textarea-row{display:block!important;padding:10px 0!important}.config.xs-group-row.xs-textarea-row>div:first-child{width:auto!important;font-size:12px!important;font-weight:600!important;color:var(--t-text2)!important;line-height:1.4!important;margin-bottom:6px}.xs-custom-bank{margin-top:12px;padding-top:13px;border-top:1px solid var(--t-border)}.xs-custom-bank-head{display:flex;align-items:center;gap:7px}.xs-custom-bank-title{font-size:12.5px;font-weight:700;color:var(--t-text)}.xs-custom-bank-tag{font-size:10px;line-height:1;padding:2px 6px;border-radius:999px;background:var(--t-surface2);border:1px solid var(--t-border);color:var(--t-text3)}.xs-custom-bank-desc{font-size:11px;line-height:1.5;color:var(--t-text3);margin:4px 0 2px}.xs-group-body .xs-custom-bank .config.xs-group-row{padding:8px 0!important}.xs-group-body .xs-custom-bank .config.switch-item{display:flex!important;width:100%!important;margin:0!important}.xs-group-body .xs-custom-bank .config .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-group-body .xs-custom-bank .config .config-input{flex:0 0 auto!important;padding-top:0!important}.main-box .box-header .script-info{-webkit-user-select:none!important;user-select:none!important;font-weight:700;color:var(--t-text);letter-spacing:0;font-size:13px;display:flex;align-items:center;gap:4px}.main-box .box-header .script-info:before{content:none}.main-box .box-header .backend-entry{text-decoration:none;color:var(--t-text2);padding:3px 8px;border-radius:4px;cursor:pointer;-webkit-user-select:none!important;user-select:none!important;transition:all .15s ease;font-size:11px;background:var(--t-surface2);border:1px solid var(--t-border)}.main-box .box-header .backend-entry.active,.main-box .box-header .backend-entry:hover{color:var(--t-primary);background:var(--t-primary-bg);border-color:var(--t-primary-border)}.main-box .box-header .theme-toggle{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .theme-toggle:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.main-box .box-header .shrink-btn{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .shrink-btn:hover{color:var(--t-danger);border-color:var(--t-danger)}.main-box .box-content{display:flex;flex:1;overflow:hidden;min-height:0}.main-box .box-content.mini{display:none}.mini-ball{position:relative;display:flex;align-items:center;gap:13px;height:64px;padding:0 30px 0 12px;border-radius:32px;background:linear-gradient(135deg,#0d0a17 0%,#16101f 20%,#1b1428 40%,#2b2050 60%,#1b1428 80%,#0d0a17 100%);background-size:400% 400%;box-shadow:0 10px 24px rgba(0,0,0,.55),0 0 0 1.5px rgba(124,92,220,.22),0 0 10px rgba(124,92,220,.16),0 0 18px rgba(91,64,160,.10),0 0 26px rgba(124,92,220,.07),inset 0 1px 2px rgba(255,255,255,.08);cursor:pointer;z-index:9999999;user-select:none;transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease;animation:miniBallGradient 5s ease infinite,miniBallGlow 2.5s ease-in-out infinite}.mini-ball:hover{transform:scale(1.1) translateY(-4px);box-shadow:0 16px 44px rgba(0,0,0,.65),0 0 0 3px rgba(59,130,246,.35),0 0 20px rgba(59,130,246,.25),0 0 40px rgba(37,99,235,.2),0 0 64px rgba(59,130,246,.15),inset 0 1px 2px rgba(255,255,255,.12)}.mini-ball:active{transform:scale(.94)}.mini-ball-icon{width:48px;height:48px;border-radius:13px;background:#211539;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:800;letter-spacing:1px;box-shadow:inset 0 1px 2px rgba(255,255,255,.14),0 0 18px rgba(124,92,220,.22);animation:miniBallIconPulse 2s ease-in-out infinite;gap:1px}.mini-ball-count{font-size:8px;font-weight:700;color:#60a5fa;text-shadow:0 0 6px rgba(167,139,250,.5);line-height:1}.mini-ball:hover .mini-ball-icon{animation:miniBallIconWiggle .5s ease}.mini-ball-body{display:flex;flex-direction:column;align-items:flex-start;gap:3px}.mini-ball-text{color:#fff;font-size:15px;font-weight:800;white-space:nowrap;text-shadow:0 1px 4px rgba(0,0,0,.3);animation:miniBallTextSlide .5s cubic-bezier(.22,1,.36,1)}.mini-ball-sub{color:rgba(255,255,255,.88);font-size:11px;font-weight:500;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.25);animation:miniBallTextSlide .5s .1s cubic-bezier(.22,1,.36,1) both}.mini-ball-shine{position:absolute;inset:0;border-radius:32px;overflow:hidden;pointer-events:none}.mini-ball-shine:before{content:"";position:absolute;top:0;left:-100%;width:80%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transform:skewX(-20deg);animation:miniBallShine 3.5s ease-in-out infinite}.mini-ball-glow{position:absolute;inset:12px;border-radius:20px;background:linear-gradient(135deg,#1a1a2e,#16325c,#1e4f8f,#2f6fb5);filter:blur(5px);opacity:.1;z-index:-1;animation:miniBallGlowRotate 10s linear infinite}.mini-ball-orbits{position:absolute;inset:0;border-radius:32px;overflow:hidden;pointer-events:none}.mini-ball-orbits i{position:absolute;width:6px;height:6px;border-radius:50%;background:#60a5fa;box-shadow:0 0 10px #60a5fa;opacity:.65}.mini-ball-orbits i:first-child{top:10px;right:20px;animation:miniBallOrbit1 2.5s linear infinite}.mini-ball-orbits i:last-child{bottom:10px;left:24px;animation:miniBallOrbit2 3s linear infinite}@keyframes miniBallGradient{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}@keyframes miniBallGlow{0%,100%{box-shadow:0 9px 22px rgba(0,0,0,.45),0 0 0 1.5px rgba(59,130,246,.18),0 0 10px rgba(59,130,246,.12),0 0 18px rgba(37,99,235,.09),0 0 26px rgba(59,130,246,.06),inset 0 1px 2px rgba(255,255,255,.06)}50%{box-shadow:0 10px 26px rgba(0,0,0,.5),0 0 0 1.5px rgba(59,130,246,.2),0 0 14px rgba(59,130,246,.16),0 0 24px rgba(59,130,246,.1),0 0 32px rgba(37,99,235,.08),inset 0 1px 2px rgba(255,255,255,.08)}}@keyframes miniBallGlowRotate{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes miniBallIconPulse{0%,100%{box-shadow:inset 0 1px 2px rgba(255,255,255,.15),0 0 0 0 rgba(59,130,246,.2)}50%{box-shadow:inset 0 1px 2px rgba(255,255,255,.15),0 0 0 14px rgba(59,130,246,0)}}@keyframes miniBallIconWiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}@keyframes miniBallTextSlide{0%{opacity:0;transform:translateX(-14px)}100%{opacity:1;transform:translateX(0)}}@keyframes miniBallShine{0%,100%{left:-100%}50%,70%{left:150%}}@keyframes miniBallOrbit1{0%{transform:translate(0,0) scale(1);opacity:.6}50%{transform:translate(-18px,14px) scale(.6);opacity:.2}100%{transform:translate(0,0) scale(1);opacity:.6}}@keyframes miniBallOrbit2{0%{transform:translate(0,0) scale(.6);opacity:.2}50%{transform:translate(14px,-12px) scale(1);opacity:.6}100%{transform:translate(0,0) scale(.6);opacity:.2}}.ant-btn{border-radius:6px!important;font-size:12px!important;transition:background-color .15s ease,border-color .15s ease,opacity .15s ease}.ant-btn-primary{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-btn-primary:hover{opacity:.85!important}.ant-input,.ant-input-affix-wrapper{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input:focus,.ant-input-affix-wrapper-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input:hover,.ant-input-affix-wrapper:hover{border-color:var(--t-border2)!important}.ant-input-number{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:4px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input-number-input{color:var(--t-text)!important;background:transparent!important}.ant-input-number-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input-number-handler-wrap{background:var(--t-surface2)!important;border-left-color:var(--t-border)!important}.ant-input-number-handler span{color:var(--t-text2)!important}.ant-select-selector{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important;min-height:30px!important}.config-wrap .ant-select{width:100%!important;max-width:220px}.ant-select-selection-item{color:var(--t-text)!important}.ant-select-arrow{color:var(--t-text3)!important}.ant-switch-checked{background:var(--t-primary)!important}.config-wrap .ant-switch{margin-top:2px}.ant-card{background:var(--t-surface)!important;border-color:var(--t-border)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-modal-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:6px!important}.ant-modal-header{background:var(--t-surface)!important;border-bottom:1px solid var(--t-border)!important}.ant-modal-title{color:var(--t-text)!important;font-size:14px!important}.ant-modal-close-icon{color:var(--t-text3)!important}.ant-modal-body{color:var(--t-text)!important}.ant-checkbox-checked .ant-checkbox-inner{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-radio-checked .ant-radio-inner{border-color:var(--t-primary)!important}.ant-radio-inner:after{background:var(--t-primary)!important}.ant-message-notice-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;color:var(--t-text)!important}.ant-tooltip-inner{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:3px!important;font-size:11px!important;color:var(--t-text)!important}.ant-alert{border-radius:6px!important;font-size:12px!important;margin-bottom:12px!important;padding:10px 12px!important}.ant-alert-message{color:var(--t-text)!important;line-height:1.8!important}.ant-alert .ant-btn-primary{background:var(--t-warning)!important;border-color:var(--t-warning)!important}.ant-tabs{display:flex!important;flex-direction:column!important;width:80px!important;flex-shrink:0;border-right:1px solid var(--t-border)!important;background:var(--t-surface)!important;margin:0!important;height:auto!important}.ant-tabs-nav{margin:0!important;width:80px!important;border:none!important}.ant-tabs-nav::before{border:none!important}.ant-tabs-nav-wrap{width:80px!important}.ant-tabs-nav-list{flex-direction:column!important;width:80px!important;gap:0!important}.ant-tabs-tab{padding:10px 4px!important;margin:0!important;justify-content:center!important;width:80px!important;font-size:12px!important;border:none!important;background:transparent!important;border-radius:0!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:12px!important;text-align:center!important;padding:0!important;color:var(--t-text)!important}.ant-tabs-tab:hover{background:var(--t-primary-bg)!important}.ant-tabs-tab-active{background:var(--t-primary-bg)!important;position:relative}.ant-tabs-tab-active:after{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--t-primary)}.ant-tabs-tab-active .ant-tabs-tab-btn{color:var(--t-primary)!important;font-weight:600!important}.ant-tabs-ink-bar{display:none!important}.ant-tabs-content-holder{display:none!important}.ant-tabs-content{display:none!important}.ant-tabs-top>.ant-tabs-nav::before{border:none!important}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}@keyframes floatPulse{0%,100%{box-shadow:0 4px 16px var(--t-shadow),0 0 0 1px rgba(255,255,255,.1)}50%{box-shadow:0 4px 24px var(--t-shadow),0 0 0 3px var(--t-primary-border)}}@keyframes floatRing{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}.main-box ::-webkit-scrollbar{width:6px;height:6px}.main-box ::-webkit-scrollbar-thumb{background:var(--t-border2);border-radius:3px}.main-box ::-webkit-scrollbar-thumb:hover{background:var(--t-text3)}.main-box ::-webkit-scrollbar-track{background:transparent}.main-box .console::-webkit-scrollbar{width:6px}.main-box button:focus-visible,.main-box [role=button]:focus-visible,.main-box a:focus-visible,.main-box input:focus-visible,.main-box textarea:focus-visible{outline:2px solid var(--t-primary);outline-offset:2px}@media (prefers-reduced-motion:reduce){.mini-ball,.mini-ball-icon,.mini-ball-text,.mini-ball-sub,.mini-ball-shine,.mini-ball-glow,.glass-aura,.answer-wrap .search-info.searching{animation:none!important}.main-box *,.mini-ball *{transition-duration:.01ms!important}}@media (max-width:560px){.main-box{max-width:calc(100vw - 12px)}.tab-content{min-width:0!important;width:auto!important;padding:8px!important}.config-wrap{min-width:0!important;width:auto!important;padding:6px 8px 6px 2px!important}.config-wrap .config{gap:8px;margin-bottom:12px}.config-wrap .config .config-name{width:74px!important;font-size:11px!important}.config-wrap .config .config-input{min-width:0}.config-wrap .config .config-input .ant-select,.config-wrap .config .config-input .ant-input{max-width:none!important}.config-wrap .config .config-input .ant-slider{max-width:none!important}.login-bar input{font-size:12px!important}.ant-tabs,.ant-tabs-nav,.ant-tabs-nav-wrap,.ant-tabs-nav-list{width:66px!important}.ant-tabs-tab{width:66px!important;padding:10px 2px!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:11px!important}}.xs-setting-body>div{border-top:1px solid var(--t-border)}.xs-setting-body>div:first-child{border-top:0}.xs-setting-body .config.xs-group-row{display:flex!important;align-items:center!important;width:100%!important;margin:0!important;padding:10px 0!important;min-height:0!important;gap:10px!important}.xs-setting-body .config.xs-group-row .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-setting-body .config.xs-group-row .config-input{flex:0 0 auto!important;justify-content:flex-end!important;padding-top:0!important}.xs-setting-body .config.xs-group-row .ant-switch{margin-top:0!important}.xs-setting-body .config.xs-group-row .config-input .ant-input,.xs-setting-body .config.xs-group-row .config-input .ant-select{width:150px!important;max-width:150px!important}.xs-setting-body .config.xs-group-row .config-input .ant-input-number{width:90px!important}.xs-setting-body .config.xs-group-row .config-input .ant-slider{width:140px!important;max-width:140px!important;margin:0!important}.xs-setting-search{display:flex;align-items:center;gap:6px;margin:10px 0}.xs-setting-search input{flex:1;min-width:0;height:32px;box-sizing:border-box;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.xs-setting-search input:focus{border-color:var(--t-primary-border);box-shadow:0 0 0 3px var(--t-primary-bg)}.xs-setting-search input::placeholder{color:var(--t-text3)}.xs-setting-search button{flex:none;height:32px;padding:0 9px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text2);font-size:11px;cursor:pointer;transition:border-color .15s,color .15s}.xs-setting-search button:hover{border-color:var(--t-primary-border);color:var(--t-primary)}.xs-setting-empty{padding:18px 0;text-align:center;font-size:12px;color:var(--t-text3)}.xs-key-panel{padding:10px 0 2px}.xs-key-status{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;min-width:0}.xs-key-status-main{display:flex;align-items:center;gap:6px;min-width:0}.xs-key-dot{width:6px;height:6px;border-radius:50%;background:var(--t-border2);flex:none}.xs-key-dot.on{background:var(--t-success);box-shadow:0 0 0 3px var(--t-success-bg,rgba(22,163,74,.12))}.xs-key-status-label{font-size:11px;color:var(--t-text3);flex:none}.xs-key-status-value{font-size:12px;font-weight:600;color:var(--t-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.xs-key-chip{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:999px;padding:3px 8px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}.xs-key-segment{display:flex;gap:2px;padding:2px;margin-bottom:9px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.xs-key-segment button{flex:1;height:30px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:12px;cursor:pointer;transition:background .15s,color .15s}.xs-key-segment button.on{background:var(--t-surface);color:var(--t-primary);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.xs-key-segment button:disabled{cursor:default;opacity:.6}.xs-key-line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 0;font-size:11.5px;color:var(--t-text3);min-height:22px}.xs-key-line b{font-weight:500;color:var(--t-text2)}.xs-key-actions{display:flex;gap:10px;flex:none}.xs-key-actions a{font-size:11px;text-decoration:none;cursor:pointer}.xs-key-token{margin:5px 0 2px;padding:7px 9px;border:1px solid var(--t-border);border-radius:6px;background:var(--t-surface2);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;line-height:1.5;color:var(--t-text3);word-break:break-all}.xs-key-input-row{display:flex;gap:8px;margin-top:8px}.xs-key-input-row input{flex:1;min-width:0;height:34px;padding:0 10px;border:1px solid var(--t-border2);border-radius:7px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none;transition:border-color .15s,box-shadow .15s}.xs-key-input-row input:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.xs-key-input-row button{height:34px;padding:0 14px;border:0;border-radius:7px;background:var(--t-primary);color:#fff;font-size:12px;font-weight:500;cursor:pointer;flex:none;white-space:nowrap}.xs-key-input-row button:disabled{background:var(--t-border);color:var(--t-text3);cursor:default}.xs-key-hint{margin-top:6px;font-size:11px;line-height:1.5}.xs-key-warn{margin-top:7px;padding:7px 9px;border:1px solid #f59e0b;border-radius:6px;background:rgba(245,158,11,.08);font-size:11px;line-height:1.5;color:var(--t-warning)}.xs-key-remain{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid var(--t-border);font-size:12px;color:var(--t-text2)}.main-box .box-header,.mini-ball{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.mini-ball img,.box-header img{-webkit-user-drag:none;user-drag:none;pointer-events:none}');
+(e=>{globalThis.__abcCSS=e})(' .theme-light{--t-bg:#f5f6f8;--t-surface:#fff;--t-surface2:#f0f2f5;--t-border:#e2e5ea;--t-border2:#d1d5db;--t-text:#1a1a2e;--t-text2:#4b5563;--t-text3:#6b7280;--t-primary:#2563eb;--t-primary-bg:#eff6ff;--t-primary-border:#bfdbfe;--t-primary-2:#1d4ed8;--t-accent:#1d4ed8;--t-success:#16a34a;--t-warning:#b45309;--t-danger:#dc2626;--t-info:#0891b2;--t-pink:#db2777;--t-shadow:rgba(0,0,0,.08);--t-shadow2:rgba(0,0,0,.04)}.theme-dark{--t-bg:#0d1117;--t-surface:#161b22;--t-surface2:#1c2330;--t-border:#30363d;--t-border2:#484f58;--t-text:#e6edf3;--t-text2:#9198a1;--t-text3:#6e7681;--t-primary:#3b82f6;--t-primary-bg:rgba(59,130,246,.1);--t-primary-border:rgba(59,130,246,.3);--t-primary-2:#2563eb;--t-accent:#2563eb;--t-success:#3fb950;--t-warning:#d29922;--t-danger:#f85149;--t-info:#22d3ee;--t-pink:#f472b6;--t-shadow:rgba(0,0,0,.3);--t-shadow2:rgba(0,0,0,.15)}.theme-graphite{--t-bg:#1c1c1e;--t-surface:#2c2c2e;--t-surface2:#3a3a3c;--t-border:#3d3d41;--t-border2:#545458;--t-text:#f2f2f7;--t-text2:#a1a1aa;--t-text3:#98989f;--t-primary:#0a84ff;--t-primary-bg:rgba(10,132,255,.16);--t-primary-border:rgba(10,132,255,.4);--t-primary-2:#0060df;--t-accent:#0060df;--t-success:#30d158;--t-warning:#ff9f0a;--t-danger:#ff453a;--t-info:#64d2ff;--t-pink:#ff375f;--t-shadow:rgba(0,0,0,.5);--t-shadow2:rgba(0,0,0,.3)}.theme-mist{--t-bg:#eef2f8;--t-surface:#ffffff;--t-surface2:#e7edf6;--t-border:#dbe3ee;--t-border2:#c7d2e0;--t-text:#1d2733;--t-text2:#4d5a6a;--t-text3:#64707f;--t-primary:#2f6fd0;--t-primary-bg:#e9f0fc;--t-primary-border:#c4daf6;--t-primary-2:#2459ab;--t-accent:#2459ab;--t-success:#1f9d55;--t-warning:#b26a00;--t-danger:#d02f2f;--t-info:#0f7f9e;--t-pink:#c73d7a;--t-shadow:rgba(23,42,71,.12);--t-shadow2:rgba(23,42,71,.06)}.theme-sand{--t-bg:#f6f2ea;--t-surface:#fffdf9;--t-surface2:#f2ebe0;--t-border:#e7ded0;--t-border2:#d8ccb9;--t-text:#2a251e;--t-text2:#5a5348;--t-text3:#7c7264;--t-primary:#a4632c;--t-primary-bg:#f7ede2;--t-primary-border:#e6cfb5;--t-primary-2:#8a4f1f;--t-accent:#8a4f1f;--t-success:#3f7d4e;--t-warning:#a86a00;--t-danger:#b23a2f;--t-info:#2f7f8a;--t-pink:#b04a6d;--t-shadow:rgba(74,58,36,.14);--t-shadow2:rgba(74,58,36,.07)}.theme-glass{--t-bg:rgba(248,249,251,.55);--t-surface:rgba(255,255,255,.55);--t-surface2:rgba(243,245,249,.6);--t-border:rgba(255,255,255,.6);--t-border2:rgba(0,0,0,.1);--t-text:#1d1d1f;--t-text2:#4b4b52;--t-text3:#6e6e75;--t-primary:#0071e3;--t-primary-bg:rgba(0,113,227,.1);--t-primary-border:rgba(0,113,227,.28);--t-primary-2:#0058b8;--t-accent:#0058b8;--t-success:#248a3d;--t-warning:#b45f00;--t-danger:#d70015;--t-info:#0a7ea4;--t-pink:#d6336c;--t-shadow:rgba(0,0,0,.16);--t-shadow2:rgba(0,0,0,.06)}.main-box.theme-graphite{border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06)}.main-box.theme-mist{border-radius:12px;box-shadow:0 14px 38px rgba(23,42,71,.12),0 0 0 1px rgba(255,255,255,.9)}.main-box.theme-sand{border-radius:12px;box-shadow:0 14px 38px rgba(74,58,36,.16),0 0 0 1px rgba(255,253,247,.9)}.main-box.theme-glass{position:relative;z-index:1;background:radial-gradient(130% 90% at 0% 0%,rgba(255,255,255,.6),rgba(255,255,255,0) 62%),linear-gradient(165deg,rgba(252,254,255,.52),rgba(236,243,252,.38));-webkit-backdrop-filter:blur(34px) saturate(190%);backdrop-filter:blur(34px) saturate(190%);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.2),0 0 0 1px rgba(255,255,255,.55),inset 0 1px 0 rgba(255,255,255,.85)}.main-box.theme-glass:hover{box-shadow:0 24px 60px rgba(0,0,0,.24),0 0 0 1px rgba(255,255,255,.7),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass .box-header{background:rgba(255,255,255,.34);border-bottom:1px solid rgba(255,255,255,.6);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .login-bar{background:rgba(255,255,255,.32)!important;border-bottom-color:rgba(255,255,255,.6)!important}.main-box.theme-glass .ant-tabs{background:rgba(238,244,255,.44)!important;border-right:1px solid rgba(255,255,255,.55)!important;-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}.main-box.theme-glass .ant-tabs-tab{border-radius:8px!important}.main-box.theme-glass .ant-tabs-tab-active{background:rgba(0,113,227,.12)!important}.main-box.theme-glass .ant-tabs-tab-active:after{display:none}.theme-menu{position:absolute;top:38px;right:8px;z-index:100002;min-width:140px;padding:6px;border-radius:12px;background:var(--t-surface);border:1px solid var(--t-border);box-shadow:0 14px 36px var(--t-shadow);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}.theme-menu-title{padding:4px 10px 6px;font-size:11px;color:var(--t-text3);letter-spacing:.4px}.theme-menu-item{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;font-size:12px;color:var(--t-text);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}.theme-menu-item:hover{background:var(--t-primary-bg);color:var(--t-primary)}.theme-menu-item.active{background:var(--t-primary-bg);color:var(--t-primary);font-weight:600}.theme-menu-item .dot{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid var(--t-border2)}.theme-menu-item .dot-dark{background:#0d1117;border-color:rgba(255,255,255,.35)}.theme-menu-item .dot-light{background:#fff;border-color:rgba(0,0,0,.14)}.theme-menu-item .dot-glass{background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(170,200,240,.85))}.theme-menu-item .dot-graphite{background:#3c3c3e;border-color:#9a9aa0}.theme-menu-item .dot-mist{background:#dbe6f4;border-color:#c7d2e0}.theme-menu-item .dot-sand{background:#f3e7d3;border-color:#d8ccb9}.theme-glass .theme-menu{background:rgba(255,255,255,.72);border-color:rgba(255,255,255,.7);box-shadow:0 16px 40px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.9)}.main-box.theme-glass.theme-glass-flat{background:linear-gradient(165deg,#f7faff,#e4edfa);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 16px 42px rgba(28,58,110,.18),0 0 0 1px rgba(255,255,255,.9),inset 0 1px 0 #fff}.main-box.theme-glass.theme-glass-flat .box-header{background:#eaf1fb;border-bottom-color:#dbe6f4}.main-box.theme-glass.theme-glass-flat .login-bar{background:#f0f5fd!important;border-bottom-color:#dbe6f4!important}.main-box.theme-glass.theme-glass-flat .ant-tabs{background:#e3ecf9!important;border-right-color:#dbe6f4!important;-webkit-backdrop-filter:none;backdrop-filter:none}.theme-glass.theme-glass-flat .theme-menu{background:#f8fbff;border-color:#e3ecf9}.glass-aura{position:absolute;inset:-10px;z-index:0;border-radius:22px;pointer-events:none;opacity:.85;filter:blur(26px);background:radial-gradient(56% 50% at 14% 6%,rgba(122,184,255,.4),rgba(122,184,255,0) 70%),radial-gradient(44% 42% at 92% 20%,rgba(168,150,255,.26),rgba(168,150,255,0) 72%),radial-gradient(58% 54% at 78% 98%,rgba(120,225,210,.3),rgba(120,225,210,0) 74%);animation:glassAuraDrift 18s ease-in-out infinite alternate}@keyframes glassAuraDrift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(0,-8px,0) scale(1.05)}}.theme-glass-flat .glass-aura{display:none}.log-wrap{font:13px "Segoe UI",system-ui,-apple-system,sans-serif}.log-wrap{display:flex;flex-direction:column;height:100%}.log-wrap .console{flex:none;height:340px;min-height:200px;max-height:min(340px,calc(100vh - 140px));width:100%;box-sizing:border-box;overflow-y:scroll;background:var(--t-surface2);padding:10px 12px;color:var(--t-text2);font-size:12px;border-radius:8px;border:1px solid var(--t-border)}.log-wrap .console>div{padding:3px 0;line-height:1.6}.log-wrap .console>div>span:first-child{color:var(--t-text3);font-variant-numeric:tabular-nums}.log-wrap .console>div>span:nth-child(2){font-size:11px;letter-spacing:.2px}.log-wrap .console div span{margin:0 3px}.log-wrap .console div span .module{background:var(--t-primary);color:#fff;padding:1px 5px;border-radius:3px;font-size:10px;font-weight:600;cursor:pointer}.log-wrap .console .log{color:var(--t-text2)}.log-wrap .console .warning{color:var(--t-warning);font-weight:600}.log-wrap .log-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}.log-wrap .log-filters{display:flex;gap:2px;padding:2px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.log-wrap .log-filter{height:26px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer;transition:background .15s,color .15s}.log-wrap .log-filter:hover{color:var(--t-text)}.log-wrap .log-filter.on{background:var(--t-surface);color:var(--t-text);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.log-wrap .log-clear{height:30px;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:transparent;color:var(--t-text3);font-size:11px;cursor:pointer}.log-wrap .log-clear:hover{color:var(--t-danger);border-color:var(--t-danger)}.log-wrap .log-body{position:relative;min-height:0}.log-wrap .log-jump{position:absolute;right:14px;bottom:14px;height:28px;padding:0 12px;border:1px solid var(--t-primary-border);border-radius:999px;background:var(--t-surface);color:var(--t-primary);font-size:11px;font-weight:600;cursor:pointer;box-shadow:0 4px 12px var(--t-shadow);align-items:center;gap:4px}.home-wrap[data-v-137ea562]{font:14px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text)}.home-wrap a{color:var(--t-primary);text-decoration:none}.home-wrap a:hover{text-decoration:underline}.home-wrap ol li{line-height:26px;list-style-type:decimal;list-style-position:inside;color:var(--t-text2)}.home-wrap .tips ul li span{color:var(--t-warning)}.home-wrap .hero{padding:16px 14px;margin:8px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff;text-align:center}.home-wrap .hero .hero-title{font-size:18px;font-weight:700;margin-bottom:4px}.home-wrap .hero .hero-sub{font-size:12px;opacity:.85}.home-wrap .home-section{margin:8px;padding:12px 14px;background:var(--t-surface);border:1px solid var(--t-border);border-radius:8px}.home-wrap .home-section .section-title{font-size:13px;font-weight:700;color:var(--t-text);margin-bottom:8px;display:flex;align-items:center;gap:4px}.home-wrap .home-section ul{list-style:none;padding:0;margin:0}.home-wrap .home-section ul li{list-style:none;padding:4px 0;color:var(--t-text2);font-size:12px;line-height:1.6}.collapsible-section{cursor:pointer;user-select:none;transition:background .15s}.collapsible-section:hover{background:var(--t-surface2)}.collapsible-section .section-title{justify-content:space-between;gap:8px;margin-bottom:0}.collapse-icon{font-size:14px;color:var(--t-text3);font-weight:700;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:4px;background:var(--t-surface2);transition:all .15s}.collapsible-section:hover .collapse-icon{background:var(--t-primary-bg);color:var(--t-primary)}.home-card-btn{display:block;margin-top:8px;padding:10px 12px;background:linear-gradient(135deg,var(--t-primary),var(--t-primary-2));border-radius:8px;color:#fff!important;text-align:center;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;transition:opacity .15s,transform .15s}.home-card-btn:hover{opacity:.9;transform:translateY(-1px);color:#fff!important}.home-wrap .login-box{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.home-wrap .login-box input{height:30px;width:140px;padding:0 8px;border:1px solid var(--t-border2);border-radius:4px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.home-wrap .login-box input:focus{border-color:var(--t-primary)}.home-wrap .login-box button{height:30px;padding:0 12px;border:none;border-radius:4px;font-size:12px;cursor:pointer;font-weight:500;transition:opacity .15s}.home-wrap .login-box button:hover{opacity:.85}.home-wrap .login-box .btn-primary{background:var(--t-primary);color:#fff}.home-wrap .login-box .btn-ghost{background:var(--t-surface2);color:var(--t-text2);border:1px solid var(--t-border2)}.home-wrap .login-box .btn-outline{background:transparent;color:var(--t-primary);border:1px solid var(--t-primary)}.home-wrap .login-meta{display:flex;gap:8px;align-items:center;margin-top:6px;color:var(--t-text3);font-size:11px;flex-wrap:wrap}.home-wrap .login-msg{margin-top:6px;font-size:12px}.answer-wrap{--answer-bank:#15803d;--answer-ai:#1d4ed8}.answer-wrap .answer-source{display:block;font-size:12px;line-height:1.5;color:var(--t-text2);overflow-wrap:anywhere;margin-bottom:3px}.answer-wrap .search-info{-webkit-user-select:none;user-select:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:6px;border:1px solid var(--t-border2);margin-right:4px;font-weight:600;font-size:11px;background:var(--t-surface2);color:var(--t-text3);flex-shrink:0}.answer-wrap .search-info.default{box-shadow:none}.answer-wrap .search-info.page-answer{background:var(--t-text2);color:var(--t-surface);border:0}.answer-wrap .search-info.searching{box-shadow:0 0 6px 1px var(--t-primary-border);border-color:var(--t-primary);color:var(--t-primary);animation:pulse 1.2s ease infinite}.answer-wrap .search-info.success{color:#fff;border:0;background:var(--answer-bank)}.answer-wrap .search-info.ai-success{color:#fff;border:0;background:var(--answer-ai)}.answer-wrap .search-info.warning{color:var(--t-warning);border:1px solid var(--t-warning)}.answer-wrap .answer-tips{font-size:12px;color:var(--t-text3)}.answer-wrap .answer-tips span{margin-right:4px}.answer-wrap .answer-tips .box-tips{display:flex;align-items:center;flex-wrap:wrap;row-gap:4px}.answer-wrap .answer-tips .box-tips div{margin:0 4px 0 0!important}.answer-wrap .answer-tips .box-tips span{margin-right:8px}.answer-wrap .answer-list{flex-wrap:wrap;color:var(--t-text);display:flex}.answer-wrap .answer-list .search-info{cursor:pointer!important}.answer-wrap .answer-list div{margin:0 8px 8px 0!important;cursor:pointer!important}.answer-wrap .answer-detail{position:relative;max-height:200px;overflow-y:scroll;scroll-behavior:smooth}.answer-wrap .answer-detail .answer-item{margin-bottom:8px}.answer-wrap .answer-detail .answer-content{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary);font-size:13px}.answer-wrap .answer-detail .answer-content .module{padding:1px 4px;border-radius:3px;color:var(--t-text3);border:1px solid var(--t-border2);font-size:10px;cursor:pointer}.ant-tooltip,.ant-select-dropdown,.ant-popover,.ant-picker-dropdown,.ant-dropdown,.ant-notification,.ant-modal-root .ant-modal-mask,.ant-modal-root .ant-modal-wrap{z-index:2147483642!important}.config-wrap{min-width:420px!important;width:420px!important;max-width:480px;color:var(--t-text);font-size:13px;padding:10px 16px;box-sizing:border-box}.config-wrap .config{margin-bottom:14px;display:flex;align-items:flex-start;gap:12px;min-height:32px}.config-wrap .config .config-name{display:flex;align-items:flex-start;width:120px;flex-shrink:0;font-size:12px;color:var(--t-text2);line-height:1.5;padding-top:7px}.config-wrap .config .config-input{flex:1;display:flex;align-items:center;justify-content:flex-start;gap:6px;min-width:0;padding-top:2px}.config-wrap .config .config-input .ant-select{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input{width:100%!important;max-width:260px}.config-wrap .config .config-input .ant-input-number{width:100px!important}.config-wrap .config .config-input .ant-slider{flex:1;max-width:180px!important;margin:0 10px 0 0}.config-wrap .config-input .ant-input,.config-wrap .config-input .ant-input-affix-wrapper,.config-wrap .config-input .ant-input-number,.config-wrap .config-input .ant-select-selector{height:30px;box-sizing:border-box}.config-wrap .config-input .ant-input-number-input{height:28px}.config-wrap .buy-btn{background:var(--t-primary);padding:5px 12px;border-radius:4px;height:28px;color:#fff;cursor:pointer;font-weight:600;border:none;font-size:12px;white-space:nowrap}.config-wrap .buy-btn a{color:#fff}.config-wrap .switch-item{display:inline-flex!important;width:calc(50% - 6px)!important;margin-right:12px;margin-bottom:12px!important;vertical-align:top;box-sizing:border-box;gap:8px}.config-wrap .switch-item .config-name{flex:1;width:auto!important;padding-top:0;line-height:1.5;word-break:break-word}.config-wrap .switch-item .config-input{width:auto!important;flex:none;padding-top:0}.config-wrap .switch-item .ant-switch{margin-top:0!important}.config-wrap .switch-item:nth-of-type(2n){margin-right:0}.ant-message{z-index:2147483642!important}.online-search-wrap{color:var(--t-text);width:420px;box-sizing:border-box}.online-search-wrap .config{padding:8px 10px 4px;display:flex}.online-search-wrap .config .config-name{width:150px}.online-search-wrap .config .config-input{display:flex;justify-content:right;flex:1}.online-search-wrap .searth-input-wrap{padding:8px 10px 4px;display:flex}.online-search-wrap .searth-input-wrap .title{padding-top:5px}.online-search-wrap .searth-input-wrap .searth-input{margin-left:16px;flex:1}.online-search-wrap .search-btn{padding-right:10px;display:flex;justify-content:right}.online-search-wrap .result-list{margin-top:8px;max-height:calc(100vh - 200px);overflow:auto}.online-search-wrap .result-list .result-item{margin-bottom:10px}.online-search-wrap .result-list .result-item em{font-weight:600;color:var(--t-warning)}.online-search-wrap .result-list .result-answer{margin-top:4px;padding:9px 11px;border-radius:6px;background:var(--t-surface2);font-weight:600;color:var(--t-text);border-left:2px solid var(--t-primary)}div{margin:0}.ai-wrapper{width:420px}.ai-message-role-avatar{margin:0}.ai-message-content{margin:0;padding:9px 11px;border-radius:8px;background:var(--t-surface2);font-size:14px;-webkit-user-select:text;user-select:text;word-break:break-word;border:1px solid var(--t-border);position:relative;transition:all .2s ease}.ai-message-content pre{white-space:pre-wrap;background:var(--t-bg);color:var(--t-text);padding:10px;border-radius:4px;border:1px solid var(--t-border);font-size:13px}.ai-message-container{display:flex;flex-direction:column;align-items:flex-start}.ai-message-container.user-message{align-items:flex-end}.ai-message-list{height:calc(100vh - 160px);max-height:360px;min-height:200px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}.ai-message-item{width:100%}.user-avatar{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-primary-bg);margin-bottom:4px;font-size:13px}.ai-input-wrapper{padding:8px;margin-top:8px;border-radius:6px;border:1px solid var(--t-border);display:flex;align-items:center;justify-content:center;background:var(--t-surface)}.ai-input-wrapper textarea{flex:1;height:46px;border:none;margin-right:8px;background:transparent;color:var(--t-text);resize:none;outline:none}.send-message-btn{display:flex;align-items:center;justify-content:center;height:34px;border-radius:4px;border:none;padding:0 12px;background:var(--t-primary);color:#fff;cursor:pointer!important;gap:4px;font-weight:600;font-size:13px}.send-message-btn:hover{opacity:.85}.loading-container{display:flex;align-items:center;justify-content:center;gap:4px}.record-wrap{padding-bottom:6px}.record-empty{padding:22px 8px;text-align:center;color:var(--t-text3);font-size:12px;box-sizing:border-box}.compact-tip{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;margin:2px 0 8px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px;font-size:12px;color:var(--t-text2);box-sizing:border-box}.compact-tip a{color:var(--t-primary);font-weight:600;text-decoration:none;white-space:nowrap}.compact-tip .buy-btn{height:24px;padding:3px 10px;font-size:11px}.setting-warn{font-size:11px;color:var(--t-text3);margin:0 0 12px;padding:0 2px}.quota-buy-bar{display:flex;align-items:center;justify-content:center;gap:6px;margin:0 0 10px;padding:8px 10px;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.25);border-radius:8px;color:#ef4444;font-size:12px;font-weight:600;text-decoration:none;box-sizing:border-box}.quota-buy-bar:hover{background:rgba(239,68,68,.14)}.record-tip{display:flex;align-items:center;justify-content:space-between;padding:0 8px 6px;color:var(--t-text3);font-size:11px}.record-filter{display:flex;gap:6px;padding:0 8px 8px;flex-wrap:wrap}.record-search-wrap{padding:0 8px 8px}.record-search{display:block;width:100%;box-sizing:border-box;padding:6px 10px;font-size:12px;color:var(--t-text);background:var(--t-surface);border:1px solid var(--t-border2);border-radius:6px;outline:none;transition:border-color .15s,box-shadow .15s}.record-search::placeholder{color:var(--t-text3)}.record-search:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.filter-btn{padding:4px 10px;color:var(--t-text2);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:6px;cursor:pointer;transition:all .15s ease;font-size:11px}.filter-btn:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.filter-btn.active{color:var(--t-primary);border-color:var(--t-primary);background:var(--t-primary-bg)}.record-list{display:flex;flex-direction:column;gap:8px;padding:0 8px 6px;max-height:min(460px,calc(100vh - 240px));overflow-y:auto}.clear-btn{color:var(--t-text2);border-color:var(--t-border);background:var(--t-surface2);border-radius:3px;font-size:12px}.clear-btn:hover,.clear-btn:focus{color:var(--t-danger);border-color:var(--t-danger);background:rgba(220,38,38,.06)}.record-item{padding:9px 11px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);transition:border-color .15s}.record-item:hover{border-color:var(--t-border2)}.record-row{display:flex;align-items:flex-start;line-height:20px;font-size:12px}.record-label{width:60px;flex-shrink:0;color:var(--t-primary);font-weight:600;font-size:11px}.record-value{flex:1;color:var(--t-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tab-content{flex:1!important;min-width:420px!important;width:420px!important;min-height:320px;max-width:480px;max-height:min(640px,calc(100vh - 96px));overflow-y:auto;padding:8px 12px;box-sizing:border-box}.ant-tabs-nav-operations{display:none!important}.box-content{min-width:300px;display:flex!important;flex-direction:row!important;gap:0!important}.separator{display:flex;align-items:center;padding:16px 0 10px;font-size:13px;font-weight:700;color:var(--t-text);border-top:1px solid var(--t-border);margin-top:6px}.separator:first-child{border-top:none;margin-top:0}.tips{padding:10px 12px;background:rgba(217,119,6,.06);border:1px solid rgba(217,119,6,.15);border-radius:8px;width:-webkit-fill-available;margin:4px 0 14px;line-height:22px;letter-spacing:.2px;color:var(--t-warning);font-size:12px;box-sizing:border-box}.theme-dark .tips,.theme-graphite .tips{background:rgba(255,159,10,.1);border-color:rgba(255,159,10,.26)}.theme-glass .tips{background:rgba(180,95,0,.07);border-color:rgba(180,95,0,.2)}.tips button{background:var(--t-warning)!important;border-color:var(--t-warning)!important;color:#fff!important}.tips a{color:var(--t-primary);text-decoration:underline}.backend-dropdown-overlay{z-index:100001!important}.ant-dropdown-menu{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;padding:4px 0!important}.ant-dropdown-menu-item{color:var(--t-text)!important;font-size:12px!important;padding:6px 12px!important}.ant-dropdown-menu-item:hover{background:var(--t-primary-bg)!important;color:var(--t-primary)!important}.ant-dropdown-menu-item-divider{background-color:var(--t-border)!important}.main-wrap{position:fixed;top:0;z-index:2147483640!important;user-select:none;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;pointer-events:auto}.message-container{margin-bottom:4px;position:absolute;bottom:100%;left:50%;width:100%;transform:translate(-50%);min-width:280px}.main-box{padding:0;font:13px "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t-text);background:var(--t-bg);box-shadow:0 8px 32px var(--t-shadow),0 0 0 1px var(--t-border);border-radius:8px;letter-spacing:0;overflow:hidden;transition:box-shadow .2s;display:flex;flex-direction:column;max-height:calc(100vh - 60px)}.main-box:hover{box-shadow:0 12px 32px var(--t-shadow),0 0 0 1px var(--t-border2)}.main-box .box-header{display:flex;justify-content:space-between;align-items:center;height:36px;cursor:move;padding:0 10px;background:var(--t-surface);border-bottom:1px solid var(--t-border);flex-shrink:0}.main-box .box-header div{margin:0}.main-box .box-header .header-left{display:flex;align-items:center;gap:8px}.main-box .box-header .header-left .xs-brand-badge{width:22px;height:22px;border-radius:6px;background:#211539;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 2px 6px rgba(33,21,57,.25)}.main-box .box-header .header-left .xs-brand-badge img{width:16px;height:16px;object-fit:contain;display:block}.main-box .box-header .xs-ver-pill{font-size:10px;font-weight:600;line-height:1;padding:3px 6px;border-radius:999px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);letter-spacing:.2px}.config.xs-group-row.xs-textarea-row{display:block!important;padding:10px 0!important}.config.xs-group-row.xs-textarea-row>div:first-child{width:auto!important;font-size:12px!important;font-weight:600!important;color:var(--t-text2)!important;line-height:1.4!important;margin-bottom:6px}.xs-custom-bank{margin-top:12px;padding-top:13px;border-top:1px solid var(--t-border)}.xs-custom-bank-head{display:flex;align-items:center;gap:7px}.xs-custom-bank-title{font-size:12.5px;font-weight:700;color:var(--t-text)}.xs-custom-bank-tag{font-size:10px;line-height:1;padding:2px 6px;border-radius:999px;background:var(--t-surface2);border:1px solid var(--t-border);color:var(--t-text3)}.xs-custom-bank-desc{font-size:11px;line-height:1.5;color:var(--t-text3);margin:4px 0 2px}.xs-group-body .xs-custom-bank .config.xs-group-row{padding:8px 0!important}.xs-group-body .xs-custom-bank .config.switch-item{display:flex!important;width:100%!important;margin:0!important}.xs-group-body .xs-custom-bank .config .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-group-body .xs-custom-bank .config .config-input{flex:0 0 auto!important;padding-top:0!important}.main-box .box-header .script-info{-webkit-user-select:none!important;user-select:none!important;font-weight:700;color:var(--t-text);letter-spacing:0;font-size:13px;display:flex;align-items:center;gap:4px}.main-box .box-header .script-info:before{content:none}.main-box .box-header .backend-entry{text-decoration:none;color:var(--t-text2);padding:3px 8px;border-radius:4px;cursor:pointer;-webkit-user-select:none!important;user-select:none!important;transition:all .15s ease;font-size:11px;background:var(--t-surface2);border:1px solid var(--t-border)}.main-box .box-header .backend-entry.active,.main-box .box-header .backend-entry:hover{color:var(--t-primary);background:var(--t-primary-bg);border-color:var(--t-primary-border)}.main-box .box-header .theme-toggle{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .theme-toggle:hover{color:var(--t-primary);border-color:var(--t-primary-border);background:var(--t-primary-bg)}.main-box .box-header .shrink-btn{width:28px;height:28px;border-radius:4px;border:1px solid var(--t-border);background:var(--t-surface2);color:var(--t-text2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}.main-box .box-header .shrink-btn:hover{color:var(--t-danger);border-color:var(--t-danger)}.main-box .box-content{display:flex;flex:1;overflow:hidden;min-height:0}.main-box .box-content.mini{display:none}.mini-ball{position:relative;display:flex;align-items:center;gap:9px;height:46px;padding:0 15px 0 7px;border-radius:23px;background:linear-gradient(180deg,#202633 0%,#151922 100%);border:1px solid rgba(255,255,255,.1);box-shadow:0 8px 24px rgba(2,6,23,.32),0 1px 0 rgba(255,255,255,.07) inset;cursor:pointer;z-index:9999999;user-select:none;box-sizing:border-box;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.mini-ball:hover{transform:translateY(-1px);border-color:rgba(96,165,250,.45);box-shadow:0 12px 28px rgba(2,6,23,.42),0 1px 0 rgba(255,255,255,.09) inset}.mini-ball:active{transform:scale(.98)}.mini-ball-icon{position:relative;flex:none;width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#2c3648 0%,#1c2331 100%);display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 1px 2px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.08)}.mini-ball-count{position:absolute;top:-4px;right:-5px;min-width:15px;height:15px;padding:0 4px;border-radius:8px;background:#3b82f6;border:2px solid #1a1f2b;box-sizing:content-box;color:#fff;font-size:9px;line-height:15px;font-weight:700;text-align:center;letter-spacing:0}.mini-ball-body{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}.mini-ball-text{display:inline-flex;align-items:center;gap:6px;color:#f8fafc;font-size:13px;line-height:1.15;font-weight:600;letter-spacing:.1px;white-space:nowrap}.mini-ball-text:before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:#3b82f6;box-shadow:0 0 0 3px rgba(59,130,246,.18)}.mini-ball-sub{color:rgba(226,232,240,.62);font-size:10.5px;line-height:1.2;font-weight:400;white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis}.mini-ball-shine,.mini-ball-glow,.mini-ball-orbits{display:none}.ant-btn{border-radius:6px!important;font-size:12px!important;transition:background-color .15s ease,border-color .15s ease,opacity .15s ease}.ant-btn-primary{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-btn-primary:hover{opacity:.85!important}.ant-input,.ant-input-affix-wrapper{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input:focus,.ant-input-affix-wrapper-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input:hover,.ant-input-affix-wrapper:hover{border-color:var(--t-border2)!important}.ant-input-number{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:4px!important;color:var(--t-text)!important;font-size:12px!important}.ant-input-number-input{color:var(--t-text)!important;background:transparent!important}.ant-input-number-focused{border-color:var(--t-primary)!important;box-shadow:0 0 0 2px var(--t-primary-border)!important}.ant-input-number-handler-wrap{background:var(--t-surface2)!important;border-left-color:var(--t-border)!important}.ant-input-number-handler span{color:var(--t-text2)!important}.ant-select-selector{background:var(--t-surface)!important;border-color:var(--t-border2)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important;min-height:30px!important}.config-wrap .ant-select{width:100%!important;max-width:220px}.ant-select-selection-item{color:var(--t-text)!important}.ant-select-arrow{color:var(--t-text3)!important}.ant-select-dropdown{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:8px!important;box-shadow:0 8px 24px var(--t-shadow)!important;padding:4px!important}.ant-select-dropdown .ant-select-item{color:var(--t-text2)!important;font-size:12px!important;border-radius:6px!important;padding:5px 10px!important;min-height:30px!important;line-height:20px!important}.ant-select-dropdown .ant-select-item-option-active:not(.ant-select-item-option-disabled){background:var(--t-surface2)!important;color:var(--t-text)!important}.ant-select-dropdown .ant-select-item-option-selected:not(.ant-select-item-option-disabled){background:var(--t-primary-bg)!important;color:var(--t-primary)!important;font-weight:600!important}.ant-select-dropdown .ant-select-item-option-selected .ant-select-item-option-state{color:var(--t-primary)!important}.ant-switch-checked{background:var(--t-primary)!important}.config-wrap .ant-switch{margin-top:2px}.ant-card{background:var(--t-surface)!important;border-color:var(--t-border)!important;border-radius:6px!important;color:var(--t-text)!important;font-size:12px!important}.ant-modal-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:6px!important}.ant-modal-header{background:var(--t-surface)!important;border-bottom:1px solid var(--t-border)!important}.ant-modal-title{color:var(--t-text)!important;font-size:14px!important}.ant-modal-close-icon{color:var(--t-text3)!important}.ant-modal-body{color:var(--t-text)!important}.ant-checkbox-checked .ant-checkbox-inner{background:var(--t-primary)!important;border-color:var(--t-primary)!important}.ant-radio-checked .ant-radio-inner{border-color:var(--t-primary)!important}.ant-radio-inner:after{background:var(--t-primary)!important}.ant-message-notice-content{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:4px!important;box-shadow:0 4px 16px var(--t-shadow)!important;color:var(--t-text)!important}.ant-tooltip-inner{background:var(--t-surface)!important;border:1px solid var(--t-border)!important;border-radius:3px!important;font-size:11px!important;color:var(--t-text)!important}.ant-alert{border-radius:6px!important;font-size:12px!important;margin-bottom:12px!important;padding:10px 12px!important}.ant-alert-message{color:var(--t-text)!important;line-height:1.8!important}.ant-alert .ant-btn-primary{background:var(--t-warning)!important;border-color:var(--t-warning)!important}.ant-tabs{display:flex!important;flex-direction:column!important;width:80px!important;flex-shrink:0;border-right:1px solid var(--t-border)!important;background:var(--t-surface)!important;margin:0!important;height:auto!important}.ant-tabs-nav{margin:0!important;width:80px!important;border:none!important}.ant-tabs-nav::before{border:none!important}.ant-tabs-nav-wrap{width:80px!important}.ant-tabs-nav-list{flex-direction:column!important;width:80px!important;gap:0!important}.ant-tabs-tab{padding:10px 4px!important;margin:0!important;justify-content:center!important;width:80px!important;font-size:12px!important;border:none!important;background:transparent!important;border-radius:0!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:12px!important;text-align:center!important;padding:0!important;color:var(--t-text)!important}.ant-tabs-tab:hover{background:var(--t-primary-bg)!important}.ant-tabs-tab-active{background:var(--t-primary-bg)!important;position:relative}.ant-tabs-tab-active:after{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--t-primary)}.ant-tabs-tab-active .ant-tabs-tab-btn{color:var(--t-primary)!important;font-weight:600!important}.ant-tabs-ink-bar{display:none!important}.ant-tabs-content-holder{display:none!important}.ant-tabs-content{display:none!important}.ant-tabs-top>.ant-tabs-nav::before{border:none!important}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}@keyframes floatPulse{0%,100%{box-shadow:0 4px 16px var(--t-shadow),0 0 0 1px rgba(255,255,255,.1)}50%{box-shadow:0 4px 24px var(--t-shadow),0 0 0 3px var(--t-primary-border)}}@keyframes floatRing{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}.main-box ::-webkit-scrollbar{width:6px;height:6px}.main-box ::-webkit-scrollbar-thumb{background:var(--t-border2);border-radius:3px}.main-box ::-webkit-scrollbar-thumb:hover{background:var(--t-text3)}.main-box ::-webkit-scrollbar-track{background:transparent}.main-box .console::-webkit-scrollbar{width:6px}.main-box button:focus-visible,.main-box [role=button]:focus-visible,.main-box a:focus-visible,.main-box input:focus-visible,.main-box textarea:focus-visible{outline:2px solid var(--t-primary);outline-offset:2px}@media (prefers-reduced-motion:reduce){.mini-ball,.mini-ball-icon,.mini-ball-text,.mini-ball-sub,.mini-ball-shine,.mini-ball-glow,.glass-aura,.answer-wrap .search-info.searching{animation:none!important}.main-box *,.mini-ball *{transition-duration:.01ms!important}}@media (max-width:560px){.main-box{max-width:calc(100vw - 12px)}.tab-content{min-width:0!important;width:auto!important;padding:8px!important}.config-wrap{min-width:0!important;width:auto!important;padding:6px 8px 6px 2px!important}.config-wrap .config{gap:8px;margin-bottom:12px}.config-wrap .config .config-name{width:74px!important;font-size:11px!important}.config-wrap .config .config-input{min-width:0}.config-wrap .config .config-input .ant-select,.config-wrap .config .config-input .ant-input{max-width:none!important}.config-wrap .config .config-input .ant-slider{max-width:none!important}.login-bar input{font-size:12px!important}.ant-tabs,.ant-tabs-nav,.ant-tabs-nav-wrap,.ant-tabs-nav-list{width:66px!important}.ant-tabs-tab{width:66px!important;padding:10px 2px!important}.ant-tabs-tab .ant-tabs-tab-btn{font-size:11px!important}}.xs-setting-body>div{border-top:1px solid var(--t-border)}.xs-setting-body>div:first-child{border-top:0}.xs-setting-body .config.xs-group-row{display:flex!important;align-items:center!important;width:100%!important;margin:0!important;padding:10px 0!important;min-height:0!important;gap:10px!important}.xs-setting-body .config.xs-group-row .config-name{flex:1!important;width:auto!important;padding-top:0!important;font-size:12px!important;line-height:1.4!important;color:var(--t-text2)!important}.xs-setting-body .config.xs-group-row .config-input{flex:0 0 auto!important;justify-content:flex-end!important;padding-top:0!important}.xs-setting-body .config.xs-group-row .ant-switch{margin-top:0!important}.xs-setting-body .config.xs-group-row .config-input .ant-input,.xs-setting-body .config.xs-group-row .config-input .ant-select{width:150px!important;max-width:150px!important}.xs-setting-body .config.xs-group-row .config-input .ant-input-number{width:90px!important}.xs-setting-body .config.xs-group-row .config-input .ant-slider{width:140px!important;max-width:140px!important;margin:0!important}.xs-setting-search{display:flex;align-items:center;gap:6px;margin:10px 0}.xs-setting-search input{flex:1;min-width:0;height:32px;box-sizing:border-box;padding:0 10px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none}.xs-setting-search input:focus{border-color:var(--t-primary-border);box-shadow:0 0 0 3px var(--t-primary-bg)}.xs-setting-search input::placeholder{color:var(--t-text3)}.xs-setting-search button{flex:none;height:32px;padding:0 9px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text2);font-size:11px;cursor:pointer;transition:border-color .15s,color .15s}.xs-setting-search button:hover{border-color:var(--t-primary-border);color:var(--t-primary)}.xs-book-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.xs-book-btn{height:32px;padding:0 14px;border:1px solid var(--t-border);border-radius:8px;background:var(--t-surface);color:var(--t-text2);font-size:12px;font-weight:500;line-height:1;cursor:pointer;transition:border-color .15s,color .15s,background .15s,opacity .15s}.xs-book-btn:hover:not(:disabled){border-color:var(--t-primary-border);color:var(--t-primary);background:var(--t-primary-bg)}.xs-book-btn:disabled{opacity:.45;cursor:not-allowed}.xs-book-btn.primary{border-color:var(--t-primary);background:var(--t-primary);color:#fff}.xs-book-btn.primary:hover:not(:disabled){border-color:var(--t-primary-2);background:var(--t-primary-2);color:#fff}.xs-book-btn.danger{color:var(--t-danger)}.xs-book-btn.danger:hover:not(:disabled){border-color:var(--t-danger);color:var(--t-danger);background:rgba(220,38,38,.08)}.xs-book-btn.danger.armed{border-color:var(--t-danger);background:var(--t-danger);color:#fff}.xs-book-btn.danger.armed:hover:not(:disabled){background:var(--t-danger);color:#fff}.xs-setting-empty{padding:18px 0;text-align:center;font-size:12px;color:var(--t-text3)}.xs-key-panel{padding:10px 0 2px}.xs-key-status{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;min-width:0}.xs-key-status-main{display:flex;align-items:center;gap:6px;min-width:0}.xs-key-dot{width:6px;height:6px;border-radius:50%;background:var(--t-border2);flex:none}.xs-key-dot.on{background:var(--t-success);box-shadow:0 0 0 3px var(--t-success-bg,rgba(22,163,74,.12))}.xs-key-status-label{font-size:11px;color:var(--t-text3);flex:none}.xs-key-status-value{font-size:12px;font-weight:600;color:var(--t-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.xs-key-chip{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;color:var(--t-text3);background:var(--t-surface2);border:1px solid var(--t-border);border-radius:999px;padding:3px 8px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}.xs-key-segment{display:flex;gap:2px;padding:2px;margin-bottom:9px;background:var(--t-surface2);border:1px solid var(--t-border);border-radius:8px}.xs-key-segment button{flex:1;height:30px;border:0;border-radius:6px;background:transparent;color:var(--t-text3);font-size:12px;cursor:pointer;transition:background .15s,color .15s}.xs-key-segment button.on{background:var(--t-surface);color:var(--t-primary);font-weight:600;box-shadow:0 1px 2px var(--t-shadow2)}.xs-key-segment button:disabled{cursor:default;opacity:.6}.xs-key-line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 0;font-size:11.5px;color:var(--t-text3);min-height:22px}.xs-key-line b{font-weight:500;color:var(--t-text2)}.xs-key-actions{display:flex;gap:10px;flex:none}.xs-key-actions a{font-size:11px;text-decoration:none;cursor:pointer}.xs-key-token{margin:5px 0 2px;padding:7px 9px;border:1px solid var(--t-border);border-radius:6px;background:var(--t-surface2);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;line-height:1.5;color:var(--t-text3);word-break:break-all}.xs-key-input-row{display:flex;gap:8px;margin-top:8px}.xs-key-input-row input{flex:1;min-width:0;height:34px;padding:0 10px;border:1px solid var(--t-border2);border-radius:7px;background:var(--t-surface);color:var(--t-text);font-size:12px;outline:none;transition:border-color .15s,box-shadow .15s}.xs-key-input-row input:focus{border-color:var(--t-primary);box-shadow:0 0 0 2px var(--t-primary-bg)}.xs-key-input-row button{height:34px;padding:0 14px;border:0;border-radius:7px;background:var(--t-primary);color:#fff;font-size:12px;font-weight:500;cursor:pointer;flex:none;white-space:nowrap}.xs-key-input-row button:disabled{background:var(--t-border);color:var(--t-text3);cursor:default}.xs-key-hint{margin-top:6px;font-size:11px;line-height:1.5}.xs-key-warn{margin-top:7px;padding:7px 9px;border:1px solid #f59e0b;border-radius:6px;background:rgba(245,158,11,.08);font-size:11px;line-height:1.5;color:var(--t-warning)}.xs-key-remain{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid var(--t-border);font-size:12px;color:var(--t-text2)}.main-box .box-header,.mini-ball{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.mini-ball img,.box-header img{-webkit-user-drag:none;user-drag:none;pointer-events:none}');
 
 (function (vue, Antd, pinia, marked, rxjs, md5, DOMPurify) {
 'use strict';
 
 // 元数据的宽泛匹配仅决定是否注入；实际启动只接受同一份明确的平台域名表。
 const PANEL_PLATFORM_HOSTS = Object.freeze({
-cx: Object.freeze(["chaoxing.com", "xueyinonline.com", "hnsyu.net", "qutjxjy.cn", "ynny.cn", "hnvist.cn", "fjlecb.cn", "gdhkmooc.com", "cugbonline.cn", "zjelib.cn", "cqrspx.cn", "neauce.com", "zhihui-yun.com", "cqie.cn", "ccqmxx.com", "jxgmxy.com", "sslibrary.com", "smjyxy.cn"]),
+cx: Object.freeze(["chaoxing.com", "xueyinonline.com", "hnsyu.net", "qutjxjy.cn", "ynny.cn", "hnvist.cn", "fjlecb.cn", "gdhkmooc.com", "cugbonline.cn", "zjelib.cn", "cqrspx.cn", "neauce.com", "zhihui-yun.com", "cqie.cn", "ccqmxx.com", "jxgmxy.com", "sslibrary.com", "smjyxy.cn", "bpu.edu.cn"]),
 zhs: Object.freeze(["zhihuishu.com", "polymas.com"]),
 jdz: Object.freeze(["o-learn.cn"]),
 qs: Object.freeze(["qingshuxuetang.com"]),
@@ -278,7 +287,7 @@ juming: Object.freeze(["jumingedu.com"]),
 henanyixue: Object.freeze(["henanyixue.com"]),
 zjooc: Object.freeze(["zjooc.cn"]),
 hubeizj: Object.freeze(["chinamde.cn", "chinamde.net.cn"]),
-ludong: Object.freeze(["ludong.tv", "ludongcjcdn.sccchina.net"]),
+ludong: Object.freeze(["ludong.tv", "ludongcjcdn.sccchina.net", "cstore.chinaedu.net"]),
 wust: Object.freeze(["cjstudent.wust.edu.cn", "mooc.zhichenghz.com"]),
 hongcheng: Object.freeze(["exam.chinaedu.net"]),
 jsgccj: Object.freeze(["www.jsgccj.sccchina.net", "fjshare.chinaedu.net", "rspcourse.chinaedu.net"]),
@@ -3113,6 +3122,13 @@ value: true,
 type: "switch",
 platforms: ["cx"],
 tips: "开启后，出现人脸识别时会发送通知（仅超星平台生效）"
+},
+discussTaskWait: {
+text: "讨论任务未完成时停留等待",
+value: true,
+type: "switch",
+platforms: ["cx"],
+tips: "开启（推荐）：遇到需要你手动回复的讨论/话题任务时，停在当前章节等你回复，完成后自动继续；关闭：跳过讨论任务，继续后面的章节，未完成的讨论会留在目录里显示未完成。无论开关如何，脚本都不会代你发帖。"
 }
 },
 basicConfig: {
@@ -3272,7 +3288,7 @@ text: "定时刷新（防卡死）",
 platforms: ANSWER_PLATFORM_KEYS,
 value: false,
 type: "switch",
-tips: "默认关闭。开启后只在前台媒体持续30分钟没有进展、且页面没有可编辑内容时刷新；关闭停止检查。"
+tips: "默认关闭。开启后视频或页面持续30分钟没有进展、也没有操作时自动刷新；答题页、正在输入内容或看到跨域大播放器时不刷新。"
 },
 assistVideo: {
 text: "视频助手",
@@ -3730,8 +3746,523 @@ return { ...origin, code: isModelSource(origin.src) ? 2 : 1, answer };
 };
 const answerSourceLabels = {
 bank: "题库答案", ai: "AI 答案", cache: "AI 缓存答案",
-page: "页面已有答案", reference: "平台参考答案", retry: "重试选项"
+page: "页面已有答案", reference: "平台参考答案", retry: "重试选项", local: "详情页正确答案"
 };
+
+// >>> XS-ANSWER-BOOK
+// 弘成学起Plus 作答详情页提取的正确答案记录：本机保存、导出/导入、二次答题匹配。
+const xsAnswerBook = (() => {
+const STORAGE_KEY = "xsOtsAnswerBookV1";
+const MAX_ITEMS = 3000;
+const KEEP_ITEMS = 2400;
+const clean = (value) => String(value == null ? "" : value).replace(/\s+/g, " ").trim();
+const htmlText = (value) => {
+const raw = String(value == null ? "" : value);
+if (!raw) return "";
+try {
+const div = document.createElement("div");
+div.innerHTML = raw;
+return clean(div.textContent || "");
+} catch (_) {
+return clean(raw.replace(/<[^>]+>/g, " "));
+}
+};
+const stripOptionPrefix = (value) => clean(value).replace(/^\s*[A-H]\s*[.、,，:：)）]\s*/i, "");
+const titleOf = (value) => clean(htmlText(value)).replace(/^\s*\d+\s*[、.．)）]\s*/, "").trim();
+const normStem = (value) => titleOf(value).replace(/[\s　"'“”‘’]/g, "").toLowerCase();
+const normText = (value) => htmlText(value).replace(/[\s　"'“”‘’]/g, "").toLowerCase();
+const optionKey = (value) => normText(stripOptionPrefix(htmlText(value))).replace(/^[a-h][.、,，:：)）]/, "");
+const normType = (value) => {
+const t = clean(value);
+if (/多选/.test(t) || /MultiSelection/i.test(t)) return "多选题";
+if (/判断/.test(t) || /Judgement/i.test(t)) return "判断题";
+if (/填空/.test(t) || /BlankFilling/i.test(t)) return "填空题";
+if (/单选/.test(t) || /SingleSelection/i.test(t)) return "单选题";
+return t;
+};
+const judgeText = (value) => {
+const t = stripOptionPrefix(clean(htmlText(value)));
+if (!t) return "";
+if (/^(不对|不對|不正确|不正確|不是|错|錯|错误|錯誤|否|×|x|f|false)$/i.test(t)) return "错误";
+if (/^(对|對|正确|正確|是|√|t|true)$/i.test(t)) return "正确";
+if (/不正确|不正確|错误|錯誤/.test(t)) return "错误";
+if (/正确|正確/.test(t)) return "正确";
+return t;
+};
+const entryKey = (title, type) => normStem(title) + "|" + normType(type);
+const pad2 = (n) => String(n).padStart(2, "0");
+const formatTime = (ts) => {
+const d = new Date(Number(ts) || 0);
+if (!Number.isFinite(d.getTime())) return "";
+return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+};
+const parseTime = (text, fallback) => {
+const s = clean(text);
+if (!s) return fallback;
+const t = new Date(s.replace(/-/g, "/")).getTime();
+return Number.isFinite(t) && t > 0 ? t : fallback;
+};
+const storageGet = () => {
+let raw = "";
+try {
+if (typeof _GM_getValue === "function") raw = _GM_getValue(STORAGE_KEY, "");
+else raw = window.localStorage.getItem(STORAGE_KEY) || "";
+} catch (_) { raw = ""; }
+if (!raw) return { v: 1, updatedAt: 0, items: {} };
+try {
+const data = typeof raw === "string" ? JSON.parse(raw) : raw;
+if (data && typeof data === "object" && data.items && typeof data.items === "object" && !Array.isArray(data.items)) {
+return { v: 1, updatedAt: Number(data.updatedAt) || 0, items: data.items };
+}
+} catch (_) {}
+return { v: 1, updatedAt: 0, items: {} };
+};
+const storageSet = (book) => {
+const text = JSON.stringify(book);
+try {
+if (typeof _GM_setValue === "function") _GM_setValue(STORAGE_KEY, text);
+else window.localStorage.setItem(STORAGE_KEY, text);
+return true;
+} catch (_) { return false; }
+};
+const prune = (items) => {
+const keys = Object.keys(items || {});
+if (keys.length <= MAX_ITEMS) return items;
+const sorted = keys.map((k) => [k, items[k]]).filter(([, v]) => v && typeof v === "object");
+sorted.sort((a, b) => (Number(b[1].at) || 0) - (Number(a[1].at) || 0));
+const next = {};
+sorted.slice(0, KEEP_ITEMS).forEach(([k, v]) => { next[k] = v; });
+return next;
+};
+const formatEntryAnswer = (entry) => {
+if (!entry || typeof entry !== "object") return "";
+const type = normType(entry.ty || entry.type || "");
+const tokens = (Array.isArray(entry.a) ? entry.a : []).map((x) => clean(x)).filter(Boolean);
+const texts = (Array.isArray(entry.x) ? entry.x : []).map((x) => clean(x)).filter(Boolean);
+if (type === "判断题") return judgeText(texts[0] || tokens[0] || "");
+if (type === "填空题") return texts.join(" / ");
+if (!tokens.length) return texts.join(" / ");
+const letters = tokens.join("");
+return `${letters}（${texts.join(" / ")}）`;
+};
+const list = () => {
+const book = storageGet();
+return Object.keys(book.items).map((key) => {
+const e = book.items[key] || {};
+const tokens = (Array.isArray(e.a) ? e.a : []).map((x) => clean(x)).filter(Boolean);
+const texts = (Array.isArray(e.x) ? e.x : []).map((x) => clean(x)).filter(Boolean);
+const options = (Array.isArray(e.o) ? e.o : []).map((x) => clean(x)).filter(Boolean);
+return {
+key,
+title: clean(e.t || ""),
+type: normType(e.ty || ""),
+tokens,
+texts,
+options,
+answer: formatEntryAnswer(e),
+paper: clean(e.p || ""),
+at: Number(e.at) || 0,
+time: formatTime(e.at)
+};
+}).filter((item) => item.title && item.type).sort((a, b) => b.at - a.at);
+};
+const count = () => Object.keys(storageGet().items).length;
+const saveEntries = (entries) => {
+const book = storageGet();
+let added = 0;
+let updated = 0;
+const now = Date.now();
+(entries || []).forEach((entry) => {
+if (!entry || !entry.k || !entry.t || !entry.ty) return;
+if (book.items[entry.k]) updated += 1;
+else added += 1;
+book.items[entry.k] = entry;
+});
+book.updatedAt = now;
+book.items = prune(book.items);
+storageSet(book);
+return { added, updated, total: Object.keys(book.items).length };
+};
+const remove = (key) => {
+const book = storageGet();
+if (!key || !book.items[key]) return false;
+delete book.items[key];
+book.updatedAt = Date.now();
+storageSet(book);
+return true;
+};
+const clear = () => {
+storageSet({ v: 1, updatedAt: Date.now(), items: {} });
+};
+const readDetailData = () => {
+try {
+const w = _unsafeWindow || window;
+const data = w && w.oAnswerDetailList;
+if (data && Array.isArray(data.paperStructures)) return data;
+} catch (_) {}
+return null;
+};
+const detailQuestionCount = (data) => {
+try {
+return (data.paperStructures || []).reduce((n, sec) => n + ((sec && sec.questions && sec.questions.length) || 0), 0);
+} catch (_) { return 0; }
+};
+const parseChoiceLetters = (rawAns, opts) => {
+const out = [];
+const push = (tok) => {
+const s = clean(tok);
+if (!s) return;
+const up = s.toUpperCase();
+const m = up.match(/^([A-H])$/) || up.match(/^([A-H])[.、,，:：)）]/);
+if (m) { const letter = m[1]; if (!out.includes(letter)) out.push(letter); return; }
+const byId = opts.find((x) => x.oid === s);
+if (byId && !out.includes(byId.letter)) out.push(byId.letter);
+};
+if (rawAns && typeof rawAns === "object") {
+if (Array.isArray(rawAns)) rawAns.forEach(push);
+else if (Array.isArray(rawAns.ansL)) rawAns.ansL.forEach(push);
+else if (Array.isArray(rawAns.ans)) rawAns.ans.forEach(push);
+else if (typeof rawAns.ans === "string") rawAns.ans.split(/[,\s，、;；]+/).filter(Boolean).forEach(push);
+if (!out.length && Array.isArray(rawAns.idList)) rawAns.idList.forEach(push);
+if (!out.length && rawAns.id != null) push(rawAns.id);
+} else if (typeof rawAns === "string") {
+rawAns.split(/[,\s，、;；]+/).filter(Boolean).forEach(push);
+}
+return out.sort((a, b) => a.localeCompare(b));
+};
+const parseOwnLetters = (own, opts) => parseChoiceLetters(own, opts);
+const parseBlankValues = (raw) => {
+let value = raw;
+if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+if (raw.ans != null) value = raw.ans;
+else if (raw.answer != null) value = raw.answer;
+else if (raw.content != null) value = raw.content;
+else if (raw.value != null) value = raw.value;
+else value = "";
+}
+if (Array.isArray(value)) return value.map((x) => htmlText(x)).filter(Boolean);
+const text = htmlText(value);
+return text ? [text] : [];
+};
+const extractDetail = (data) => {
+data = data || readDetailData();
+if (!data || !Array.isArray(data.paperStructures)) return null;
+const questions = [];
+data.paperStructures.forEach((sec) => {
+const list = sec && Array.isArray(sec.questions) ? sec.questions : [];
+list.forEach((q) => { if (q) questions.push(q); });
+});
+if (!questions.length) return null;
+const paper = clean(data.arrangementname || data.title || data.courseName || "");
+const items = [];
+const counts = {};
+const failed = [];
+const now = Date.now();
+questions.forEach((q, idx) => {
+const mode = String(q.answerMode || "");
+const type = normType(q.questionTypeName || mode);
+const title = titleOf(q.stem);
+const num = clean(q.sequenceNumber) || String(idx + 1);
+if (!title) { failed.push({ num, reason: "题干为空" }); return; }
+const area = q.answerArea || {};
+const optList = Array.isArray(area.optionList) ? area.optionList : [];
+const opts = optList.map((o, oi) => {
+const letter = String.fromCharCode(65 + oi);
+let text = htmlText(o && (o.content != null ? o.content : o.webContent));
+if (type === "判断题") {
+const raw = text;
+if (/^[TF]$/i.test(raw)) text = raw.toUpperCase() === "T" ? "正确" : "错误";
+else text = judgeText(raw) || (oi === 0 ? "正确" : "错误");
+if (text !== "正确" && text !== "错误") text = oi === 0 ? "正确" : "错误";
+} else {
+text = stripOptionPrefix(text);
+}
+return { oid: String(o && o.id != null ? o.id : oi), letter, text };
+});
+const rawAns = q.answer;
+let tokens = [];
+let texts = [];
+if (type === "单选题" || type === "多选题") {
+tokens = parseChoiceLetters(rawAns, opts);
+if (type === "单选题" && tokens.length > 1) tokens = tokens.slice(0, 1);
+texts = tokens.map((l) => {
+const hit = opts.find((o) => o.letter === l);
+return hit ? hit.text : "";
+});
+if (texts.some((t) => !t) || !tokens.length) {
+failed.push({ num, reason: "缺少正确答案或选项文字" });
+return;
+}
+} else if (type === "判断题") {
+const raw = rawAns && typeof rawAns === "object"
+? (rawAns.ans != null ? rawAns.ans : (rawAns.id != null ? ((opts.find((o) => o.oid === String(rawAns.id)) || {}).text || "") : ""))
+: (rawAns == null ? "" : rawAns);
+const want = judgeText(raw);
+if (want !== "正确" && want !== "错误") {
+failed.push({ num, reason: "缺少判断题正确答案" });
+return;
+}
+tokens = [want];
+texts = [want];
+if (!opts.length) {
+opts.push({ oid: "正确", letter: "A", text: "正确" });
+opts.push({ oid: "错误", letter: "B", text: "错误" });
+}
+} else if (type === "填空题") {
+tokens = parseBlankValues(rawAns);
+texts = tokens.slice();
+if (!tokens.length) {
+failed.push({ num, reason: "缺少填空题正确答案" });
+return;
+}
+} else {
+failed.push({ num, reason: `暂不支持的题型：${type || mode || "未知"}` });
+return;
+}
+let yourAnswer = "";
+let wrong = false;
+try {
+if (type === "判断题") {
+const own = q.answerContent;
+let raw = "";
+if (own && typeof own === "object") {
+if (own.ans != null) raw = own.ans;
+else if (own.id != null) {
+const hit = opts.find((o) => o.oid === String(own.id));
+raw = hit ? hit.text : own.id;
+}
+} else if (own != null) raw = own;
+const ownText = judgeText(raw);
+yourAnswer = (ownText === "正确" || ownText === "错误") ? ownText : "";
+} else if (type === "单选题" || type === "多选题") {
+yourAnswer = parseOwnLetters(q.answerContent, opts).join("、");
+} else {
+yourAnswer = parseBlankValues(q.answerContent).join(" / ");
+}
+const score = Number(q.score);
+const answerScore = Number(q.answerScore);
+wrong = q.answerCorrect === false || q.answerStatus === 2 || (Number.isFinite(score) && score > 0 && Number.isFinite(answerScore) && answerScore < score);
+} catch (_) { wrong = false; }
+const entry = {
+t: title,
+ty: type,
+k: entryKey(title, type),
+o: opts.map((o) => o.text).filter(Boolean),
+a: tokens.slice(),
+x: texts.slice(),
+p: paper,
+at: now
+};
+counts[type] = (counts[type] || 0) + 1;
+items.push({
+num, title, type, typeLabel: type, mode,
+tokens: tokens.slice(), texts: texts.slice(),
+display: formatEntryAnswer(entry),
+yourAnswer, wrong, entry
+});
+});
+return { paper, arrangementid: clean(data.arrangementid || ""), total: items.length, questionCount: questions.length, items, counts, failed };
+};
+const resolveForOts = (item) => {
+if (!item) return null;
+const type = normType(item.typeLabel || item.type || "");
+if (!type || !["单选题", "多选题", "判断题", "填空题"].includes(type)) return null;
+const key = entryKey(item.title || "", type);
+const book = storageGet();
+const entry = book.items[key];
+if (!entry) return null;
+if (type === "填空题") {
+const vals = (Array.isArray(entry.x) ? entry.x : (Array.isArray(entry.a) ? entry.a : [])).map((x) => clean(x)).filter(Boolean);
+if (!vals.length) return null;
+return { answer: vals, display: vals.join(" / "), texts: vals, type, title: entry.t || item.title || "" };
+}
+const opts = Array.isArray(item.options) ? item.options : [];
+if (!opts.length) return null;
+if (type === "判断题") {
+const want = judgeText((entry.x && entry.x[0]) || (entry.a && entry.a[0]) || "");
+if (want !== "正确" && want !== "错误") return null;
+const hit = opts.find((o) => judgeText(o.text) === want);
+if (!hit) return null;
+return { answer: [hit.letter], display: want, texts: [want], type, title: entry.t || item.title || "" };
+}
+const wanted = (Array.isArray(entry.x) ? entry.x : []).map(optionKey).filter(Boolean);
+if (!wanted.length) return null;
+const picked = [];
+const pickedTexts = [];
+for (const text of wanted) {
+const hit = opts.find((o) => optionKey(o.text) === text);
+if (!hit) return null;
+if (!picked.includes(hit.letter)) {
+picked.push(hit.letter);
+pickedTexts.push(clean(stripOptionPrefix(hit.text)));
+}
+}
+if (!picked.length) return null;
+const pairs = picked.map((letter, i) => [letter, pickedTexts[i]]).sort((a, b) => String(a[0]).localeCompare(String(b[0])));
+const answer = pairs.map((p) => p[0]);
+if (type === "单选题") {
+const one = pairs[0];
+return { answer: [one[0]], display: `${one[0]}（${one[1]}）`, texts: [one[1]], type, title: entry.t || item.title || "" };
+}
+return { answer, display: `${answer.join("")}（${pairs.map((p) => p[1]).join(" / ")}）`, texts: pairs.map((p) => p[1]), type, title: entry.t || item.title || "" };
+};
+const csvCell = (value) => {
+const s = String(value == null ? "" : value);
+return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+};
+const exportCsv = () => {
+const entries = list();
+const header = ["题型", "题干", "正确答案", "答案文字", "选项A", "选项B", "选项C", "选项D", "选项E", "选项F", "选项G", "选项H", "来源", "保存时间"];
+const rows = [header];
+entries.forEach((item) => {
+const e = item;
+const isChoice = item.type === "单选题" || item.type === "多选题";
+const isJudge = item.type === "判断题";
+const answerCol = isJudge ? item.answer : (isChoice ? item.tokens.join(",") : item.texts.join(" | "));
+const textCol = item.texts.join(" | ");
+const optionCols = [];
+for (let i = 0; i < 8; i++) optionCols.push(item.options[i] || "");
+rows.push([
+item.type, item.title, answerCol, textCol,
+...optionCols,
+item.paper, item.time
+].map(csvCell).join(","));
+});
+return { text: "\uFEFF" + rows.map((r) => Array.isArray(r) ? r.join(",") : r).join("\r\n"), count: entries.length };
+};
+const parseCsvRows = (text) => {
+const s = String(text || "").replace(/^\uFEFF/, "");
+const rows = [];
+let row = [];
+let cell = "";
+let quoted = false;
+for (let i = 0; i < s.length; i++) {
+const ch = s[i];
+if (quoted) {
+if (ch === '"') {
+if (s[i + 1] === '"') { cell += '"'; i += 1; }
+else quoted = false;
+} else cell += ch;
+} else if (ch === '"') {
+quoted = true;
+} else if (ch === ",") {
+row.push(cell);
+cell = "";
+} else if (ch === "\n") {
+row.push(cell);
+rows.push(row);
+row = [];
+cell = "";
+} else if (ch !== "\r") {
+cell += ch;
+}
+}
+if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
+return rows.filter((r) => r.some((c) => String(c).trim() !== ""));
+};
+const splitListCell = (value) => clean(value).split(/\s*\|\s*/).map((x) => clean(x)).filter(Boolean);
+const importCsv = (text) => {
+const rows = parseCsvRows(text);
+if (!rows.length) return { ok: false, error: "文件是空的" };
+const header = rows[0].map((h) => clean(h));
+const col = (name) => header.indexOf(name);
+const idxType = col("题型");
+const idxTitle = col("题干");
+const idxAns = col("正确答案");
+const idxText = col("答案文字");
+const idxPaper = col("来源");
+const idxTime = col("保存时间");
+if (idxType < 0 || idxTitle < 0 || idxAns < 0) return { ok: false, error: "不是本脚本导出的答案表格（缺少：题型、题干、正确答案）" };
+const optCols = [];
+for (const letter of "ABCDEFGH") {
+const ci = col("选项" + letter);
+if (ci >= 0) optCols.push({ letter, ci });
+}
+const entryMap = {};
+let skipped = 0;
+const now = Date.now();
+for (let r = 1; r < rows.length; r++) {
+const row = rows[r];
+const title = clean(row[idxTitle]);
+const type = normType(row[idxType]);
+const ansRaw = clean(row[idxAns]);
+const textRaw = idxText >= 0 ? clean(row[idxText]) : "";
+if (!title || !type || !ansRaw) { skipped += 1; continue; }
+const opts = optCols.map(({ letter, ci }) => clean(row[ci])).filter(Boolean);
+let tokens = [];
+let texts = [];
+if (type === "单选题" || type === "多选题") {
+tokens = Array.from(new Set((ansRaw.toUpperCase().match(/[A-H]/g) || []))).sort();
+const textsFromCol = splitListCell(textRaw);
+if (tokens.length) {
+texts = tokens.map((l, i) => {
+if (textsFromCol.length === tokens.length && textsFromCol[i]) return textsFromCol[i];
+const oi = l.charCodeAt(0) - 65;
+return opts[oi] || textsFromCol[i] || "";
+});
+}
+if (!tokens.length || texts.some((t) => !t)) { skipped += 1; continue; }
+} else if (type === "判断题") {
+const want = judgeText(splitListCell(textRaw)[0] || ansRaw);
+if (want !== "正确" && want !== "错误") { skipped += 1; continue; }
+tokens = [want];
+texts = [want];
+if (!opts.length) opts.push("正确", "错误");
+} else if (type === "填空题") {
+const vals = splitListCell(textRaw || ansRaw);
+tokens = vals;
+texts = vals.slice();
+if (!vals.length) { skipped += 1; continue; }
+} else {
+skipped += 1;
+continue;
+}
+const key = entryKey(title, type);
+entryMap[key] = {
+t: title, ty: type, k: key,
+o: opts,
+a: tokens, x: texts,
+p: idxPaper >= 0 ? clean(row[idxPaper]) : "",
+at: parseTime(idxTime >= 0 ? row[idxTime] : "", now)
+};
+}
+const incoming = Object.keys(entryMap).map((k) => entryMap[k]);
+if (!incoming.length) return { ok: false, error: "没有读到可导入的题目，请确认是本脚本导出的表格", skipped };
+const res = saveEntries(incoming);
+return { ok: true, added: res.added, updated: res.updated, total: res.total, skipped };
+};
+const downloadCsv = () => {
+const res = exportCsv();
+if (!res.count) return res;
+try {
+const blob = new Blob([res.text], { type: "text/csv;charset=utf-8" });
+const url = URL.createObjectURL(blob);
+const d = new Date();
+const name = `XS本机答案记录-${d.getFullYear()}${pad2(d.getMonth() + 1)}${pad2(d.getDate())}-${pad2(d.getHours())}${pad2(d.getMinutes())}.csv`;
+const a = document.createElement("a");
+a.href = url;
+a.download = name;
+a.style.display = "none";
+(document.body || document.documentElement).appendChild(a);
+a.click();
+setTimeout(() => {
+try { a.remove(); } catch (_) {}
+try { URL.revokeObjectURL(url); } catch (_) {}
+}, 1200);
+} catch (_) {}
+return res;
+};
+const api = {
+STORAGE_KEY,
+titleOf, normStem, normType, entryKey, judgeText, formatEntryAnswer,
+list, count, saveEntries, remove, clear,
+readDetailData, detailQuestionCount, extractDetail, resolveForOts,
+exportCsv, importCsv, downloadCsv
+};
+try { (_unsafeWindow || window).__xsAnswerBook = api; } catch (_) {}
+return api;
+})();
+// <<< XS-ANSWER-BOOK
 const answerSourceText = (ans) => {
 if (ans?.parts?.length) return ans.parts.map(answerSourceText).filter(Boolean).join(" / ");
 const label = answerSourceLabels[ans?.src];
@@ -4090,6 +4621,161 @@ void customBankUiTick.value;
 const field = setting.config.basicConfig.customBank;
 return String((field && field.value) || "").trim();
 });
+
+// 本机答案记录：作答详情页提取的正确答案在本机保存，可在设置里查看、搜索、导出 CSV、导入、清空
+const answerBookTick = vue.ref(0);
+const answerBookKeyword = vue.ref("");
+const answerBookArmed = vue.ref(false);
+let answerBookArmTimer = 0;
+const answerBookAll = vue.computed(() => {
+void answerBookTick.value;
+return xsAnswerBook.list();
+});
+const answerBookFiltered = vue.computed(() => {
+const kw = answerBookKeyword.value.trim().toLowerCase();
+const list = answerBookAll.value;
+if (!kw) return list;
+return list.filter((item) => [item.title, item.type, item.answer, item.paper].join(" ").toLowerCase().includes(kw));
+});
+const answerBookShown = vue.computed(() => answerBookFiltered.value.slice(0, 80));
+const answerBookSearchVisible = vue.computed(() => !groupSearching.value || /答案|记录|导出|导入|详情|本机/.test(groupSearch.value.trim().toLowerCase()));
+const refreshAnswerBook = () => { answerBookTick.value += 1; };
+const onAnswerBookVisible = () => { if (!document.hidden) refreshAnswerBook(); };
+vue.onMounted(() => {
+refreshAnswerBook();
+try { window.addEventListener("visibilitychange", onAnswerBookVisible); } catch (_) {}
+});
+vue.onBeforeUnmount(() => {
+try { window.removeEventListener("visibilitychange", onAnswerBookVisible); } catch (_) {}
+clearTimeout(answerBookArmTimer);
+});
+const exportAnswerBook = () => {
+if (!answerBookAll.value.length) {
+try { Antd.message.warning("本机还没有保存答案记录，请先打开弘成学起Plus作答详情页"); } catch (_) {}
+return;
+}
+const res = xsAnswerBook.downloadCsv();
+if (res && res.count) {
+try { Antd.message.success(`已导出 ${res.count} 道题到表格文件`); } catch (_) {}
+try { useLogStore().insertLog(`本机答案记录：已导出 ${res.count} 题`); } catch (_) {}
+}
+};
+const importAnswerBook = () => {
+try {
+const input = document.createElement("input");
+input.type = "file";
+input.accept = ".csv,text/csv";
+input.style.display = "none";
+input.onchange = () => {
+const file = input.files && input.files[0];
+if (!file) { try { input.remove(); } catch (_) {} return; }
+const reader = new FileReader();
+reader.onload = () => {
+try {
+const res = xsAnswerBook.importCsv(String(reader.result || ""));
+if (!res || !res.ok) {
+try { Antd.message.warning((res && res.error) || "导入失败，请确认是本脚本导出的表格"); } catch (_) {}
+} else {
+refreshAnswerBook();
+const msg = `已导入：新增 ${res.added} 题，更新 ${res.updated} 题，本机共 ${res.total} 题${res.skipped ? `（跳过 ${res.skipped} 行无效数据）` : ""}`;
+try { Antd.message.success(msg); } catch (_) {}
+try { useLogStore().insertLog("本机答案记录：" + msg); } catch (_) {}
+}
+} catch (_) {
+try { Antd.message.warning("导入失败：表格格式不对"); } catch (_) {}
+}
+try { input.remove(); } catch (_) {}
+};
+reader.onerror = () => {
+try { Antd.message.warning("读取文件失败"); } catch (_) {}
+try { input.remove(); } catch (_) {}
+};
+reader.readAsText(file, "utf-8");
+};
+(document.body || document.documentElement).appendChild(input);
+input.click();
+} catch (_) {
+try { Antd.message.warning("导入失败，请重试"); } catch (_) {}
+}
+};
+const clearAnswerBook = () => {
+if (!answerBookAll.value.length) {
+try { Antd.message.info("本机还没有答案记录"); } catch (_) {}
+return;
+}
+if (!answerBookArmed.value) {
+answerBookArmed.value = true;
+clearTimeout(answerBookArmTimer);
+answerBookArmTimer = setTimeout(() => { answerBookArmed.value = false; }, 4000);
+return;
+}
+clearTimeout(answerBookArmTimer);
+answerBookArmed.value = false;
+xsAnswerBook.clear();
+refreshAnswerBook();
+try { Antd.message.success("已清空本机答案记录"); } catch (_) {}
+try { useLogStore().insertLog("本机答案记录：已清空"); } catch (_) {}
+};
+const removeAnswerBookEntry = (key) => {
+if (!key) return;
+if (xsAnswerBook.remove(key)) {
+refreshAnswerBook();
+try { Antd.message.info("已删除该题记录"); } catch (_) {}
+}
+};
+const renderAnswerBookGroup = () => {
+if (!answerBookSearchVisible.value) return vue.createCommentVNode("", true);
+const h = vue.createElementVNode;
+const bookBtnBase = { type: "button", class: "xs-book-btn" };
+const hasItems = answerBookAll.value.length > 0;
+const listNodes = answerBookShown.value.map((item) => h("div", {
+key: item.key,
+style: { border: "1px solid var(--t-border)", borderRadius: "8px", padding: "8px 10px", display: "flex", flexDirection: "column", gap: "4px", background: "var(--t-surface)" }
+}, [
+h("div", { style: { display: "flex", alignItems: "center", gap: "6px", justifyContent: "space-between" } }, [
+h("div", { style: { display: "flex", alignItems: "center", gap: "6px", minWidth: "0" } }, [
+h("span", { style: { flex: "none", fontSize: "11px", padding: "1px 6px", borderRadius: "999px", border: "1px solid var(--t-border2)", color: "var(--t-text2)", background: "var(--t-surface2)" } }, item.type, 1),
+h("span", { style: { fontSize: "11px", color: "var(--t-text3)", whiteSpace: "nowrap" } }, item.time || "", 1)
+]),
+h("a", { href: "javascript:void(0)", onClick: () => removeAnswerBookEntry(item.key), style: { flex: "none", fontSize: "11.5px", color: "var(--t-danger)", textDecoration: "none" } }, "删除", 1)
+]),
+h("div", { style: { fontSize: "12px", lineHeight: "1.6", color: "var(--t-text)", overflowWrap: "anywhere" } }, item.title, 1),
+h("div", { style: { fontSize: "11.5px", lineHeight: "1.6", color: "var(--t-primary)", overflowWrap: "anywhere" } }, "正确答案：" + item.answer, 1),
+item.paper ? h("div", { style: { fontSize: "11px", color: "var(--t-text3)" } }, "来源：" + item.paper, 1) : null
+].filter(Boolean)));
+return renderGroupShell("answerbook", "本机答案记录", true, [
+h("div", { style: { padding: "8px 0 10px", display: "flex", flexDirection: "column", gap: "8px" } }, [
+h("div", { style: { fontSize: "12px", lineHeight: "1.7", color: "var(--t-text2)" } }, [
+h("span", null, "本机已保存 ", 1),
+h("b", { style: { color: "var(--t-primary)", fontSize: "13px" } }, String(answerBookAll.value.length), 1),
+h("span", null, " 道题的正确答案。打开弘成学起Plus「作答详情」页会自动提取并保存；二次答题时优先按题干和选项文字匹配，不再走题库或 AI。", 1)
+]),
+h("div", { class: "xs-book-actions" }, [
+h("button", { ...bookBtnBase, class: "xs-book-btn primary", onClick: exportAnswerBook, disabled: !hasItems }, "导出表格", 1),
+h("button", { ...bookBtnBase, onClick: importAnswerBook }, "导入表格", 1),
+h("button", { ...bookBtnBase, class: "xs-book-btn danger" + (answerBookArmed.value ? " armed" : ""), onClick: clearAnswerBook, disabled: !hasItems }, answerBookArmed.value ? "再点一次确认清空" : "清空", 1)
+]),
+h("div", { style: { display: "flex", alignItems: "center", gap: "8px" } }, [
+h("input", {
+value: answerBookKeyword.value,
+onInput: (event) => { answerBookKeyword.value = event.target.value; },
+placeholder: "搜索题干、题型或答案",
+autocomplete: "off",
+spellcheck: "false",
+style: { flex: "1", minWidth: "0", height: "30px", padding: "0 10px", borderRadius: "7px", border: "1px solid var(--t-border2)", background: "var(--t-surface)", color: "var(--t-text)", fontSize: "12px", outline: "none" }
+}, null, 40, ["value"]),
+h("span", { style: { flex: "none", fontSize: "11.5px", color: "var(--t-text3)" } }, answerBookKeyword.value.trim() ? `匹配 ${answerBookFiltered.value.length} 题` : `共 ${answerBookAll.value.length} 题`, 1)
+]),
+h("div", { style: { display: "flex", flexDirection: "column", gap: "6px", maxHeight: "360px", overflowY: "auto", paddingRight: "2px" } },
+listNodes.length ? listNodes : [
+h("div", { style: { fontSize: "12px", color: "var(--t-text3)", padding: "10px 0", textAlign: "center" } },
+answerBookAll.value.length ? "没有找到匹配的题目" : "还没有记录。打开弘成学起Plus的作答详情页后会自动保存。", 1)
+]),
+answerBookFiltered.value.length > answerBookShown.value.length
+? h("div", { style: { fontSize: "11px", color: "var(--t-text3)" } }, `仅显示前 ${answerBookShown.value.length} 题，可用搜索缩小范围，或导出表格查看全部`, 1)
+: null
+].filter(Boolean))], groupSearching.value);
+};
 // 自定义题库配置框：以输入框里的实际内容为准。
 // 部分页面会拦截粘贴、或粘贴后不触发组件的 update:value，开关就一直认为「没粘贴」，
 // 用户明明看到配置已经在框里了却打不开（2026-12-02 反馈）。粘贴、失焦和点开关时都回读一次。
@@ -4418,7 +5104,8 @@ addGroup("download", "下载设置", true, [
 ]);
 addGroup("cx", "超星设置", true, [
 ["cxConfig", "showCustomEditor"],
-["cxConfig", "faceRecognitionNotify"]
+["cxConfig", "faceRecognitionNotify"],
+["cxConfig", "discussTaskWait"]
 ]);
 addGroup("general", "通用", true, [
 ["basicConfig", "forceClipboard"]
@@ -4528,6 +5215,7 @@ if (arrow) arrow.textContent = open ? "收起 ▾" : "展开 ▸";
 const setAllGroups = (open) => {
 const next = { ...openGroups.value };
 next.key = open;
+next.answerbook = open;
 settingGroups.value.forEach((group) => {
 next[group.key] = open;
 });
@@ -4925,6 +5613,7 @@ style: { fontSize: "11.5px", color: customBankEnabled.value ? "var(--t-success)"
 ])
 ]) : vue.createCommentVNode("", true),
 ], groupSearching.value, groupSearching.value && !groupSearchShowsKey.value),
+renderAnswerBookGroup(),
 vue.createVNode(vue.Fragment, null, visibleSettingGroups.value.map((group, groupIdx) => {
 return renderGroupShell(group.key, group.label, group.defOpen, group.configs.map((config2, configIdx) => {
 return renderConfigRow(config2, group.key + "-" + groupIdx + "-" + configIdx);
@@ -4932,7 +5621,7 @@ return renderConfigRow(config2, group.key + "-" + groupIdx + "-" + configIdx);
 })),
 vue.createElementVNode("div", {
 class: "setting-empty",
-style: { display: visibleSettingGroups.value.length ? "none" : "block" }
+style: { display: (visibleSettingGroups.value.length || answerBookSearchVisible.value) ? "none" : "block" }
 }, "没有找到相关设置")
 ]);
 };
@@ -5224,6 +5913,110 @@ let lines = raw.split(/\r?\n/).map((line) => String(line)
 const cutAt = lines.findIndex((line) => /^(?:解析|分析|说明|注意|点评)\s*[:：]/.test(line));
 if (cutAt >= 0) lines = lines.slice(0, cutAt);
 return lines.length > 1 ? lines : [];
+};
+// 连线题：超星新版页面左列显示编号（1. 2. ...）、右列显示字母（A. B. ...），
+// 但下拉选项 li[data] 里存的可能是另一套内部编号（如显示 G 实际 data="A"）。
+// 给模型的题面只用页面显示的编号/字母，填入时再按「显示标号 > 内部 data > 选项文字」的顺序找。
+const normalizeLineText = (text) => String(text == null ? "" : text).normalize("NFKC").toLowerCase()
+.replace(/[\s\u00a0`~!@#$%^&*()_\-+=[\]{};:'",.<>/?\\|，。；：！？、（）【】《》“”‘’—–·…]+/g, "");
+const normalizeLineLabel = (text) => String(text == null ? "" : text).normalize("NFKC").trim()
+.replace(/^[\s\[(（【]+/, "").replace(/[\s\])）】]+$/, "")
+.replace(/[.、．:：\s]+$/g, "").replace(/^选项\s*/i, "").toUpperCase();
+// 选项显示标号：优先取「A. 内容」「1、内容」开头的字母/数字，没有标号再用整段文字
+const lineShortLabel = (text) => {
+const s = String(text == null ? "" : text).replace(/\u00a0/g, " ").normalize("NFKC").trim()
+.replace(/^选项\s*/i, "");
+const m = s.match(/^[(（]?\s*([A-Za-z]|\d{1,3})\s*[)）]?\s*[.、．:：]/);
+return m ? m[1].toUpperCase() : normalizeLineLabel(s);
+};
+const parseLineAnswerPair = (candidate) => {
+const raw = String(candidate == null ? "" : candidate).normalize("NFKC").trim()
+.replace(/^(?:参考)?答案\s*(?:如下|是|为)?\s*[:：]\s*/, "")
+.replace(/^(?:答|配对|连线)\s*[:：]\s*/, "")
+.replace(/^[\s\-*•·]+/, "").trim();
+if (!raw) return null;
+// 标准形态：1-G / 1 → G / 1. G / A-1
+const strict = raw.match(/^\(?(\d{1,3}|[A-Za-z])\)?\s*[.、．]?\s*(?:->|=>|→|⇒|–|—|-|>|=|：|:|\|)\s*(?:选项)?\(?(\d{1,3}|[A-Za-z])\)?(?=$|[\s.、．,，;；)）])/);
+if (strict) return { a: strict[1], b: strict[2], paired: true, strict: true };
+// 带文字的成对答案：1. 收获益处 - G. reap the benefits
+const loose = raw.match(/^(.{1,120}?)\s*(?:->|=>|→|⇒|–|—|-|>|=|：|:|\|)\s*(.+)$/);
+if (loose) return { a: loose[1].trim(), b: loose[2].trim(), paired: true, strict: false };
+// 单个编号用空格分隔：1 G / 1. G
+const spaced = raw.match(/^\(?(\d{1,3})\)?\s*[.、．]?\s+([A-Za-z])(?:[.、．]|$)/);
+if (spaced) return { a: spaced[1], b: spaced[2], paired: true, strict: true };
+return { a: raw, b: raw, paired: false, strict: false };
+};
+const findLineOptionMatch = (options, candidate) => {
+const c = String(candidate == null ? "" : candidate).trim();
+if (!c || !Array.isArray(options) || !options.length) return null;
+const cLabel = normalizeLineLabel(c);
+const cText = normalizeLineText(c);
+// 1) 页面显示标号（字母/数字）优先：它才是模型在题面里看到的标号
+if (cLabel) {
+const byLabel = options.filter((o) => normalizeLineLabel(o.label) === cLabel);
+if (byLabel.length === 1) return byLabel[0];
+}
+// 2) 内部 data / value 值
+if (cLabel) {
+const byValue = options.filter((o) => String(o.value == null ? "" : o.value).trim() === c || normalizeLineLabel(o.value) === cLabel);
+if (byValue.length === 1) return byValue[0];
+}
+// 3) 选项文字（右列全文）
+if (cText) {
+const exact = options.filter((o) => normalizeLineText(o.text) && normalizeLineText(o.text) === cText);
+if (exact.length === 1) return exact[0];
+if (cText.length >= 2) {
+const contained = options.filter((o) => {
+const t = normalizeLineText(o.text);
+return t && t.length >= 2 && (t.includes(cText) || cText.includes(t));
+});
+if (contained.length === 1) return contained[0];
+}
+}
+return null;
+};
+const findLineBoxForSide = (boxes, side) => {
+const s = String(side == null ? "" : side).trim();
+if (!s || !Array.isArray(boxes)) return -1;
+const label = normalizeLineLabel(s);
+const text = normalizeLineText(s);
+const pick = (list) => (list.length === 1 ? list[0] : -1);
+if (label) {
+const labelHits = [];
+boxes.forEach((box, idx) => { if (normalizeLineLabel(box.leftLabel) === label) labelHits.push(idx); });
+if (labelHits.length) return pick(labelHits);
+const valueHits = [];
+boxes.forEach((box, idx) => { if (normalizeLineLabel(box.leftValue) === label) valueHits.push(idx); });
+if (valueHits.length) return pick(valueHits);
+}
+if (text) {
+const exactText = [];
+const partText = [];
+boxes.forEach((box, idx) => {
+const t = normalizeLineText(box.leftText);
+if (!t) return;
+if (t === text) exactText.push(idx);
+else if (text.length >= 4 && (t.includes(text) || text.includes(t))) partText.push(idx);
+});
+if (exactText.length) return pick(exactText);
+if (partText.length) return pick(partText);
+}
+return -1;
+};
+const formatLineQuestionContext = (info) => {
+if (!info || !Array.isArray(info.left) || !Array.isArray(info.right)) return "";
+const left = info.left.filter((x) => x && (x.label || x.text));
+const right = info.right.filter((x) => x && (x.label || x.text));
+if (left.length < 2 || right.length < 2) return "";
+const fmt = (x) => [x.label ? x.label + "." : "", x.text || ""].filter(Boolean).join(" ").trim();
+return [
+"连线题配对信息（页面左列与右列）：",
+"左列：",
+...left.map((x) => "  " + fmt(x)),
+"右列：",
+...right.map((x) => "  " + fmt(x)),
+"作答要求：按左列顺序，每行输出一对「左项编号-右项字母」，例如：1-G"
+].join("\n");
 };
 // 把答案规范成字符串数组：支持数组、单条文本、"A,B,D"、"ABD"、"D.甲 E.乙" 等形态。
 // 注意：同名的函数原先只定义在另一个函数的局部作用域里，QuestionHandler2.fillQuestion 调不到，
@@ -6206,7 +6999,7 @@ if (isComposing.value || e?.isComposing) return;
 e?.preventDefault();
 const token = setting.config.basicConfig.token.value;
 const query = String(searchText.value || "").trim();
-if (!token) { messageApi.info("未配置密钥，请先前往设置。"); return; }
+if (!token) { messageApi.info("未配置密钥，请先到「设置」填入本地后端密钥。"); return; }
 if (!query) { messageApi.info("请输入题目。"); return; }
 if (isLoading.value) return;
 const accountStamp = panelRecordScope.generation();
@@ -9767,35 +10560,47 @@ const glyph = font.codeToGlyph(charCode);
 if (!glyph) continue;
 const path = font.glyphToPath(glyph);
 const hash = md5(JSON.stringify(path)).slice(24);
-match[charCode] = lookupTable[hash];
+const value = lookupTable[hash];
+if (typeof value === "number") match[charCode] = value;
 }
 return match;
 };
 const replaceEncryptedText = (elements, decryptionTable) => {
+let changedCount = 0;
 elements.forEach((el) => {
-let html = el.innerHTML;
+let html = el.innerHTML, changed = false;
 Object.entries(decryptionTable).forEach(([key, value]) => {
+if (typeof value !== "number") return;
 const encryptedChar = String.fromCharCode(Number(key));
 const decryptedChar = String.fromCharCode(value);
-html = html.replace(new RegExp(encryptedChar, "g"), decryptedChar);
+const next = html.replace(new RegExp(encryptedChar, "g"), () => decryptedChar);
+if (next !== html) {
+html = next;
+changed = true;
+}
 });
-el.classList.remove("font-cxsecret");
+// 没查到任何字形时保留 class，后面才能识别出题面仍是假字并告警/上报
+if (changed) {
+changedCount += 1;
+try { el.classList.remove("font-cxsecret"); } catch (e) {}
 el.innerHTML = html;
+}
 });
+return changedCount;
 };
 function decrypt(iframeDocument) {
 var _a, _b;
 const fontStyle = findEncryptedFontStyle(iframeDocument);
-if (!fontStyle) return;
+if (!fontStyle) return 0;
 const fontData = (_b = (_a = fontStyle.textContent) == null ? void 0 : _a.match(/base64,([\w\W]+?)'/)) == null ? void 0 : _b[1];
-if (!fontData) return;
+if (!fontData) return 0;
 const fontArray = base64ToUint8Array(fontData);
 const font = new Font_1(fontArray);
 const lookupTable = parseResourceText("ttf") || parseResourceText("ttf2");
-if (!lookupTable) return;
+if (!lookupTable) return 0;
 const decryptionTable = buildDecryptionTable(font, lookupTable);
 const elements = iframeDocument.querySelectorAll(".font-cxsecret");
-replaceEncryptedText(elements, decryptionTable);
+return replaceEncryptedText(elements, decryptionTable);
 }
 // ==================== 超星 font-cxsecret 解密（2026-12 新版） ====================
 // 旧实现靠 Typr 的 glyphToPath 序列化结果做 MD5 查表；超星换字体后同一笔画序列化出的
@@ -9804,6 +10609,18 @@ replaceEncryptedText(elements, decryptionTable);
 // 旧实现保留作兜底。
 const CX_FONT_TABLE_KEY = "xs-cx-font-table-v2";
 const CX_FONT_TABLE_URL = "https://xs.openget.cn/libs/ttf-cx/table.json";
+// 对照表反查字形时会落到 CJK 部首补充区（U+2E80–U+2EFF），这段码位的部首写法 NFKC 不会归一化，
+// 题面就会混出 ⺠、⻘ 这类怪字；按 Unicode 等价汉字表统一还原成常用汉字
+const CX_RADICAL_NORM = { 0x2E81: 0x5382, 0x2E82: 0x4E5B, 0x2E83: 0x4E5A, 0x2E84: 0x4E59, 0x2E85: 0x4EBB, 0x2E86: 0x5182, 0x2E87: 0x20628, 0x2E88: 0x5200, 0x2E89: 0x5202, 0x2E8A: 0x535C, 0x2E8B: 0x353E, 0x2E8C: 0x5C0F, 0x2E8D: 0x5C0F, 0x2E8E: 0x5140, 0x2E8F: 0x5C23, 0x2E90: 0x5C22, 0x2E91: 0x21BC2, 0x2E92: 0x5DF3, 0x2E93: 0x5E7A, 0x2E94: 0x5F51, 0x2E95: 0x2B739, 0x2E96: 0x5FC4, 0x2E97: 0x5FC3, 0x2E98: 0x624C, 0x2E99: 0x6535, 0x2E9B: 0x65E1, 0x2E9C: 0x65E5, 0x2E9D: 0x6708, 0x2E9E: 0x6B7A, 0x2E9F: 0x6BCD, 0x2EA0: 0x6C11, 0x2EA1: 0x6C35, 0x2EA2: 0x6C3A, 0x2EA3: 0x706C, 0x2EA4: 0x722B, 0x2EA5: 0x722B, 0x2EA6: 0x4E2C, 0x2EA7: 0x725B, 0x2EA8: 0x72AD, 0x2EA9: 0x738B, 0x2EAA: 0x24D14, 0x2EAB: 0x76EE, 0x2EAC: 0x793A, 0x2EAD: 0x793B, 0x2EAE: 0x25AD7, 0x2EAF: 0x7CF9, 0x2EB0: 0x7E9F, 0x2EB1: 0x7F53, 0x2EB2: 0x7F52, 0x2EB3: 0x34C1, 0x2EB4: 0x5197, 0x2EB5: 0x2626B, 0x2EB6: 0x7F8A, 0x2EB7: 0x2634C, 0x2EB8: 0x2634B, 0x2EB9: 0x8002, 0x2EBA: 0x8080, 0x2EBB: 0x807F, 0x2EBC: 0x8089, 0x2EBD: 0x26951, 0x2EBE: 0x8279, 0x2EBF: 0x8279, 0x2EC0: 0x8279, 0x2EC1: 0x864E, 0x2EC2: 0x8864, 0x2EC3: 0x8980, 0x2EC4: 0x897F, 0x2EC5: 0x89C1, 0x2EC6: 0x89D2, 0x2EC7: 0x278B2, 0x2EC8: 0x8BA0, 0x2EC9: 0x8D1D, 0x2ECA: 0x27FB7, 0x2ECB: 0x8F66, 0x2ECC: 0x8FB6, 0x2ECD: 0x8FB6, 0x2ECE: 0x8FB6, 0x2ECF: 0x9091, 0x2ED0: 0x9485, 0x2ED1: 0x9577, 0x2ED2: 0x9578, 0x2ED3: 0x957F, 0x2ED4: 0x95E8, 0x2ED5: 0x28E0F, 0x2ED6: 0x961D, 0x2ED7: 0x96E8, 0x2ED8: 0x9752, 0x2ED9: 0x97E6, 0x2EDA: 0x9875, 0x2EDB: 0x98CE, 0x2EDC: 0x98DE, 0x2EDD: 0x98DF, 0x2EDE: 0x2967F, 0x2EDF: 0x98E0, 0x2EE0: 0x9963, 0x2EE1: 0x29810, 0x2EE2: 0x9A6C, 0x2EE3: 0x9AA8, 0x2EE4: 0x9B3C, 0x2EE5: 0x9C7C, 0x2EE6: 0x9E1F, 0x2EE7: 0x5364, 0x2EE8: 0x9EA6, 0x2EE9: 0x9EC4, 0x2EEA: 0x9EFE, 0x2EEB: 0x6589, 0x2EEC: 0x9F50, 0x2EED: 0x6B6F, 0x2EEE: 0x9F7F, 0x2EEF: 0x7ADC, 0x2EF0: 0x9F99, 0x2EF1: 0x9F9C, 0x2EF2: 0x4E80, 0x2EF3: 0x9F9F };
+const cxNormalizeLookupChar = (unicode) => {
+const target = CX_RADICAL_NORM[unicode] || unicode;
+let ch2;
+try { ch2 = String.fromCodePoint(target); } catch (e) { ch2 = String.fromCharCode(target); }
+if (target >= 11904 && target <= 12287) {
+try { ch2 = ch2.normalize("NFKC"); } catch (e) {}
+}
+return ch2;
+};
 const cxMd5Table = new Int32Array(64);
 for (let cxI = 0; cxI < 64; cxI++) cxMd5Table[cxI] = Math.floor(Math.abs(Math.sin(cxI + 1)) * 4294967296) | 0;
 const CX_MD5_SHIFT = [7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21];
@@ -9888,6 +10705,11 @@ ontimeout: () => resolve(cachedTable)
 } catch (e) {
 resolve(cachedTable);
 }
+});
+// 对照表没拉到时清掉缓存，下一次解密可以重新拉，不能一次网络抖动让整页一直无法还原
+cxFontTablePromise = cxFontTablePromise.then((table) => {
+if (!table) cxFontTablePromise = null;
+return table;
 });
 return cxFontTablePromise;
 };
@@ -9983,13 +10805,7 @@ if (end <= start || glyf.offset + end > bytes.length) continue;
 const raw = bytes.subarray(glyf.offset + start, glyf.offset + end);
 const unicode = lookup[cxMd5Bytes(raw)];
 if (typeof unicode === "number") {
-let ch2;
-try { ch2 = String.fromCodePoint(unicode); } catch (e) { ch2 = String.fromCharCode(unicode); }
-// 康熙部首（U+2F00 段）是同一个字的兼容写法，统一成普通汉字，题库才能搜到
-if (unicode >= 11904 && unicode <= 12287) {
-try { ch2 = ch2.normalize("NFKC"); } catch (e) {}
-}
-map.set(cp, ch2);
+map.set(cp, cxNormalizeLookupChar(unicode));
 } else {
 unknown += 1;
 if (unknownSample.length < 8) unknownSample.push(String.fromCharCode(cp));
@@ -10017,8 +10833,10 @@ if (real) { out += real; hit = true; } else out += ch2;
 if (hit) { textNode.nodeValue = out; changed += 1; }
 }
 }
+if (changed > 0) {
 for (const el of scope) {
 try { el.classList.remove("font-cxsecret"); } catch (e) {}
+}
 }
 return changed;
 };
@@ -10048,36 +10866,7 @@ resolve(null);
 }
 });
 };
-const decryptCx = async (doc, log2) => {
-try {
-if (!doc || !doc.querySelectorAll) return { found: false };
-const fontStyle = findEncryptedFontStyle(doc);
-if (!fontStyle) return { found: false };
-const bytes = await cxLoadFontBytes(fontStyle);
-if (!bytes || !bytes.length) {
-if (log2) log2.insertLog("题目用了加密字体，但字体文件没找到，题面可能仍显示乱码", "warning");
-return { found: true, decoded: 0, reason: "font" };
-}
-const lookup = await loadCxFontTable();
-if (!lookup) {
-if (log2) log2.insertLog("题目用了加密字体，但字体对照表没加载下来，题面可能仍显示乱码；请刷新页面重试", "warning");
-return { found: true, decoded: 0, reason: "table" };
-}
-const built = cxBuildFontMap(bytes, lookup);
-let changed = built && built.map.size ? cxDecodeTextNodes(doc, built.map) : 0;
-if (!changed) {
-// 新对照表没命中时，退回旧 Typr 路径查表，兼容老字体
-const before = doc.querySelectorAll(".font-cxsecret").length;
-decrypt(doc);
-const after = doc.querySelectorAll(".font-cxsecret").length;
-if (before > 0 && after === 0) changed = before;
-}
-if (log2) {
-if (changed) {
-log2.insertLog(`字体加密：已还原 ${changed} 处题面文字${built && built.unknown ? `（${built.unknown} 个字符未识别，可能显示为方框，请留意）` : ""}`);
-} else if (built && built.encoded) {
-// 同一页面可能挂着第二套加密字体（例如隐藏的下一个测验、占位模板），
-// 题面元素已经还原过就不用吓人；只有可见的加密节点还没还原时才报警并上报字体指纹
+const cxVisibleEncryptedNodes = (doc) => {
 const leftNodes = Array.from(doc.querySelectorAll(".font-cxsecret"));
 const leftVisible = leftNodes.filter((el) => {
 try {
@@ -10087,8 +10876,54 @@ const rect = el.getBoundingClientRect();
 return st.display !== "none" && st.visibility !== "hidden" && rect.width > 1 && rect.height > 1;
 } catch (e) { return false; }
 });
+return { leftNodes, leftVisible };
+};
+const decryptCx = async (doc, log2) => {
+try {
+if (!doc || !doc.querySelectorAll) return { found: false };
+let fontStyle = findEncryptedFontStyle(doc);
+// 页面脚本偶尔晚一点才注入字体样式，题面已标了 .font-cxsecret 时多等两拍
+for (let i = 0; !fontStyle && i < 3 && doc.querySelectorAll(".font-cxsecret").length; i++) {
+await sleep(0.5);
+fontStyle = findEncryptedFontStyle(doc);
+}
+if (!fontStyle) return { found: false };
+let bytes = null;
+// 字体文件/对照表偶发下载失败时重试几次，避免一次网络抖动让整页题面一直是假字
+for (let i = 0; i < 3 && (!bytes || !bytes.length); i++) {
+if (i) await sleep(0.8);
+bytes = await cxLoadFontBytes(fontStyle);
+}
+if (!bytes || !bytes.length) {
+if (log2) log2.insertLog("题目用了加密字体，但字体文件没找到，题面可能仍显示乱码", "warning");
+return { found: true, decoded: 0, reason: "font" };
+}
+let lookup = null;
+for (let i = 0; i < 3 && !lookup; i++) {
+if (i) await sleep(0.8);
+lookup = await loadCxFontTable();
+}
+if (!lookup) {
+if (log2) log2.insertLog("题目用了加密字体，但字体对照表没加载下来，题面可能仍显示乱码；请刷新页面重试", "warning");
+return { found: true, decoded: 0, reason: "table" };
+}
+const built = cxBuildFontMap(bytes, lookup);
+let changed = built && built.map.size ? cxDecodeTextNodes(doc, built.map) : 0;
+if (!changed) {
+// 新对照表没命中时，退回旧 Typr 路径查表，兼容老字体
+const legacyChanged = decrypt(doc) || 0;
+if (legacyChanged) changed = legacyChanged;
+}
+if (log2) {
+if (changed) {
+log2.insertLog(`字体加密：已还原 ${changed} 处题面文字${built && built.unknown ? `（${built.unknown} 个字符未识别，可能显示为方框，请留意）` : ""}`);
+} else {
+// 同一页面可能挂着第二套加密字体（例如隐藏的下一个测验、占位模板），
+// 题面元素已经还原过就不用吓人；只有可见的加密节点还没还原时才报警并上报字体指纹
+const { leftNodes, leftVisible } = cxVisibleEncryptedNodes(doc);
 if (leftVisible.length) {
-log2.insertLog(`字体加密：${built.encoded} 个加密字符都没匹配上，题面可能仍是乱码`, "warning");
+const encodedCount = built ? built.encoded : 0;
+log2.insertLog(`字体加密：${encodedCount} 个加密字符都没匹配上，题面可能仍是乱码`, "warning");
 try {
 const styleText = String((findEncryptedFontStyle(doc) || {}).textContent || "");
 const fontUrl = (styleText.match(/url\((['"]?)(https?:\/\/[^)'"\s]+)\1\)/) || [])[2] || "";
@@ -10100,8 +10935,8 @@ selector: ".font-cxsecret",
 expected: "加密字体能在对照表里匹配到",
 signature: cxMd5Bytes(bytes),
 found: {
-encoded: built.encoded,
-unknown: built.unknown,
+encoded: encodedCount,
+unknown: built ? built.unknown : 0,
 left_nodes: leftNodes.length,
 left_visible: leftVisible.length,
 font_md5: cxMd5Bytes(bytes),
@@ -10109,12 +10944,12 @@ font_bytes: bytes.length,
 font_url: fontUrl.slice(0, 200),
 in_frame: doc !== document,
 frame_url: String((doc.location && doc.location.href) || "").slice(0, 160),
-sample: (built.unknownSample || []).join("").slice(0, 20)
+sample: built && built.unknownSample ? built.unknownSample.join("").slice(0, 20) : ""
 },
 nodes: leftVisible.slice(0, 2)
 });
 } catch (e) {}
-} else {
+} else if (built && built.encoded) {
 log2.insertLog(`字体加密：发现另一套字体（${built.encoded} 个字符不在对照表里），本题面未使用到，已忽略`);
 }
 }
@@ -11769,14 +12604,14 @@ if (answerData.data.multimatch) {
 const candidates = Array.isArray(answerData.data.candidates) ? answerData.data.candidates : [];
 question.answer = { code: 0, answer: [], src: "pick", msg: "存在多道相似题，请先手动选择后再填写", candidates };
 if (getManualWaitMode() === "skip") {
-this.log.insertLog(`第${index + 1}题有${candidates.length}道相似题，已按设置跳过（本轮不自动提交）`, "warning", 6);
+this.log.insertLog(`第${index + 1}题有${candidates.length}道相似题，已按设置跳过（本轮不自动提交；可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning", 6);
 continue;
 }
 this.log.insertLog(`第${index + 1}题有${candidates.length}道相似题，已暂停，等待你在「题目结果」里选择后继续…`, "warning", 8);
 const picked = await waitForManualPick(index, () => this.setting.config.basicConfig.autoAnswer.value);
 if (!this.setting.config.basicConfig.autoAnswer.value) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
 if (!picked) {
-this.log.insertLog(`第${index + 1}题等待选择超时，已跳过（本轮不自动提交）`, "warning", 6);
+this.log.insertLog(`第${index + 1}题等待选择超时，已跳过（本轮不自动提交；如经常来不及选择，可到「设置 → 答题设置」把「手动选择的处理」改为「跳过此题（不自动提交）」）`, "warning", 6);
 continue;
 }
 question.answer = { ...picked };
@@ -12896,6 +13731,92 @@ if (neg.test(text)) return "false";
 if (pos.test(text)) return "true";
 return "";
 });
+__publicField(this, "extractLineQuestionInfo", (element) => {
+try {
+if (!element || !element.querySelectorAll) return null;
+const txt = (node) => String((node && node.textContent) || "").replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
+const labelOf = (node) => txt(node).replace(/^[\s(（【\[]+/, "").replace(/[\s)）】\]]+$/, "").replace(/[.、．:：\s]+$/, "");
+let left = [];
+let right = [];
+const groups = [...element.querySelectorAll(".line_wid_half")];
+if (groups.length >= 2) {
+const readGroup = (group) => {
+const out = [];
+group.querySelectorAll(".lineCt").forEach((row) => {
+const mark = row.querySelector("span[data]") || row.querySelector("[data]");
+const value = mark ? String(mark.getAttribute("data") || "").trim() : "";
+const label = labelOf(mark);
+let text = "";
+const body = row.querySelector(".wid350");
+if (body) text = txt(body);
+if (!text) {
+const full = txt(row);
+const markText = txt(mark);
+text = markText && full.startsWith(markText) ? full.slice(markText.length).trim() : full.replace(markText, "").trim();
+}
+if (label || text) out.push({ label, value, text });
+});
+return out;
+};
+left = readGroup(groups[0]);
+right = readGroup(groups[1]);
+}
+const rightByValue = new Map();
+right.forEach((item) => {
+if (item.value) rightByValue.set(item.value, item);
+else if (item.label) rightByValue.set(item.label, item);
+});
+const leftByValue = new Map();
+left.forEach((item) => {
+if (item.value) leftByValue.set(item.value, item);
+else if (item.label) leftByValue.set(item.label, item);
+});
+const boxes = [];
+const boxEls = [...element.querySelectorAll(".line_answer_ct .selectBox, .thirdUlList .dept_select")];
+boxEls.forEach((boxEl, idx) => {
+const parentCt = boxEl.closest ? boxEl.closest(".line_answer_ct") : null;
+const selectSpan = boxEl.querySelector(".select");
+const leftValue = String((selectSpan && selectSpan.getAttribute("data")) || (parentCt && parentCt.getAttribute("index")) || "").trim();
+let options = [];
+const optionEls = [...boxEl.querySelectorAll("li[data]")];
+const nativeSelect = String(boxEl.tagName || "").toLowerCase() === "select" ? boxEl : boxEl.querySelector("select");
+if (optionEls.length) {
+options = optionEls.map((li) => {
+const value = String(li.getAttribute("data") || "").trim();
+const anchor = li.querySelector("a");
+const label = lineShortLabel(anchor ? txt(anchor) : txt(li));
+const ref = value ? rightByValue.get(value) : null;
+return { value, label, text: (ref && ref.text) || "", li };
+});
+} else if (nativeSelect) {
+options = [...nativeSelect.querySelectorAll("option")].filter((o) => String(o.value || "").trim()).map((o) => {
+const value = String(o.value || "").trim();
+const rawLabel = txt(o);
+const label = lineShortLabel(rawLabel);
+const ref = value ? rightByValue.get(value) : null;
+return { value, label, text: (ref && ref.text) || rawLabel, optEl: o };
+});
+}
+if (!options.length) return;
+const leftRef = leftValue ? leftByValue.get(leftValue) : null;
+const optionMark = parentCt ? parentCt.querySelector(".line_option") : null;
+const leftLabel = (leftRef && leftRef.label) || labelOf(optionMark) || String(idx + 1);
+const leftText = (leftRef && leftRef.text) || "";
+boxes.push({ boxEl, leftValue, leftLabel, leftText, options, nativeSelect: nativeSelect || null });
+});
+if (!boxes.length) return null;
+// 旧版页面没有两列分组时，用第一格的候选项当右列、各空格当左列，至少让模型能看到配对内容
+if (left.length < 2 && boxes.length >= 2) {
+left = boxes.map((b, i) => ({ label: b.leftLabel || String(i + 1), value: b.leftValue, text: b.leftText }));
+}
+if (right.length < 2 && boxes[0] && boxes[0].options.length) {
+right = boxes[0].options.map((o) => ({ label: o.label, value: o.value, text: o.text }));
+}
+return { left, right, boxes };
+} catch (_) {
+return null;
+}
+});
 __publicField(this, "fillLineQuestion", (question) => {
 const answerGroups = this.buildAnswerGroups(question.answer.answer);
 // 模型没拿到题目正文时会回「请提供需要连线的动词和名词短语」这类说明文字。
@@ -12910,73 +13831,87 @@ question.__xsSkipPageReport = 1;
 this.log.insertLog("连线题答案无效（模型未给出可用的连线关系），本题跳过", "warning");
 return false;
 }
-const selectBoxes = question.element.querySelectorAll(
-".line_answer_ct .selectBox, .thirdUlList .dept_select"
-);
-if (!selectBoxes.length) {
+const info = question.__xsLineInfo || this.extractLineQuestionInfo(question.element);
+const boxes = (info && info.boxes) || [];
+if (!boxes.length) {
 question.__xsFillReason = "answer_not_matched";
 return false;
 }
 let bestFilled = 0;
 for (const answers of answerGroups) {
 if (!answers.length) continue;
-let filledCount = 0;
-// 不按「第几行填第几个」硬对齐：答案前面可能多一行「答案如下：」，
-// 硬对齐会让后面整体串位。每一格在自己的候选里独立找一条还没被用过的
-// 匹配答案，这样答案乱序返回时也能对上，不再被单向游标卡住。
 const usedAnswers = new Set();
-selectBoxes.forEach((box, index) => {
-var _b;
-let answer = "";
+const chosen = new Array(boxes.length).fill(null);
+// 第一轮：答案带明确左项（1-G / 1. 收获益处 - G），按左项归属到对应空格。
+// 不能按顺序硬对齐：答案可能多一行引导语，而且左列显示编号与内部 data 不一定相同。
+boxes.forEach((box, bIdx) => {
 for (let i = 0; i < answers.length; i += 1) {
 if (usedAnswers.has(i)) continue;
-const candidate = answers[i];
-if (!candidate) continue;
-// 模型常写「A-B」整对；页面 data 可能只存左项或右项，两个都试一遍
-const variants = [candidate];
-const pair = String(candidate).match(/^\s*([A-Za-z0-9]+)\s*(?:-|–|—|>|→|=|：|:)\s*(.+?)\s*$/);
-if (pair && pair[1] && pair[2]) variants.push(pair[2], pair[1]);
-const hit = variants.find((value) =>
-this.findElementByAttr(box, "li[data]", "data", value) ||
-this.findElementByAttr(box, "option[value]", "value", value));
-if (hit) {
-answer = hit;
+const parsed = parseLineAnswerPair(answers[i]);
+if (!parsed || !parsed.paired) continue;
+const aBox = findLineBoxForSide(boxes, parsed.a);
+const bBox = findLineBoxForSide(boxes, parsed.b);
+let rightSide = "";
+if (aBox === bIdx && bBox !== bIdx) rightSide = parsed.b;
+else if (bBox === bIdx && aBox !== bIdx) rightSide = parsed.a;
+else if (aBox === -1 && bBox === -1 && parsed.strict && /^\d{1,3}$/.test(normalizeLineLabel(parsed.a))) {
+// 左项文字没能对上（例如页面没有左列说明），但左项是数字编号：只有当它和本格编号一致时才认
+if (normalizeLineLabel(box.leftLabel) === normalizeLineLabel(parsed.a)) rightSide = parsed.b;
+}
+if (!rightSide) continue;
+const opt = findLineOptionMatch(box.options, rightSide);
+if (opt) {
+chosen[bIdx] = opt;
 usedAnswers.add(i);
 break;
 }
 }
-if (!answer) return;
-const optionItem = this.findElementByAttr(box, "li[data]", "data", answer);
-const optionLink = optionItem == null ? void 0 : optionItem.querySelector("a");
-if (optionLink) {
+});
+// 第二轮：模型只按顺序给了右项（每行一个字母/文字）或第一轮没对上的，按剩余顺序补齐
+boxes.forEach((box, bIdx) => {
+if (chosen[bIdx]) return;
+for (let i = 0; i < answers.length; i += 1) {
+if (usedAnswers.has(i)) continue;
+const parsed = parseLineAnswerPair(answers[i]);
+if (parsed && parsed.paired) {
+const other = findLineBoxForSide(boxes, parsed.a);
+if (other >= 0 && other !== bIdx) continue;
+}
+const first = parsed && parsed.paired ? parsed.b : String(answers[i] == null ? "" : answers[i]).trim();
+let opt = findLineOptionMatch(box.options, first);
+if (!opt && parsed && parsed.paired) opt = findLineOptionMatch(box.options, parsed.a);
+if (opt) {
+chosen[bIdx] = opt;
+usedAnswers.add(i);
+break;
+}
+}
+});
+let filledCount = 0;
+boxes.forEach((box, bIdx) => {
+const opt = chosen[bIdx];
+if (!opt) return;
+if (opt.li) {
+const optionLink = (opt.li.querySelector && opt.li.querySelector("a")) || opt.li;
 // 点击后回读这一格是否出现选中标记/结构变化，没反应就不计入已填
-if (this.clickOptionWithReadBack(optionLink, box)) filledCount += 1;
+if (optionLink && this.clickOptionWithReadBack(optionLink, box.boxEl)) filledCount += 1;
 return;
 }
-const selectOption = this.findElementByAttr(
-box,
-"option[value]",
-"value",
-answer
-);
-if (!selectOption) return;
-// option 常常在 box 内层的 <select> 里，值要设在真正的 select 上，写在 div 上页面不会认
-const selectEl = (selectOption.closest && selectOption.closest("select")) ||
-(String(box.tagName || "").toLowerCase() === "select" ? box : (box.querySelector && box.querySelector("select"))) ||
-box;
-// 有的页面用 chosen/框架接管下拉：除了改 value，还要派发 input/change；
-// 第一次被回滚时重试一次，两次读完都对不上就按没填上算
+if (opt.optEl) {
+const answer = String(opt.value || "");
+const selectEl = (opt.optEl.closest && opt.optEl.closest("select")) || box.nativeSelect || box.boxEl;
 const applyValue = () => {
 try {
 const prev = selectEl.querySelector("option[selected]");
 if (prev) prev.removeAttribute("selected");
-selectOption.setAttribute("selected", "");
+opt.optEl.setAttribute("selected", "");
 selectEl.value = answer;
 const win2 = (selectEl.ownerDocument && selectEl.ownerDocument.defaultView) || this._window;
 const EventType3 = (win2 && win2.Event) || Event;
 selectEl.dispatchEvent(new EventType3("input", { bubbles: true }));
 selectEl.dispatchEvent(new EventType3("change", { bubbles: true }));
-const selectedText = (_b = box.parentElement) == null ? void 0 : _b.querySelector(".chosen-single span");
+const chosenHost = box.boxEl.parentElement || box.boxEl;
+const selectedText = (box.boxEl.querySelector && box.boxEl.querySelector(".chosen-single span")) || (chosenHost.querySelector && chosenHost.querySelector(".chosen-single span"));
 if (selectedText) selectedText.textContent = answer;
 return true;
 } catch (_) {
@@ -12984,17 +13919,17 @@ return false;
 }
 };
 let got = applyValue() ? String(selectEl.value == null ? "" : selectEl.value) : "";
-if (got !== String(answer)) got = applyValue() ? String(selectEl.value == null ? "" : selectEl.value) : "";
-if (got !== String(answer)) return;
-filledCount += 1;
+if (got !== answer) got = applyValue() ? String(selectEl.value == null ? "" : selectEl.value) : "";
+if (got === answer) filledCount += 1;
+}
 });
 if (filledCount > bestFilled) bestFilled = filledCount;
-if (filledCount === selectBoxes.length) return true;
+if (filledCount === boxes.length) return true;
 // 已经点上了几个再换另一种拆法，会把连线题里点开的选项又切回去，只试到第一次有反应为止
 if (filledCount > 0) break;
 }
 question.__xsLineFilled = bestFilled;
-question.__xsLineExpected = selectBoxes.length;
+question.__xsLineExpected = boxes.length;
 question.__xsFillReason = bestFilled > 0 ? "answer_partial_match" : "answer_not_matched";
 return false;
 });
@@ -13947,11 +14882,18 @@ inputs: element.querySelectorAll('input, textarea, [contenteditable="true"]').le
 nodes: [element]
 });
 }
+let lineQuestionInfo = null;
+let lineQuestionContext = "";
+if (resolvedQuestionType === "11") {
+lineQuestionInfo = this.extractLineQuestionInfo(element);
+lineQuestionContext = formatLineQuestionContext(lineQuestionInfo);
+}
 this.questions.push({
 element,
 type: resolvedQuestionType,
 title: this.clean(questionTitle),
-context: this.extractCxQuestionContext(element, this.removeHtml(questionTitle), resolvedQuestionType),
+context: this.extractCxQuestionContext(element, this.removeHtml(questionTitle), resolvedQuestionType) || lineQuestionContext,
+__xsLineInfo: lineQuestionInfo,
 optionsText: optionTexts,
 options: optionsObject,
 // 这些字段给「页面异常」上报用：超星这边以前没记，后台看到的选项数总是 0，分不出是没认出选项还是点不上
@@ -14310,9 +15252,43 @@ return out;
 return [];
 }
 }
+normalizeMergedOptionTexts(optionTexts) {
+const list = (Array.isArray(optionTexts) ? optionTexts : []).map((text) => String(text == null ? "" : text));
+const count = list.length;
+if (count < 2) return { texts: list, leaked: [], changed: false };
+const leaked = [];
+const addLeak = (ch) => {
+const letter = String(ch || "").toUpperCase();
+if (letter && letter.charCodeAt(0) - 65 >= count && !leaked.includes(letter)) leaked.push(letter);
+};
+list.forEach((text) => {
+let m;
+const lineRe = /^[ \t]*([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])/gm;
+while ((m = lineRe.exec(text))) addLeak(m[1]);
+const inlineRe = /[\s；;，,。]([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])/g;
+while ((m = inlineRe.exec(text))) addLeak(m[1]);
+});
+if (!leaked.length) return { texts: list, leaked: [], changed: false };
+const texts = list.map((text) => {
+const lines = text.split(/\r?\n/);
+let strippedAny = false;
+const outLines = lines.map((line) => {
+const m = line.match(/^[ \t]*([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])(.*)$/);
+if (m && m[1].toUpperCase().charCodeAt(0) - 65 >= count) {
+strippedAny = true;
+return m[2].trim();
+}
+return line.replace(/([\s；;，,。])([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])/g, (whole, pre, ch) => (
+ch.toUpperCase().charCodeAt(0) - 65 >= count ? pre : whole
+)).trim();
+});
+return (strippedAny ? outLines.filter(Boolean).join("；") : outLines.join("\n").trim()).replace(/[ \t]{2,}/g, " ").trim();
+});
+return { texts, leaked, changed: true };
+}
 extractOptions(optionElements, optionSelector) {
-const optionsObject = {};
-const optionTexts = [];
+let optionsObject = {};
+let optionTexts = [];
 optionElements.forEach((optionElement, index) => {
 var _a;
 let optionTextContent = this.removeHtml(
@@ -14327,6 +15303,24 @@ else if (!optionTextContent) optionTextContent = `选项${String.fromCharCode(65
 optionsObject[`${String.fromCharCode(65 + index)}. ${optionTextContent}`] = optionElement;
 optionTexts.push(optionTextContent);
 });
+const merged = this.normalizeMergedOptionTexts(optionTexts);
+if (merged.changed) {
+// 超星个别题目把后面选项的文字和标号（如 E./F.）塞进了前一个选项的正文里，
+// 页面上实际只有 3 个可点击选项。不清理的话模型会把夹带标号当成独立选项，
+// 回出越界字母，被后端按「答案与页面选项对不上」整题判失败
+// （2026-12-18 用户 3354098710 复合树脂的优点有）。
+optionTexts = merged.texts;
+optionsObject = {};
+optionElements.forEach((optionElement, index) => {
+optionsObject[`${String.fromCharCode(65 + index)}. ${optionTexts[index]}`] = optionElement;
+});
+if (!this.__xsMergedOptionTipShown) {
+this.__xsMergedOptionTipShown = 1;
+try {
+this.log.insertLog(`检测到选项文字里夹带多余选项标号（${merged.leaked.join("/")}），已按页面实际 ${optionTexts.length} 个选项处理`, "warning");
+} catch (_) {}
+}
+}
 return [optionsObject, optionTexts];
 }
 extractCompositeChoiceOptions(element, questionType) {
@@ -14451,28 +15445,66 @@ collectFrames(document, 0);
 return summary;
 };
 const refreshMediaSamples = new WeakMap();
-const canRefreshStudyPage = (doc, seen = new Set(), activity = { media: false }, isTop = true) => {
+const refreshEditableTypes = new Set(["hidden", "button", "submit", "reset", "checkbox", "radio", "file", "image"]);
+const isEditableRefreshElement = (el) => {
+if (!el || el.nodeType !== 1) return false;
+const tag = String(el.tagName || "").toLowerCase();
+if (tag === "textarea" || tag === "select") return true;
+if (tag === "input") return !refreshEditableTypes.has(String(el.type || "").toLowerCase());
+return Boolean(el.isContentEditable || (typeof el.getAttribute === "function" && el.getAttribute("contenteditable") === "true"));
+};
+const hasEditableRefreshFocus = (doc) => {
+let el = doc.activeElement || null;
+while (el && el.shadowRoot && el.shadowRoot.activeElement) el = el.shadowRoot.activeElement;
+return isEditableRefreshElement(el);
+};
+const hasVisibleCrossOriginFrame = (doc, seen = new Set()) => {
+if (!doc || seen.has(doc)) return false;
+seen.add(doc);
+for (const frame of [...doc.querySelectorAll("iframe")]) {
+let frameDoc = null;
+try { frameDoc = frame.contentDocument; } catch (_) { frameDoc = null; }
+if (!frameDoc) {
+try {
+const rect = typeof frame.getBoundingClientRect === "function" ? frame.getBoundingClientRect() : null;
+if (rect && rect.width >= 240 && rect.height >= 160 && rect.bottom > 0 && rect.right > 0) return true;
+} catch (_) {}
+continue;
+}
+if (hasVisibleCrossOriginFrame(frameDoc, seen)) return true;
+}
+return false;
+};
+const canRefreshStudyPage = (doc, seen = new Set()) => {
 if (!doc || doc.hidden || doc.visibilityState === "hidden" || seen.has(doc)) return false;
 seen.add(doc);
-if (doc.querySelector(".TiMu, .questionLi, form, input:not([type='hidden']), textarea, select, [contenteditable]:not([contenteditable='false'])")) return false;
-let allowed = true;
-const media = [...doc.querySelectorAll("video, audio")].filter((el) => !el.ended && !el.paused);
-if (media.length) activity.media = true;
-for (const el of media) {
-const now = Date.now(), position = Number(el.currentTime), source = el.currentSrc || el.src;
+if (doc.querySelector(".TiMu, .questionLi")) return false;
+if (hasEditableRefreshFocus(doc)) return false;
+if (hasVisibleCrossOriginFrame(doc)) return false;
+for (const frame of [...doc.querySelectorAll("iframe")]) {
+let frameDoc = null;
+try { frameDoc = frame.contentDocument; } catch (_) { frameDoc = null; }
+if (frameDoc && !canRefreshStudyPage(frameDoc, seen)) return false;
+}
+return true;
+};
+const sampleMediaProgress = (doc, seen = new Set()) => {
+if (!doc || seen.has(doc)) return false;
+seen.add(doc);
+let progressed = false;
+for (const el of [...doc.querySelectorAll("video, audio")]) {
+const position = Number(el.currentTime), source = el.currentSrc || el.src || "";
+if (!Number.isFinite(position)) continue;
 const previous = refreshMediaSamples.get(el);
-if (!Number.isFinite(position) || !previous || previous.position !== position || previous.source !== source) {
-refreshMediaSamples.set(el, {position, source, since: now});
-allowed = false;
-} else if (now - previous.since < 1800000) allowed = false;
+refreshMediaSamples.set(el, {position, source});
+if (previous && (previous.position !== position || previous.source !== source)) progressed = true;
 }
-const frames = [...doc.querySelectorAll("iframe")];
-if (!media.length && !frames.length && doc.querySelector(".ans-job:not(.ans-job-finished)")) return false;
-for (const frame of frames) {
-try { if (!frame.contentDocument || !canRefreshStudyPage(frame.contentDocument, seen, activity, false)) allowed = false; }
-catch (_) { allowed = false; }
+for (const frame of [...doc.querySelectorAll("iframe")]) {
+let frameDoc = null;
+try { frameDoc = frame.contentDocument; } catch (_) { frameDoc = null; }
+if (frameDoc && sampleMediaProgress(frameDoc, seen)) progressed = true;
 }
-return allowed && (!isTop || activity.media);
+return progressed;
 };
 const watchMediaRecovery = (media, { recover, checkComplete, onError, documents = [] }) => {
 let stopped = false, running = false;
@@ -15724,7 +16756,48 @@ log.insertLog(
 8
 );
 };
-// 含讨论/话题任务点的章节：平台要求本人回复，脚本跳过自动处理后，本次会话不再按目录未完成反复找回它。
+// 含讨论/话题任务点的章节：平台要求本人回复，脚本不代替发帖。
+// 默认停在当前章节等待手动回复；只有用户在超星设置里关闭「讨论任务未完成时停留等待」后，
+// 才把跳过的章节记进本次会话的跳过名单，避免之后又按目录未完成反复找回它。
+const CX_DISCUSS_SKIP_KEY_PREFIX = "xs-cx-discuss-skip-chapters:";
+const cxDiscussSkipStorageKey = () => {
+try {
+return CX_DISCUSS_SKIP_KEY_PREFIX + (typeof cxCourseKey !== "undefined" ? cxCourseKey : location.host + location.pathname);
+} catch (_) {
+return CX_DISCUSS_SKIP_KEY_PREFIX + "default";
+}
+};
+const cxDiscussSkipState = { loaded: false, map: {} };
+const cxLoadDiscussSkipChapters = () => {
+if (cxDiscussSkipState.loaded) return;
+cxDiscussSkipState.loaded = true;
+try {
+const raw = JSON.parse(sessionStorage.getItem(cxDiscussSkipStorageKey()) || "{}");
+const now = Date.now();
+Object.keys(raw || {}).forEach((id) => {
+if (now - Number(raw[id] || 0) < 12 * 3600e3) cxDiscussSkipState.map[String(id)] = Number(raw[id]);
+});
+} catch (_) {}
+};
+const isDiscussSkippedChapter = (chapterId) => {
+if (!chapterId) return false;
+cxLoadDiscussSkipChapters();
+return !!cxDiscussSkipState.map[String(chapterId)];
+};
+const markDiscussSkippedChapter = (chapterId, chapterName) => {
+if (!chapterId) return;
+cxLoadDiscussSkipChapters();
+const key = String(chapterId);
+if (cxDiscussSkipState.map[key]) return;
+cxDiscussSkipState.map[key] = Date.now();
+try { sessionStorage.setItem(cxDiscussSkipStorageKey(), JSON.stringify(cxDiscussSkipState.map)); } catch (_) {}
+log.insertLog(
+`章节「${chapterName || key}」有讨论/话题任务点，已按设置跳过并继续后面的内容；如需改为等你手动回复，请到「设置 → 超星设置」开启「讨论任务未完成时停留等待」`,
+"warning",
+8
+);
+};
+// 清掉旧版本记录过的「已跳过讨论章节」，避免升级后同标签页里继续跳过。
 const CX_MANUAL_KEY_PREFIX = "xs-cx-manual-chapters:";
 const cxManualStorageKey = () => {
 try {
@@ -15733,36 +16806,7 @@ return CX_MANUAL_KEY_PREFIX + (typeof cxCourseKey !== "undefined" ? cxCourseKey 
 return CX_MANUAL_KEY_PREFIX + "default";
 }
 };
-const cxManualState = { loaded: false, map: {} };
-const cxLoadManualChapters = () => {
-if (cxManualState.loaded) return;
-cxManualState.loaded = true;
-try {
-const raw = JSON.parse(sessionStorage.getItem(cxManualStorageKey()) || "{}");
-const now = Date.now();
-Object.keys(raw || {}).forEach((id) => {
-if (now - Number(raw[id] || 0) < 12 * 3600e3) cxManualState.map[String(id)] = Number(raw[id]);
-});
-} catch (_) {}
-};
-const isManualChapter = (chapterId) => {
-if (!chapterId) return false;
-cxLoadManualChapters();
-return !!cxManualState.map[String(chapterId)];
-};
-const markManualChapter = (chapterId, chapterName) => {
-if (!chapterId) return;
-cxLoadManualChapters();
-const key = String(chapterId);
-if (cxManualState.map[key]) return;
-cxManualState.map[key] = Date.now();
-try { sessionStorage.setItem(cxManualStorageKey(), JSON.stringify(cxManualState.map)); } catch (_) {}
-log.insertLog(
-`章节「${chapterName || key}」有讨论/话题任务点，需要手动回复，已跳过自动处理并继续后面的内容`,
-"warning",
-8
-);
-};
+try { sessionStorage.removeItem(cxManualStorageKey()); } catch (_) {}
 const cxActiveChapterUnfinishCount = () => {
 try {
 const { topDocument } = getTopLearningContext();
@@ -15789,15 +16833,15 @@ const currentChapterId = ((_a = topDocument.querySelector("#curChapterId")) == n
 const currentIndex = chapters.findIndex((chapter) => chapter.chapterId === currentChapterId);
 const orderedChapters = currentIndex >= 0 ? [...chapters.slice(currentIndex + 1), ...chapters.slice(0, currentIndex)] : chapters;
 const pending = orderedChapters.filter((c) => c.chapterId !== currentChapterId && isChapterPending(c) &&
-!isRecentlySubmitted(c.chapterId) && !isGhostChapter(c.chapterId) && !isManualChapter(c.chapterId));
+!isRecentlySubmitted(c.chapterId) && !isGhostChapter(c.chapterId) && !isDiscussSkippedChapter(c.chapterId));
 const chapter = pending.find((c) => !recentlyVisited.has(c.chapterId) || Date.now() - recentlyVisited.get(c.chapterId) >= 120000);
-const manualPending = chapters.filter((c) => c.chapterId !== currentChapterId && isChapterPending(c) && isManualChapter(c.chapterId)).length;
+const manualPending = chapters.filter((c) => c.chapterId !== currentChapterId && isChapterPending(c) && isDiscussSkippedChapter(c.chapterId)).length;
 return {
 hasCatalog: true,
 chapter,
 waitingCatalog: !chapter && pending.length > 0,
 manualPending,
-allFinished: stable && !hasLockedChapters() && chapters.every((c) => isChapterFinished(c) || isGhostChapter(c.chapterId) || isManualChapter(c.chapterId))
+allFinished: stable && !hasLockedChapters() && chapters.every((c) => isChapterFinished(c) || isGhostChapter(c.chapterId) || isDiscussSkippedChapter(c.chapterId))
 };
 };
 const jumpToChapter = async (chapterInfo) => {
@@ -16022,6 +17066,26 @@ const active = document.querySelector(".prev_ul > li.active .spanText");
 return active ? String(active.textContent || "").trim() : "";
 } catch (_) { return ""; }
 };
+const cxDiscussWaitEnabled = () => {
+try {
+return !(setting.config && setting.config.cxConfig && setting.config.cxConfig.discussTaskWait && setting.config.cxConfig.discussTaskWait.value === false);
+} catch (_) {
+return true;
+}
+};
+const cxUnfinishedManualFrames = (frames) => {
+try {
+return Array.from(frames || []).filter((frame) => {
+try {
+return !!frame && frame.isConnected && isCxManualTaskIframe(frame) && cxJobBoxUnfinished(cxJobBoxOf(frame));
+} catch (_) {
+return false;
+}
+});
+} catch (_) {
+return [];
+}
+};
 const pendingCxBoxes = (frames, results) => {
 const pending = new Set();
 const confirmed = new Set();
@@ -16090,7 +17154,7 @@ if (!sawTaskFrame && cxPageHasTaskMarkers()) {
 if (cxContentFrameState() === "empty") {
 const tabLabel = cxActiveTabLabel();
 log.insertLog(`当前标签${tabLabel ? `「${tabLabel}」` : ""}没有任务点`);
-if (isInFinalTab() && cxActiveChapterUnfinishCount() > 0 && !isManualChapter(currentChapterId())) {
+if (isInFinalTab() && cxActiveChapterUnfinishCount() > 0) {
 markGhostChapter(currentChapterId(), documentElement.querySelector(".posCatalog_select.posCatalog_active > .posCatalog_name")?.innerText);
 }
 pendingChapterAdvance = { root: documentElement, current };
@@ -16162,14 +17226,51 @@ if (isCxManualTaskIframe(frame)) continue;
 const box = cxJobBoxOf(frame);
 if (cxJobBoxUnfinished(box)) pendingBoxes.add(box);
 }
-const manualFrames = Array.from(new Set(frames.concat(latest))).filter((frame) => {
-try {
-return frame.isConnected && isCxManualTaskIframe(frame) && cxJobBoxUnfinished(cxJobBoxOf(frame));
-} catch (_) {
-return false;
+const manualFrames = cxUnfinishedManualFrames(frames.concat(latest));
+if (manualFrames.length) {
+if (!cxDiscussWaitEnabled()) {
+markDiscussSkippedChapter(currentChapterId(), chapterName);
+} else {
+const manualBox = cxJobBoxOf(manualFrames[0]);
+try { if (manualBox && manualBox.scrollIntoView) manualBox.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (_) {}
+log.insertLog(
+`章节「${chapterName}」有讨论/话题任务点，需要你手动回复；脚本不会代你发帖，完成后会自动继续。如需跳过，请到面板「设置 → 超星设置」里关闭「讨论任务未完成时停留等待」`,
+"warning",
+8
+);
+let lastManualHint = Date.now();
+let manualClearTicks = 0;
+let userTurnedOff = false;
+while (thisTaskId === currentWatchIframeTaskId && current() && cxTabBeat()) {
+if (!cxDiscussWaitEnabled()) {
+userTurnedOff = true;
+break;
 }
-});
-if (manualFrames.length) markManualChapter(currentChapterId(), chapterName);
+const nowFrames = await collectCxIframes(documentElement);
+if (thisTaskId !== currentWatchIframeTaskId || !current() || !cxTabBeat()) return;
+if (!cxUnfinishedManualFrames(nowFrames).length) {
+manualClearTicks += 1;
+if (manualClearTicks >= 2) break;
+await sleep(1);
+continue;
+}
+manualClearTicks = 0;
+if (Date.now() - lastManualHint >= 60000) {
+lastManualHint = Date.now();
+log.insertLog(`仍在等待手动回复章节「${chapterName}」的讨论/话题任务点，完成后会自动继续`);
+}
+await sleep(2);
+}
+if (thisTaskId !== currentWatchIframeTaskId || !current() || !cxTabBeat()) return;
+if (userTurnedOff) {
+markDiscussSkippedChapter(currentChapterId(), chapterName);
+} else {
+log.insertLog(`章节「${chapterName}」的讨论/话题任务点已完成，继续自动学习`);
+watchIframe(documentElement);
+return;
+}
+}
+}
 if (pendingBoxes.size) {
 if (pendingRetries < 3) {
 if (!pendingRetries) log.insertLog("任务点尚未就绪，正在重新读取本节内容");
@@ -16184,7 +17285,7 @@ log.insertLog(`任务点 ${chapterName}-${currentTaskName} 已处理完毕`);
 const hadTaskFrame = frames.some((frame) => {
 try { return isCxTaskIframe(frame); } catch (_) { return false; }
 });
-if (!hadTaskFrame && isInFinalTab() && cxContentFrameState() === "empty" && cxActiveChapterUnfinishCount() > 0 && !isManualChapter(currentChapterId())) {
+if (!hadTaskFrame && isInFinalTab() && cxContentFrameState() === "empty" && cxActiveChapterUnfinishCount() > 0) {
 markGhostChapter(currentChapterId(), chapterName);
 }
 // 刚提交了测验：先等平台把本章标记完成（最多 20 秒）再跳转，
@@ -16469,6 +17570,7 @@ if (rateCtrl && rateItems > 0) return "enabled";
 return "unknown";
 };
 const MEDIA_CONFIRM_RELOAD_KEY = "xs-cx-media-confirm-reload";
+const MEDIA_STALL_RELOAD_KEY = "xs-cx-media-stall-reload";
 const mediaJobKey = (() => {
 try {
 const chapter = (document.querySelector("#curChapterId") || {}).value || "";
@@ -16512,6 +17614,7 @@ let pausedChecks = 0;
 let mediaStalledAt = Date.now();
 let mediaLastTime = 0;
 let mediaReloadTried = false;
+let mediaStallReloaded = false;
 let mediaErrorCount = 0;
 const mediaWaitStart = Date.now();
 const intervalId = setInterval(async () => {
@@ -16679,7 +17782,9 @@ if (!iframe.isConnected || iframe.contentDocument !== iframeDocument) { finishTa
 if (mediaElement.ended && !hasPlaybackEnded && !isResolved) { void onMediaEnded(); return; }
 const nowWatch = Date.now();
 const curTime = Number(mediaElement.currentTime) || 0;
-if (Math.abs(curTime - mediaLastTime) > 0.2 || (!mediaElement.paused && mediaElement.readyState >= 2)) {
+// 只有播放位置真的前进才算有进展；不能把“未暂停且 readyState>=2”当成在播，
+// 否则视频在结尾前缓冲卡住时（paused=false、进度不动）看门狗会一直重置计时，永远不会恢复。
+if (Math.abs(curTime - mediaLastTime) > 0.2) {
 mediaLastTime = curTime;
 mediaStalledAt = nowWatch;
 }
@@ -16694,6 +17799,7 @@ try { mediaElement.load(); } catch (_) {}
 resumePlayback();
 return;
 }
+if (reloadAfterStall(detail)) return;
 log.insertLog(`${mediaType}长时间没有播放进度（${detail}），已停止等待，请手动检查本节${mediaType === "video" ? "视频" : "音频"}或刷新页面`, "warning", 8);
 try { mediaElement.pause(); } catch (_) {}
 finishTask(TASK_RESULT.unconfirmed);
@@ -16756,6 +17862,33 @@ if (isResolved) return;
 isResolved = true;
 cleanup();
 resolve(result);
+};
+const reloadAfterStall = (detail) => {
+// 同一任务最多刷新恢复 2 次，避免视频源本身坏掉时无限刷新。
+let allowed = false;
+try {
+const raw = JSON.parse(sessionStorage.getItem(MEDIA_STALL_RELOAD_KEY) || "null");
+const now = Date.now();
+const sameJob = raw && raw.key === mediaJobKey && now - Number(raw.at || 0) < 600e3;
+const count = sameJob ? Number(raw.count || 0) : 0;
+if (count < 2) {
+sessionStorage.setItem(MEDIA_STALL_RELOAD_KEY, JSON.stringify({ key: mediaJobKey, at: now, count: count + 1 }));
+allowed = true;
+}
+} catch (_) {
+if (!mediaStallReloaded) {
+mediaStallReloaded = true;
+allowed = true;
+}
+}
+if (!allowed) return false;
+log.insertLog(`${mediaType}长时间没有播放进度（${detail}），刷新页面恢复一次`, "warning", 4);
+cleanup();
+isResolved = true;
+setTimeout(() => {
+try { location.reload(); } catch (_) { window.location.reload(); }
+}, 300);
+return true;
 };
 const reloadToConfirmProgress = () => {
 try {
@@ -17238,7 +18371,7 @@ return false;
 }
 const rate = Number(accuracy);
 if (!Number.isFinite(rate) || rate < Number(setting.config.basicConfig.accuracy.value)) {
-log.insertLog("未达到自动提交阈值，保留作业答案", "warning"); return false;
+log.insertLog(`未达到自动提交阈值，保留作业答案；如需调整，请到「设置 → 答题设置」修改「填写率阈值」（当前填写比例${Number.isFinite(rate) ? `${rate}%` : "未知"}，阈值${setting.config.basicConfig.accuracy.value}%）`, "warning"); return false;
 }
 if (typeof pageWindow.btnBlueSubmit !== "function" || typeof pageWindow.submitCheckTimes !== "function") {
 log.insertLog("自动提交已开启，此作业页的提交入口未识别，请手动确认", "warning"); return false;
@@ -17676,14 +18809,14 @@ if (answerData.data.multimatch) {
 // 手动选择模式：题库有多道相似题，先不填，等用户自己挑
 question.answer = { code: 0, answer: [], src: "pick", msg: "存在多道相似题，请先手动选择后再填写", candidates: answerData.data.candidates };
 if (getManualWaitMode() === "skip") {
-this.log.insertLog(`第${index + 1}题有${answerData.data.candidates.length}道相似题，已按设置跳过（本轮不自动提交）`, "warning", 6);
+this.log.insertLog(`第${index + 1}题有${answerData.data.candidates.length}道相似题，已按设置跳过（本轮不自动提交；可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning", 6);
 continue;
 }
 this.log.insertLog(`第${index + 1}题有${answerData.data.candidates.length}道相似题，已暂停，等待你选择后继续…`, "warning", 8);
 const picked = await waitForManualPick(index, active);
 if (!active()) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
 if (!picked) {
-this.log.insertLog(`第${index + 1}题等待选择超时，已跳过（本轮不自动提交）`, "warning", 6);
+this.log.insertLog(`第${index + 1}题等待选择超时，已跳过（本轮不自动提交；如经常来不及选择，可到「设置 → 答题设置」把「手动选择的处理」改为「跳过此题（不自动提交）」）`, "warning", 6);
 continue;
 }
 question.answer = { ...picked };
@@ -23304,7 +24437,7 @@ if (answerData.code === 1 && answerData.data.multimatch) {
 question.answer = { code: 0, answer: [], src: "pick", msg: "存在多道相似题，请先手动选择后再填写", candidates: answerData.data.candidates };
 const _idx = useQuestionStore().questionList.indexOf(vue.toRaw(question));
 if (getManualWaitMode() === "skip") {
-useLogStore().insertLog(`本题有${answerData.data.candidates.length}道相似题，已按设置跳过（本轮不自动提交）`, "warning", 6);
+useLogStore().insertLog(`本题有${answerData.data.candidates.length}道相似题，已按设置跳过（本轮不自动提交；可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning", 6);
 return false;
 }
 useLogStore().insertLog(`本题有${answerData.data.candidates.length}道相似题，已暂停，等待你选择后继续…`, "warning", 8);
@@ -23314,7 +24447,7 @@ registerQuestionFillHook({ questions: store.questionList, fillQuestion, isCurren
 const picked = _idx >= 0 ? await waitForManualPick(_idx, smartActive) : null;
 if (!smartActive()) { question.answer = { code: -1, answer: [], msg: "已停止" }; return false; }
 if (!picked) {
-useLogStore().insertLog("本题等待选择超时，已跳过（本轮不自动提交）", "warning", 6);
+useLogStore().insertLog("本题等待选择超时，已跳过（本轮不自动提交；如经常来不及选择，可到「设置 → 答题设置」把「手动选择的处理」改为「跳过此题（不自动提交）」）", "warning", 6);
 return false;
 }
 // 候选已由面板填入并确认，保留来源，不重复点选。
@@ -24986,7 +26119,7 @@ const setting = useSettingStore();
 const token = setting.config && setting.config.basicConfig && setting.config.basicConfig.token
 ? setting.config.basicConfig.token.value : '';
 if (!token) {
-extLog('青书：未配置密钥，无法答题。请到「设置」配置后再试', 'warning');
+extLog('青书：未配置密钥，无法答题。请到面板「设置」填入本地后端密钥后再试', 'warning');
 return;
 }
 const questions = qsParsePageQuestions();
@@ -28891,6 +30024,20 @@ doc: false,
 verified: true
 },
 {
+// 弘成学起Plus 新版课程学习页（cstore.chinaedu.net）：嵌在鲁东大学
+// cjm.ludong.tv/student/videolearning.html 视频窗口的 iframe 里。
+// preview/index/index.do 是视频目录，preview/activity/video/preview.do 是
+// video.js + HLS 播放页，平台自己没提供「下一节」按钮，由 xqplusTick
+// 自动播放并在播完后跳到目录里的下一个视频。
+id: "xqplus",
+name: "学起Plus 课程学习",
+test: (host) => /^cstore\.chinaedu\.net$/i.test(host),
+play: ["video", ".vjs-big-play-button"],
+next: [],
+doc: false,
+verified: false
+},
+{
 // 江苏工程职业技术学院继续教育（www.jsgccj.sccchina.net）：旧线课件页由
 // fjshare.chinaedu.net/course/courseWare.do 外壳包着 rspcourse.chinaedu.net 的
 // play.html（window.courseInfo + #frameVideo），和鲁东旧课件模板同套。
@@ -30995,6 +32142,12 @@ document.hasFocus = () => true;
 let startName = active.name;
 try {
 if (active.id === "wust" && window.top !== window && /jsgccj\.sccchina\.net/i.test(String(document.referrer || ""))) startName = "江苏工程继教";
+if (active.id === "xqplus") {
+let xqOrigin = "";
+try { xqOrigin = String((location.ancestorOrigins && location.ancestorOrigins[0]) || ""); } catch (e) {}
+const xqBoth = xqOrigin + " " + String(document.referrer || "");
+startName = /ludong\.tv/i.test(xqBoth) ? "鲁东" : "学起Plus";
+}
 } catch (e) {}
 log(`${startName}：视频助手已启动，倍速 ${settings.speed}x`);
 timer = setInterval(() => {
@@ -32842,7 +33995,7 @@ state.status = "安全微伴考试：请在页面完成拼图验证";
 return true;
 }
 if (!wbExamAutoOn()) {
-state.status = "安全微伴考试：自动答题已关闭，请手动作答";
+state.status = "安全微伴考试：自动答题已关闭，请手动作答（可在「设置 → 答题设置」开启「自动答题」）";
 return true;
 }
 const stem = wbExamStem();
@@ -36309,6 +37462,365 @@ ludongLog(`${ludongWatch.tag}：当前播放器把倍速限制为 ${video.playba
 ludongNotifyState();
 };
 
+// ===== 弘成学起Plus 新版课程学习页（cstore.chinaedu.net，鲁东大学外层视频窗口内嵌 iframe） =====
+// preview/index/index.do 是视频目录（每项「观看视频」执行 previewActivity('1', id)），
+// preview/activity/video/preview.do 是 video.js + HLS 播放页，页面自己没有下一节按钮。
+// 这里自动播放当前视频，播完后按目录顺序跳到下一个视频；done 仅用于本地跳过看过的视频。
+const isXqplusWatch = (profile) => !!profile && profile.id === "xqplus";
+const xqplusWatch = {
+courseId: "",
+doneKey: "",
+doneSet: new Set(),
+catalogCourseId: "",
+catalog: [],
+catalogLoading: null,
+catalogLoadingId: "",
+lastAdvanceAt: 0,
+endedId: "",
+lastAllDoneId: "",
+lastRateWarnAt: 0,
+lastClickId: "",
+lastClickAt: 0
+};
+const xqplusStackTag = () => {
+let origin = "";
+try {
+if (location.ancestorOrigins && location.ancestorOrigins.length) origin = String(location.ancestorOrigins[0] || "");
+} catch (e) {}
+const both = origin + " " + String(document.referrer || "");
+if (/ludong\.tv/i.test(both)) return "鲁东";
+if (/jsgccj/i.test(both)) return "江苏工程继教";
+if (/wust\.edu\.cn/i.test(both)) return "武汉科技大学继教";
+return "学起Plus";
+};
+const xqplusQuery = () => {
+try { return new URLSearchParams(String(location.search || "")); } catch (e) { return null; }
+};
+const xqplusCourseId = () => {
+const q = xqplusQuery();
+const fromQuery = q && q.get("courseVersionId");
+if (fromQuery) return String(fromQuery);
+const input = document.querySelector("#courseVersionId");
+return input ? String(input.value || "") : "";
+};
+const xqplusCustomerCode = () => {
+const q = xqplusQuery();
+return (q && q.get("customerCode")) || "";
+};
+const xqplusIndexUrl = (courseId, customerCode) => {
+const u = new URL(location.href);
+u.hash = "";
+u.pathname = "/cstore/preview/index/index.do";
+u.search = "?courseVersionId=" + encodeURIComponent(courseId) + "&customerCode=" + encodeURIComponent(customerCode || "");
+return u.href;
+};
+const xqplusVideoUrl = (courseId, activityId, customerCode) => {
+const u = new URL(location.href);
+u.hash = "";
+u.pathname = "/cstore/preview/activity/video/preview.do";
+u.search = "?courseVersionId=" + encodeURIComponent(courseId) + "&courseActivityId=" + encodeURIComponent(activityId) + "&isReturn=1&customerCode=" + encodeURIComponent(customerCode || "");
+return u.href;
+};
+const xqplusParseCatalog = (doc) => {
+const out = [];
+const seen = new Set();
+let anchors = [];
+try { anchors = Array.from(doc.querySelectorAll("a[onclick*='previewActivity']")); } catch (e) { anchors = []; }
+anchors.forEach((a) => {
+const onclick = String(a.getAttribute("onclick") || "");
+const m = /previewActivity\s*\(\s*['"]?(\d+)['"]?\s*,\s*['"]([^'"]+)['"]/.exec(onclick);
+if (!m || m[1] !== "1") return;
+const id = m[2];
+if (!id || seen.has(id)) return;
+seen.add(id);
+let name = "";
+try {
+const wrap = a.closest(".cs_part_list") || a.closest("li") || a.parentElement;
+const title = wrap && wrap.querySelector("span[title]");
+if (title) name = String(title.getAttribute("title") || title.textContent || "");
+if (!name && wrap) {
+const span = wrap.querySelector(".fl span");
+if (span) name = String(span.textContent || "");
+}
+} catch (e) {}
+out.push({ id, type: m[1], name: name.replace(/\s+/g, " ").trim() });
+});
+return out;
+};
+const xqplusCatalogKey = (courseId) => "xs_xqplus_catalog_v1:" + courseId;
+const xqplusReadCatalog = (courseId) => {
+try {
+const raw = sessionStorage.getItem(xqplusCatalogKey(courseId));
+if (!raw) return null;
+const obj = JSON.parse(raw);
+if (!obj || !Array.isArray(obj.items) || !obj.items.length) return null;
+return obj.items.map((r) => ({
+id: String((r && r.id) || ""),
+type: String((r && r.type) || "1"),
+name: String((r && r.name) || "").trim()
+})).filter((r) => r.id);
+} catch (e) { return null; }
+};
+const xqplusSaveCatalog = (courseId, items) => {
+try {
+if (!courseId || !items || !items.length) return;
+sessionStorage.setItem(xqplusCatalogKey(courseId), JSON.stringify({ at: Date.now(), items }));
+} catch (e) {}
+};
+const xqplusLoadDone = (courseId) => {
+const key = "xs_xqplus_done_v1:" + courseId;
+let arr = [];
+try { arr = JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { arr = []; }
+if (!Array.isArray(arr)) arr = [];
+xqplusWatch.doneKey = key;
+xqplusWatch.doneSet = new Set(arr.map((x) => String(x || "")).filter(Boolean));
+};
+const xqplusSaveDone = () => {
+try {
+if (xqplusWatch.doneKey) localStorage.setItem(xqplusWatch.doneKey, JSON.stringify(Array.from(xqplusWatch.doneSet)));
+} catch (e) {}
+};
+const xqplusFetchCatalog = async (courseId, customerCode) => {
+if (xqplusWatch.catalogLoading && xqplusWatch.catalogLoadingId === courseId) return xqplusWatch.catalogLoading;
+const p = (async () => {
+try {
+const res = await fetch(xqplusIndexUrl(courseId, customerCode), { credentials: "same-origin" });
+if (!res || !res.ok) return [];
+const html = await res.text();
+const doc = new DOMParser().parseFromString(html, "text/html");
+const items = xqplusParseCatalog(doc);
+if (items.length) xqplusSaveCatalog(courseId, items);
+return items;
+} catch (e) { return []; }
+})();
+xqplusWatch.catalogLoadingId = courseId;
+xqplusWatch.catalogLoading = p;
+try {
+p.then(() => {
+if (xqplusWatch.catalogLoading === p) xqplusWatch.catalogLoading = null;
+}, () => {
+if (xqplusWatch.catalogLoading === p) xqplusWatch.catalogLoading = null;
+});
+} catch (e) {}
+return p;
+};
+const xqplusPickNext = (items, curId, doneSet, skipDone) => {
+const curIdx = items.findIndex((r) => r.id === curId);
+for (let i = Math.max(0, curIdx + 1); i < items.length; i++) {
+if (!skipDone || !doneSet.has(items[i].id)) return items[i];
+}
+return null;
+};
+const xqplusClickItem = (item) => {
+if (!item) return false;
+try {
+const anchors = Array.from(document.querySelectorAll("a[onclick*='previewActivity']"));
+const anchor = anchors.find((a) => {
+const m = /previewActivity\s*\(\s*['"]?(\d+)['"]?\s*,\s*['"]([^'"]+)['"]/.exec(String(a.getAttribute("onclick") || ""));
+return m && m[2] === item.id;
+});
+if (anchor) {
+anchor.click();
+xqplusWatch.lastClickId = item.id;
+xqplusWatch.lastClickAt = Date.now();
+return true;
+}
+} catch (e) {}
+const w = _unsafeWindow || window;
+try {
+if (typeof w.previewActivity === "function") {
+w.previewActivity(String(item.type || "1"), item.id);
+xqplusWatch.lastClickId = item.id;
+xqplusWatch.lastClickAt = Date.now();
+return true;
+}
+} catch (e) {}
+return false;
+};
+const xqplusTick = async (profile, settings) => {
+if (!document.body) return;
+const tag = xqplusStackTag();
+const courseId = xqplusCourseId();
+if (!courseId) {
+state.media = "";
+state.status = "等待课程信息加载";
+return;
+}
+if (xqplusWatch.courseId !== courseId) {
+xqplusWatch.courseId = courseId;
+xqplusWatch.endedId = "";
+xqplusWatch.lastAllDoneId = "";
+xqplusLoadDone(courseId);
+}
+const path = String(location.pathname || "");
+const isPreview = /\/cstore\/preview\/activity\/video\/preview\.do$/i.test(path);
+if (!isPreview) {
+// 视频目录页：保存完整目录，按顺序进入下一个未看视频
+const items = xqplusParseCatalog(document);
+if (!items.length) {
+state.media = "";
+state.status = "等待课程目录加载";
+watchBridgeState();
+return;
+}
+xqplusWatch.catalog = items;
+xqplusWatch.catalogCourseId = courseId;
+xqplusSaveCatalog(courseId, items);
+state.media = "";
+state.page = "课程目录";
+if (!settings.autoNext) {
+state.status = "课程目录（自动切换章节已关闭）";
+watchBridgeState();
+return;
+}
+if (Date.now() - xqplusWatch.lastAdvanceAt < 1500) {
+watchBridgeState();
+return;
+}
+let target = null;
+if (settings.skipDone) {
+target = items.find((r) => !xqplusWatch.doneSet.has(r.id)) || null;
+if (!target) {
+state.status = "本课程视频已全部看完";
+if (xqplusWatch.lastAllDoneId !== courseId) {
+xqplusWatch.lastAllDoneId = courseId;
+log(`${tag}：本课程视频已全部看完`);
+}
+watchBridgeState(true);
+return;
+}
+} else {
+let lastEndedId = "";
+try { lastEndedId = String(sessionStorage.getItem("xs_xqplus_last_v1:" + courseId) || ""); } catch (e) {}
+if (!lastEndedId) {
+target = items[0] || null;
+} else {
+const curIdx = items.findIndex((r) => r.id === lastEndedId);
+if (curIdx >= 0 && curIdx + 1 < items.length) target = items[curIdx + 1];
+else if (curIdx < 0) target = items[0] || null;
+}
+if (!target) {
+state.status = "本课程视频已全部看完";
+if (xqplusWatch.lastAllDoneId !== courseId) {
+xqplusWatch.lastAllDoneId = courseId;
+log(`${tag}：本课程视频已全部看完`);
+}
+watchBridgeState(true);
+return;
+}
+}
+xqplusWatch.lastAdvanceAt = Date.now();
+state.page = target.name || "课程视频";
+state.media = `视频：${target.name || "课程视频"}`;
+state.status = "正在打开视频";
+if (xqplusClickItem(target)) {
+log(`${tag}：自动打开「${target.name || "课程视频"}」`);
+} else {
+state.status = "打开视频失败，稍后重试";
+}
+watchBridgeState(true);
+return;
+}
+// 视频播放页
+const q = xqplusQuery();
+const activityId = String((q && q.get("courseActivityId")) || "");
+if (!activityId) {
+state.status = "等待视频信息";
+watchBridgeState();
+return;
+}
+if (!xqplusWatch.catalog.length || xqplusWatch.catalogCourseId !== courseId) {
+const cached = xqplusReadCatalog(courseId);
+if (cached) {
+xqplusWatch.catalog = cached;
+xqplusWatch.catalogCourseId = courseId;
+} else {
+state.status = "读取课程目录";
+watchBridgeState();
+const fetched = await xqplusFetchCatalog(courseId, xqplusCustomerCode());
+if (fetched && fetched.length) {
+xqplusWatch.catalog = fetched;
+xqplusWatch.catalogCourseId = courseId;
+}
+}
+}
+const items = xqplusWatch.catalog || [];
+const cur = items.find((r) => r.id === activityId) || null;
+const curIdx = items.findIndex((r) => r.id === activityId);
+const currentName = (cur && cur.name) ? cur.name : (curIdx >= 0 ? `第 ${curIdx + 1} 节` : "当前视频");
+state.page = currentName;
+state.media = `视频：${currentName}`;
+const video = findVideo();
+if (!video) {
+state.progress = "";
+state.status = "等待视频加载";
+watchBridgeState();
+return;
+}
+const dur = Number(video.duration) || 0;
+const now = Number(video.currentTime) || 0;
+state.progress = dur > 0 ? `${formatTime(now)} / ${formatTime(dur)}` : "";
+const finished = video.ended || (dur > 0 && now >= dur - 0.3);
+if (finished) {
+if (xqplusWatch.endedId !== activityId) {
+xqplusWatch.endedId = activityId;
+xqplusWatch.doneSet.add(activityId);
+xqplusSaveDone();
+try { sessionStorage.setItem("xs_xqplus_last_v1:" + courseId, activityId); } catch (e) {}
+const next = settings.autoNext ? xqplusPickNext(items, activityId, xqplusWatch.doneSet, settings.skipDone) : null;
+if (settings.autoNext && next) {
+if (Date.now() - xqplusWatch.lastAdvanceAt > 800) {
+xqplusWatch.lastAdvanceAt = Date.now();
+log(`${tag}：「${currentName}」已播完，切到「${next.name || "下一节"}」`);
+state.status = "本节已播完，切换到下一节";
+try { location.href = xqplusVideoUrl(courseId, next.id, xqplusCustomerCode()); } catch (e) {}
+}
+} else {
+state.status = settings.autoNext ? "本课程视频已全部看完" : "本节已播完（自动切换章节已关闭）";
+if (settings.autoNext && xqplusWatch.lastAllDoneId !== activityId) {
+xqplusWatch.lastAllDoneId = activityId;
+log(`${tag}：本课程视频已全部看完`);
+}
+}
+}
+watchBridgeState(true);
+return;
+}
+// 播放器元数据没出来前不要动 video（提前 play/改倍速会让 HLS 一直卡在加载中）
+if (video.readyState < 1 || dur <= 0) {
+state.status = "视频加载中";
+watchBridgeState();
+return;
+}
+const rate = Math.min(2, Math.max(0.5, Number(settings.speed) || 1));
+// 只在需要起播时静音，绕开浏览器对自动播放的限制；开始播放后用户手动开声音不会被再次静音
+if (video.paused && !video.muted) {
+try { video.muted = true; } catch (e) {}
+}
+if (Math.abs(Number(video.playbackRate || 1) - rate) > 0.01) {
+try { video.playbackRate = rate; } catch (e) {}
+}
+if (video.paused) {
+const playBtn = document.querySelector(".vjs-big-play-button");
+if (playBtn && isVisible(playBtn)) { try { playBtn.click(); } catch (e) {} }
+safePlay(video);
+const retryVideo = document.querySelector("video");
+if (retryVideo && retryVideo.paused) {
+setTimeout(() => {
+try { if (retryVideo.isConnected && retryVideo.paused && !retryVideo.ended) safePlay(retryVideo); } catch (e) {}
+}, 400);
+}
+state.status = "准备播放";
+} else {
+state.status = "运行中";
+}
+if (rate !== 1 && Date.now() - xqplusWatch.lastRateWarnAt > 5000 && Math.abs(Number(video.playbackRate || 1) - rate) > 0.05) {
+xqplusWatch.lastRateWarnAt = Date.now();
+log(`${tag}：当前播放器把倍速限制为 ${video.playbackRate || 1}x`);
+}
+watchBridgeState();
+};
+
 // ===== 武汉科技大学继续教育（mooc.zhichenghz.com 第三方课件页）视频助手 =====
 const isWustWatch = (profile) => !!profile && profile.id === "wust";
 const wustWatch = {
@@ -36546,7 +38058,7 @@ try {
 if (!document.body) return;
 const settings = readWatchSettings();
 if (!settings.enabled) {
-stop("设置里的「视频助手（新增平台）」已关闭");
+stop("视频助手已关闭，如需自动播放请到「设置 → 视频与学习」开启「视频助手」");
 return;
 }
 state.page = location.pathname || "/";
@@ -36638,6 +38150,11 @@ if (yktPptTick(settings)) return;
 // 鲁东大学继续教育：内容帧里的 sccchina 旧版播放页，按资源列表自动播放/切节
 if (isLudongWatch(profile)) {
 await ludongTick(profile, settings);
+return;
+}
+// 弘成学起Plus 新版课程学习页（cstore.chinaedu.net）：目录 + 视频播放页，播完自动切下一节
+if (isXqplusWatch(profile)) {
+await xqplusTick(profile, settings);
 return;
 }
 // 武汉科技大学继续教育 / 江苏工程继教 mooc 线：第三方 MOOC 课件页，保持 1 倍速按实际时长记完成
@@ -37329,6 +38846,14 @@ if (window.name === "frameVideo" || /\/com\/video\.html$/i.test(location.pathnam
 } catch (e) {}
 const profile = xsWatchProfileFor(location.hostname);
 if (!profile || (profile.id !== "ludong" && profile.id !== "rspcourse")) return false;
+if (state.running && timer) return true;
+if (!readWatchSettings().enabled) return false;
+return start(profile);
+},
+// 学起Plus 新版课程学习页（cstore.chinaedu.net）：iframe 内由 bootstrap 定时调用
+startXqplusPlayer: () => {
+const profile = xsWatchProfileFor(location.hostname);
+if (!profile || profile.id !== "xqplus") return false;
 if (state.running && timer) return true;
 if (!readWatchSettings().enabled) return false;
 return start(profile);
@@ -38623,6 +40148,23 @@ if (otsPageVm()) return true;
 return !!(document.querySelector(".queItemClass") && document.querySelector(".tika_foot, .tika_new"));
 } catch (_) { return false; }
 };
+// 弘成学起Plus 作答详情页（OTS-UniverDetail.html）：只读取页面上的正确答案，不改动页面
+const otsDetailData = () => {
+try {
+const w = _unsafeWindow || window;
+const data = w && w.oAnswerDetailList;
+if (data && Array.isArray(data.paperStructures)) return data;
+} catch (_) {}
+return null;
+};
+const isOtsDetailPage = () => {
+try {
+if (!isOtsExamHost() || !/\/oxer\//i.test(String(location.pathname || ""))) return false;
+if (isOtsExamPage()) return false;
+if (/OTS-UniverDetail|Detail\.html/i.test(String(location.pathname || ""))) return true;
+return !!otsDetailData();
+} catch (_) { return false; }
+};
 // 四川干部网络学院（web.scgb.gov.cn）：考试在手机端 H5 页面 /h5/evaluation，
 // 一屏一题（Vant），整卷题目节点都在 .evaluation-top 里，由 scgbExam 适配器作答。
 const isScgbHost = () => {
@@ -39035,8 +40577,8 @@ const candidates = (res && res.data && res.data.candidates) || [];
 if (res && res.data && res.data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
 examSheetState.skipped[id] = true;
-examSheetState.msg[id] = `有 ${candidates.length} 道相似题，已按设置跳过`;
-log(`学堂在线考试：第 ${target + 1} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+examSheetState.msg[id] = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
+log(`学堂在线考试：第 ${target + 1} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 answer = [];
 } else {
 const pickMsg = `有 ${candidates.length} 道相似题，请选择后继续`;
@@ -39063,7 +40605,7 @@ const picked = await waitForManualPick(target, stillCurrent);
 if (!stillCurrent()) return "idle";
 answer = picked?.answer || [];
 if (picked) origin = answerOrigin(picked);
-if (!picked) examSheetState.msg[id] = "等待选择超时";
+if (!picked) examSheetState.msg[id] = "等待选择超时（可在「设置 → 答题设置」调整「手动选择的处理」）";
 }
 }
 if (!Array.isArray(answer) || !answer.length) {
@@ -39575,8 +41117,8 @@ const candidates = (res && res.data && res.data.candidates) || [];
 if (res && res.data && res.data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
 xtzxQuizState.skipped[qid] = true;
-xtzxQuizState.msg[qid] = `有 ${candidates.length} 道相似题，已按设置跳过`;
-log(`学堂在线：第 ${active + 1} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+xtzxQuizState.msg[qid] = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
+log(`学堂在线：第 ${active + 1} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 answer = [];
 } else {
 const pickMsg = `有 ${candidates.length} 道相似题，请选择后继续`;
@@ -39596,7 +41138,7 @@ const picked = await waitForManualPick(active, stillCurrent);
 if (!stillCurrent()) return "idle";
 answer = picked?.answer || [];
 if (picked) origin = answerOrigin(picked);
-if (!picked) xtzxQuizState.msg[qid] = "等待选择超时";
+if (!picked) xtzxQuizState.msg[qid] = "等待选择超时（可在「设置 → 答题设置」调整「手动选择的处理」）";
 }
 }
 if (!Array.isArray(answer) || !answer.length) {
@@ -40130,9 +41672,9 @@ const candidates = (res && res.data && res.data.candidates) || [];
 if (res && res.data && res.data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
 jdzQuizState.skipped[qid] = true;
-jdzQuizState.msg[qid] = `有 ${candidates.length} 道相似题，已按设置跳过`;
+jdzQuizState.msg[qid] = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
 setItem(index, { status: "fail", msg: jdzQuizState.msg[qid] });
-log(`景德镇：第 ${index + 1} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+log(`景德镇：第 ${index + 1} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 syncStoreItem(index, { answer: { code: -1, answer: [], msg: jdzQuizState.msg[qid] } }, true);
 return "skip";
 }
@@ -42230,8 +43772,8 @@ const candidates = data.candidates || [];
 if (data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
 wlxyState.skipped[key] = true;
-wlxyState.msg[key] = `有 ${candidates.length} 道相似题，已按设置跳过`;
-log(`成都职业培训：第 ${no} 题有相似题，已按设置跳过`, "warning");
+wlxyState.msg[key] = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
+log(`成都职业培训：第 ${no} 题有相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 wlxySyncPanel(vm, true, units);
 return "skip";
 }
@@ -42507,10 +44049,10 @@ if (res && res.data && res.data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
 const kept = keepPageAnswer(item.index, block);
 if (!kept) {
-setItem(item.index, { status: "fail", msg: `有 ${candidates.length} 道相似题，已按设置跳过` });
-syncStoreItem(item.index, { answer: { code: 0, answer: [], src: "pick", msg: `有 ${candidates.length} 道相似题，已按设置跳过` } });
+setItem(item.index, { status: "fail", msg: `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）` });
+syncStoreItem(item.index, { answer: { code: 0, answer: [], src: "pick", msg: `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）` } });
 }
-log(`第 ${item.index + 1} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+log(`第 ${item.index + 1} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 continue;
 }
 const pickMsg = `有 ${candidates.length} 道相似题，请选择后继续`;
@@ -42528,10 +44070,10 @@ return panelAnswer(cand, values);
 if (!active()) return;
 if (!picked?.answer?.length) {
 if (!keepPageAnswer(item.index, block)) {
-setItem(item.index, { status: "fail", msg: "等待选择超时，已跳过" });
-syncStoreItem(item.index, { answer: { code: 0, answer: [], msg: "等待选择超时，已跳过" } });
+setItem(item.index, { status: "fail", msg: "等待选择超时，已跳过（可在「设置 → 答题设置」调整「手动选择的处理」）" });
+syncStoreItem(item.index, { answer: { code: 0, answer: [], msg: "等待选择超时，已跳过（可在「设置 → 答题设置」调整「手动选择的处理」）" } });
 }
-log(`第 ${item.index + 1} 题等待选择超时，已跳过`, "warning");
+log(`第 ${item.index + 1} 题等待选择超时，已跳过（可在「设置 → 答题设置」调整「手动选择的处理」）`, "warning");
 continue;
 }
 answer = picked.answer;
@@ -44846,7 +46388,7 @@ return;
 if (useSettingStore().config.examConfig.autoSubmit.value) {
 await submitExamAuto();
 } else {
-log("酷学院：答案已填好，请核对后手动交卷（需要自动交卷请在设置里开启）");
+log("酷学院：答案已填好，请核对后手动交卷（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）");
 }
 } catch (e) {
 log("酷学院自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
@@ -44971,7 +46513,7 @@ return;
 let submitOn = false;
 try { submitOn = !!useSettingStore().config.examConfig.autoSubmit.value; } catch (e) {}
 if (!submitOn) {
-log("网梯考试：答案已填好，请核对后手动交卷（需要自动交卷请在设置里开启）");
+log("网梯考试：答案已填好，请核对后手动交卷（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）");
 return;
 }
 if (Date.now() - webtrnExam.submitAt < 5000) return;
@@ -45306,7 +46848,7 @@ return;
 }
 }
 if (!medQuizAutoSubmitOn()) {
-state.status = "医学考试：答案已填好，请核对后手动交卷（需要自动交卷请在设置里开启）";
+state.status = "医学考试：答案已填好，请核对后手动交卷（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）";
 return;
 }
 medQuizClickSubmit();
@@ -45471,7 +47013,7 @@ let zjoocAutoBusy = false;
 const zjoocSubmitNow = async () => {
 try {
 if (!useSettingStore().config.examConfig.autoSubmit.value) {
-log("浙江在线开放课程：答案已填好，请核对后手动点「提交/交卷」（需要自动提交请在设置里开启）");
+log("浙江在线开放课程：答案已填好，请核对后手动点「提交/交卷」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）");
 return false;
 }
 const current = quizActionGuard();
@@ -45650,7 +47192,7 @@ return true;
 zjoocSingle.finished = true;
 if (!useSettingStore().config.examConfig.autoSubmit.value) {
 state.status = "题目已全部填好，请核对后手动点「交卷」";
-log("浙江在线开放课程：已全部填好，请核对后手动点「交卷」（需要自动提交请在设置里开启）");
+log("浙江在线开放课程：已全部填好，请核对后手动点「交卷」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）");
 return true;
 }
 state.status = "全部题目已填好，正在自动交卷...";
@@ -45994,9 +47536,9 @@ if (res && res.code === 1 && data && data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
 rec.code = -1;
 rec.answer = [];
-rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过`;
+rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
 rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
-log(`湖北继续教育：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+log(`湖北继续教育：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 state.status = `第 ${rec.num} 题有相似题，已跳过，请手动作答`;
 hubeiXSyncPanel(page, true);
 return;
@@ -46318,7 +47860,7 @@ return;
 }
 const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && autoOn;
 if (!autoSubmitOn) {
-state.status = "湖北继续教育：答案已全部填好，请核对后手动点「交卷」（需要自动交卷请在设置里开启）";
+state.status = "湖北继续教育：答案已全部填好，请核对后手动点「交卷」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）";
 if (!hubeiExam.manualSubmitHinted) {
 hubeiExam.manualSubmitHinted = true;
 log("湖北继续教育：考试答案已全部填好，请核对后手动点「交卷」");
@@ -46371,6 +47913,14 @@ submittedKey: "",
 total: 0,
 warnAt: {}
 };
+const otsDetail = vue.reactive({
+key: "",
+items: [],
+total: 0,
+summary: "",
+paper: "",
+failed: 0
+});
 const otsWarn = (key, text, gap) => {
 const now = Date.now();
 if (now - (otsExam.warnAt[key] || 0) < (gap || 60000)) return;
@@ -46621,6 +48171,60 @@ questions,
 fillQuestion: (question, index) => otsFillFromHook(question, index)
 });
 };
+const otsDetailTick = () => {
+if (!isOtsDetailPage()) return;
+const data = otsDetailData();
+if (!data) return;
+const totalQ = xsAnswerBook.detailQuestionCount(data);
+if (!totalQ) return;
+const key = [data.arrangementid || "", data.scoreid || "", data.quessubmittime || "", totalQ, location.href].join("|");
+if (otsDetail.key === key) return;
+otsDetail.key = key;
+try {
+const result = xsAnswerBook.extractDetail(data);
+if (!result || !result.items.length) {
+log("弘成学起Plus：详情页没有提取到可保存的正确答案，请确认页面加载完成", "warning");
+return;
+}
+const saved = xsAnswerBook.saveEntries(result.items.map((it) => it.entry));
+const typeOrder = ["单选题", "多选题", "判断题", "填空题"];
+const counts = result.counts || {};
+const parts = typeOrder.filter((t) => counts[t]).map((t) => `${t} ${counts[t]} 题`);
+Object.keys(counts).forEach((t) => {
+if (!typeOrder.includes(t) && counts[t]) parts.push(`${t} ${counts[t]} 题`);
+});
+const summary = parts.join("、");
+const wrongCount = result.items.filter((it) => it.wrong).length;
+const failedCount = result.failed ? result.failed.length : 0;
+const failedNote = failedCount ? `，跳过 ${failedCount} 题` : "";
+otsDetail.total = result.total;
+otsDetail.paper = result.paper || "";
+otsDetail.summary = summary;
+otsDetail.failed = failedCount;
+otsDetail.items = result.items.map((it, idx) => ({
+index: idx,
+num: it.num,
+title: it.title,
+type: it.type,
+answerText: it.display,
+yourAnswer: it.yourAnswer || "未答",
+wrong: !!it.wrong
+}));
+log(`弘成学起Plus：详情页提取完成，共 ${result.items.length} 题${summary ? "（" + summary + "）" : ""}${failedNote}，答错 ${wrongCount} 题；已保存到本机答案记录（新增 ${saved.added} 题，更新 ${saved.updated} 题），本机共 ${saved.total} 题`);
+result.items.forEach((it) => {
+const mark = it.wrong ? `；你原选 ${it.yourAnswer || "未答"}，答错` : "";
+log(`弘成学起Plus：详情页第 ${it.num} 题 ${it.type} 正确答案 ${it.display}${mark}（已保存）`);
+});
+if (result.failed && result.failed.length) {
+result.failed.forEach((f) => {
+log(`弘成学起Plus：详情页第 ${f.num || "?"} 题未提取：${f.reason || "数据不完整"}`, "warning");
+});
+}
+state.status = `弘成学起Plus：详情页已提取 ${result.items.length} 题，已保存到本机答案记录（本机共 ${saved.total} 题）`;
+} catch (e) {
+log("弘成学起Plus：详情页提取答案出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+}
+};
 const otsOptionEls = (domItem, item) => {
 if (!domItem) return [];
 let dds = [];
@@ -46809,6 +48413,27 @@ rec.storeAnswer = searchingAnswer();
 try { otsSyncPanel(otsReadPaper(), true); } catch (_) {}
 state.status = `弘成学起Plus：正在作答第 ${rec.num} 题`;
 try {
+const paperForLocal = otsReadPaper();
+const localItem = paperForLocal && paperForLocal.items.find((it) => it.qid === rec.qid);
+if (localItem) {
+const cached = xsAnswerBook.resolveForOts(localItem);
+if (cached) {
+const filledLocal = await otsApplyAnswer(rec, cached.answer);
+if (filledLocal.cancelled) return;
+if (filledLocal.ok) {
+rec.answer = cached.answer.slice();
+rec.src = "local";
+rec.code = 1;
+rec.msg = "";
+rec.storeAnswer = { ...panelAnswer({ src: "local", answer: cached.answer.slice() }, cached.answer.slice(), "local"), msg: "" };
+log(`弘成学起Plus：第 ${rec.num} 题命中详情页正确答案，已填入：${cached.display || cached.answer.join(" ")}`);
+state.status = `第 ${rec.num} 题已填（详情页正确答案）`;
+otsSyncPanel(otsReadPaper(), true);
+return;
+}
+log(`弘成学起Plus：第 ${rec.num} 题本机详情页答案没填上（${filledLocal.reason || "选项对不上"}），改查题库和 AI`, "warning");
+}
+}
 const question = {
 title: rec.title,
 optionsText: rec.optionsText || [],
@@ -46823,8 +48448,8 @@ const data = res && res.data;
 const candidates = (data && data.candidates) || [];
 if (res && res.code === 1 && data && data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
-otsFailRecord(rec, `有 ${candidates.length} 道相似题，已按设置跳过`);
-log(`弘成学起Plus：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+otsFailRecord(rec, `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`);
+log(`弘成学起Plus：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 state.status = `第 ${rec.num} 题有相似题，已跳过，请手动作答`;
 otsSyncPanel(otsReadPaper(), true);
 return;
@@ -47073,7 +48698,7 @@ return;
 }
 const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && (autoOn || otsExam.manual);
 if (!autoSubmitOn) {
-state.status = "弘成学起Plus：答案已全部填好，请核对后手动点「交卷」（需要自动交卷请在设置里开启）";
+state.status = "弘成学起Plus：答案已全部填好，请核对后手动点「交卷」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）";
 if (!otsExam.manualSubmitHinted) {
 otsExam.manualSubmitHinted = true;
 log("弘成学起Plus：答案已全部填好，请核对后手动点「交卷」");
@@ -47454,9 +49079,9 @@ if (res && res.code === 1 && data && data.multimatch && candidates.length) {
 if (getManualWaitMode() === "skip") {
 rec.code = -1;
 rec.answer = [];
-rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过`;
+rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
 rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
-log(`四川干部网络学院：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过`, "warning");
+log(`四川干部网络学院：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
 state.status = `第 ${rec.num} 题有相似题，已跳过，请手动作答`;
 scgbXSyncPanel(page, true);
 return;
@@ -47712,7 +49337,7 @@ return;
 }
 const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && autoOn;
 if (!autoSubmitOn) {
-state.status = "四川干部网络学院：答案已全部填好，请核对后手动点右上角「提交答案」（需要自动交卷请在设置里开启）";
+state.status = "四川干部网络学院：答案已全部填好，请核对后手动点右上角「提交答案」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）";
 if (!scgbExam.manualSubmitHinted) {
 scgbExam.manualSubmitHinted = true;
 log("四川干部网络学院：考试答案已全部填好，请核对后手动点右上角「提交答案」");
@@ -47752,6 +49377,11 @@ stoppedPage = "";
 // 弘成学起Plus 作业/考试页：整卷逐题搜索并填入
 if (isOtsExamPage()) {
 await otsStep();
+return;
+}
+// 弘成学起Plus 作答详情页：自动提取每道题的正确答案并保存到本机
+if (isOtsDetailPage()) {
+otsDetailTick();
 return;
 }
 // 湖北省专业技术人员继续教育平台：考试页 /exam 一屏一题，逐题作答
@@ -48163,6 +49793,32 @@ render() {
 const h = vue.h;
 const plain = { padding: "5px 12px", borderRadius: "6px", border: "1px solid var(--t-border2)", background: "var(--t-surface)", color: "var(--t-text)", cursor: "pointer" };
 const primary = Object.assign({}, plain, { border: "1px solid var(--t-primary)", background: "var(--t-primary)", color: "#fff" });
+if (isOtsDetailPage()) {
+const detailItems = otsDetail.items || [];
+return h("div", { style: { display: "flex", flexDirection: "column", gap: "8px" } }, [
+h("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" } }, [
+h("div", { style: { fontSize: "15px", fontWeight: 600 } }, "详情页答案提取"),
+h("div", { style: { fontSize: "12px", color: "var(--t-text3)" } }, detailItems.length ? `已提取 ${otsDetail.total} 题` : "等待详情页数据")
+]),
+h("div", { style: { fontSize: "12px", lineHeight: "1.7", color: "var(--t-text3)" } },
+detailItems.length
+? `共 ${otsDetail.total} 题${otsDetail.summary ? `（${otsDetail.summary}）` : ""}，正确答案已保存到本机答案记录。二次答题时优先匹配本机答案，不再走题库或 AI。`
+: "正在读取作答详情页的题目和正确答案…"),
+detailItems.length ? h("div", { style: { display: "flex", flexDirection: "column", maxHeight: "460px", overflowY: "auto", paddingRight: "2px" } }, detailItems.map((item) => h("div", {
+key: item.index,
+style: { padding: "7px 0", borderBottom: "1px dashed var(--t-border)", display: "flex", flexDirection: "column", gap: "3px" }
+}, [
+h("div", { style: { display: "flex", alignItems: "center", gap: "6px", minWidth: 0 } }, [
+h("span", { style: { flex: "none", fontSize: "12px", fontWeight: 600, color: "var(--t-text2)" } }, `第 ${item.num} 题`),
+h("span", { style: { flex: "none", fontSize: "11px", padding: "1px 6px", borderRadius: "999px", border: "1px solid var(--t-border2)", color: "var(--t-text2)", background: "var(--t-surface2)" } }, item.type),
+h("span", { style: { flex: "none", fontSize: "11px", fontWeight: 600, color: item.wrong ? "var(--t-danger)" : "var(--t-success, #12b76a)" } }, item.wrong ? "答错" : "答对")
+]),
+h("div", { style: { fontSize: "12px", lineHeight: "1.6", color: "var(--t-text)", overflowWrap: "anywhere" } }, item.title),
+h("div", { style: { fontSize: "11.5px", lineHeight: "1.6", color: "var(--t-primary)", overflowWrap: "anywhere" } }, "正确答案：" + item.answerText),
+h("div", { style: { fontSize: "11.5px", lineHeight: "1.6", color: item.wrong ? "var(--t-danger)" : "var(--t-text2)", overflowWrap: "anywhere" } }, "你的答案：" + item.yourAnswer)
+]))) : null
+]);
+}
 return h("div", { style: { display: "flex", flexDirection: "column", gap: "8px" } }, [
 h("div", { style: { display: "flex", gap: "8px", flexWrap: "wrap" } }, [
 h("button", { onClick: this.scan, disabled: this.state.scanning, style: plain }, this.state.scanning ? "扫描中" : "扫描题目"),
@@ -49177,6 +50833,7 @@ const comp = vue.isRef(found.component) ? found.component.value : found.componen
 return comp === found.component ? found : Object.assign({}, found, { component: comp });
 });
 const refreshTimer = vue.ref(null);
+let refreshCleanup = null;
 const examIframeTimer = vue.ref(null);
 const examIframeKeywords = [
 "/examcode/examnotes",
@@ -49248,7 +50905,7 @@ startExamIframeWatcher();
 if (route) {
 if (!setting.config.basicConfig.token.value) {
 messageStore.insertMessage(
-"检测到未配置密钥，无法使用自动答题功能，请前往 “设置” 模块配置",
+"检测到未配置密钥，无法使用自动答题功能，请前往「设置」填入本地后端密钥",
 "warning"
 );
 }
@@ -49309,7 +50966,7 @@ return;
 }
 stopRouteLogic();
 routeResume = false;
-log.insertLog(`${assistLabel}已关闭，已停止当前自动任务`, "warning");
+log.insertLog(`${assistLabel}已关闭，已停止当前自动任务；需要时请到「设置 → ${assistKind === "video" ? "视频与学习" : "平台助手"}」开启「${assistLabel}」`, "warning");
 if (assistKind === "video") {
 document.querySelectorAll("video, audio").forEach((media) => media.pause());
 }
@@ -49317,7 +50974,7 @@ document.querySelectorAll("video, audio").forEach((media) => media.pause());
 }
 const startRoute = () => {
 if (assistKind && !assistValue()) {
-log.insertLog(`${assistLabel}未开启，开启后将自动开始当前页面的任务`, "warning");
+log.insertLog(`${assistLabel}未开启，开启后将自动开始当前页面的任务；请到「设置 → ${assistKind === "video" ? "视频与学习" : "平台助手"}」开启「${assistLabel}」`, "warning");
 return;
 }
 if (routeStarted) return;
@@ -49415,21 +51072,45 @@ else quotaGeneration++;
 const autoRefreshPage = () => {
 clearInterval(refreshTimer.value);
 refreshTimer.value = null;
-const timerStatus = setting.config.basicConfig.autoRefresh.value;
-if (timerStatus) {
-canRefreshStudyPage(document);
-refreshTimer.value = setInterval(() => {
-const path = String(location.pathname || "") + String(location.hash || "");
-if (!setting.config.basicConfig.autoRefresh.value || /exam|quiz|test|answer|work|submit/i.test(path) || xsQuiz.state.running || !canRefreshStudyPage(document)) return;
-const selected = document.activeElement?.shadowRoot?.activeElement;
-if (selected?.matches?.("input, textarea, select, [contenteditable]")) return;
-log.insertLog("定时刷新已开启：页面空闲或视频长期无进展，执行恢复刷新");
-window.location.reload();
-}, 18e5);
+if (refreshCleanup) {
+refreshCleanup();
+refreshCleanup = null;
 }
+const timerStatus = setting.config.basicConfig.autoRefresh.value;
+if (!timerStatus) return;
+const lastProgressAt = { value: Date.now() };
+const markProgress = () => { lastProgressAt.value = Date.now(); };
+const activityEvents = ["pointerdown", "pointermove", "keydown", "wheel", "scroll", "touchstart"];
+activityEvents.forEach((name) => document.addEventListener(name, markProgress, {passive: true, capture: true}));
+const onVisibilityChange = () => { if (!document.hidden) lastProgressAt.value = Date.now(); };
+document.addEventListener("visibilitychange", onVisibilityChange);
+sampleMediaProgress(document);
+refreshTimer.value = setInterval(() => {
+if (!setting.config.basicConfig.autoRefresh.value) return;
+if (document.hidden) { lastProgressAt.value = Date.now(); return; }
+const path = String(location.pathname || "") + String(location.hash || "");
+if (/exam|quiz|test|answer|work|submit/i.test(path) || xsQuiz.state.running) { markProgress(); return; }
+if (sampleMediaProgress(document)) markProgress();
+if (Date.now() - lastProgressAt.value < 18e5) return;
+if (!canRefreshStudyPage(document)) { markProgress(); return; }
+log.insertLog("定时刷新（防卡死）：页面 30 分钟没有进展，执行恢复刷新");
+window.location.reload();
+}, 15000);
+refreshCleanup = () => {
+clearInterval(refreshTimer.value);
+activityEvents.forEach((name) => document.removeEventListener(name, markProgress, {capture: true}));
+document.removeEventListener("visibilitychange", onVisibilityChange);
+};
 };
 vue.watch(() => setting.config.basicConfig.autoRefresh.value, () => { if (!currentPlatform?.panelOnly) autoRefreshPage(); });
-vue.onUnmounted(() => clearInterval(refreshTimer.value));
+vue.onUnmounted(() => {
+clearInterval(refreshTimer.value);
+refreshTimer.value = null;
+if (refreshCleanup) {
+refreshCleanup();
+refreshCleanup = null;
+}
+});
 chooseLogicByUrl();
 installZhsRouteWatcher();
 emit("customEvent", isShow.value);
@@ -51582,6 +53263,22 @@ const themeClass = vue.computed(() => {
 if (themeMode.value === "glass") return supportsGlassBlur ? "theme-glass" : "theme-glass theme-glass-flat";
 return THEME_CLASS[themeMode.value] || "theme-dark";
 });
+// 下拉/提示等浮层挂载在面板外层容器里，把当前主题变量同步过去，弹层才能跟随亮暗主题
+const syncPortalThemeVars = () => {
+try {
+const wrap = mainWrapRef.value;
+const root = wrap && wrap.getRootNode && wrap.getRootNode();
+const appEl = root && root.querySelector && root.querySelector("[data-xs-abc-app]");
+if (!wrap || !appEl) return;
+const cs = window.getComputedStyle(wrap);
+["--t-bg","--t-surface","--t-surface2","--t-border","--t-border2","--t-text","--t-text2","--t-text3","--t-primary","--t-primary-bg","--t-primary-border","--t-primary-2","--t-danger","--t-success","--t-warning","--t-info","--t-shadow","--t-shadow2","--t-accent","--t-pink"].forEach((name) => {
+const value = cs.getPropertyValue(name).trim();
+if (value) appEl.style.setProperty(name, value);
+});
+} catch (_) {}
+};
+vue.watch(themeClass, () => { vue.nextTick(syncPortalThemeVars); });
+vue.onMounted(() => { vue.nextTick(syncPortalThemeVars); });
 const themeIcon = vue.computed(() => {
 const hit = THEME_OPTIONS.find((t) => t.value === themeMode.value);
 return hit ? hit.icon : "☾";
@@ -51801,9 +53498,11 @@ window.removeEventListener("resize", checkAndFixPosition);
 const miniBallRemainCount = vue.computed(() => {
 try {
 const rc = setting.userInfo.remainCount;
-if (rc === "无限" || rc === Infinity) return "∞";
-const n = Number(rc);
-if (isNaN(n) || n <= 0) return String(rc || "");
+if (rc === "无限" || rc === Infinity || rc === "∞") return "∞";
+const text = String(rc == null ? "" : rc).trim();
+if (!/^\d+$/.test(text)) return "";
+const n = Number(text);
+if (!Number.isFinite(n) || n < 0) return "";
 return n > 9999 ? "∞" : String(n);
 } catch (e) {
 return "";
@@ -51852,13 +53551,13 @@ inHeader = true;
 break;
 }
 }
-if (node.matches && node.matches("button,input,textarea,select,a,[role='button'],.pin-btn,.theme-toggle,.shrink-btn")) control = true;
+if (node.matches && node.matches("button,input,textarea,select,a,[role='button'],.pin-btn,.theme-toggle,.shrink-btn,.xs-ver-pill")) control = true;
 }
 } else {
 const target = event.target;
 inMini = !!(target && target.closest && target.closest(".mini-ball"));
 inHeader = !!(target && target.closest && target.closest(".box-header"));
-control = !!(target && target.closest && target.closest("button,input,textarea,select,a,[role='button'],.pin-btn,.theme-toggle,.shrink-btn"));
+control = !!(target && target.closest && target.closest("button,input,textarea,select,a,[role='button'],.pin-btn,.theme-toggle,.shrink-btn,.xs-ver-pill"));
 }
 if (!inMini && !inHeader) return null;
 return { fromMini: inMini, inHeader, control };
@@ -52114,7 +53813,7 @@ miniBallRemainCount.value ? (vue.openBlock(), vue.createElementBlock("span", {
 key: 0,
 class: "mini-ball-count"
 }, vue.toDisplayString(miniBallRemainCount.value), 1)) : vue.createCommentVNode("", true),
-vue.createElementVNode("img", { src: "https://xs.openget.cn/static/icon-white.png?v=20261202", alt: "", style: { width: "26px", height: "26px", objectFit: "contain", display: "block" } })
+vue.createElementVNode("img", { src: "https://xs.openget.cn/static/icon-white.png?v=20261202", alt: "", style: { width: "18px", height: "18px", objectFit: "contain", display: "block" } })
 ]),
 vue.createElementVNode("div", { class: "mini-ball-body" }, [
 vue.createElementVNode("span", { class: "mini-ball-text" }, vue.toDisplayString(miniBallStatus.value.icon ? miniBallStatus.value.icon + " " + miniBallStatus.value.text : miniBallStatus.value.text), 1),
@@ -52597,6 +54296,29 @@ if (xsWatch && xsWatch.startLudongPlayer) xsWatch.startLudongPlayer();
 setTimeout(kickLudong, 800);
 setInterval(kickLudong, 5000);
 }
+// 鲁东大学新版课程学习框（cstore.chinaedu.net）：iframe 里没有主面板，由这里响应顶层
+// 开始/暂停命令并自动启动 xqplus 视频助手
+if (!isTopWindow && /^cstore\.chinaedu\.net$/i.test(host)) {
+try {
+window.addEventListener("message", (ev) => {
+const data = ev && ev.data;
+if (!data || data.__xsWatchBridge !== true) return;
+if (data.cmd === "stop") {
+try { xsWatch.stop("已暂停"); } catch (e) {}
+} else if (data.cmd === "start") {
+try { xsWatch.startXqplusPlayer(); } catch (e) {}
+}
+});
+} catch (e) {}
+const kickXqplus = () => {
+try {
+if (xsWatch && xsWatch.state && !xsWatch.state.running && /暂停/.test(String(xsWatch.state.status || ""))) return;
+if (xsWatch && xsWatch.startXqplusPlayer) xsWatch.startXqplusPlayer();
+} catch (e) {}
+};
+setTimeout(kickXqplus, 800);
+setInterval(kickXqplus, 5000);
+}
 // 江苏工程职业技术学院继续教育：视频课件在多层跨域 iframe 里，
 // 中间壳（fjshare）转发开始/暂停命令，rspcourse 旧模板与 mooc 第三方页各自启动视频助手
 if (!isTopWindow && /(^|\.)fjshare\.chinaedu\.net$/i.test(host)) {
@@ -52694,7 +54416,13 @@ resetStyle.textContent = [
 ".xs-update-btn{padding:4px 10px;border-radius:999px;background:var(--t-primary,#2563eb);color:#fff;font-weight:600;cursor:pointer;transition:background .2s}",
 ".xs-update-btn:hover{background:var(--t-primary-2,#1d4ed8)}",
 ".xs-update-close{cursor:pointer;opacity:.45;font-size:13px;padding:0 2px;transition:opacity .2s}",
-".xs-update-close:hover{opacity:.9}"
+".xs-update-close:hover{opacity:.9}",
+".xs-ver-pill{cursor:pointer!important;transition:color .2s,background .2s,border-color .2s,opacity .2s}",
+".main-box .box-header .xs-ver-pill:hover{color:var(--t-text);background:var(--t-surface);border-color:var(--t-border2)}",
+".xs-ver-tip{position:fixed;z-index:2147483647;box-sizing:border-box;max-width:240px;padding:7px 10px;border-radius:8px;background:#111827;color:#fff;font-size:12px;line-height:1.45;font-weight:500;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:normal;text-align:left;pointer-events:auto}",
+".xs-ver-tip.is-action{cursor:pointer;background:#2563eb}",
+".xs-ver-tip.is-action:hover{background:#1d4ed8}",
+".xs-ver-tip.is-error{background:#b91c1c}"
 ].join("\n");
 shadow.appendChild(resetStyle);
 injectCSSIntoShadow(shadow);
@@ -52702,12 +54430,16 @@ observeHeadStyles(shadow);
 const appDiv = document.createElement("div");
 appDiv.setAttribute("data-xs-abc-app", "");
 shadow.appendChild(appDiv);
-const app = vue.createApp(_sfc_main);
 const pinia$1 = pinia.createPinia();
-app.provide("shadowRoot", shadow);
-app.use(pinia$1);
-app.use(Antd);
-app.mount(appDiv);
+const createPanelApp = () => {
+const instance = vue.createApp(_sfc_main);
+instance.provide("shadowRoot", shadow);
+instance.use(pinia$1);
+instance.use(Antd);
+instance.mount(appDiv);
+return instance;
+};
+let app = createPanelApp();
 // 国开/成都职业培训/青书：路由逻辑里没挂 xsWatch.autoStart（青书走接口直通路由表，
 // 视频页原先一直不会自动开始，haha01 2026-12-15 反馈「进入视频后脚本不动」），
 // 面板挂载后兜底启动一次视频助手；刚挂载时设置可能还没读出来，没启动成功就隔一秒再试，最多约 20 秒。
@@ -52753,6 +54485,49 @@ var CHECK_INTERVAL = 30 * 60 * 1000;
 var currentVersion = (_GM_info && _GM_info.script && _GM_info.script.version) || "0.0.0";
 var remoteInfo = null;
 var renderTimer = null;
+var manualSeq = 0;
+var tipEl = null;
+var tipTimer = null;
+var hideTip = function() {
+if (tipTimer) { clearTimeout(tipTimer); tipTimer = null; }
+if (tipEl && tipEl.parentNode) tipEl.parentNode.removeChild(tipEl);
+tipEl = null;
+};
+var showTip = function(message, opts) {
+opts = opts || {};
+hideTip();
+var pill = shadow.querySelector(".xs-ver-pill");
+var tip = document.createElement("div");
+tip.className = "xs-ver-tip" + (opts.action ? " is-action" : "") + (opts.error ? " is-error" : "");
+tip.textContent = String(message || "");
+tip.style.visibility = "hidden";
+shadow.appendChild(tip);
+var pr = pill ? pill.getBoundingClientRect() : null;
+var tr = tip.getBoundingClientRect();
+var left = pr ? pr.left : 16;
+var top = pr ? pr.bottom + 6 : 44;
+left = Math.max(8, Math.min(left, window.innerWidth - tr.width - 8));
+if (top + tr.height > window.innerHeight - 8) {
+top = pr ? Math.max(8, pr.top - tr.height - 6) : Math.max(8, top);
+}
+tip.style.left = Math.round(left) + "px";
+tip.style.top = Math.round(top) + "px";
+tip.style.visibility = "";
+tipEl = tip;
+if (opts.action) {
+tip.addEventListener("click", function(e) {
+e.stopPropagation();
+e.preventDefault();
+var act = opts.action;
+hideTip();
+try { act(); } catch (_) {}
+});
+}
+var duration = opts.duration === undefined ? 2600 : opts.duration;
+if (duration > 0) {
+tipTimer = setTimeout(function() { hideTip(); }, duration);
+}
+};
 
 var getDismissed = function() {
 try {
@@ -52847,10 +54622,26 @@ try { render(); } catch (e) {}
 // 面板展开、收成迷你球、切页签都会动 DOM，跟着重新摆一次提示
 try {
 new MutationObserver(function(records) {
+try {
+var mainBoxNow = shadow.querySelector(".main-box");
+if (!mainBoxNow || !mainBoxNow.getClientRects().length) hideTip();
+else {
+var pillNow = shadow.querySelector(".xs-ver-pill");
+if (pillNow && pillNow.title !== "点击检测新版本") pillNow.title = "点击检测新版本";
+}
+} catch (e) {}
 if (records.some(function(record) { return record.type === "childList" || record.target.classList?.contains("main-box"); })) scheduleRender();
 }).observe(shadow, { childList: true, subtree: true, attributes: true, attributeFilter: ["style"] });
 } catch (e) {}
-var check = function() {
+var check = function(opts) {
+opts = opts || {};
+var isManual = !!opts.manual;
+var seq = isManual ? ++manualSeq : 0;
+var stale = function() { return isManual && seq !== manualSeq; };
+var manualFail = function(msg) {
+if (!stale()) showTip(msg, { error: true });
+};
+if (isManual) showTip("正在检测新版本…", { duration: 0 });
 try {
 // 带上账号密钥，服务器才能判断这个用户有没有被单独推送版本；
 // 没登录时拿到的是全量最新版本，和原来的 version.json 一样。
@@ -52869,10 +54660,19 @@ method: "GET",
 url: "https://xs.openget.cn/api/script/update?name=xueshen-sc&ver=" + encodeURIComponent(String(currentVersion)) + "&t=" + Date.now(),
 headers: updHeaders,
 onload: function(res) {
+if (stale()) return;
+var status = res && res.status;
+if (typeof status === "number" && (status < 200 || status >= 300)) {
+if (isManual) manualFail("检测失败（HTTP " + status + "），请稍后重试");
+return;
+}
 try {
 var data = JSON.parse(res.responseText);
 var remote = data['xueshen-sc'];
-if (!remote || !/^\d+(?:\.\d+){1,3}$/.test(String(remote.version))) return;
+if (!remote || !/^\d+(?:\.\d+){1,3}$/.test(String(remote.version))) {
+if (isManual) manualFail("检测失败，返回数据异常");
+return;
+}
 var rv = String(remote.version).split(".").map(Number);
 var lv = String(currentVersion).split(".").map(Number);
 var newer = false;
@@ -52884,6 +54684,7 @@ if (r < l) break;
 if (!newer) {
 remoteInfo = null;
 removeAll();
+if (isManual) showTip("当前已是最新版本 v" + currentVersion);
 return;
 }
 if (remoteInfo && remoteInfo.version !== remote.version) removeAll();
@@ -52893,15 +54694,54 @@ var settingStore = useSettingStore();
 if (settingStore) settingStore.latestVersion = remote.version;
 } catch (e) {}
 render();
-} catch (e) {}
+if (isManual) {
+showTip("发现新版本 v" + remote.version + "，点击立即更新", { action: openInstall, duration: 8000 });
+}
+} catch (e) {
+if (isManual) manualFail("检测失败，请稍后重试");
+}
 },
-onerror: function() {},
-ontimeout: function() {}
+onerror: function() {
+if (stale()) return;
+if (isManual) manualFail("检测失败，请检查网络后重试");
+},
+ontimeout: function() {
+if (stale()) return;
+if (isManual) manualFail("检测超时，请稍后重试");
+}
 });
-} catch (e) {}
+} catch (e) {
+if (isManual) manualFail("检测失败，请稍后重试");
+}
 };
 check();
 setInterval(check, CHECK_INTERVAL);
+try {
+shadow.addEventListener("mousedown", function(e) {
+var target = e.target;
+if (target && target.closest && target.closest(".xs-ver-pill")) e.stopPropagation();
+}, true);
+shadow.addEventListener("touchstart", function(e) {
+var target = e.target;
+if (target && target.closest && target.closest(".xs-ver-pill")) e.stopPropagation();
+}, { capture: true, passive: true });
+shadow.addEventListener("click", function(e) {
+var target = e.target;
+if (target && target.closest && target.closest(".xs-ver-pill")) {
+e.stopPropagation();
+e.preventDefault();
+check({ manual: true });
+return;
+}
+if (!target || !target.closest || !target.closest(".xs-ver-tip")) hideTip();
+}, true);
+shadow.addEventListener("mouseover", function(e) {
+var target = e.target;
+var pill = target && target.closest && target.closest(".xs-ver-pill");
+if (pill && pill.title !== "点击检测新版本") pill.title = "点击检测新版本";
+}, true);
+window.addEventListener("resize", hideTip);
+} catch (e) {}
 try {
 document.addEventListener("visibilitychange", function() {
 if (document.visibilityState === "visible") {
@@ -52912,6 +54752,27 @@ scheduleRender();
 } catch (e) {}
 })();
 // <<< FX-STRIP:auto-update
+// 面板自愈：个别页面局部刷新/重绘会把面板根节点从 body 移除，或把应用容器清空，
+// 用户看到的就是“脚本不见了”。这里定时检查，根节点掉了就挂回去，内容被清空就重新挂载。
+try {
+const ensurePanelMounted = () => {
+try {
+if (document.body && container && !container.isConnected) document.body.appendChild(container);
+} catch (_) {}
+try {
+if (shadow && appDiv && !appDiv.firstChild && container && container.isConnected) {
+try { app.unmount(); } catch (_) {}
+try { appDiv.innerHTML = ""; } catch (_) {}
+try { appDiv._vnode = null; } catch (_) {}
+app = createPanelApp();
+}
+} catch (err) {
+try { window.__xsPanelHealError = String(err && err.stack || err); } catch (_) {}
+console.warn("[XS 网课助手] 面板重新挂载失败", err);
+}
+};
+setInterval(ensurePanelMounted, 2000);
+} catch (_) {}
 
 }
 }, 100);
