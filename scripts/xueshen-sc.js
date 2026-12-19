@@ -2,7 +2,7 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.3.8
+// @version      6.3.9
 // @updateURL    https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-sc.user.js
 // @author       IPYIWEI
@@ -17,6 +17,10 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.9 (2026-12-19)
+// @changelog    1. 青书学堂：修复考试页单选题、多选题被误判为未知题型而跳过的问题，单项选择、多项选择、是非题均可正常作答
+// @changelog    2. 多标签页：修复同一账号刷新登录态后被误判为切换账号、其它标签页面板被关闭的问题；锁定提示增加「刷新页面恢复脚本」按钮
+// @changelog    3. 学习通：修复选项文字无标点夹带后续选项标号（如「明确市场定位E制定明确合理的资金预算」）导致答案与页面选项对不上、整题失败的问题
 // @changelog    v6.3.8 (2026-12-19)
 // @changelog    1. 学习通：修复连线题左右配对内容未随题发送导致模型无法作答的问题；修复选项文字夹带多余标号、加密字体偶发整页假字、纯图片或空标签页被判加载中卡住
 // @changelog    2. 学习通：讨论任务未完成时默认停在当前章节等待手动回复，设置新增讨论任务停留开关，可切换为跳过继续
@@ -2038,11 +2042,32 @@ if (typeof setting.keyVault.manualToken !== "string") setting.keyVault.manualTok
 return setting.keyVault;
 };
 const getKeySource = (setting) => setting.userInfo && setting.userInfo.keySource === "manual" ? "manual" : "account";
+// 脚本密钥每次自动登录都会重新签发（内容里的签发时间不同），同一个账号刷新页面
+// 也会换成一串新密钥。只比较字符串会让每个新标签页把其它标签页全部锁死
+// （用户只看到「其他标签页已切换账号或退出」，误以为脚本消失）。
+// 这里按令牌里的 uid 判断身份，同一账号换新密钥不算切换账号。
+const accountIdentityFromToken = (token) => {
+const raw = String(token || "");
+if (!raw) return "";
+const parts = raw.split(".");
+if (parts.length >= 2) {
+try {
+const base64 = parts[1].replace(/-/g, "+").replace(/_/g, "/");
+const binary = atob(base64 + "=".repeat((4 - base64.length % 4) % 4));
+const bytes = Uint8Array.from(binary, (ch) => ch.charCodeAt(0));
+const text = typeof TextDecoder === "function" ? new TextDecoder("utf-8").decode(bytes) : binary;
+const payload = JSON.parse(text);
+if (payload && payload.uid !== undefined && payload.uid !== null && String(payload.uid)) return "uid:" + String(payload.uid);
+if (payload && payload.sub) return "sub:" + String(payload.sub);
+} catch (_) {}
+}
+return "token:" + raw;
+};
 // 手动密钥仍生效时，用户中心账号也可能独立切换。两种身份边界都撤销面板内存状态。
 const panelAccountWatchSources = (setting) => [
-() => setting.config.basicConfig.token.value,
+() => accountIdentityFromToken(setting.config.basicConfig.token.value),
 () => getKeySource(setting),
-() => setting.keyVault?.accountToken || ""
+() => accountIdentityFromToken(setting.keyVault?.accountToken || "")
 ];
 const setActiveKeySource = (setting, source) => {
 const vault = ensureKeyVault(setting);
@@ -15261,12 +15286,27 @@ const addLeak = (ch) => {
 const letter = String(ch || "").toUpperCase();
 if (letter && letter.charCodeAt(0) - 65 >= count && !leaked.includes(letter)) leaked.push(letter);
 };
+const isFusedFalsePositive = (text, start, letter) => {
+const before = text.slice(Math.max(0, start - 3), start);
+const after = text.charAt(start + 1);
+if (/(?:维生素|维他命|血型)$/.test(before)) return true;
+if ((letter === "O" || letter === "A" || letter === "B") && after === "型") return true;
+if (letter === "K" && after === "线") return true;
+if (letter === "X" && after === "光") return true;
+if (letter === "T" && after === "恤") return true;
+return false;
+};
 list.forEach((text) => {
 let m;
 const lineRe = /^[ \t]*([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])/gm;
 while ((m = lineRe.exec(text))) addLeak(m[1]);
 const inlineRe = /[\s；;，,。]([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])/g;
 while ((m = inlineRe.exec(text))) addLeak(m[1]);
+// 无标点融合：中文 + 单个大写字母 + 中文，如「明确市场定位E制定明确…」
+const fusedRe = /([\u4e00-\u9fff])([A-Z])(?=[\u4e00-\u9fff])/g;
+while ((m = fusedRe.exec(text))) {
+if (!isFusedFalsePositive(text, m.index + 1, m[2])) addLeak(m[2]);
+}
 });
 if (!leaked.length) return { texts: list, leaked: [], changed: false };
 const texts = list.map((text) => {
@@ -15278,11 +15318,15 @@ if (m && m[1].toUpperCase().charCodeAt(0) - 65 >= count) {
 strippedAny = true;
 return m[2].trim();
 }
-return line.replace(/([\s；;，,。])([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])/g, (whole, pre, ch) => (
+let out = line.replace(/([\s；;，,。])([A-Za-z])[ \t]*[.、．)）][ \t]*(?=[\u4e00-\u9fff])/g, (whole, pre, ch) => (
 ch.toUpperCase().charCodeAt(0) - 65 >= count ? pre : whole
-)).trim();
+));
+out = out.replace(/([\u4e00-\u9fff])([A-Z])(?=[\u4e00-\u9fff])/g, (whole, pre, ch, offset) => (
+ch.charCodeAt(0) - 65 >= count && !isFusedFalsePositive(out, offset + 1, ch) ? pre + "；" : whole
+));
+return out.trim();
 });
-return (strippedAny ? outLines.filter(Boolean).join("；") : outLines.join("\n").trim()).replace(/[ \t]{2,}/g, " ").trim();
+return (strippedAny ? outLines.filter(Boolean).join("；") : outLines.join("\n").trim()).replace(/；{2,}/g, "；").replace(/[ \t]{2,}/g, " ").trim();
 });
 return { texts, leaked, changed: true };
 }
@@ -25906,11 +25950,14 @@ const QS_TYPE_NAMES = {
 };
 
 function qsTypeFromText(text) {
-const raw = String(text || '');
-if (/多选/.test(raw)) return '1';
-if (/填空/.test(raw)) return '2';
-if (/判断/.test(raw)) return '3';
-if (/单选/.test(raw)) return '0';
+// 页面题型文字可能是「单项选择题 / 多项选择题 / 是非题」等写法，
+// 原来只认「单选 / 多选」连续两字，结果考试的单选题、多选题全被判成未知题型跳过
+// （2026-12-19 haohaoxuiexi 反馈：青书考试 40 题只做了 9 道判断题）。
+const raw = String(text || '').replace(/\s+/g, '');
+if (/多选|多项选择|不定项|X型/i.test(raw)) return '1';
+if (/填空|完形|完型/.test(raw)) return '2';
+if (/判断|是非/.test(raw)) return '3';
+if (/单选|单项选择|A1型|A2型|A3型/i.test(raw)) return '0';
 if (/简答|问答|论述|名词解释|计算/.test(raw)) return '4';
 return 'unknown';
 }
@@ -25924,7 +25971,8 @@ const containers = Array.from(document.querySelectorAll('.question-detail-contai
 const questions = [];
 for (const container of containers) {
 const typeText = (container.querySelector('.question-detail-type-desc') || {}).textContent || '';
-const type = qsTypeFromText(typeText);
+const rawTypeText = extText(typeText);
+let type = qsTypeFromText(rawTypeText);
 const descEl = container.querySelector('.question-detail-description') ||
 container.querySelector('.detail-description-content');
 const stem = descEl ? extText(descEl.textContent) : '';
@@ -25943,10 +25991,21 @@ element: optEl,
 input
 });
 });
+// 题型文字没写清楚时按页面控件兜底判断：两个对错选项是判断，复选框是多选，单选框是单选
+if (type === 'unknown' && options.length) {
+const multiDom = options.some((opt) => opt.input && String(opt.input.type || '').toLowerCase() === 'checkbox');
+const radioDom = options.some((opt) => opt.input && String(opt.input.type || '').toLowerCase() === 'radio');
+const optTexts = options.map((opt) => qsCleanOption(opt.content));
+if (options.length === 2 && optTexts.every((t) => /^(对|错|正确|错误|是|否|√|×|✓|✗|T|F|TRUE|FALSE|Y|N)$/i.test(t))) type = '3';
+else if (multiDom) type = '1';
+else if (radioDom) type = '0';
+else if (options.length >= 2) type = '0';
+}
 questions.push({
 questionId: container.id || '',
 type,
-typeName: QS_TYPE_NAMES[type] || typeText.trim() || '未知题型',
+typeRaw: rawTypeText,
+typeName: QS_TYPE_NAMES[type] || rawTypeText || '未知题型',
 stem,
 stemHtml: descEl ? descEl.innerHTML : stem,
 options,
@@ -26139,8 +26198,9 @@ for (let index = 0; index < questions.length; index += 1) {
 const question = questions[index];
 const rowText = `青书 第${index + 1}/${questions.length}题`;
 if (question.type === 'unknown') {
-extLog(`${rowText}：题型未识别，已跳过`, 'warning');
-question.answer.msg = '题型未识别';
+const rawTypeNote = question.typeRaw ? `（页面题型：${question.typeRaw}）` : '';
+extLog(`${rowText}：题型未识别${rawTypeNote}，已跳过`, 'warning');
+question.answer.msg = `题型未识别${rawTypeNote}`.slice(0, 80);
 skipped += 1;
 continue;
 }
@@ -53787,7 +53847,11 @@ const _component_a_menu_item = vue.resolveComponent("a-menu-item");
 const _component_a_menu = vue.resolveComponent("a-menu");
 const _component_a_dropdown = vue.resolveComponent("a-dropdown");
 if (accountIsStale.value) return vue.h("div", { class: "main-wrap", style: { top: "12px", right: "12px", pointerEvents: "auto" }, role: "status" }, [
-vue.h("p", null, accountIsStale.value)
+vue.h("div", { style: { width: "280px", maxWidth: "calc(100vw - 24px)", padding: "12px 14px", borderRadius: "10px", background: "#ffffff", border: "1px solid #e2e5ea", boxShadow: "0 8px 24px rgba(0,0,0,.12)", color: "#1a1a2e", fontFamily: "\"Segoe UI\", system-ui, -apple-system, \"Microsoft YaHei\", sans-serif", fontSize: "13px", lineHeight: "1.6" } }, [
+vue.h("div", { style: { fontWeight: "600", fontSize: "13px", marginBottom: "4px" } }, "XS 网课助手"),
+vue.h("div", { style: { color: "#4b5563" } }, accountIsStale.value),
+vue.h("button", { type: "button", onClick: () => window.location.reload(), style: { marginTop: "10px", width: "100%", padding: "7px 12px", border: "none", borderRadius: "7px", background: "#2563eb", color: "#ffffff", fontSize: "13px", fontWeight: "600", cursor: "pointer" } }, "刷新页面恢复脚本")
+])
 ]);
 return isShow.value ? (vue.openBlock(), vue.createElementBlock("div", {
 key: 0,
