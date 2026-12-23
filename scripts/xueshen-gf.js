@@ -2,14 +2,14 @@
 // @name         超星学习通｜知到智慧树 免费网课助手 - XS 网课助手｜自动答题｜免费搜题｜全平台刷课｜海量题库
 // @name:en      XS 网课助手
 // @namespace    IPYIWEI
-// @version      6.3.9
+// @version      6.3.10
 // @updateURL    https://xs.openget.cn/scripts/xueshen-gf.user.js
 // @downloadURL  https://xs.openget.cn/scripts/xueshen-gf.user.js
 // @author       IPYIWEI
-// @keywords     超星学习通,知到智慧树,学习通,超星,学习通助手,chaoxing,chaoxing.com,智慧树,知到,智慧树助手,zhihuishu,zhihuishu.com,免费刷课,免费搜题,免费答题,XS 网课助手,学神助手,网课助手,网课脚本,刷课,自动刷课,刷课脚本,视频倍速,题库,搜题,AI答题,作业,考试,网课答案,青书,青书学堂,qingshuxuetang,qingshuxuetang.com,出头,出头科技,superchutou,superchutou.com,雨课堂,雨课堂助手,yuketang,yuketang.cn,云班课,云班课助手,mosoteach,mosoteach.cn,智慧职教,职教云,智慧职教云,icve,icve.com.cn,国家开放大学,国开,国开在线,ouchn,ouchn.cn,中国大学MOOC,中国大学mooc,慕课,icourse163,icourse163.org,U校园,U校园助手,unipus,unipus.cn,学堂在线,学堂在线助手,xuetangx,xuetangx.com,绎通云,绎通,ytccr,ytccr.com,山东专技,山东专技教育,treewises,treewises.com,西财在线,西南财经大学,swufe,swufe-online.com,安全微伴,weiban,weiban.mycourse.cn,mycourse.cn,优学院,ulearning,ulearning.cn,酷学院,coolcollege,coolcollege.cn,pro.coolcollege.cn,网梯,webtrn,webtrn.cn,西安理工大学继续教育,xaut.windf.cn,windf.cn,华医网,华医,91huayi,91huayi.com,举名教育,举名,jumingedu,jumingedu.com,hwonline,hwonline.jumingedu.com,举名教育新版,河南继续医学教育,河南省继续医学教育,河南公需课,河南继续教育公需课,继续医学教育,henanyixue,henanyixue.com,yuancheng,yuancheng.henanyixue.com,公需课,zjooc,zjooc.cn,浙江在线开放课程,湖北继续教育,湖北省专业技术人员继续教育,湖北省专业技术人员继续教育平台,湖北专业技术人员继续教育平台,湖北公需课,湖北继续教育公需课,hubeizj,hubeizj.chinamde.cn,chinamde,chinamde.cn,chinamde.net.cn,hb12333,hbzsgx.hb12333.com,福建开放大学三明学院继续教育,三明学院继续教育,三明继续教育,福建专业技术人员继续教育,smjyxy,smjyxy.cn,px.smjyxy.cn,smzjpx.smjyxy.cn,鲁东大学继续教育,鲁东大学继续教育平台,鲁东继教,cjm.ludong.tv,ludong.tv,武汉科技大学继续教育,武汉科技大学继续教育平台,武汉科技大学继教,武科大继教,cjstudent.wust.edu.cn,弘成,弘成科技,学起Plus,弘成学起Plus,exam.chinaedu.net,ludongcjcdn.sccchina.net,zhichenghz.com,mooc.zhichenghz.com,江苏工程职业技术学院,江苏工程职业技术学院继续教育学院,江苏工程继教,jsgccj,jsgccj.sccchina.net,www.jsgccj.sccchina.net,fjshare.chinaedu.net,rspcourse.chinaedu.net,呼伦贝尔继续教育,呼伦贝尔专业技术人员继续教育,呼伦贝尔市专业技术人员继续教育,呼伦贝尔公需课,hlbe.chinahrt.cn,chinahrt,chinahrt.cn,四川干部网络学院,四川干部网络学院网络培训平台,四川干部继续教育,四川继续教育,四川干部在线学习,scgb,scgb.gov.cn,web.scgb.gov.cn
-// @description  超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、景德镇 o-learn、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院、酷学院、网梯（西安理工大学继续教育 xaut.windf.cn）、华医网、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）、湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn / hbzsgx.hb12333.com，含公需课）、福建开放大学三明学院继续教育平台（px.smjyxy.cn）、鲁东大学继续教育平台（cjm.ludong.tv / 学起Plus）、武汉科技大学继续教育平台（cjstudent.wust.edu.cn / 学起Plus，视频在 mooc.zhichenghz.com）、弘成学起Plus 作业考试（exam.chinaedu.net）、江苏工程职业技术学院继续教育平台（www.jsgccj.sccchina.net / 学起Plus，视频含 mooc.zhichenghz.com 与 rspcourse.chinaedu.net）呼伦贝尔市专业技术人员继续教育平台（hlbe.chinahrt.cn / chinahrt.cn，含公需课）、四川干部网络学院（web.scgb.gov.cn）、｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
-// @description:zh-CN 超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院（ulearning.cn）、酷学院（coolcollege.cn）、网梯（webtrn.cn，西安理工大学继续教育 xaut.windf.cn）、华医网（91huayi.com）、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）、湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn / hbzsgx.hb12333.com，含公需课）、福建开放大学三明学院继续教育平台（px.smjyxy.cn）、鲁东大学继续教育平台（cjm.ludong.tv / 学起Plus）、武汉科技大学继续教育平台（cjstudent.wust.edu.cn / 学起Plus，视频在 mooc.zhichenghz.com）、弘成学起Plus 作业考试（exam.chinaedu.net）、江苏工程职业技术学院继续教育平台（www.jsgccj.sccchina.net / 学起Plus，视频含 mooc.zhichenghz.com 与 rspcourse.chinaedu.net）呼伦贝尔市专业技术人员继续教育平台（hlbe.chinahrt.cn / chinahrt.cn，含公需课）、四川干部网络学院（web.scgb.gov.cn）、｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
-// @description:en  XS Course Assistant: auto watch, auto answer and free question bank search for Chaoxing, Zhihuishu, U Campus, XuetangX, Webtrn (webtrn.cn), Huayi (91huayi.com), Juming Education (jumingedu.com / hwonline.jumingedu.com), Henan CME (henanyixue.com / yuancheng.henanyixue.com, incl. public courses), Zhejiang Online Open Course (zjooc.cn), Hubei Professional and Technical Personnel Continuing Education (hubeizj.chinamde.cn / hbzsgx.hb12333.com) Fujian Open University Sanming College Continuing Education (px.smjyxy.cn), Ludong University Continuing Education (cjm.ludong.tv), Wuhan University of Science and Technology Continuing Education (cjstudent.wust.edu.cn / mooc.zhichenghz.com) Hongcheng Xueqi Plus exams (exam.chinaedu.net) and Jiangsu Engineering Vocational Technology College Continuing Education (www.jsgccj.sccchina.net / mooc.zhichenghz.com / rspcourse.chinaedu.net), and Hulunbuir Professional and Technical Personnel Continuing Education Platform (hlbe.chinahrt.cn / chinahrt.cn), and Sichuan Cadre Online College (web.scgb.gov.cn).
+// @keywords     超星学习通,知到智慧树,学习通,超星,学习通助手,chaoxing,chaoxing.com,智慧树,知到,智慧树助手,zhihuishu,zhihuishu.com,免费刷课,免费搜题,免费答题,XS 网课助手,学神助手,网课助手,网课脚本,刷课,自动刷课,刷课脚本,视频倍速,题库,搜题,AI答题,作业,考试,网课答案,青书,青书学堂,qingshuxuetang,qingshuxuetang.com,出头,出头科技,superchutou,superchutou.com,雨课堂,雨课堂助手,yuketang,yuketang.cn,云班课,云班课助手,mosoteach,mosoteach.cn,智慧职教,职教云,智慧职教云,icve,icve.com.cn,国家开放大学,国开,国开在线,ouchn,ouchn.cn,中国大学MOOC,中国大学mooc,慕课,icourse163,icourse163.org,U校园,U校园助手,U校园5.0,U校园新教材,U校园AI版,unipus,unipus.cn,uai,uai.unipus.cn,ucloud.unipus.cn,ucontent.unipus.cn,ipub.unipus.cn,学堂在线,学堂在线助手,xuetangx,xuetangx.com,绎通云,绎通,ytccr,ytccr.com,山东专技,山东专技教育,treewises,treewises.com,西财在线,西南财经大学,swufe,swufe-online.com,安全微伴,weiban,weiban.mycourse.cn,mycourse.cn,优学院,ulearning,ulearning.cn,酷学院,coolcollege,coolcollege.cn,pro.coolcollege.cn,网梯,webtrn,webtrn.cn,西安理工大学继续教育,xaut.windf.cn,windf.cn,华医网,华医,91huayi,91huayi.com,举名教育,举名,jumingedu,jumingedu.com,hwonline,hwonline.jumingedu.com,举名教育新版,河南继续医学教育,河南省继续医学教育,河南公需课,河南继续教育公需课,继续医学教育,henanyixue,henanyixue.com,yuancheng,yuancheng.henanyixue.com,公需课,zjooc,zjooc.cn,浙江在线开放课程,湖北继续教育,湖北省专业技术人员继续教育,湖北省专业技术人员继续教育平台,湖北专业技术人员继续教育平台,湖北公需课,湖北继续教育公需课,hubeizj,hubeizj.chinamde.cn,chinamde,chinamde.cn,chinamde.net.cn,hb12333,hbzsgx.hb12333.com,福建开放大学三明学院继续教育,三明学院继续教育,三明继续教育,福建专业技术人员继续教育,smjyxy,smjyxy.cn,px.smjyxy.cn,smzjpx.smjyxy.cn,鲁东大学继续教育,鲁东大学继续教育平台,鲁东继教,cjm.ludong.tv,ludong.tv,武汉科技大学继续教育,武汉科技大学继续教育平台,武汉科技大学继教,武科大继教,cjstudent.wust.edu.cn,弘成,弘成科技,学起Plus,弘成学起Plus,exam.chinaedu.net,ludongcjcdn.sccchina.net,zhichenghz.com,mooc.zhichenghz.com,江苏工程职业技术学院,江苏工程职业技术学院继续教育学院,江苏工程继教,jsgccj,jsgccj.sccchina.net,www.jsgccj.sccchina.net,fjshare.chinaedu.net,rspcourse.chinaedu.net,泰山学院继续教育,泰山学院继教,泰山学院,tsu.edu.cn,jxjystudent.tsu.edu.cn,呼伦贝尔继续教育,呼伦贝尔专业技术人员继续教育,呼伦贝尔市专业技术人员继续教育,呼伦贝尔公需课,hlbe.chinahrt.cn,chinahrt,chinahrt.cn,四川干部网络学院,四川干部网络学院网络培训平台,四川干部继续教育,四川继续教育,四川干部在线学习,scgb,scgb.gov.cn,web.scgb.gov.cn,小象学习,小象学习平台,xiaoxiang,xiaoxiangedu,xiaoxiangedu.com,上海大学继续教育,上海大学继续教育学院,上海大学,learnin,learnin.com.cn,icce.shu.edu.cn,智慧航安,安检工作人员培训考核系统,安检培训,安检员培训,smartirsecurity,smartirsecurity.com,杭州电子科技大学,杭州电子科技大学继续教育学院,杭电继教,杭电继续教育,cjyw.hdu.edu.cn,hdu.edu.cn,lmshzdz.sccchina.net,examtx.chinaedu.net
+// @description  超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园（含 U校园 5.0 新教材，ucloud.unipus.cn / uai.unipus.cn / ucontent.unipus.cn / ipub.unipus.cn）、学堂在线、景德镇 o-learn、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院、酷学院、网梯（西安理工大学继续教育 xaut.windf.cn）、华医网、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）、湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn / hbzsgx.hb12333.com，含公需课）、福建开放大学三明学院继续教育平台（px.smjyxy.cn）、鲁东大学继续教育平台（cjm.ludong.tv / 学起Plus）、武汉科技大学继续教育平台（cjstudent.wust.edu.cn / 学起Plus，视频在 mooc.zhichenghz.com）、弘成学起Plus 作业考试（exam.chinaedu.net）、江苏工程职业技术学院继续教育平台（www.jsgccj.sccchina.net / 学起Plus，视频含 mooc.zhichenghz.com 与 rspcourse.chinaedu.net）、泰山学院继续教育平台（jxjystudent.tsu.edu.cn / 学起Plus）、呼伦贝尔市专业技术人员继续教育平台（hlbe.chinahrt.cn / chinahrt.cn，含公需课）、四川干部网络学院（web.scgb.gov.cn）、小象学习平台（www.xiaoxiangedu.com）、上海大学继续教育学院（www.learnin.com.cn）、智慧航安/安检工作人员培训考核系统（www.smartirsecurity.com）、杭州电子科技大学继续教育学院（cjyw.hdu.edu.cn / lmshzdz.sccchina.net，作业考试在 examtx.chinaedu.net）、弘成学起Plus 继续教育平台（*.sccchina.net，含昆明市盘龙区东润培训学校继续教育学院等高校继教）｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
+// @description:zh-CN 超星学习通、知到智慧树免费网课助手（刷课脚本）：自动刷课、自动答题、视频倍速、自动切换任务点，海量题库每日更新，支持免费搜题查网课答案。同时支持青书学堂、出头科技、雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园（含 U校园 5.0 新教材，ucloud.unipus.cn / uai.unipus.cn / ucontent.unipus.cn / ipub.unipus.cn）、学堂在线、绎通云、山东专技、西财在线、成都职业培训网络学院、安全微伴、优学院（ulearning.cn）、酷学院（coolcollege.cn）、网梯（webtrn.cn，西安理工大学继续教育 xaut.windf.cn）、华医网（91huayi.com）、举名教育（jumingedu.com / hwonline.jumingedu.com）、河南继续医学教育（henanyixue.com / yuancheng.henanyixue.com，含公需课）、浙江在线开放课程（zjooc.cn）、湖北省专业技术人员继续教育平台（hubeizj.chinamde.cn / hbzsgx.hb12333.com，含公需课）、福建开放大学三明学院继续教育平台（px.smjyxy.cn）、鲁东大学继续教育平台（cjm.ludong.tv / 学起Plus）、武汉科技大学继续教育平台（cjstudent.wust.edu.cn / 学起Plus，视频在 mooc.zhichenghz.com）、弘成学起Plus 作业考试（exam.chinaedu.net）、江苏工程职业技术学院继续教育平台（www.jsgccj.sccchina.net / 学起Plus，视频含 mooc.zhichenghz.com 与 rspcourse.chinaedu.net）、泰山学院继续教育平台（jxjystudent.tsu.edu.cn / 学起Plus）、呼伦贝尔市专业技术人员继续教育平台（hlbe.chinahrt.cn / chinahrt.cn，含公需课）、四川干部网络学院（web.scgb.gov.cn）、小象学习平台（www.xiaoxiangedu.com）、上海大学继续教育学院（www.learnin.com.cn）、智慧航安/安检工作人员培训考核系统（www.smartirsecurity.com）、杭州电子科技大学继续教育学院（cjyw.hdu.edu.cn / lmshzdz.sccchina.net，作业考试在 examtx.chinaedu.net）、弘成学起Plus 继续教育平台（*.sccchina.net，含昆明市盘龙区东润培训学校继续教育学院等高校继教）｜DeepSeek AI 兜底作答｜字体加密解析｜旧名学神助手
+// @description:en  XS Course Assistant: auto watch, auto answer and free question bank search for Chaoxing, Zhihuishu, U Campus (incl. U Campus 5.0 at ucloud.unipus.cn / uai.unipus.cn / ucontent.unipus.cn / ipub.unipus.cn), XuetangX, Webtrn (webtrn.cn), Huayi (91huayi.com), Juming Education (jumingedu.com / hwonline.jumingedu.com), Henan CME (henanyixue.com / yuancheng.henanyixue.com, incl. public courses), Zhejiang Online Open Course (zjooc.cn), Hubei Professional and Technical Personnel Continuing Education (hubeizj.chinamde.cn / hbzsgx.hb12333.com) Fujian Open University Sanming College Continuing Education (px.smjyxy.cn), Ludong University Continuing Education (cjm.ludong.tv), Wuhan University of Science and Technology Continuing Education (cjstudent.wust.edu.cn / mooc.zhichenghz.com) Hongcheng Xueqi Plus exams (exam.chinaedu.net) and Jiangsu Engineering Vocational Technology College Continuing Education (www.jsgccj.sccchina.net / mooc.zhichenghz.com / rspcourse.chinaedu.net), Taishan University Continuing Education (jxjystudent.tsu.edu.cn), and Hulunbuir Professional and Technical Personnel Continuing Education Platform (hlbe.chinahrt.cn / chinahrt.cn), Sichuan Cadre Online College (web.scgb.gov.cn), Xiaoxiang Learning Platform (www.xiaoxiangedu.com), Shanghai University Continuing Education (www.learnin.com.cn), SmartIR Security Training and Examination System (www.smartirsecurity.com), Hangzhou Dianzi University Continuing Education (cjyw.hdu.edu.cn / lmshzdz.sccchina.net, exams at examtx.chinaedu.net), and Hongcheng Xueqi Plus Continuing Education Platform (*.sccchina.net, incl. Kunming Panlong Dongrun Training School Continuing Education).
 // @homepageURL  https://xs.openget.cn/
 // @supportURL   https://xs.openget.cn/user.html
 // @license      All Rights Reserved
@@ -17,6 +17,14 @@
 // @original-author enncy
 // @original-license MIT
 // @original-script https://github.com/ocsjs/ocsjs
+// @changelog    v6.3.10 (2026-12-23)
+// @changelog    1. 新增平台适配：小象学习、上海大学继续教育（含学校门户与学习平台）、泰山学院继续教育、杭州电子科技大学继续教育、弘成学起Plus 继教通用 sccchina.net（含昆明东润继教）、智慧航安学习与练习、雨课堂专业版/学堂云与长江考试系统
+// @changelog    2. U校园：支持 5.0 新教材阅读器与 AI 版新门户自动学习、探索版精读/词汇卡片/说明页自动推进与音频静音修复，下拉匹配、排序匹配、选词填空、写作题等自动作答与提交后继续学习完善，口语录音任务自动跳过
+// @changelog    3. 青书学堂：作业查看页自动提取正确答案到本机答案记录，重新作答优先命中且不依赖后端密钥；作业页等题目加载完再识别，作业/考试/查看页不再被防卡死定时刷新打断
+// @changelog    4. 学习通：修复章节标签切换漏扫描后续测验、选项夹带标号导致答题卡住、连线题空壳题面反复轮询、讨论任务停留开关无效等问题
+// @changelog    5. 雨课堂与学堂在线：修复学堂在线新版考试页识别不到答题组件；适配雨课堂专业版/学堂云学习内容与 AI 学习空间、雨课堂长江考试系统考试页
+// @changelog    6. 答题面板：答案区随最新作答自动向下滚动；来源不显示具体模型名，区分平台模型与用户自有模型；自动答题关闭时明确提示并防止超星考试误自动交卷
+// @changelog    7. 后端与题库：缺材料题、多空填空数量不符、乱码题直接失败不再反复轮询；过滤模型推理内容当答案；脏已解答案缓存自动重答；后台模型按权重排序并适配移动端调用日志
 // @changelog    v6.3.9 (2026-12-19)
 // @changelog    1. 青书学堂：修复考试页单选题、多选题被误判为未知题型而跳过的问题，单项选择、多项选择、是非题均可正常作答
 // @changelog    2. 多标签页：修复同一账号刷新登录态后被误判为切换账号、其它标签页面板被关闭的问题；锁定提示增加「刷新页面恢复脚本」按钮
@@ -196,6 +204,11 @@
 // @match        *://*.chinaedu.net/*
 // @match        *://hlbe.chinahrt.cn/*
 // @match        *://web.scgb.gov.cn/*
+// @match        *://*.xiaoxiangedu.com/*
+// @match        *://*.learnin.com.cn/*
+// @match        *://*.icce.shu.edu.cn/*
+// @match        *://*.smartirsecurity.com/*
+// @match        *://cjyw.hdu.edu.cn/*
 // @require https://cdn.jsdelivr.net/npm/vue@3.4.31/dist/vue.global.prod.js
 // @require https://cdn.jsdelivr.net/npm/vue-demi@0.14.7/lib/index.iife.js
 // @require data:application/javascript,window.Vue%3DVue%3B
@@ -235,6 +248,9 @@
 // @connect      chinahrt.cn
 // @connect      web.scgb.gov.cn
 // @connect      api.scgb.gov.cn
+// @connect      xiaoxiangedu.com
+// @connect      learnin.com.cn
+// @connect      icce.shu.edu.cn
 // @connect      *
 // @grant        GM_getResourceText
 // @grant        GM_getValue
@@ -290,10 +306,18 @@ zjooc: Object.freeze(["zjooc.cn"]),
 hubeizj: Object.freeze(["chinamde.cn", "chinamde.net.cn"]),
 ludong: Object.freeze(["ludong.tv", "ludongcjcdn.sccchina.net", "cstore.chinaedu.net"]),
 wust: Object.freeze(["cjstudent.wust.edu.cn", "mooc.zhichenghz.com"]),
-hongcheng: Object.freeze(["exam.chinaedu.net"]),
+hongcheng: Object.freeze(["exam.chinaedu.net", "examtx.chinaedu.net"]),
 jsgccj: Object.freeze(["www.jsgccj.sccchina.net", "fjshare.chinaedu.net", "rspcourse.chinaedu.net"]),
+tsu: Object.freeze(["jxjystudent.tsu.edu.cn"]),
 chinahrt: Object.freeze(["hlbe.chinahrt.cn"]),
 scgb: Object.freeze(["web.scgb.gov.cn"]),
+xiaoxiang: Object.freeze(["xiaoxiangedu.com"]),
+learnin: Object.freeze(["learnin.com.cn", "icce.shu.edu.cn"]),
+smartir: Object.freeze(["smartirsecurity.com"]),
+hdu: Object.freeze(["cjyw.hdu.edu.cn", "lmshzdz.sccchina.net"]),
+// 弘成学起Plus 高校继教通用域名：各学校只是二级域名不同，页面结构一致，
+// 未单独命名的学校统一命中 sccchina 配置（已命名学校保留各自的特殊入口逻辑）。
+sccchina: Object.freeze(["sccchina.net"]),
 });
 const panelHostMatches = (hostname, suffix) => {
 const host = String(hostname || "").toLowerCase().replace(/\.$/, "");
@@ -2192,6 +2216,13 @@ return true;
 return false;
 }
 };
+const CLOUD_CONFIG_DIRTY_KEY = "xsSettingCloudDirty";
+const getCloudConfigDirty = () => {
+try { return String(_GM_getValue(CLOUD_CONFIG_DIRTY_KEY) || "") === "1"; } catch (_) { return false; }
+};
+const setCloudConfigDirty = (on) => {
+try { _GM_setValue(CLOUD_CONFIG_DIRTY_KEY, on ? "1" : ""); } catch (_) {}
+};
 const serializeAbcCloudConfig = (setting) => {
 const config = {};
 ["basicConfig", "examConfig", "cxConfig", "searchConfig"].forEach((section) => {
@@ -2216,6 +2247,11 @@ if (!group || !source) return;
 Object.keys(source).forEach((key) => {
 if (key === "token" || retiredPanelFields.has(section + "." + key) || (section === "basicConfig" && (key === "autoRefresh" || key === "mutePlayback"))) return;
 if (group[key] && Object.prototype.hasOwnProperty.call(group[key], "value") && group[key].value !== source[key]) {
+// 页面打开后用户已经手动改过的开关，不能再被云端拉下来的旧值盖回去
+// （典型场景：用户刚打开自动答题，自动登录随后同步云端设置，又把它关掉）。
+const baseline = lastSettingSnapshot?.config?.[section]?.[key];
+if (baseline && Object.prototype.hasOwnProperty.call(baseline, "value")
+&& JSON.stringify(baseline.value) !== JSON.stringify(group[key].value)) return;
 group[key].value = source[key];
 changed = true;
 }
@@ -2226,6 +2262,12 @@ return changed;
 };
 const fetchAndApplyAbcCloudConfig = async (setting, token, generation = loginGeneration) => {
 if (!token) return false;
+// 上次改过的设置还没成功传上云端（例如改完开关马上刷新/跳页，800ms 防抖还没到），
+// 这次启动不能拿云端旧值把本机刚改的设置盖回去；先把本机设置补传上去。
+if (getCloudConfigDirty()) {
+try { scheduleSaveAbcCloudConfig(setting, token, {}, serializeAbcCloudConfig(setting)); } catch (_) {}
+return false;
+}
 const snapshot = JSON.stringify(serializeAbcCloudConfig(setting));
 const res = await localBackendJson("https://xs.openget.cn/api/user/settings", null, token);
 if (generation !== loginGeneration || token !== (setting.keyVault?.accountToken || setting.config.basicConfig.token.value)) return false;
@@ -2258,7 +2300,9 @@ for (const [key, value] of Object.entries(group)) {
 if (JSON.stringify(value) !== JSON.stringify(before[section]?.[key])) (batch.changes[section] ||= {})[key] = value;
 }
 }
+setCloudConfigDirty(true);
 abcCloudSaveTimer = setTimeout(() => {
+abcCloudSaveTimer = null;
 pendingCloud = null;
 const valid = () => generation === loginGeneration && token === (setting.keyVault?.accountToken || setting.config.basicConfig.token.value);
 cloudWrites = cloudWrites.then(async () => {
@@ -2272,6 +2316,7 @@ for (const [section, group] of Object.entries(batch.changes)) Object.assign(conf
 settings.abcConfig = config;
 const result = await localBackendJson("https://xs.openget.cn/api/user/settings", { settings }, token);
 if (result.code !== 200) throw new Error("写入失败");
+if (!pendingCloud && !abcCloudSaveTimer) setCloudConfigDirty(false);
 }).catch(() => { if (valid()) useLogStore().insertLog("设置已保存到本机，云端同步失败", "warning"); });
 }, 800);
 };
@@ -3100,11 +3145,11 @@ return result;
 // 哪些平台有哪些能力：设置页按当前平台过滤，没这个功能的平台不显示对应设置
 // 有自动答题能力的平台：设置里的答题模式、匹配方式、搜题间隔、自动答题等对它们显示；
 // 绎通云、山东专技、西财在线目前只有视频助手，不放进来。
-const ANSWER_PLATFORM_KEYS = ["cx", "zhs", "qs", "ct", "jdz", "ykt", "mskt", "icve", "ouchn", "mooc", "uschool", "xtzx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "hongcheng", "jsgccj", "chinahrt", "scgb"];
+const ANSWER_PLATFORM_KEYS = ["cx", "zhs", "qs", "ct", "jdz", "ykt", "mskt", "icve", "ouchn", "mooc", "uschool", "xtzx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "hongcheng", "jsgccj", "tsu", "chinahrt", "scgb", "xiaoxiang", "learnin", "smartir", "hdu", "sccchina"];
 // 国开考试拿不到答案对照，交卷前算不出正确率，也没有章节自动提交；
 // 这几项只给有完整作业/考试流程的平台显示
 const ANSWER_REPORT_KEYS = ["cx", "zhs", "qs", "ct", "jdz"];
-const WATCH_PLATFORM_KEYS = ["ykt", "mskt", "icve", "ouchn", "qs", "mooc", "uschool", "xtzx", "ytccr", "sdzj", "xczx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "jsgccj", "chinahrt", "scgb"];
+const WATCH_PLATFORM_KEYS = ["ykt", "mskt", "icve", "ouchn", "qs", "mooc", "uschool", "xtzx", "ytccr", "sdzj", "xczx", "wlxy", "ulearning", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "jsgccj", "tsu", "chinahrt", "scgb", "xiaoxiang", "learnin", "smartir", "hdu", "sccchina"];
 // 自动切换页签时，别抢用户手动点开的页签（设置、搜题、记录、队列）
 const AUTO_TAB_KEYS = ["0", "1"];
 const autoSetTab = (settingStore, key) => {
@@ -3150,7 +3195,7 @@ text: "讨论任务未完成时停留等待",
 value: true,
 type: "switch",
 platforms: ["cx"],
-tips: "开启（推荐）：遇到需要你手动回复的讨论/话题任务时，停在当前章节等你回复，完成后自动继续；关闭：跳过讨论任务，继续后面的章节，未完成的讨论会留在目录里显示未完成。无论开关如何，脚本都不会代你发帖。"
+tips: "开启（推荐）：遇到需要你手动完成的讨论/话题、预习清单等任务点时，停在当前章节等你处理，完成后自动继续；关闭：跳过这类任务，继续后面的章节，未完成的任务会留在目录里显示未完成。无论开关如何，脚本都不会代你发帖或代做。"
 }
 },
 basicConfig: {
@@ -3279,7 +3324,7 @@ text: "U 校园答完自动提交",
 platforms: ["uschool"],
 value: false,
 type: "switch",
-tips: "仅 U 校园。作业或课件练习全部答完后，自动点页面上的「提交」并确认（提交不可撤销，建议第一次先手动确认）；只想填不想交时保持关闭"
+tips: "仅 U 校园（含 U 校园 5.0 新教材）。作业、课件练习或新教材题目全部答完后，自动点页面上的提交按钮并确认（提交不可撤销，建议第一次先手动确认）；只想填不想交时保持关闭"
 },
 // 优学院单元小测提交不可撤销：单独一个开关，默认关闭；勾完所有题后再逐题点提交
 ulAutoSubmit: {
@@ -3344,7 +3389,7 @@ skipWatchDone: {
 text: "已完成任务自动跳过",
 value: true,
 type: "switch",
-platforms: ["ouchn", "qs", "xtzx", "jdz", "uschool", "wlxy", "ulearning", "coolcollege", "webtrn", "hubeizj", "ludong", "wust", "jsgccj", "chinahrt", "scgb"],
+platforms: ["ouchn", "qs", "xtzx", "jdz", "uschool", "wlxy", "ulearning", "coolcollege", "webtrn", "hubeizj", "ludong", "wust", "jsgccj", "tsu", "chinahrt", "scgb", "xiaoxiang", "learnin", "smartir", "hdu", "sccchina"],
 tips: "开启后，平台上已经完成的视频、课件不再重播，直接打开下一个没完成的任务；关闭则按顺序继续"
 },
 // 学堂在线：视频/音频由平台自己的心跳记进度，图文、PDF/Word/PPT 课件必须点「标记看完」才算任务点完成
@@ -3760,19 +3805,23 @@ const isModelSource = (src) => src === "ai" || src === "cache";
 const answerOrigin = (data, fallback = "") => {
 const src = data?.src || data?.source || fallback;
 const model = isModelSource(src) ? String(data?.model || "").trim().slice(0, 120) : "";
-return { src, model };
+// 具体模型名只留在答题记录里给后台统计用，脚本界面只区分平台模型和用户自有模型。
+const custom = isModelSource(src) && (data?.custom === true || data?.custom === 1 || data?.custom === "true" || data?.mode === "custom" || data?.modelMode === "custom");
+return { src, model, custom };
 };
 const panelAnswer = (data, answer = data.answer, fallback = "bank") => {
 const origin = answerOrigin(data, fallback);
 return { ...origin, code: isModelSource(origin.src) ? 2 : 1, answer };
 };
 const answerSourceLabels = {
-bank: "题库答案", ai: "AI 答案", cache: "AI 缓存答案",
+bank: "题库答案", ai: "AI答题（平台模型）", cache: "AI答题（平台模型）",
 page: "页面已有答案", reference: "平台参考答案", retry: "重试选项", local: "详情页正确答案"
 };
+const USER_CUSTOM_MODEL_LABEL = "用户自有模型";
 
 // >>> XS-ANSWER-BOOK
-// 弘成学起Plus 作答详情页提取的正确答案记录：本机保存、导出/导入、二次答题匹配。
+// 作答详情/查看页提取的正确答案记录：本机保存、导出/导入、二次答题匹配。
+// 目前支持弘成学起Plus 作答详情页、青书学堂 ViewQuiz 作业查看页。
 const xsAnswerBook = (() => {
 const STORAGE_KEY = "xsOtsAnswerBookV1";
 const MAX_ITEMS = 3000;
@@ -3812,6 +3861,27 @@ if (/正确|正確/.test(t)) return "正确";
 return t;
 };
 const entryKey = (title, type) => normStem(title) + "|" + normType(type);
+const normImageUrl = (value) => {
+let u = clean(value);
+if (!u) return "";
+try { u = new URL(u, location.href).href; } catch (_) {}
+return u.split("#")[0];
+};
+const hashText = (value) => {
+const s = String(value || "");
+let h = 2166136261;
+for (let i = 0; i < s.length; i += 1) {
+h ^= s.charCodeAt(i);
+h = Math.imul(h, 16777619);
+}
+return (h >>> 0).toString(36);
+};
+const imagesKey = (imgs) => {
+const list = (Array.isArray(imgs) ? imgs : []).map(normImageUrl).filter(Boolean).sort();
+return list.length ? "|img:" + hashText(list.join("|")) : "";
+};
+// 图片题（题干在图片里）光靠文字可能只有「。」甚至为空，把题目图片地址一起算进 key 才能区分并匹配。
+const entryKeyWithImages = (title, type, imgs) => entryKey(title, type) + imagesKey(imgs);
 const pad2 = (n) => String(n).padStart(2, "0");
 const formatTime = (ts) => {
 const d = new Date(Number(ts) || 0);
@@ -3865,7 +3935,8 @@ if (type === "判断题") return judgeText(texts[0] || tokens[0] || "");
 if (type === "填空题") return texts.join(" / ");
 if (!tokens.length) return texts.join(" / ");
 const letters = tokens.join("");
-return `${letters}（${texts.join(" / ")}）`;
+const optionTexts = texts.filter(Boolean);
+return optionTexts.length ? `${letters}（${optionTexts.join(" / ")}）` : letters;
 };
 const list = () => {
 const book = storageGet();
@@ -3874,6 +3945,7 @@ const e = book.items[key] || {};
 const tokens = (Array.isArray(e.a) ? e.a : []).map((x) => clean(x)).filter(Boolean);
 const texts = (Array.isArray(e.x) ? e.x : []).map((x) => clean(x)).filter(Boolean);
 const options = (Array.isArray(e.o) ? e.o : []).map((x) => clean(x)).filter(Boolean);
+const images = (Array.isArray(e.i) ? e.i : []).map((x) => clean(x)).filter(Boolean);
 return {
 key,
 title: clean(e.t || ""),
@@ -3881,6 +3953,7 @@ type: normType(e.ty || ""),
 tokens,
 texts,
 options,
+images,
 answer: formatEntryAnswer(e),
 paper: clean(e.p || ""),
 at: Number(e.at) || 0,
@@ -4128,13 +4201,80 @@ return { answer: [one[0]], display: `${one[0]}（${one[1]}）`, texts: [one[1]],
 }
 return { answer, display: `${answer.join("")}（${pairs.map((p) => p[1]).join(" / ")}）`, texts: pairs.map((p) => p[1]), type, title: entry.t || item.title || "" };
 };
+// 青书学堂：按题干 + 题目图片匹配 ViewQuiz 查看页保存下来的正确答案。
+// 图片题题干可能为空或只有标点，所以 key 里带图片地址 hash；优先按选项文字映射，图片选项退回字母。
+const resolveForQs = (item) => {
+if (!item) return null;
+const type = normType(item.typeLabel || item.type || "");
+if (!type || !["单选题", "多选题", "判断题", "填空题"].includes(type)) return null;
+let title = titleOf(item.title || "");
+if (!/[\u4e00-\u9fa5A-Za-z0-9]/.test(title)) title = "图片题";
+const imgs = (Array.isArray(item.images) ? item.images : []).map(normImageUrl).filter(Boolean);
+const key = entryKeyWithImages(title, type, imgs);
+const book = storageGet();
+let entry = book.items[key];
+if (!entry && !imgs.length) {
+const legacy = book.items[entryKey(title, type)];
+if (legacy && !(Array.isArray(legacy.i) && legacy.i.length)) entry = legacy;
+}
+if (!entry) return null;
+if (type === "填空题") {
+const vals = (Array.isArray(entry.x) ? entry.x : (Array.isArray(entry.a) ? entry.a : [])).map((x) => clean(x)).filter(Boolean);
+if (!vals.length) return null;
+return { answer: vals, display: vals.join(" / "), texts: vals, type, title: entry.t || title };
+}
+const opts = (Array.isArray(item.options) ? item.options : []).map((o, idx) => ({
+letter: clean(o && o.letter ? o.letter : String.fromCharCode(65 + idx)).toUpperCase(),
+text: o && o.text != null ? clean(o.text) : ""
+})).filter((o) => o.letter);
+if (!opts.length) return null;
+if (type === "判断题") {
+const want = judgeText((entry.x && entry.x[0]) || (entry.a && entry.a[0]) || "");
+if (want !== "正确" && want !== "错误") return null;
+const hit = opts.find((o) => judgeText(o.text) === want);
+if (!hit) return null;
+return { answer: [hit.letter], display: want, texts: [want], type, title: entry.t || title };
+}
+const tokenList = (Array.isArray(entry.a) ? entry.a : []).map((x) => clean(x).toUpperCase()).filter(Boolean);
+const textList = (Array.isArray(entry.x) ? entry.x : []).map((x) => clean(x));
+const count = Math.max(tokenList.length, textList.length);
+if (!count) return null;
+const picked = [];
+const pickedTexts = [];
+for (let i = 0; i < count; i += 1) {
+const storedText = textList[i] || "";
+const storedLetter = tokenList[i] || "";
+let hit = null;
+if (storedText) {
+const k = optionKey(storedText);
+if (!k) return null;
+hit = opts.find((o) => optionKey(o.text) === k);
+if (!hit) return null;
+} else {
+if (!storedLetter) return null;
+hit = opts.find((o) => o.letter === storedLetter);
+if (!hit) return null;
+}
+if (!picked.includes(hit.letter)) {
+picked.push(hit.letter);
+pickedTexts.push(clean(stripOptionPrefix(hit.text)));
+}
+}
+if (!picked.length) return null;
+const pairs = picked.map((letter, i) => [letter, pickedTexts[i] || ""]).sort((a, b) => String(a[0]).localeCompare(String(b[0])));
+if (type === "单选题") pairs.splice(1);
+const answer = pairs.map((p) => p[0]);
+const texts = pairs.map((p) => p[1]).filter(Boolean);
+const tail = texts.length ? `（${pairs.map((p) => p[1]).filter(Boolean).join(" / ")}）` : "";
+return { answer, display: answer.join("") + tail, texts, type, title: entry.t || title };
+};
 const csvCell = (value) => {
 const s = String(value == null ? "" : value);
 return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 const exportCsv = () => {
 const entries = list();
-const header = ["题型", "题干", "正确答案", "答案文字", "选项A", "选项B", "选项C", "选项D", "选项E", "选项F", "选项G", "选项H", "来源", "保存时间"];
+const header = ["题型", "题干", "正确答案", "答案文字", "选项A", "选项B", "选项C", "选项D", "选项E", "选项F", "选项G", "选项H", "来源", "保存时间", "图片"];
 const rows = [header];
 entries.forEach((item) => {
 const e = item;
@@ -4147,7 +4287,8 @@ for (let i = 0; i < 8; i++) optionCols.push(item.options[i] || "");
 rows.push([
 item.type, item.title, answerCol, textCol,
 ...optionCols,
-item.paper, item.time
+item.paper, item.time,
+(Array.isArray(item.images) ? item.images.join(" | ") : "")
 ].map(csvCell).join(","));
 });
 return { text: "\uFEFF" + rows.map((r) => Array.isArray(r) ? r.join(",") : r).join("\r\n"), count: entries.length };
@@ -4194,6 +4335,7 @@ const idxAns = col("正确答案");
 const idxText = col("答案文字");
 const idxPaper = col("来源");
 const idxTime = col("保存时间");
+const idxImg = col("图片");
 if (idxType < 0 || idxTitle < 0 || idxAns < 0) return { ok: false, error: "不是本脚本导出的答案表格（缺少：题型、题干、正确答案）" };
 const optCols = [];
 for (const letter of "ABCDEFGH") {
@@ -4223,7 +4365,7 @@ const oi = l.charCodeAt(0) - 65;
 return opts[oi] || textsFromCol[i] || "";
 });
 }
-if (!tokens.length || texts.some((t) => !t)) { skipped += 1; continue; }
+if (!tokens.length) { skipped += 1; continue; }
 } else if (type === "判断题") {
 const want = judgeText(splitListCell(textRaw)[0] || ansRaw);
 if (want !== "正确" && want !== "错误") { skipped += 1; continue; }
@@ -4239,13 +4381,15 @@ if (!vals.length) { skipped += 1; continue; }
 skipped += 1;
 continue;
 }
-const key = entryKey(title, type);
+const imgs = idxImg >= 0 ? splitListCell(row[idxImg] || "") : [];
+const key = entryKeyWithImages(title, type, imgs);
 entryMap[key] = {
 t: title, ty: type, k: key,
 o: opts,
 a: tokens, x: texts,
 p: idxPaper >= 0 ? clean(row[idxPaper]) : "",
-at: parseTime(idxTime >= 0 ? row[idxTime] : "", now)
+at: parseTime(idxTime >= 0 ? row[idxTime] : "", now),
+...(imgs.length ? { i: imgs } : {})
 };
 }
 const incoming = Object.keys(entryMap).map((k) => entryMap[k]);
@@ -4276,9 +4420,9 @@ return res;
 };
 const api = {
 STORAGE_KEY,
-titleOf, normStem, normType, entryKey, judgeText, formatEntryAnswer,
+titleOf, normStem, normType, entryKey, entryKeyWithImages, imagesKey, normImageUrl, judgeText, formatEntryAnswer,
 list, count, saveEntries, remove, clear,
-readDetailData, detailQuestionCount, extractDetail, resolveForOts,
+readDetailData, detailQuestionCount, extractDetail, resolveForOts, resolveForQs,
 exportCsv, importCsv, downloadCsv
 };
 try { (_unsafeWindow || window).__xsAnswerBook = api; } catch (_) {}
@@ -4287,9 +4431,10 @@ return api;
 // <<< XS-ANSWER-BOOK
 const answerSourceText = (ans) => {
 if (ans?.parts?.length) return ans.parts.map(answerSourceText).filter(Boolean).join(" / ");
+if (isModelSource(ans?.src)) return ans?.custom ? USER_CUSTOM_MODEL_LABEL : answerSourceLabels[ans.src] || answerSourceLabels.ai;
 const label = answerSourceLabels[ans?.src];
 if (typeof label !== "string") return "";
-return label + (isModelSource(ans.src) && ans.model ? ` · ${ans.model}` : "");
+return label;
 };
 const panelFilled = (ans) => (ans?.code === 1 || ans?.code === 2) && !ans.issue && !ans.filling && !ans.searching && !ans.picking;
 const answerPanelClass = (ans) => {
@@ -4404,6 +4549,37 @@ return !!setting.config.basicConfig.token.value && remain && !["密钥未配置"
 });
 // 当前题号与实际填好的数量分开。重扫或回看前一题时保留已答题的详情。
 const progress = vue.computed(() => panelProgress(questionList.value, currentIndex.value));
+const latestAnswerIndex = vue.computed(() => {
+const total = questionList.value.length;
+if (!total) return 0;
+return Math.max(1, Math.min(total, Math.max(Number(currentIndex.value) || 0, Number(progress.value.details) || 0)));
+});
+// 自动答题往下推进时，答案区跟着最新一题滚动，避免还要手动往下拖才能看到新答案。
+const scrollToLatestAnswer = () => {
+vue.nextTick(() => {
+try {
+const wrap = answerDom.value;
+if (!wrap || !latestAnswerIndex.value) return;
+const items = wrap.getElementsByClassName("answer-item");
+const target = items[latestAnswerIndex.value - 1];
+if (!target) return;
+const wrapRect = wrap.getBoundingClientRect();
+const itemRect = target.getBoundingClientRect();
+const top = Math.max(0, wrap.scrollTop + itemRect.top - wrapRect.top - 6);
+if (typeof wrap.scrollTo === "function") wrap.scrollTo({ top, behavior: "smooth" });
+else wrap.scrollTop = top;
+} catch (_) {}
+});
+};
+vue.watch(
+() => {
+const idx = latestAnswerIndex.value;
+const ans = questionList.value[idx - 1]?.answer;
+return [idx, ans?.code, ans?.filling, ans?.searching, ans?.msg, Array.isArray(ans?.answer) ? ans.answer.join("\u0001") : ""];
+},
+() => scrollToLatestAnswer(),
+{ flush: "post" }
+);
 const quotaHit = vue.computed(() => questionList.value.some((q) => q.answer && isQuotaFailReason(q.answer.msg)));
 const checkAnswer = (index) => {
 // 点还没渲染出来的题号时不要强行取 DOM，
@@ -4576,7 +4752,7 @@ key: "cand-" + candIdx,
 onClick: ($event) => pickCandidate(index - 1, cand),
 style: { "margin-top": "6px", "padding": "6px 8px", "border": "1px solid var(--t-border)", "border-radius": "6px", "cursor": "pointer", "background": "var(--t-surface)" }
 }, [
-vue.createElementVNode("div", { style: { "font-weight": "600", "margin-bottom": "2px" } }, cand.source === "ai" ? "AI 参考答案" + (cand.model ? "（" + cand.model + "）" : "") : "候选" + (candIdx + 1) + "（相似度 " + vue.toDisplayString(cand.score) + "%）", 1),
+vue.createElementVNode("div", { style: { "font-weight": "600", "margin-bottom": "2px" } }, cand.source === "ai" ? "AI 参考答案（平台模型）" : "候选" + (candIdx + 1) + "（相似度 " + vue.toDisplayString(cand.score) + "%）", 1),
 vue.createElementVNode("div", { innerHTML: panelHtml(cand.question) }, null, 8, ["innerHTML"]),
 vue.createElementVNode("div", { innerHTML: panelHtml("答案：" + vue.toDisplayString(cand.answer)) }, null, 8, ["innerHTML"]),
 vue.createElementVNode("div", { style: { "color": "var(--t-primary)", "margin-top": "2px" } }, "点击填入本题", 1)
@@ -4660,7 +4836,7 @@ if (!kw) return list;
 return list.filter((item) => [item.title, item.type, item.answer, item.paper].join(" ").toLowerCase().includes(kw));
 });
 const answerBookShown = vue.computed(() => answerBookFiltered.value.slice(0, 80));
-const answerBookSearchVisible = vue.computed(() => !groupSearching.value || /答案|记录|导出|导入|详情|本机/.test(groupSearch.value.trim().toLowerCase()));
+const answerBookSearchVisible = vue.computed(() => !groupSearching.value || /答案|记录|导出|导入|详情|查看|本机|青书/.test(groupSearch.value.trim().toLowerCase()));
 const refreshAnswerBook = () => { answerBookTick.value += 1; };
 const onAnswerBookVisible = () => { if (!document.hidden) refreshAnswerBook(); };
 vue.onMounted(() => {
@@ -4673,7 +4849,7 @@ clearTimeout(answerBookArmTimer);
 });
 const exportAnswerBook = () => {
 if (!answerBookAll.value.length) {
-try { Antd.message.warning("本机还没有保存答案记录，请先打开弘成学起Plus作答详情页"); } catch (_) {}
+try { Antd.message.warning("本机还没有保存答案记录，请先打开弘成学起Plus作答详情页或青书学堂作业查看页"); } catch (_) {}
 return;
 }
 const res = xsAnswerBook.downloadCsv();
@@ -4770,7 +4946,7 @@ h("div", { style: { padding: "8px 0 10px", display: "flex", flexDirection: "colu
 h("div", { style: { fontSize: "12px", lineHeight: "1.7", color: "var(--t-text2)" } }, [
 h("span", null, "本机已保存 ", 1),
 h("b", { style: { color: "var(--t-primary)", fontSize: "13px" } }, String(answerBookAll.value.length), 1),
-h("span", null, " 道题的正确答案。打开弘成学起Plus「作答详情」页会自动提取并保存；二次答题时优先按题干和选项文字匹配，不再走题库或 AI。", 1)
+h("span", null, " 道题的正确答案。打开弘成学起Plus「作答详情」页或青书学堂作业查看页会自动提取并保存；二次答题时优先按题干、选项文字和题目图片匹配，不再走题库或 AI。", 1)
 ]),
 h("div", { class: "xs-book-actions" }, [
 h("button", { ...bookBtnBase, class: "xs-book-btn primary", onClick: exportAnswerBook, disabled: !hasItems }, "导出表格", 1),
@@ -4791,7 +4967,7 @@ h("span", { style: { flex: "none", fontSize: "11.5px", color: "var(--t-text3)" }
 h("div", { style: { display: "flex", flexDirection: "column", gap: "6px", maxHeight: "360px", overflowY: "auto", paddingRight: "2px" } },
 listNodes.length ? listNodes : [
 h("div", { style: { fontSize: "12px", color: "var(--t-text3)", padding: "10px 0", textAlign: "center" } },
-answerBookAll.value.length ? "没有找到匹配的题目" : "还没有记录。打开弘成学起Plus的作答详情页后会自动保存。", 1)
+answerBookAll.value.length ? "没有找到匹配的题目" : "还没有记录。打开弘成学起Plus的作答详情页或青书学堂的作业查看页后会自动保存。", 1)
 ]),
 answerBookFiltered.value.length > answerBookShown.value.length
 ? h("div", { style: { fontSize: "11px", color: "var(--t-text3)" } }, `仅显示前 ${answerBookShown.value.length} 题，可用搜索缩小范围，或导出表格查看全部`, 1)
@@ -5061,7 +5237,7 @@ const settingAllowedForPanel = (section, name) => !viewOnlyStudyPanel || (sectio
 const settingGroups = vue.computed(() => {
 const platformKey = resolvePlatformKey();
 const isWatchPlatform = WATCH_PLATFORM_KEYS.includes(platformKey);
-const examAllowed = !isWatchPlatform || ["ouchn", "xtzx", "jdz", "wlxy", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "jsgccj", "chinahrt", "scgb"].includes(platformKey);
+const examAllowed = !isWatchPlatform || ["ouchn", "xtzx", "jdz", "wlxy", "weiban", "coolcollege", "webtrn", "huayi", "juming", "henanyixue", "zjooc", "hubeizj", "ludong", "wust", "jsgccj", "tsu", "chinahrt", "scgb", "xiaoxiang", "learnin", "smartir", "hdu", "sccchina"].includes(platformKey);
 const fieldOf = (sectionName, name) => {
 if (!settingAllowedForPanel(sectionName, name)) return null;
 if (retiredPanelFields.has(sectionName + "." + name) || (sectionName === "examConfig" && !examAllowed)) return null;
@@ -6040,6 +6216,20 @@ return [
 "作答要求：按左列顺序，每行输出一对「左项编号-右项字母」，例如：1-G"
 ].join("\n");
 };
+// 判断提取到的左右列是否真的有文字。新版页面可能只剩编号/字母（1.、A. A），
+// 这时代理应改用题目容器原文兜底，不能让模型只看到空壳配对。
+const lineQuestionColumnsHaveText = (info) => {
+if (!info || !Array.isArray(info.left) || !Array.isArray(info.right)) return false;
+const hasContent = (item) => {
+const raw = String((item && item.text) || "").trim();
+if (!raw) return false;
+const t = normalizeLineText(raw);
+if (t.length < 2) return false;
+const lab = normalizeLineText(item && item.label);
+return !lab || t !== lab;
+};
+return info.left.filter(hasContent).length >= 2 && info.right.filter(hasContent).length >= 2;
+};
 // 把答案规范成字符串数组：支持数组、单条文本、"A,B,D"、"ABD"、"D.甲 E.乙" 等形态。
 // 注意：同名的函数原先只定义在另一个函数的局部作用域里，QuestionHandler2.fillQuestion 调不到，
 // 会抛 ReferenceError 让答案永远填不上（日志表现就是“开始答题..”后什么都没有），所以模块级再提供一份。
@@ -6225,7 +6415,7 @@ return false;
 const buildLocalBackendQuestionPayload = (question) => {
 return JSON.stringify({
 question: question.title || "",
-options: question.optionsText || [],
+options: question.__xsRawOptionsText || question.optionsText || [],
 type: question.type || "",
 platform: "abc-helper",
 refer: question.refer || location.href
@@ -6720,7 +6910,7 @@ msg: nothingParsed ? "没有解析到题目内容，请确认页面已加载完�
 }
 const payloadObj = {
 question: question.title || "",
-options: question.optionsText || [],
+options: question.__xsRawOptionsText || question.optionsText || [],
 type: question.type || "",
 platform: "abc-helper",
 refer: question.refer || location.href
@@ -6753,6 +6943,7 @@ data: {
 answer: normalizeLocalBackendAnswers(obj.data.answer, question.optionsText),
 src: obj.data.bank ? "bank" : obj.data.cache ? "cache" : obj.data.multimatch ? "pick" : "ai",
 model: String(obj.data.model || "").slice(0, 60),
+custom: obj.data.mode === "custom" || obj.data.model_mode === "custom",
 multimatch: !!obj.data.multimatch && candidates.length > 0,
 candidates,
 remainCount: obj.data.remainCount !== void 0 ? formatLocalRemainCount(obj.data.remainCount) : getProfileRemainingCount(obj.data.profile)
@@ -6779,6 +6970,16 @@ resolve({ code: -1006, msg: obj.msg || "请求限流", retryAfter: Math.min(60, 
 return;
 }
 const is200NoAnswer = obj.code === 200 && !(obj.data && obj.data.answer);
+// 后台已判定最终失败，或题面材料不足/乱码这类终态错误：不再自动重试。
+// 以前这里只拦了乱码，题面信息不足仍会被客户端再提交一次，后台把 failed 任务重新入队，
+// 表现为所有模型反复轮询（2026-12-22 超星连线题）。
+const _taskTerminal = String((obj.data && obj.data.status) || "") === "failed"
+|| String((obj.data && obj.data.status) || "") === "stopped"
+|| /后台重试已停止|题面信息不足|题面只有作答指令|题目内容不完整|题目只有附件|题目依赖附件|选项内容为空|题面文字乱码|加密字体未还原/.test(_failMsg);
+if (obj.status === "garbled" || _taskTerminal || /题面文字乱码|加密字体未还原/.test(_failMsg)) {
+resolve({ code: -1004, garbled: /乱码|加密字体未还原/.test(_failMsg), noRetry: true, data: { answer: [], remainCount: 0 }, msg: _failMsg || "题面文字乱码（加密字体未还原），请在脚本面板更新到最新版后刷新页面重试" });
+return;
+}
 // 纯题库模式下后端明确回了「题库里没有」，这是模式限制不是故障，给一次切 AI 的建议
 if (is200NoAnswer && extra && extra.bankOnly && !(obj.data && obj.data.image_question)) xsBankHintShow();
 resolve({ code: -1004, data: { answer: [], remainCount: 0 }, msg: is200NoAnswer ? ((obj.data && obj.data.image_question) ? (obj.msg || "图片题必须设置成AI") : (extra && extra.bankOnly ? "题库未命中" : "未找到答案")) : (obj.msg || "本地题库未命中") });
@@ -6852,7 +7053,7 @@ return callLocalBackendAnswer(question, { ...extra, [HISTORY_LEASE]: recordLease
 }
 // 这一轮所有模型恰好都慢/超时时，后端会返回「未找到答案」。失败模型此时已进冷却，
 // 隔几秒再请求一次通常能换到别的模型（实测同一道题重试后 17 秒成功）。
-if (result.code === -1004 && !(extra && extra.bankOnly) && !(extra.retryAiCount || 0)) {
+if (result.code === -1004 && !result.garbled && !result.noRetry && !(extra && extra.bankOnly) && !(extra.retryAiCount || 0)) {
 await sleep(3);
 if (!accountStillCurrent()) return accountChanged();
 return callLocalBackendAnswer(question, { ...extra, [HISTORY_LEASE]: recordLease, retryAiCount: 1 });
@@ -10900,6 +11101,27 @@ return st.display !== "none" && st.visibility !== "hidden" && rect.width > 1 && 
 });
 return { leftNodes, leftVisible };
 };
+// 有些题面（例如英语听力、选词填空的英文段落）平台也给外层挂了 .font-cxsecret，
+// 里面其实没有加密汉字；这时不用还原，也不该报「字体没匹配上」。
+// 题头标签 .newZy_TItle 里的【听力题】等不算正文，只检查标题外的文字还有没有汉字。
+const cxHasCjkTextOutsideTitle = (el) => {
+try {
+const doc = (el && el.ownerDocument) || document;
+if (!el || !doc || typeof doc.createTreeWalker !== "function") return true;
+const walker = doc.createTreeWalker(el, 4, null, false);
+let node = null;
+while (node = walker.nextNode()) {
+const text = String(node.nodeValue || "");
+if (!/[\u3400-\u9fff\uf900-\ufaff]/.test(text)) continue;
+const parent = node.parentElement || (node.parentNode && node.parentNode.nodeType === 1 ? node.parentNode : null);
+if (parent && parent.closest && parent.closest(".newZy_TItle, .Zy_TItle, .mark_name, [class*='TItle'], [class*='title'], [class*='Title']")) continue;
+return true;
+}
+return false;
+} catch (e) {
+return true;
+}
+};
 const decryptCx = async (doc, log2) => {
 try {
 if (!doc || !doc.querySelectorAll) return { found: false };
@@ -10935,6 +11157,17 @@ if (!changed) {
 // 新对照表没命中时，退回旧 Typr 路径查表，兼容老字体
 const legacyChanged = decrypt(doc) || 0;
 if (legacyChanged) changed = legacyChanged;
+}
+// 没有命中任何加密字符，但页面只是把普通文字（英文听力/填空段落）标了 .font-cxsecret：
+// 字体本身能匹配到（encoded > 0），可见节点正文里却没有汉字，说明没有假字要还原，
+// 清掉标记即可，不能当成「字体没匹配上」反复告警和上报（2026-12-19 三条误报）。
+if (!changed && built && built.encoded > 0) {
+const { leftVisible: maybePlain } = cxVisibleEncryptedNodes(doc);
+if (maybePlain.length && maybePlain.every((el) => !cxHasCjkTextOutsideTitle(el))) {
+for (const el of maybePlain) {
+try { el.classList.remove("font-cxsecret"); } catch (e) {}
+}
+}
 }
 if (log2) {
 if (changed) {
@@ -10972,7 +11205,7 @@ nodes: leftVisible.slice(0, 2)
 });
 } catch (e) {}
 } else if (built && built.encoded) {
-log2.insertLog(`字体加密：发现另一套字体（${built.encoded} 个字符不在对照表里），本题面未使用到，已忽略`);
+log2.insertLog(`字体加密：页面附带了加密字体，但本题面没有需要还原的假字，已忽略`);
 }
 }
 }
@@ -12596,9 +12829,15 @@ loginFailStreak = 0;
 }
 return loginFailStreak;
 };
+// 答题过程中被关闭自动答题（或云端同步把已保存的关闭状态覆盖下来）时，
+// 不能只在题目卡片写一句“已停止”：日志里明确告诉用户去哪里重新开启。
+const stopByAutoAnswerOff = (question) => {
+if (question) question.answer = { code: -1, answer: [], msg: "自动答题已关闭" };
+this.log.insertLog(settingJumpHtml("basicConfig.autoAnswer", "自动答题未开启，请到脚本「设置 → 答题设置」开启「自动答题」并刷新页面；", "点这里定位到设置项"), "warning", 8);
+};
 for (const [index, rawQuestion] of this.questions.entries()) {
 const question = vue.shallowReactive(rawQuestion);
-if (!this.setting.config.basicConfig.autoAnswer.value) break;
+if (!this.setting.config.basicConfig.autoAnswer.value) { stopByAutoAnswerOff(question); break; }
 // 面板按「已进行到第几题」显示并渲染到当前题：这里必须是 1 基。
 // 原来写 index（0 基），等待人工选相似题时当前题的候选根本不在面板里，
 // 点题号取不到 DOM，直接抛错把面板渲染打断（2026-12-12 用户 ngm）。
@@ -12611,7 +12850,7 @@ this.log.insertLog("连续多题提示登录态失效，已停止自动答题；
 question.answer = { code: -1, answer: [], msg: "本轮已停止" };
 break;
 }
-if (!this.setting.config.basicConfig.autoAnswer.value) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
+if (!this.setting.config.basicConfig.autoAnswer.value) { stopByAutoAnswerOff(question); break; }
 if (answerData.code === 1) {
 question.answer = { ...panelAnswer(answerData.data), filling: true };
 this.setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
@@ -12631,7 +12870,7 @@ continue;
 }
 this.log.insertLog(`第${index + 1}题有${candidates.length}道相似题，已暂停，等待你在「题目结果」里选择后继续…`, "warning", 8);
 const picked = await waitForManualPick(index, () => this.setting.config.basicConfig.autoAnswer.value);
-if (!this.setting.config.basicConfig.autoAnswer.value) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
+if (!this.setting.config.basicConfig.autoAnswer.value) { stopByAutoAnswerOff(question); break; }
 if (!picked) {
 this.log.insertLog(`第${index + 1}题等待选择超时，已跳过（本轮不自动提交；如经常来不及选择，可到「设置 → 答题设置」把「手动选择的处理」改为「跳过此题（不自动提交）」）`, "warning", 6);
 continue;
@@ -12687,7 +12926,7 @@ this.log.insertLog("连续多题提示登录态失效，已停止自动答题；
 question.answer = { code: -1, answer: [], msg: "本轮已停止" };
 break;
 }
-if (!this.setting.config.basicConfig.autoAnswer.value) { question.answer = { code: -1, answer: [], msg: "已停止" }; break; }
+if (!this.setting.config.basicConfig.autoAnswer.value) { stopByAutoAnswerOff(question); break; }
 if (answerData.code === 1) {
 question.answer = { ...panelAnswer(answerData.data, answerData.data.answer, "ai"), filling: true };
 this.setting.userInfo.remainCount = formatLocalRemainCount(answerData.data.remainCount);
@@ -14092,13 +14331,15 @@ const optSel = ["zj"].includes(this.type)
 : [".answerBg", ".answer_p"];
 let liveOptionEls = liveEl.querySelectorAll(optSel[0]);
 let liveSelector = optSel[0];
-let [liveOpts, liveTexts] = this.extractOptions(liveOptionEls, optSel[1]);
+let [liveOpts, liveTexts, liveRawTexts] = this.extractOptions(liveOptionEls, optSel[1]);
+let liveRaw = liveRawTexts && liveRawTexts.length ? liveRawTexts : liveTexts.slice();
 // 新版 li > label + input 布局没有旧选择器：重绑定时同样按行兜底，否则会一直抓着失联的旧节点
 if (Object.keys(liveOpts).length < 2 && ["0", "1", "3"].includes(String(question.type))) {
 const rows = this.extractChoiceRows(liveEl);
 if (rows && rows.texts.length >= 2) {
 liveOpts = rows.options;
 liveTexts = rows.texts;
+liveRaw = liveTexts.slice();
 liveOptionEls = rows.nodes;
 liveSelector = rows.selector;
 }
@@ -14107,6 +14348,7 @@ if (Object.keys(liveOpts).length) {
 question.element = liveEl;
 question.options = liveOpts;
 question.optionsText = liveTexts;
+question.__xsRawOptionsText = liveRaw;
 question.__xsOptionCount = liveOptionEls.length;
 question.__xsOptionSelector = liveSelector;
 question.__xsRebinded = 1;
@@ -14130,7 +14372,10 @@ const cleanChoiceAnswer = (raw) => String(raw == null ? "" : raw)
 if (question.type === "0" || question.type === "1") {
 const optionKeys = Object.keys(question.options);
 const targets = new Set();
-let answers = question.answer.answer || [];
+// 答案里可能带 HTML 实体（&gt; &lt; &amp;），不解开会和页面选项对不上：
+// 例如答案「Ka&gt;Kb；」对应选项「Ka>Kb；」，以前按原文匹配失败报 answer_out_of_range。
+const rawAnswers = question.answer.answer || [];
+let answers = (Array.isArray(rawAnswers) ? rawAnswers : [rawAnswers]).map((item) => decodeHtmlEntities(String(item == null ? "" : item)));
 if (!answers.length) {
 question.__xsFillReason = "answer_invalid";
 return false;
@@ -14723,7 +14968,7 @@ return filled;
 __publicField(this, "extractCxQuestionContext", (element, title, type) => {
 try {
 if (!element || typeof element.cloneNode !== "function") return "";
-if (!["2", "4", "5", "6", "7", "9", "26"].includes(String(type || ""))) return "";
+if (!["2", "4", "5", "6", "7", "9", "11", "26"].includes(String(type || ""))) return "";
 const clone = element.cloneNode(true);
 // 只保留题面正文/材料，排除标题、已填答案、解析、按钮、表单控件、隐藏节点和重复结构
 const removeSel = [
@@ -14776,7 +15021,7 @@ const typeText = ((sub.querySelector(".read_type") || {}).innerText || "");
 // 判成 answer_ambiguous 整题不填。缺题型时按多选下发，单选答案只会命中一个选项，
 // 填充时仍按实际点中的集合校验，不会因此把单选答错。
 const questionType = typeText ? (/多选|多项选择|不定项/.test(typeText) ? "1" : "0") : "1";
-const [optionsObject, optionTexts] = this.extractOptions(
+const [optionsObject, optionTexts, rawOptionTexts] = this.extractOptions(
 sub.querySelectorAll('.stem_answer > div[onclick*="addChoice"]'),
 ".answer_p"
 );
@@ -14787,6 +15032,7 @@ __xsCompositeSub: 1,
 title: this.clean(stem),
 context: passage,
 optionsText: optionTexts,
+__xsRawOptionsText: rawOptionTexts && rawOptionTexts.length ? rawOptionTexts : optionTexts,
 options: optionsObject,
 answer: { code: -1, answer: [] },
 workType: this.type,
@@ -14801,6 +15047,7 @@ let questionTypeText = "";
 let optionElements;
 let optionsObject = {};
 let optionTexts = [];
+let rawOptionTexts = [];
 // 选项是从哪组选择器解析出来的：页面异常上报要用真实值，不能再固定写 before-after
 let optionSelectorUsed = "";
 if (["zj"].includes(this.type)) {
@@ -14811,7 +15058,7 @@ questionTypeText = this.removeHtml(
 ((_b = element.querySelector(".newZy_TItle")) == null ? void 0 : _b.innerHTML) || ""
 );
 optionElements = this.visibleOnlyOptions(element.querySelectorAll('[class*="before-after"]'));
-[optionsObject, optionTexts] = this.extractOptions(
+[optionsObject, optionTexts, rawOptionTexts] = this.extractOptions(
 optionElements,
 ".fl.after"
 );
@@ -14828,7 +15075,7 @@ questionTitle = this.removeHtml(
 colorShallowElement ? titleElement.replace(colorShallowElement, "") : titleElement
 );
 optionElements = this.visibleOnlyOptions(element.querySelectorAll(".answerBg"));
-[optionsObject, optionTexts] = this.extractOptions(
+[optionsObject, optionTexts, rawOptionTexts] = this.extractOptions(
 optionElements,
 ".answer_p"
 );
@@ -14861,6 +15108,7 @@ if (["14", "15"].includes(resolvedQuestionType)) {
 element,
 resolvedQuestionType
 );
+rawOptionTexts = optionTexts.slice();
 }
 // 新版章节测验的判断题/选择题改用「li > label > b + radio/checkbox」布局
 //（.Py_tk > ul.Zy_ulBottom），页面里既没有 before-after 也没有 answerBg，
@@ -14871,6 +15119,7 @@ const rowOptions = this.extractChoiceRows(element);
 if (rowOptions && rowOptions.texts.length >= 2) {
 optionsObject = rowOptions.options;
 optionTexts = rowOptions.texts;
+rawOptionTexts = optionTexts.slice();
 optionElements = rowOptions.nodes;
 optionSelectorUsed = rowOptions.selector;
 }
@@ -14906,17 +15155,30 @@ nodes: [element]
 }
 let lineQuestionInfo = null;
 let lineQuestionContext = "";
+let lineQuestionFallbackContext = "";
 if (resolvedQuestionType === "11") {
 lineQuestionInfo = this.extractLineQuestionInfo(element);
 lineQuestionContext = formatLineQuestionContext(lineQuestionInfo);
+// 新版连线题页面可能换掉了 .lineCt/.wid350 等旧结构，或者只读到编号/字母占位；
+// 这时直接取题目容器（去掉标题/控件/解析）的原文，至少把左右两列真实文字交给模型。
+if (!lineQuestionContext || !lineQuestionColumnsHaveText(lineQuestionInfo)) {
+lineQuestionFallbackContext = this.extractCxQuestionContext(element, this.removeHtml(questionTitle), "11");
+if (lineQuestionFallbackContext) {
+lineQuestionContext = "连线题配对信息（页面原文）：\n" + lineQuestionFallbackContext;
 }
+}
+}
+const cxQuestionContext = this.extractCxQuestionContext(element, this.removeHtml(questionTitle), resolvedQuestionType);
 this.questions.push({
 element,
 type: resolvedQuestionType,
 title: this.clean(questionTitle),
-context: this.extractCxQuestionContext(element, this.removeHtml(questionTitle), resolvedQuestionType) || lineQuestionContext,
+context: resolvedQuestionType === "11" ? lineQuestionContext : (cxQuestionContext || lineQuestionContext),
 __xsLineInfo: lineQuestionInfo,
 optionsText: optionTexts,
+// 发给后端用原始选项文字：后端会清理并记录夹带标号（如 D.→页面 B 项）的映射，
+// 这里如果先清理掉，后端就拿不到映射，模型回 D 会被一直判「答案与页面选项对不上」
+__xsRawOptionsText: rawOptionTexts && rawOptionTexts.length ? rawOptionTexts : optionTexts,
 options: optionsObject,
 // 这些字段给「页面异常」上报用：超星这边以前没记，后台看到的选项数总是 0，分不出是没认出选项还是点不上
 __xsOptionCount: optionElements ? optionElements.length : 0,
@@ -15344,6 +15606,7 @@ else if (!optionTextContent) optionTextContent = `选项${String.fromCharCode(65
 optionsObject[`${String.fromCharCode(65 + index)}. ${optionTextContent}`] = optionElement;
 optionTexts.push(optionTextContent);
 });
+const rawOptionTexts = optionTexts.slice();
 const merged = this.normalizeMergedOptionTexts(optionTexts);
 if (merged.changed) {
 // 超星个别题目把后面选项的文字和标号（如 E./F.）塞进了前一个选项的正文里，
@@ -15362,7 +15625,7 @@ this.log.insertLog(`检测到选项文字里夹带多余选项标号（${merged.
 } catch (_) {}
 }
 }
-return [optionsObject, optionTexts];
+return [optionsObject, optionTexts, rawOptionTexts];
 }
 extractCompositeChoiceOptions(element, questionType) {
 const optionsObject = {};
@@ -15808,14 +16071,30 @@ if (!target) return null;
 if (target.tagName === "IFRAME") return cxJobBoxOf(target);
 return target;
 };
-// 学习通「讨论/话题」类任务点（insertbbs）：平台要求本人进入话题回复才算完成，
-// 脚本不代替用户公开发帖；识别出来跳过并继续后面的任务，不能把它当成“任务点尚未就绪”卡住。
+// 需要本人完成的任务点：讨论/话题（insertbbs）平台要求公开回复；预习清单、微调查等其它不在自动处理
+// 模块列表里的任务点（地址不固定，外层同样挂着 ans-job 容器）脚本也无法代做。
+// 都归为手动任务，由「讨论任务未完成时停留等待」开关决定停留等待还是跳过继续，不能当成“任务点尚未就绪”卡住。
+const isCxAutoHandledTaskIframe = (iframe) => {
+try {
+const src = String((iframe && (iframe.getAttribute("src") || iframe.src)) || "");
+return ["modules/read", "modules/live", "api/work", "video", "audio", "modules/ppt", "modules/doc", "modules/pptx", "modules/docx", "modules/pdf", "modules/innerbook"].some((hint) => src.includes(hint));
+} catch (_) {
+return false;
+}
+};
 const isCxManualTaskIframe = (iframe) => {
 try {
 if (!iframe) return false;
 const src = String(iframe.getAttribute("src") || iframe.src || "");
 const module = String(iframe.getAttribute("module") || "");
-return module === "insertbbs" || src.includes("modules/insertbbs") || src.includes("bbscircle/");
+if (module === "insertbbs" || src.includes("modules/insertbbs") || src.includes("bbscircle/")) return true;
+if (src.includes("knowledge/cards")) return false;
+if (isCxAutoHandledTaskIframe(iframe)) return false;
+const box = cxJobBoxOf(iframe);
+if (!box) return false;
+const cls = String(box.className || "");
+const hasJob = !!box.querySelector(".ans-job-icon") || cls.includes("ans-job");
+return hasJob;
 } catch (_) {
 return false;
 }
@@ -16331,7 +16610,7 @@ return { done: false };
 await decryptCx(iframeDocument, log);
 if (!setting.config.basicConfig.autoAnswer.value) {
 log.insertLog(
-settingJumpHtml("basicConfig.autoAnswer", "自动答题已关闭；如需继续，", "点这里开启「自动答题」")
+settingJumpHtml("basicConfig.autoAnswer", "自动答题未开启，请到脚本「设置 → 答题设置」开启「自动答题」并刷新页面；", "点这里定位到设置项")
 );
 return { done: true };
 }
@@ -16489,16 +16768,26 @@ const activeId = active ? String(active.id || "").replace(/^cur/i, "") : "";
 let urlChapterId = "";
 try { urlChapterId = new URL(window.location.href).searchParams.get("chapterId") || ""; } catch (_) {}
 let frameChapterId = "";
+let tabIndex = "";
 try {
 const frame = topDocument.querySelector("#iframe") || topDocument.querySelector("iframe[src*='knowledge/cards']");
 if (frame) {
 const fu = new URL(String(frame.src || ""), location.href);
 frameChapterId = fu.searchParams.get("knowledgeid") || fu.searchParams.get("knowledgeId") || "";
+if (tabIndex === "") {
+const num = fu.searchParams.get("num");
+if (num !== null) tabIndex = String(Number(num) + 1);
+}
 }
 } catch (_) {}
-return { curId, activeId, urlChapterId, frameChapterId };
+try {
+const tabs = Array.from(topDocument.querySelectorAll("#prev_tab .prev_ul li"));
+const activeTab = tabs.find((li) => li.classList.contains("active"));
+if (activeTab) tabIndex = String(tabs.indexOf(activeTab) + 1);
+} catch (_) {}
+return { curId, activeId, urlChapterId, frameChapterId, tabIndex };
 } catch (_) {
-return { curId: "", activeId: "", urlChapterId: "", frameChapterId: "" };
+return { curId: "", activeId: "", urlChapterId: "", frameChapterId: "", tabIndex: "" };
 }
 };
 const findCardFrameForChapter = (chapterId) => {
@@ -16539,6 +16828,7 @@ const curChanged = !!signals.curId && !!lastChapter.curId && signals.curId !== l
 const activeChanged = !!signals.activeId && !!lastChapter.activeId && signals.activeId !== lastChapter.activeId;
 const urlChapterChanged = !!signals.urlChapterId && !!lastChapter.urlChapterId && signals.urlChapterId !== lastChapter.urlChapterId;
 const frameChapterChanged = !!signals.frameChapterId && !!lastChapter.frameChapterId && signals.frameChapterId !== lastChapter.frameChapterId;
+const tabChanged = !!signals.tabIndex && !!lastChapter.tabIndex && signals.tabIndex !== lastChapter.tabIndex;
 currentUrl = url;
 lastChapter = signals;
 let changedTarget = "";
@@ -16553,6 +16843,19 @@ if (changedTarget) {
 pendingSwitch = { target: changedTarget, since: Date.now(), triggered: false };
 } else if (urlChanged && !pendingSwitch) {
 pendingSwitch = { target: signals.curId || signals.urlChapterId || signals.activeId, since: Date.now(), triggered: false };
+} else if (tabChanged && !pendingSwitch) {
+// 章节内标签（学习任务单/学习内容/自测评价...）切换时平台只改 #iframe 的 src；
+// 标签里如果含视频/PDF 等嵌套 iframe，外层 #iframe 的 load 事件可能一直不触发，
+// 只靠 load 继续处理下一个标签会停在第一个标签，后面的测验就发现不了。
+// 盯住当前标签序号，标签一变就主动重新扫描当前标签内容。
+const expectTab = signals.tabIndex;
+const tabTarget = `${signals.curId || signals.urlChapterId || signals.activeId || "tab"}#tab${expectTab}`;
+setTimeout(() => {
+try {
+const latest = readChapterSignals();
+if (latest.tabIndex === expectTab && !pendingSwitch) processIframeTask();
+} catch (_) {}
+}, 600);
 }
 if (!pendingSwitch) return;
 const matched = !!findCardFrameForChapter(pendingSwitch.target);
@@ -16833,7 +17136,7 @@ if (cxDiscussSkipState.map[key]) return;
 cxDiscussSkipState.map[key] = Date.now();
 try { sessionStorage.setItem(cxDiscussSkipStorageKey(), JSON.stringify(cxDiscussSkipState.map)); } catch (_) {}
 log.insertLog(
-`章节「${chapterName || key}」有讨论/话题任务点，已按设置跳过并继续后面的内容；如需改为等你手动回复，请到「设置 → 超星设置」开启「讨论任务未完成时停留等待」`,
+`章节「${chapterName || key}」有需要手动完成的任务点（讨论/话题等），已按设置跳过并继续后面的内容；如需改为等你手动处理，请到「设置 → 超星设置」开启「讨论任务未完成时停留等待」`,
 "warning",
 8
 );
@@ -17275,7 +17578,7 @@ markDiscussSkippedChapter(currentChapterId(), chapterName);
 const manualBox = cxJobBoxOf(manualFrames[0]);
 try { if (manualBox && manualBox.scrollIntoView) manualBox.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (_) {}
 log.insertLog(
-`章节「${chapterName}」有讨论/话题任务点，需要你手动回复；脚本不会代你发帖，完成后会自动继续。如需跳过，请到面板「设置 → 超星设置」里关闭「讨论任务未完成时停留等待」`,
+`章节「${chapterName}」有需要手动完成的任务点（讨论/话题等），需要你手动处理后再继续；脚本不会代你操作，完成后会自动继续。如需跳过，请到面板「设置 → 超星设置」里关闭「讨论任务未完成时停留等待」`,
 "warning",
 8
 );
@@ -17298,7 +17601,7 @@ continue;
 manualClearTicks = 0;
 if (Date.now() - lastManualHint >= 60000) {
 lastManualHint = Date.now();
-log.insertLog(`仍在等待手动回复章节「${chapterName}」的讨论/话题任务点，完成后会自动继续`);
+log.insertLog(`仍在等待手动处理章节「${chapterName}」的任务点，完成后会自动继续`);
 }
 await sleep(2);
 }
@@ -17306,7 +17609,7 @@ if (thisTaskId !== currentWatchIframeTaskId || !current() || !cxTabBeat()) retur
 if (userTurnedOff) {
 markDiscussSkippedChapter(currentChapterId(), chapterName);
 } else {
-log.insertLog(`章节「${chapterName}」的讨论/话题任务点已完成，继续自动学习`);
+log.insertLog(`章节「${chapterName}」需手动处理的任务点已完成，继续自动学习`);
 watchIframe(documentElement);
 return;
 }
@@ -18430,7 +18733,7 @@ const setting = useSettingStore();
 log.insertLog(`进入新版作业页面，开始准备答题..`);
 if (!setting.config.basicConfig.autoAnswer.value) {
 log.insertLog(
-settingJumpHtml("basicConfig.autoAnswer", "自动答题已关闭；如需继续，", "点这里开启「自动答题」")
+settingJumpHtml("basicConfig.autoAnswer", "自动答题未开启，请到脚本「设置 → 答题设置」开启「自动答题」并刷新页面；", "点这里定位到设置项")
 );
 return;
 }
@@ -18475,31 +18778,47 @@ await sleep(0.5);
 }
 return null;
 };
-const submitCxExam = async (log, setting) => {
+const submitCxExam = async (log, setting, accuracy) => {
+if (!setting.config.basicConfig.autoAnswer.value) return false;
 if (!setting.config.examConfig.autoSubmit.value) {
 log.insertLog(
 settingJumpHtml("examConfig.autoSubmit", "自动交卷未开启，未自动交卷；答案已填入页面，请自行检查并提交；", "去开启自动交卷"),
 "warning",
 4
 );
-return;
+return false;
+}
+if (hasPendingManualPick()) {
+log.insertLog("还有题目等待手动选择，已暂停自动交卷；选完后再交卷", "warning", 8);
+return false;
+}
+const rate = Number(accuracy);
+const threshold = Number(setting.config.basicConfig.accuracy.value) || 0;
+if (!Number.isFinite(rate) || rate < threshold) {
+log.insertLog(
+`已填写比例${Number.isFinite(rate) ? `${rate}%` : "未知"}低于阈值${threshold}%，已停止自动交卷；答案仍在页面上，请检查后手动交卷；如需调整${settingJumpHtml("basicConfig.accuracy", "", "点这里设置填写率阈值")}`,
+"warning",
+8
+);
+return false;
 }
 log.insertLog("自动交卷已开启，正在提交试卷");
 await sleep(setting.config.basicConfig.reqIntervalTime.value);
-if (!setting.config.examConfig.autoSubmit.value || !setting.config.basicConfig.autoAnswer.value) return;
+if (!setting.config.examConfig.autoSubmit.value || !setting.config.basicConfig.autoAnswer.value) return false;
 const submitBtn = getVisibleElement("div.sub-button.fr a.completeBtn");
 if (!submitBtn) {
 log.insertLog("未找到交卷按钮，请手动交卷", "warning", 4);
-return;
+return false;
 }
 submitBtn.click();
 const confirmBtn = await waitForSubmitConfirmBtn();
 if (confirmBtn && setting.config.examConfig.autoSubmit.value && setting.config.basicConfig.autoAnswer.value) {
 confirmBtn.click();
 log.insertLog("已确认提交试卷");
-return;
+return true;
 }
 log.insertLog("未找到提交确认按钮，请手动确认交卷", "warning", 4);
+return false;
 };
 const runSingleQuestionExamLogic = async (log, setting) => {
 log.insertLog(
@@ -18520,10 +18839,14 @@ return "";
 }
 };
 let rounds = 0;
+let lowestAccuracy = null;
 while (setting.config.basicConfig.autoAnswer.value && rounds < 200) {
 rounds += 1;
 await decryptCx(document, log);
-await new QuestionHandler$1("ks").init();
+const roundAccuracy = Number(await new QuestionHandler$1("ks").init());
+lowestAccuracy = lowestAccuracy === null || !Number.isFinite(roundAccuracy)
+? (Number.isFinite(roundAccuracy) ? roundAccuracy : 0)
+: Math.min(lowestAccuracy, roundAccuracy);
 if (!setting.config.basicConfig.autoAnswer.value) return;
 const nextBtn = getNextQuestionBtn();
 if (!nextBtn) break;
@@ -18545,14 +18868,14 @@ break;
 }
 log.insertLog("已切换到下一题，继续处理..");
 }
-if (setting.config.basicConfig.autoAnswer.value) await submitCxExam(log, setting);
+if (setting.config.basicConfig.autoAnswer.value && lowestAccuracy !== null) await submitCxExam(log, setting, lowestAccuracy);
 };
 const enterCxExamPreviewLogic = async () => {
 const log = useLogStore();
 const setting = useSettingStore();
 if (!setting.config.basicConfig.autoAnswer.value) {
 log.insertLog(
-settingJumpHtml("basicConfig.autoAnswer", "自动答题已关闭；如需继续，", "点这里开启「自动答题」")
+settingJumpHtml("basicConfig.autoAnswer", "自动答题未开启，请到脚本「设置 → 答题设置」开启「自动答题」并刷新页面；", "点这里定位到设置项")
 );
 return;
 }
@@ -18579,13 +18902,13 @@ const setting = useSettingStore();
 log.insertLog(`进入新版考试页面，开始准备答题..`);
 if (!setting.config.basicConfig.autoAnswer.value) {
 log.insertLog(
-settingJumpHtml("basicConfig.autoAnswer", "自动答题已关闭；如需继续，", "点这里开启「自动答题」")
+settingJumpHtml("basicConfig.autoAnswer", "自动答题未开启，请到脚本「设置 → 答题设置」开启「自动答题」并刷新页面；", "点这里定位到设置项")
 );
 return;
 }
 await decryptCx(document, log);
-await new QuestionHandler$1("ks").init();
-await submitCxExam(log, setting);
+const accuracy = await new QuestionHandler$1("ks").init();
+await submitCxExam(log, setting, accuracy);
 };
 const cxRoutes = {
 match: [
@@ -21091,7 +21414,7 @@ pageWin.__xsQuestionApiFetchHooked = 1;
 pageWin.fetch = function (...args) {
 const requestUrl = getRequestUrl(args[0]);
 const method = (args[1] && args[1].method) || "GET";
-const p = origFetch.apply(this, args);
+const p = origFetch.apply(pageWin, args);
 try {
 p.then((res) => {
 try {
@@ -23460,7 +23783,7 @@ const setting = useSettingStore();
 const questionStore = useQuestionStore();
 if (!setting.config.basicConfig.autoAnswer.value) {
 log.insertLog(
-settingJumpHtml("basicConfig.autoAnswer", "自动答题已关闭；如需继续，", "点这里开启「自动答题」")
+settingJumpHtml("basicConfig.autoAnswer", "自动答题未开启，请到脚本「设置 → 答题设置」开启「自动答题」并刷新页面；", "点这里定位到设置项")
 );
 return;
 }
@@ -25963,6 +26286,26 @@ function qsCleanOption(text) {
 return extText(String(text || '').replace(/<[^>]+>/g, '')).replace(/^[A-Z][.、．)\s]+/i, '').trim();
 }
 
+// 题干里的图片地址：青书不少题目题干直接是图片，本机答案记录需要靠图片地址区分题目。
+function qsImageUrls(html) {
+const raw = String(html || '');
+if (!raw || !/<img/i.test(raw)) return [];
+const urls = [];
+try {
+const div = document.createElement('div');
+div.innerHTML = raw;
+Array.from(div.querySelectorAll('img')).forEach((img) => {
+const src = img.getAttribute('src') || img.src || '';
+if (!src) return;
+let abs = src;
+try { abs = new URL(src, location.href).href; } catch (e) { /* ignore */ }
+abs = String(abs).split('#')[0];
+if (abs && !urls.includes(abs)) urls.push(abs);
+});
+} catch (e) { /* ignore */ }
+return urls;
+}
+
 function qsParsePageQuestions() {
 const containers = Array.from(document.querySelectorAll('.question-detail-container'));
 const questions = [];
@@ -25976,11 +26319,11 @@ const stem = descEl ? extText(descEl.textContent) : '';
 const options = [];
 Array.from(container.querySelectorAll('.question-detail-option')).forEach((optEl, index) => {
 const input = optEl.querySelector('input.option-input, input[type="radio"], input[type="checkbox"]');
-const preview = optEl.querySelector('.option-input-preview');
-let label = (input && input.value) || (preview && preview.getAttribute('content')) || '';
+const preview = optEl.querySelector('.option-input-preview, .option-label-preview');
+let label = (input && input.value) || (preview && (preview.getAttribute('content') || preview.textContent)) || '';
 label = String(label || '').trim().toUpperCase();
 if (!label) label = String.fromCharCode(65 + index);
-const desc = optEl.querySelector('.option-description');
+const desc = optEl.querySelector('.option-description, .option-description-preview');
 options.push({
 label,
 content: desc ? extText(desc.textContent) : '',
@@ -26162,6 +26505,24 @@ element: question.element
 };
 }
 
+const QS_ANSWER_BOOK_TYPES = { '0': '单选题', '1': '多选题', '2': '填空题', '3': '判断题', '4': '简答题' };
+
+/** 青书：优先查本机答案记录（从 ViewQuiz 查看页提取的正确答案） */
+function qsLocalAnswer(question) {
+try {
+const typeLabel = QS_ANSWER_BOOK_TYPES[question.type] || '';
+if (!['单选题', '多选题', '判断题', '填空题'].includes(typeLabel)) return null;
+const hit = xsAnswerBook.resolveForQs({
+title: question.stem || '',
+typeLabel,
+images: qsImageUrls(question.stemHtml || question.stem || ''),
+options: (question.options || []).map((opt) => ({ letter: opt.label, text: qsCleanOption(opt.content || '') }))
+});
+if (!hit || !Array.isArray(hit.answer) || !hit.answer.length) return null;
+return { code: 1, data: { answer: hit.answer, src: 'local', display: hit.display || '' } };
+} catch (e) { return null; }
+}
+
 /** 青书：作业/考试页自动作答（默认只保存，不交卷） */
 async function qsHomeworkLogic() {
 if (!qsOnSite()) return;
@@ -26174,17 +26535,36 @@ const log = useLogStore();
 const setting = useSettingStore();
 const token = setting.config && setting.config.basicConfig && setting.config.basicConfig.token
 ? setting.config.basicConfig.token.value : '';
-if (!token) {
-extLog('青书：未配置密钥，无法答题。请到面板「设置」填入本地后端密钥后再试', 'warning');
-return;
+const hasToken = !!token;
+if (!hasToken) {
+extLog('青书：未配置密钥，本次优先使用本机答案记录；本机没有的题不会查询题库或 AI', 'warning');
 }
-const questions = qsParsePageQuestions();
+let questions = qsParsePageQuestions();
 if (!questions.length) {
-extLog('青书：当前页面没有解析到题目，可能不是作业/考试作答页', 'warning');
+// 青书的题目是页面加载后再异步请求、由页面脚本渲染出来的；脚本在页面刚加载完时
+// 往往还看不到题目（实测 DOMContentLoaded 后约 2 秒才出现题目容器），只查一次就会
+// 误报「没有解析到题目」，表现为进入作业页不识别答题。这里等题目渲染出来再解析。
+const startHref = location.href;
+const deadline = Date.now() + 20000;
+let waitingLogged = false;
+while (!questions.length && Date.now() < deadline) {
+if (location.href !== startHref) return;
+if (!waitingLogged) {
+waitingLogged = true;
+extLog('青书：题目还在加载，等待页面渲染后开始作答…', null);
+}
+await extSleep(300);
+questions = qsParsePageQuestions();
+}
+}
+if (!questions.length) {
+const containerCount = document.querySelectorAll('.question-detail-container').length;
+extLog(`青书：等待 20 秒仍未解析到题目（题目容器 ${containerCount} 个，页面状态 ${document.readyState}），可能不是作业/考试作答页`, 'warning');
 return;
 }
 extLog(`青书：解析到 ${questions.length} 道题，开始作答（默认只保存，不自动交卷）`, null);
 let answered = 0;
+let localHits = 0;
 let skipped = 0;
 // 一卷一报：按主脚本口径给每题挂 answer 状态，收尾统一上报（平台名 qs）
 for (const q of questions) {
@@ -26207,9 +26587,26 @@ question.answer.msg = '没有选项';
 skipped += 1;
 continue;
 }
-let result;
+let result = null;
+let fromLocal = false;
 try {
+const local = qsLocalAnswer(question);
+if (local) {
+const localAnswers = Array.isArray(local.data.answer) ? local.data.answer : [local.data.answer];
+if (qsNativeAnswer(question, localAnswers)) {
+result = local;
+fromLocal = true;
+}
+}
+if (!result) {
+if (!hasToken) {
+extLog(`${rowText}：本机答案记录没有这道题，且未配置密钥，已跳过`, 'warning');
+question.answer.msg = '本机答案记录未命中且未配置密钥';
+skipped += 1;
+continue;
+}
 result = await getAnswerByMode(qsBuildQuestionPayload(question));
+}
 } catch (error) {
 extLog(`${rowText}：查询答案失败（${(error && error.message) || error}）`, 'error');
 question.answer.msg = `查询答案失败：${(error && error.message) || error}`.slice(0, 80);
@@ -26239,7 +26636,7 @@ const labels = qsResolveLabels(question, answers);
 const { filled, matched } = await qsFillPage(question, labels);
 // matched=0 说明一个都没勾上（label 对不上），不能报成功
 if (labels.length && matched > 0 && filled > 0) {
-extLog(`${rowText}：已选择 ${labels.join('')}`, 'success');
+extLog(`${rowText}：已选择 ${labels.join('')}${fromLocal ? '（本机答案记录）' : ''}`, 'success');
 question.answer = panelAnswer(result.data, answers);
 } else {
 extLog(`${rowText}：页面勾选未生效（答案 ${labels.join('') || '无'}，${qsFillDiag(question)}），请手动核对`, 'warning');
@@ -26260,9 +26657,10 @@ skipped += 1;
 continue;
 }
 answered += 1;
+if (fromLocal) localHits += 1;
 log.insertLog(`${rowText}：已作答并保存`, 'success', 2);
 }
-extLog(`青书：作答结束，已保存 ${answered} 题，跳过 ${skipped} 题；请检查后手动交卷`, 'success');
+extLog(`青书：作答结束，已保存 ${answered} 题（本机答案记录命中 ${localHits} 题），跳过 ${skipped} 题；请检查后手动交卷`, 'success');
 // 一卷一报：reportAnswerSummary 与 XS_EXT 在同一个外层 IIFE 里，直接调用（不 await，失败不影响收尾）
 try { reportAnswerSummary('qs', questions); } catch (e) { /* ignore */ }
 if (EXT_CONF.autoSubmit && skipped === 0) {
@@ -26757,6 +27155,191 @@ extLog(`出头考试处理失败：${(error && error.message) || error}`, 'error
 }
 }
 
+/* -------------------- 青书作业查看页（ViewQuiz）------------------------ */
+// ViewQuiz 是交卷后的讲评/查看页：没有作答控件，但平台 DetailData 接口会返回每道题的
+// 正确答案（solution）和题干、选项。这里把正确答案提取出来保存到「本机答案记录」，
+// 以后做同一份作业/考试时优先命中，不再走题库或 AI。
+
+function qsTextFromHtml(html) {
+const raw = String(html == null ? '' : html);
+if (!raw) return '';
+try {
+const div = document.createElement('div');
+div.innerHTML = raw;
+return extText(div.textContent || '');
+} catch (e) {
+return extText(raw.replace(/<[^>]+>/g, ' '));
+}
+}
+
+function qsReviewTypeWord(text) {
+const code = qsTypeFromText(text);
+const map = { '0': '单选题', '1': '多选题', '2': '填空题', '3': '判断题', '4': '简答题' };
+return map[code] || xsAnswerBook.normType(text);
+}
+
+function qsReviewEntry(raw, paperTitle, now) {
+const type = qsReviewTypeWord(raw && raw.typeText);
+if (!['单选题', '多选题', '判断题', '填空题'].includes(type)) {
+return { error: `暂不支持的题型：${extText(raw && raw.typeText) || '未知'}` };
+}
+const descHtml = String((raw && raw.description) || '');
+const images = qsImageUrls(descHtml);
+const opts = ((raw && raw.options) || []).map((opt, index) => {
+const label = extText((opt && (opt.label || opt.letter)) || String.fromCharCode(65 + index)).toUpperCase().replace(/[^A-H].*$/, '');
+const textHtml = opt && (opt.description != null ? opt.description : opt.text);
+return { letter: label || String.fromCharCode(65 + index), text: qsCleanOption(qsTextFromHtml(textHtml)) };
+}).filter((opt) => opt.letter);
+const stemText = xsAnswerBook.titleOf(descHtml);
+const title = /[\u4e00-\u9fa5A-Za-z0-9]/.test(stemText) ? stemText : '图片题';
+const solRaw = qsTextFromHtml((raw && raw.solution) != null ? raw.solution : '');
+if (!solRaw) return { error: '缺少正确答案' };
+let tokens = [];
+let texts = [];
+if (type === '单选题' || type === '多选题') {
+const labelMap = new Map(opts.map((opt) => [opt.letter, opt]));
+const compact = solRaw.replace(/[\s,，、;；|]+/g, '').toUpperCase();
+let letters = [];
+if (/^[A-H]+$/.test(compact) && compact.split('').every((ch) => labelMap.has(ch))) {
+letters = Array.from(new Set(compact.split('')));
+} else {
+solRaw.split(/[|,，、;；\n]+/).map((part) => qsCleanOption(qsTextFromHtml(part))).filter(Boolean).forEach((part) => {
+const hit = opts.find((opt) => xsAnswerBook.normStem(opt.text) === xsAnswerBook.normStem(part));
+if (hit && !letters.includes(hit.letter)) letters.push(hit.letter);
+});
+}
+letters.sort();
+if (type === '单选题') letters = letters.slice(0, 1);
+if (!letters.length) return { error: '正确答案与选项对不上' };
+tokens = letters;
+texts = letters.map((letter) => (labelMap.get(letter) || {}).text || '');
+} else if (type === '判断题') {
+let answerText = solRaw;
+if (/^[A-H]$/i.test(solRaw.trim())) {
+const hit = opts.find((opt) => opt.letter === solRaw.trim().toUpperCase());
+if (hit && hit.text) answerText = hit.text;
+}
+const want = xsAnswerBook.judgeText(answerText);
+if (want !== '正确' && want !== '错误') return { error: '缺少判断题正确答案' };
+tokens = [want];
+texts = [want];
+} else {
+const vals = solRaw.split(/\|\||\||\n/).map((item) => extText(item)).filter(Boolean);
+if (!vals.length) return { error: '缺少填空题正确答案' };
+tokens = vals.slice();
+texts = vals.slice();
+}
+const key = xsAnswerBook.entryKeyWithImages(title, type, images);
+const entry = {
+t: title, ty: type, k: key,
+o: opts.map((opt) => opt.text).filter(Boolean),
+a: tokens, x: texts,
+p: paperTitle || '',
+at: now
+};
+if (images.length) entry.i = images;
+return { entry };
+}
+
+function qsParseViewQuizDom() {
+const quizTitle = extText((document.querySelector('.quiz-title') || {}).textContent || '');
+const questions = Array.from(document.querySelectorAll('.question-detail-container')).map((container) => {
+const typeText = extText((container.querySelector('.question-detail-type-desc') || {}).textContent || '');
+const descEl = container.querySelector('.question-detail-description');
+const solutionEl = container.querySelector('.question-detail-choice-solution') ||
+container.querySelector('.question-detail-answer.question-detail-choice-solution');
+const options = Array.from(container.querySelectorAll('.question-detail-option')).map((optEl, index) => {
+const labelEl = optEl.querySelector('.option-label-preview, label');
+let label = labelEl ? extText(labelEl.textContent).toUpperCase().replace(/[^A-H].*$/, '') : '';
+if (!label) label = String.fromCharCode(65 + index);
+const desc = optEl.querySelector('.option-description-preview, .option-description');
+return { label, description: desc ? desc.innerHTML : '' };
+});
+return {
+typeText,
+description: descEl ? descEl.innerHTML : '',
+solution: solutionEl ? extText(solutionEl.textContent) : '',
+options
+};
+});
+return { quizTitle, questions };
+}
+
+/** 青书：作业查看页提取正确答案并保存到本机答案记录 */
+async function qsQuizViewLogic() {
+if (!qsOnSite()) return;
+const ctx = qsContext();
+if (!ctx.quizId) {
+extLog('青书：未识别到作业编号（quizId），请从课程作业列表进入查看页', 'warning');
+return;
+}
+const w = _unsafeWindow || window;
+if (w.__xsQsViewQuizHref === location.href) return;
+let rawQuestions = [];
+let paperTitle = '';
+let source = '';
+try {
+let detailUrl = '';
+try {
+const u = new URL(location.href);
+u.pathname = u.pathname.replace(/\/ViewQuiz\/?$/i, '/DetailData');
+detailUrl = u.href;
+} catch (e) { detailUrl = ''; }
+if (!detailUrl) throw new Error('当前地址不是作业查看页');
+const res = await extFetch(detailUrl, {
+method: 'GET',
+headers: { Accept: 'application/json, text/javascript, */*; q=0.01', 'X-Requested-With': 'XMLHttpRequest' }
+});
+if (res.status === 401 || res.status === 403) throw new Error('青书登录已失效，请重新登录');
+if (!extIsHttpOk(res.status)) throw new Error(`青书接口返回 HTTP ${res.status}`);
+const json = extParseJson(res.text, '青书作业详情');
+if (!qsResponseOk(json)) throw new Error(json.message || '读取青书作业详情失败');
+const data = json.data || {};
+const paper = data.paperDetail || {};
+if (!Array.isArray(paper.questions) || !paper.questions.length) throw new Error('详情里没有题目');
+rawQuestions = paper.questions.map((q) => ({
+typeText: String(q.typeDesc || q.typeAlias || ''),
+description: String(q.description || ''),
+solution: q.solution == null ? '' : String(q.solution),
+options: (Array.isArray(q.options) ? q.options : []).map((opt, index) => ({
+label: String(opt && opt.label != null ? opt.label : String.fromCharCode(65 + index)),
+description: String(opt && opt.description != null ? opt.description : '')
+}))
+}));
+paperTitle = extText([data.paperDetail && paper.title, data.title].filter(Boolean).join(' · ')).slice(0, 120);
+source = '详情接口';
+} catch (error) {
+extLog(`青书：读取查看页详情失败（${(error && error.message) || error}），改为从页面内容提取`, 'warning');
+const dom = qsParseViewQuizDom();
+rawQuestions = dom.questions;
+paperTitle = dom.quizTitle;
+source = '页面';
+}
+if (!rawQuestions.length) {
+extLog('青书：查看页没有找到题目，暂时无法提取答案', 'warning');
+return;
+}
+const now = Date.now();
+const entries = [];
+const failed = [];
+rawQuestions.forEach((raw, index) => {
+const built = qsReviewEntry(raw, paperTitle, now);
+if (built && built.entry) entries.push(built.entry);
+else failed.push({ num: index + 1, reason: (built && built.error) || '无法识别' });
+});
+if (!entries.length) {
+extLog(`青书：查看页的 ${rawQuestions.length} 道题没有提取到可保存的正确答案`, 'warning');
+return;
+}
+const saved = xsAnswerBook.saveEntries(entries);
+try { answerBookTick.value += 1; } catch (e) { /* ignore */ }
+w.__xsQsViewQuizHref = location.href;
+extLog(`青书：查看页已提取 ${entries.length} 道正确答案并保存到本机答案记录（来自${source}；新增 ${saved.added}，更新 ${saved.updated}，本机共 ${saved.total} 题）；以后做青书作业/考试会自动优先使用`, 'success');
+if (failed.length) {
+extLog(`青书：有 ${failed.length} 道题未保存（${failed.slice(0, 3).map((item) => `第${item.num}题${item.reason}`).join('；')}${failed.length > 3 ? ' 等' : ''}）`, 'warning');
+}
+}
+
 /* ------------------------------ 路由表 ------------------------------ */
 const qsRoutes = {
 match: [
@@ -26765,6 +27348,8 @@ match: [
 // 2026-12-07 用户 2601691091@qq.com 反馈「检测不到题目」：面板能打开但答题逻辑没挂上，
 // 因为路由只登记了作业页。考试页默认也是只填不交卷，交卷由用户自己点。
 { keyword: 'ExamPaper', tab: '1', logic: qsHomeworkLogic },
+// 作业查看/讲评页（Student/ViewQuiz?quizId=…）：只读提取正确答案到本机答案记录，不提交答案。
+{ keyword: 'ViewQuiz', tab: '1', logic: qsQuizViewLogic },
 // 老「挂课」逻辑只跑 CourseStudy 页（degree 的 CourseShow 视频页走通用视频助手 qs-degree），
 // 两套都按整域匹配时同页会同时生效：老逻辑 120 秒一个接口直报，新助手也在上报，互相污染进度
 { keyword: '/Student/Course/CourseStudy', tab: '0', logic: qsStudyLogic },
@@ -29785,8 +30370,425 @@ show: true,
 tab: "0"
 }
 };
+// ===== U 校园 5.0（ucontent.unipus.cn 新教材阅读器 / ipub.unipus.cn）=====
+// 只读接口捕获 + 文本/参考答案解析：不改页面请求、不伪造完成或提交，只记录页面自己发出的请求响应。
+const USCHOOL5 = (() => {
+const state = {
+hookInstalled: false,
+chapters: Object.create(null),
+contents: Object.create(null),
+finished: Object.create(null),
+submits: Object.create(null),
+nextRequestAt: 0,
+holdScroll: false
+};
+const host = () => {
+try { return String(location.hostname || "").toLowerCase(); } catch (_) { return ""; }
+};
+const isReaderHost = () => /(^|\.)ipub\.unipus\.cn$/i.test(host());
+const isReaderPage = () => isReaderHost() && /\/learner\/textbook\/book\//i.test(String(location.pathname || ""));
+const isShellHost = () => /(^|\.)ucontent\.unipus\.cn$/i.test(host());
+const isShellPage = () => {
+try { return isShellHost() && !!document.querySelector('iframe#ipublish-pc-book-easy-iframe, iframe.ipublish-pc-iframe-container'); } catch (_) { return false; }
+};
+const isPortalHost = () => /(^|\.)(ucloud|uai)\.unipus\.cn$/i.test(host());
+const isUnipusHost = () => /(^|\.)unipus\.cn$/i.test(host());
+const chapterIdFromPath = (path) => {
+const m = String(path || "").match(/\/chapter\/([^/?#]+)/i);
+return m ? m[1] : "";
+};
+const getChapterId = () => chapterIdFromPath(location.pathname);
+const parseJson = (v) => {
+if (v == null) return null;
+if (typeof v === "object") return v;
+if (typeof v !== "string") return null;
+const s = v.trim();
+if (!s) return null;
+const c = s[0];
+if (c !== "{" && c !== "[" && c !== '"') return null;
+try { return JSON.parse(s); } catch (_) { return null; }
+};
+const cleanText = (s) => String(s == null ? "" : s).replace(/\u00a0/g, " ").replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
+// Lexical 编辑器 JSON → 纯文本；【空N】标记填空位，音视频/图片等媒体节点不输出正文
+const lexicalToText = (node, depth) => {
+if (node == null) return "";
+if (typeof node === "string") return node;
+if (Array.isArray(node)) return node.map((n) => lexicalToText(n, depth)).join("");
+if (typeof node !== "object") return "";
+const d = depth || 0;
+if (d > 40) return "";
+const type = String(node.type || "");
+if (type === "text") return String(node.text || "");
+if (type === "linebreak") return "\n";
+if (type === "tab") return "\t";
+if (type === "insert-dig-empty") {
+const idx = node.index != null && String(node.index).trim() !== "" ? String(node.index).trim() : "";
+return idx ? `【空${idx}】` : "______";
+}
+if (/^(insert-audio|insert-video|insert-image|insert-file|insert-iframe|insert-attachment|insert-media)$/i.test(type)) return "";
+let inner = "";
+if (node.root && typeof node.root === "object") inner = lexicalToText(node.root, d + 1);
+if (!inner && Array.isArray(node.children)) inner = node.children.map((n) => lexicalToText(n, d + 1)).join("");
+if (/^(paragraph|base-paragraph|heading|listitem|quote|code|tablecell|tablerow)$/i.test(type)) {
+if (inner && !/\n$/.test(inner)) inner += "\n";
+}
+return inner;
+};
+const lexicalPlain = (v) => {
+if (v == null) return "";
+if (typeof v === "string") {
+const parsed = parseJson(v);
+if (parsed != null) {
+if (typeof parsed === "string") return cleanText(parsed);
+if (typeof parsed === "object") return cleanText(lexicalToText(parsed));
+}
+let raw = v;
+if (/<[a-z][\s\S]*>/i.test(raw)) {
+try {
+const div = document.createElement("div");
+div.innerHTML = raw;
+raw = div.textContent || "";
+} catch (_) {}
+}
+return cleanText(raw);
+}
+if (typeof v === "object") return cleanText(lexicalToText(v));
+return cleanText(String(v));
+};
+const walkLexical = (v, fn) => {
+const root = typeof v === "string" ? parseJson(v) : v;
+const visit = (n) => {
+if (!n || typeof n !== "object") return;
+if (Array.isArray(n)) { n.forEach(visit); return; }
+fn(n);
+if (n.root && typeof n.root === "object") visit(n.root);
+if (Array.isArray(n.children)) n.children.forEach(visit);
+};
+visit(root);
+};
+const extractBlankNodes = (v) => {
+const out = [];
+walkLexical(v, (n) => {
+if (n.type === "insert-dig-empty") out.push({ id: String(n.id || ""), index: String(n.index == null ? "" : n.index).trim(), value: n.value == null ? "" : String(n.value) });
+});
+return out;
+};
+const isPlaceholderBlank = (value) => {
+const s = String(value == null ? "" : value).trim();
+if (!s) return true;
+if (/^[\s(（]*\d+\s*[)）.、:：]\s*[_＿—-]*\s*$/.test(s)) return true;
+if (/^[_＿—-]{2,}$/.test(s)) return true;
+if (/^[\[【(（]?\s*(?:blank|空|答案)\s*\d*\s*[\]】)）]?$/i.test(s)) return true;
+return false;
+};
+const subtreeHasQuestionBlock = (node) => {
+if (!node || typeof node !== "object") return false;
+if (Array.isArray(node)) return node.some(subtreeHasQuestionBlock);
+if (node.type === "question-block") return true;
+if (node.root && typeof node.root === "object" && subtreeHasQuestionBlock(node.root)) return true;
+return Array.isArray(node.children) && node.children.some(subtreeHasQuestionBlock);
+};
+const contentIndexCache = new WeakMap();
+const emptyContentIndex = { root: null, stateByGroup: {}, contextByGroup: {} };
+const buildContentIndex = (raw) => {
+let parsed = typeof raw === "string" ? parseJson(raw) : raw;
+if (parsed && typeof parsed === "object" && parsed.root && typeof parsed.root === "object") parsed = parsed.root;
+if (!parsed || typeof parsed !== "object") return emptyContentIndex;
+if (contentIndexCache.has(parsed)) return contentIndexCache.get(parsed);
+const stateByGroup = Object.create(null);
+const contextByGroup = Object.create(null);
+let buffer = "";
+const addText = (t) => {
+const s = cleanText(t);
+if (s) buffer = (buffer + "\n" + s).slice(-7000);
+};
+const handleBlock = (node) => {
+let gid = String(node.questionGroup || "");
+if (!gid) {
+const qd = parseJson(node.questionData);
+if (typeof qd === "string") gid = qd;
+else if (qd && typeof qd === "object") gid = String(qd.questionGroup || qd.groupId || "");
+}
+if (!gid) return;
+contextByGroup[gid] = buffer.slice(-3500);
+const st = parseJson(node.questionState);
+if (st && typeof st === "object") stateByGroup[gid] = st;
+};
+const walk = (node) => {
+if (!node || typeof node !== "object") return;
+if (Array.isArray(node)) { node.forEach(walk); return; }
+if (node.type === "question-block") { handleBlock(node); return; }
+if (/^(insert-audio|insert-video|insert-image|insert-file)$/i.test(String(node.type || ""))) return;
+if (node.root && typeof node.root === "object") { walk(node.root); return; }
+if (Array.isArray(node.children)) {
+for (const child of node.children) {
+if (child && typeof child === "object" && subtreeHasQuestionBlock(child)) {
+walk(child);
+} else {
+const t = lexicalToText(child);
+if (t) addText(t);
+}
+}
+}
+};
+walk(parsed);
+const idx = { root: parsed, stateByGroup, contextByGroup };
+contentIndexCache.set(parsed, idx);
+return idx;
+};
+const getChapter = (chapterId) => state.chapters[chapterId || ""] || null;
+const getChapterEntries = () => Object.keys(state.chapters);
+const getContentIndex = (chapterId) => {
+const raw = state.contents[chapterId || ""];
+return raw ? buildContentIndex(raw) : emptyContentIndex;
+};
+const getStateForGroup = (chapterId, groupId) => {
+try { return getContentIndex(chapterId).stateByGroup[groupId] || null; } catch (_) { return null; }
+};
+const getContextForGroup = (chapterId, groupId) => {
+try { return String(getContentIndex(chapterId).contextByGroup[groupId] || ""); } catch (_) { return ""; }
+};
+const GROUP_TYPE_LABELS = {
+single_choice_group: "单选题",
+multi_choice_group: "多选题",
+true_false_group: "判断题",
+fill_blanks_group: "填空题",
+fill_blanks_dropdown_group: "选词填空",
+text_match_group: "匹配题",
+sequence_group: "排序题"
+};
+const isObjectiveType = (groupType) => Object.prototype.hasOwnProperty.call(GROUP_TYPE_LABELS, String(groupType || ""));
+const typeLabel = (groupType) => GROUP_TYPE_LABELS[String(groupType || "")] || String(groupType || "题目");
+const optionsForChild = (child, item) => {
+const src = child && Array.isArray(child.options) && child.options.length ? child.options : (item && Array.isArray(item.options) ? item.options : []);
+return src.map((o, i) => {
+const val = o && o.optionValue;
+let text = lexicalPlain(val);
+if (!text) text = String(o && o.label != null ? o.label : "");
+if (/^(T|F)$/i.test(String(o && o.label || "")) && /^(T|F)$/i.test(text)) {
+text = String(o.label).toUpperCase() === "T" ? "正确 (T)" : "错误 (F)";
+}
+return {
+label: String(o && o.label != null ? o.label : String.fromCharCode(65 + i)),
+optionId: String(o && o.optionId != null ? o.optionId : (o && o.label != null ? o.label : String.fromCharCode(65 + i))),
+text
+};
+});
+};
+const matchChapterFromContentUrl = (url) => {
+const raw = String(url || "");
+const ids = getChapterEntries();
+for (const id of ids) {
+if (id && raw.indexOf("/" + id + "/") !== -1) return id;
+}
+const m = raw.match(/\/([0-9a-f]{8}-[0-9a-f-]{27,})\/[^/]+\/studentContent\.json/i);
+return m ? m[1] : "";
+};
+const safePath = (url) => {
+try { return new URL(String(url || ""), location.href).pathname || ""; } catch (_) { return String(url || "").split("?")[0]; }
+};
+const storeChapter = (data) => {
+if (!data || typeof data !== "object" || !data.id) return;
+const id = String(data.id);
+const prev = state.chapters[id] || {};
+const merged = Object.assign({}, prev.chapter || {}, data);
+const entry = {
+chapter: merged,
+questionList: Array.isArray(data.questionList) ? data.questionList : (prev.questionList || []),
+loadedAt: Date.now()
+};
+state.chapters[id] = entry;
+};
+const handleApiResponse = (url, reqBody, respText, status) => {
+const path = safePath(url);
+const full = String(url || "");
+const resp = parseJson(respText) || (() => { try { return JSON.parse(String(respText || "")); } catch (_) { return null; } })();
+if (/\/studentContent\.json$/i.test(path) || /studentContent\.json/i.test(full)) {
+if (resp && typeof resp === "object" && resp.root) {
+const cid = matchChapterFromContentUrl(full) || matchChapterFromContentUrl(path);
+if (cid) state.contents[cid] = resp;
+}
+return;
+}
+if (/getChapterInfo/i.test(path) || /getChapterInfo/i.test(full)) {
+let body = parseJson(reqBody);
+if (resp && resp.code === 200 && resp.data && resp.data.id) {
+storeChapter(resp.data);
+if (body && body.chapterId && String(resp.data.id) !== String(body.chapterId)) {
+// 同一个响应里 data.id 为准，这里不额外处理
+}
+}
+return;
+}
+if (/\/api\/reader\/action\/finishNode/i.test(path)) {
+const body = parseJson(reqBody);
+if (body && body.nodeId) {
+const ok = resp && resp.code === 200;
+state.finished[String(body.nodeId)] = { at: Date.now(), ok, data: resp ? resp.data : null, status: status || 0 };
+}
+return;
+}
+if (/\/api\/reader\/answer\/submitScore/i.test(path)) {
+const body = parseJson(reqBody);
+if (body && body.groupId) {
+const data = resp && resp.code === 200 ? resp.data : null;
+state.submits[String(body.groupId)] = {
+at: Date.now(),
+ok: !!(resp && resp.code === 200),
+score: data && data.score != null ? data.score : null,
+status: status || 0,
+data
+};
+}
+return;
+}
+};
+const readXhrText = (xhr) => {
+try {
+if (xhr.responseType === "json") return xhr.response ? JSON.stringify(xhr.response) : "";
+if (!xhr.responseType || xhr.responseType === "text") return xhr.responseText || "";
+if (xhr.responseType === "arraybuffer" && xhr.response) {
+try { return new TextDecoder("utf-8").decode(new Uint8Array(xhr.response)); } catch (_) { return ""; }
+}
+return "";
+} catch (_) { return ""; }
+};
+const requestBodyToText = (body) => {
+if (body == null) return "";
+if (typeof body === "string") return body;
+try {
+if (typeof URLSearchParams !== "undefined" && body instanceof URLSearchParams) return body.toString();
+if (typeof FormData !== "undefined" && body instanceof FormData) return "";
+if (typeof Blob !== "undefined" && body instanceof Blob) return "";
+if (typeof ArrayBuffer !== "undefined" && (body instanceof ArrayBuffer || ArrayBuffer.isView(body))) {
+try { return new TextDecoder("utf-8").decode(body instanceof ArrayBuffer ? new Uint8Array(body) : new Uint8Array(body.buffer, body.byteOffset, body.byteLength)); } catch (_) { return ""; }
+}
+} catch (_) {}
+return "";
+};
+const installHook = () => {
+if (state.hookInstalled) return;
+let pw = null;
+try { pw = (typeof _unsafeWindow !== "undefined" && _unsafeWindow) || window; } catch (_) { pw = window; }
+if (!pw) return;
+state.hookInstalled = true;
+try {
+const XHR = pw.XMLHttpRequest;
+if (XHR && XHR.prototype && !XHR.prototype.__xsU5Hooked) {
+const origOpen = XHR.prototype.open;
+const origSend = XHR.prototype.send;
+XHR.prototype.open = function (method, url) {
+try {
+this.__xsU5Method = String(method || "GET");
+this.__xsU5Url = String(url || "");
+} catch (_) {}
+return origOpen.apply(this, arguments);
+};
+XHR.prototype.send = function (body) {
+try {
+this.__xsU5Body = body;
+this.addEventListener("load", () => {
+try {
+const u = this.responseURL || this.__xsU5Url || "";
+if (u) handleApiResponse(u, this.__xsU5Body, readXhrText(this), this.status);
+} catch (_) {}
+});
+} catch (_) {}
+return origSend.apply(this, arguments);
+};
+try { XHR.prototype.__xsU5Hooked = true; } catch (_) {}
+}
+} catch (_) {}
+try {
+const origFetch = pw.fetch;
+if (typeof origFetch === "function" && !origFetch.__xsU5Hooked) {
+const wrappedFetch = function (input, init) {
+let reqUrl = "";
+let method = "GET";
+try {
+if (typeof input === "string") reqUrl = input;
+else if (input && typeof input.url === "string") reqUrl = input.url;
+if (init && init.method) method = String(init.method);
+} catch (_) {}
+let bodyPromise = Promise.resolve("");
+try {
+if (init && init.body != null) {
+const txt = requestBodyToText(init.body);
+if (txt) bodyPromise = Promise.resolve(txt);
+} else if (input && typeof input === "object" && typeof input.clone === "function") {
+bodyPromise = input.clone().text().catch(() => "");
+}
+} catch (_) {}
+const p = origFetch.apply(pw, arguments);
+try {
+p.then((res) => {
+try {
+const u = (res && res.url) || reqUrl;
+if (!u) return;
+const path = safePath(u);
+if (!(/\/api\/reader\//i.test(path) || /studentContent\.json/i.test(u) || /getChapterInfo/i.test(u))) return;
+const status = res && res.status;
+const textPromise = res && typeof res.clone === "function" ? res.clone().text() : res.text();
+Promise.all([bodyPromise.catch(() => ""), textPromise.catch(() => "")]).then(([reqText, respText]) => {
+try { handleApiResponse(u, reqText, respText, status); } catch (_) {}
+}).catch(() => {});
+} catch (_) {}
+}).catch(() => {});
+} catch (_) {}
+return p;
+};
+wrappedFetch.__xsU5Hooked = true;
+try { pw.fetch = wrappedFetch; } catch (_) {}
+}
+} catch (_) {}
+};
+// 给面板/诊断用的只读摘要（不含鉴权与签名地址）
+const summary = () => {
+const chapterId = getChapterId();
+const entry = getChapter(chapterId);
+const content = getContentIndex(chapterId);
+return {
+chapterId,
+chapters: getChapterEntries(),
+questionGroups: entry && entry.questionList ? entry.questionList.length : 0,
+contentGroups: Object.keys(content.stateByGroup || {}).length,
+contextGroups: Object.keys(content.contextByGroup || {}).length,
+finished: Object.keys(state.finished).length,
+submits: Object.keys(state.submits).reduce((map, k) => { map[k] = { ok: state.submits[k].ok, score: state.submits[k].score }; return map; }, {}),
+hookInstalled: state.hookInstalled
+};
+};
+return {
+state,
+host,
+isReaderHost,
+isReaderPage,
+isShellHost,
+isShellPage,
+isPortalHost,
+isUnipusHost,
+getChapterId,
+parseJson,
+cleanText,
+lexicalToText,
+lexicalPlain,
+extractBlankNodes,
+isPlaceholderBlank,
+buildContentIndex,
+getChapter,
+getContentIndex,
+getStateForGroup,
+getContextForGroup,
+isObjectiveType,
+typeLabel,
+optionsForChild,
+installHook,
+summary,
+GROUP_TYPE_LABELS
+};
+})();
 // ===== 通用视频助手：新增平台共用的自动播放 / 自动翻页 =====
-// 只在雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园、学堂在线、
+// 只在雨课堂、云班课、智慧职教、国家开放大学、中国大学MOOC、U校园（含 U校园 5.0 新教材，ucloud.unipus.cn / uai.unipus.cn / ucontent.unipus.cn / ipub.unipus.cn）、学堂在线、
 // 绎通云、山东专技、西财在线 这些平台上生效；超星 / 智慧树 / 青书 / 出头 不经过这里
 const XS_WATCH_STORAGE_KEY = "xsWatch:prefs";
 const xsWatchDefaults = () => ({ speed: 1.5, autoNext: true, autoScroll: true, autoRun: false, segments: 0 });
@@ -30142,6 +31144,60 @@ play: ["video"],
 next: [],
 doc: false,
 verified: true
+},
+{
+// 小象学习平台（www.xiaoxiangedu.com）：Nuxt + Vue3 + Naive UI + ArtPlayer，
+// 课程页 /course/<id> 章节树是虚拟列表；平台限制 1 倍速、按实际播放完成。
+// 视频由 xiaoxiangTick 按接口目录/状态自动展开点击章节、静音 1 倍速播放、播完确认后切下一节；
+// 课后练习 /exam/answer 由答题助手整卷填写，默认只填不交卷。
+id: "xiaoxiang",
+name: "小象学习平台",
+test: (host) => /(^|\.)xiaoxiangedu\.com$/i.test(host),
+play: ["video"],
+next: [],
+doc: false,
+verified: true
+},
+{
+// 上海大学继续教育学院（www.learnin.com.cn）：Vue2 单页 + Element UI + Polyv 播放器，
+// 课程内容页 #/user/student/course/<课程id>/learn/<内容id>；平台自己调 loadCourseOutlineData
+// 拉目录并上报学习记录，脚本在顶层钩住接口响应，按真实播放推进，最高 2 倍速，
+// 图文等平台自动记完成；播完等平台确认后切下一个未完成内容。
+// 学校门户 www.icce.shu.edu.cn 的「网上学习」通过 SSO 进入该平台，门户页只做入口引导，
+// 学习和答题都在 learnin.com.cn 里由同一套 learnin 逻辑处理。
+id: "learnin",
+name: "上海大学继续教育学院",
+test: (host) => /(^|\.)(?:learnin\.com\.cn|icce\.shu\.edu\.cn)$/i.test(host),
+play: ["video", ".pv-cover span"],
+next: [],
+doc: false,
+verified: false
+},
+{
+// 智慧航安（安检工作人员培训考核系统，www.smartirsecurity.com）：ASP.NET MVC 服务端渲染，
+// 学习页是知识图文/识图逐页翻页，平台在每页加载时上报学习记录；练习/考试一屏一题，
+// 由 smartirTick 自动走学习计划并逐页学习，由 xsQuiz 的 smartir 适配器作答。
+id: "smartir",
+name: "智慧航安",
+test: (host) => /(^|\.)smartirsecurity\.com$/i.test(host),
+play: ["video"],
+next: [],
+doc: false,
+verified: false
+},
+{
+// 杭州电子科技大学继续教育学院（cjyw.hdu.edu.cn / lmshzdz.sccchina.net）：
+// 门户是 Backbone 单页，课程学习页在 lmshzdz（弘成 venus）：
+// 视频活动页由 hduTick 自动播放、播完调用平台自己 autoplay() 切下一节（固定 1 倍速）；
+// 课件学习页内嵌 fjshare → rspcourse 旧模板，由子帧复用的 ludongTick 播放/切资源；
+// 作业/考试跳到 examtx.chinaedu.net/oxer，由 hongcheng OTS 答题模块处理。
+id: "hdu",
+name: "杭州电子科技大学继续教育学院",
+test: (host) => /^lmshzdz\.sccchina\.net$/i.test(host),
+play: ["video", ".vjs-play-control", ".vjs-big-play-button"],
+next: [],
+doc: false,
+verified: false
 }
 ];
 const xsWatchProfileFor = (hostname) => XS_WATCH_PROFILES.find((profile) => profile.test(hostname || location.hostname)) || null;
@@ -30159,12 +31215,16 @@ autoNext,
 autoScroll: autoNext,
 enabled: basic.watchAssist ? !!basic.watchAssist.value : true,
 skipDone: basic.skipWatchDone ? !!basic.skipWatchDone.value : true,
-markDoc: basic.xtzxMarkDoc ? !!basic.xtzxMarkDoc.value : true
+markDoc: basic.xtzxMarkDoc ? !!basic.xtzxMarkDoc.value : true,
+mutePlayback: basic.mutePlayback ? basic.mutePlayback.value !== false : true
 };
 } catch (e) {
 return fallback;
 }
 };
+// 小象学习平台：视频助手模块和答题模块各自独立作用域，共用接口捕获与状态
+const XX_SHARED = { net: null, hook: null, isExam: null, text: null, shown: null, warn: null, normTitle: null };
+const LN_SHARED = { net: null, hook: null };
 const xsWatch = (() => {
 const prefs = vue.reactive(xsWatchReadPrefs());
 const state = vue.reactive({
@@ -30190,6 +31250,7 @@ let pausedTicks = 0;
 let disabledNoted = false;
 let lastPlayLoggedId = "";
 let childBridgeActive = false;
+let childBridgeLastAt = 0;
 const relayToChildFrames = (msg) => {
 const payload = Object.assign({ __xsWatchBridge: true }, msg);
 try { window.postMessage(payload, "*"); } catch (e) {}
@@ -30203,13 +31264,13 @@ const attachChildBridge = () => {
 if (childBridgeActive) return true;
 let host = "";
 try { host = String(location.hostname || ""); } catch (e) {}
-if (!/(^|\.)ludong\.tv$/i.test(host) && !/(^|\.)ludongcjcdn\.sccchina\.net$/i.test(host) &&
-!/(^|\.)jsgccj\.sccchina\.net$/i.test(host)) return false;
+if (!/(^|\.)ludong\.tv$/i.test(host) && !/(^|\.)sccchina\.net$/i.test(host) && !/(^|\.)jxjystudent\.tsu\.edu\.cn$/i.test(host)) return false;
 childBridgeActive = true;
 try {
 window.addEventListener("message", (ev) => {
 const data = ev && ev.data;
 if (!data || data.__xsWatchBridge !== true) return;
+childBridgeLastAt = Date.now();
 if (data.kind === "log" && data.text) {
 log(String(data.text));
 } else if (data.kind === "state") {
@@ -32189,6 +33250,10 @@ state.running = true;
 state.status = "运行中";
 prefs.autoRun = true;
 xsWatchWritePrefs(prefs);
+try { if (USCHOOL5.isShellPage()) relayToChildFrames({ cmd: "start" }); } catch (_) {}
+try {
+if (active.id === "hdu" && /^\/venus\/study\/activity\/webpage\/studyCourseware\.do$/i.test(location.pathname)) relayToChildFrames({ cmd: "start" });
+} catch (_) {}
 if (originalHasFocus === null) {
 originalHasFocus = document.hasFocus;
 try {
@@ -32198,15 +33263,19 @@ document.hasFocus = () => true;
 }
 let startName = active.name;
 try {
-if (active.id === "wust" && window.top !== window && /jsgccj\.sccchina\.net/i.test(String(document.referrer || ""))) startName = "江苏工程继教";
+if (active.id === "wust" && window.top !== window && /(^|\.)sccchina\.net/i.test(String(document.referrer || ""))) startName = /jsgccj\./i.test(String(document.referrer || "")) ? "江苏工程继教" : "学起Plus";
+if (active.id === "rspcourse") startName = ludongStackTag();
+if (active.id === "hdu") startName = "杭电继教";
 if (active.id === "xqplus") {
 let xqOrigin = "";
 try { xqOrigin = String((location.ancestorOrigins && location.ancestorOrigins[0]) || ""); } catch (e) {}
 const xqBoth = xqOrigin + " " + String(document.referrer || "");
-startName = /ludong\.tv/i.test(xqBoth) ? "鲁东" : "学起Plus";
+startName = /ludong\.tv/i.test(xqBoth) ? "鲁东" : (/tsu\.edu\.cn/i.test(xqBoth) ? "泰山学院继教" : "学起Plus");
 }
 } catch (e) {}
-log(`${startName}：视频助手已启动，倍速 ${settings.speed}x`);
+const hduFixedOne = active.id === "hdu" && /^\/venus\/study\/activity\/video\/study\.do$/i.test(location.pathname);
+const startRate = active.id === "xiaoxiang" || hduFixedOne ? 1 : settings.speed;
+log(`${startName}：视频助手已启动，倍速 ${startRate}x`);
 timer = setInterval(() => {
 void tick(active);
 }, 1e3);
@@ -32222,7 +33291,21 @@ tickGeneration++;
 tickBusy = false;
 state.running = false;
 state.status = reason || "已暂停";
+try { if (USCHOOL5.isShellPage()) relayToChildFrames({ cmd: "stop" }); } catch (_) {}
 if (childBridgeActive) relayToChildFrames({ cmd: "stop" });
+if (USCHOOL5.isReaderPage() && window.top && window.top !== window) {
+try {
+window.top.postMessage({
+__xsWatchBridge: true,
+kind: "state",
+page: state.page,
+media: state.media,
+progress: state.progress,
+status: state.status,
+running: false
+}, "*");
+} catch (_) {}
+}
 prefs.autoRun = false;
 xsWatchWritePrefs(prefs);
 if (originalHasFocus !== null) {
@@ -32282,6 +33365,8 @@ return false;
 // 用来核对「右上角箭头」的真实 DOM（客户反馈 2026-12-02，视频页此前没有样本）
 const reportWatchStructure = (profile) => {
 if (profile.id !== "ykt") return;
+// 直播回放报告页（student-lesson-report）不是按节学习的视频页，没有「下一节」箭头，不回传
+try { if (/\/student-lesson-report\//.test(location.pathname)) return; } catch (_) {}
 // 每个视频页都是一次整页加载，window 级去重管不住：换一集视频又报一条
 // （2026-12-05~06 一位用户一天 24 条，结构其实完全一样）。
 // 同一浏览器一天留一条样本就够了。
@@ -32317,8 +33402,19 @@ html: String(el.outerHTML || "").replace(/\s+/g, " ").slice(0, 200)
 // 「下一节」不一定在视频右上角：6.3.x 样本里右上角只抓到「完成度」标签，
 // 真正可点的切换控件可能在播放器下方/侧边。把页面上所有可见的
 // next/arrow/prev 类控件连同相对视频的位置一起回传，才能照着适配。
-const altControls = queryAll("button, a, [role=button], [class*=next], [class*=arrow], [class*=prev], svg use")
-.filter((el) => isVisible(el))
+const altEls = queryAll("button, a, [role=button], [class*=next], [class*=arrow], [class*=prev], svg use")
+.filter((el) => isVisible(el));
+// 只回传有「下一节/上一节」语义的控件；普通按钮、状态文字和面板自己的按钮不算
+const navLike = altEls.filter((el) => {
+const cls = String(el.getAttribute("class") || "");
+const label = String(el.getAttribute("aria-label") || el.getAttribute("title") || "");
+const html = String(el.outerHTML || "");
+return /next|arrow|prev|jiantou|forward|back|上一|下一/i.test(cls + " " + label + " " + html);
+});
+if (!navLike.length) return;
+// 箭头全部禁用（已经是最前/最后一节，或还在加载）没有可适配的新信息，不回传
+if (navLike.every((el) => isDisabledNext(el))) return;
+const altControls = altEls
 .slice(0, 12)
 .map((el) => {
 const r = el.getBoundingClientRect();
@@ -32868,7 +33964,7 @@ if (kind === "juming") return medJumingTick(profile, settings);
 if (kind === "henanyixue") return medHenanTick(profile, settings);
 };
 // ===== U 校园课件（ucontent.unipus.cn）：视频自动播放 + 按右侧目录切节 =====
-const isUschoolContentWatch = (profile) => !!profile && profile.id === "uschool" && /\/courseware\//.test(String(location.hash || ""));
+const isUschoolContentWatch = (profile) => !!profile && profile.id === "uschool" && /\/courseware\//.test(String(location.hash || "")) && !USCHOOL5.isShellPage();
 const uschoolIsVisible = (el) => {
 try {
 const rect = el.getBoundingClientRect();
@@ -32881,11 +33977,29 @@ const uschoolCurrentMenu = () => document.querySelector(".pc-slider-menu-micro.p
 const uschoolManualTaskPresent = (root) => {
 try {
 const scope = root || document;
-return !!scope.querySelector(".abs-discussion, .discussion-view, .question-multi-file-upload, .question-video-dub-pc, .question-u-listen-speak-singlechoice-pc, .question-word-dictation, .question-state-record-pc, .question-role-play");
+// 只认页面上真正可见的手动任务节点：新版探索版 SPA 会把其它页签/未激活任务的组件也挂在 DOM 里并隐藏，
+// 只看 querySelector 会把正常可自动完成的 Vocabulary / Banked cloze 等页面误判成手动任务直接跳过。
+return Array.from(scope.querySelectorAll(".abs-discussion, .discussion-view, .question-multi-file-upload, .question-video-dub-pc, .question-u-listen-speak-singlechoice-pc, .question-word-dictation, .question-state-record-pc, .question-role-play, .p-oral-personal-state, .oral-paragraph-container, .oral-dialogue-container, .ucomp-recorder, .record-sentence-container")).some((el) => {
+try {
+// 词汇卡片页自带的跟读录音按钮（.ucomp-recorder）只是选做练习，浏览完卡片平台就会记完成；
+// 不能因为它把手动任务误判成必须人工完成而整页跳过，否则词汇任务点一直不完成。
+if (el.closest && el.closest(".question-vocabulary")) return false;
+const doc = el.ownerDocument || document;
+const win = doc.defaultView;
+const style = win && win.getComputedStyle ? win.getComputedStyle(el) : null;
+if (style && (style.display === "none" || style.visibility === "hidden" || Number(style.opacity) === 0)) return false;
+const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
+if (rect && rect.width <= 0 && rect.height <= 0) return false;
+return true;
+} catch (_) { return true; }
+});
 } catch (_) { return false; }
 };
 const uschoolMenuLabel = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim().slice(0, 24);
 const uschoolContent = { lastClickAt: 0, lastLogAt: 0 };
+// 点下「提 交」到平台返回结果期间，内容监控不要抢着把过渡中的页面当成说明页翻走，
+// 否则提交请求还没落地就被切到下一节，还会和答题模块的「答题已提交」重复推进两次。
+const uschoolSubmitGuard = { at: 0, href: "" };
 const uschoolNextMenu = (current, skipDone) => {
 const items = uschoolMenuItems();
 const idx = items.indexOf(current);
@@ -32931,6 +34045,31 @@ log(`U 校园：${reason}，打开「${label}」`);
 state.status = "已切换到下一节";
 return true;
 };
+// U 校园 AI 版：当前教程所有课件都完成后，返回新版课程列表继续下一个未完成教程
+const uschoolAiLeaveState = { url: "", at: 0 };
+const uschoolAiReturnToCourseListWhenDone = (settings) => {
+try {
+if (!settings || !settings.autoNext) return false;
+const back = document.querySelector(".pc-break-crumb-back-icon, a[href*='/app/cmgt/resource-detail/']");
+const href = back ? String(back.getAttribute("href") || back.href || "") : "";
+if (!/^https?:\/\/(?:uai|ucloud)\.unipus\.cn\/app\/cmgt\/resource-detail\//i.test(href)) return false;
+const items = uschoolMenuItems();
+if (!items.length || !items.every(uschoolMenuDone)) return false;
+const target = "https://uai.unipus.cn/app/cmgt/course-management";
+const now = Date.now();
+if (uschoolAiLeaveState.url === location.href && now - uschoolAiLeaveState.at < 10000) return true;
+uschoolAiLeaveState.url = location.href;
+uschoolAiLeaveState.at = now;
+log("U校园AI版：本教程任务已全部完成，返回课程列表继续下一个教程");
+state.status = "本教程已完成，正在查看下一个教程";
+setTimeout(() => {
+try {
+if (location.origin + location.pathname + location.search !== target) location.href = target;
+} catch (_) {}
+}, 1800);
+return true;
+} catch (_) { return false; }
+};
 // 已完成的任务：直接跳到目录里下一个未完成的节点，不在已完成节点里继续翻小题
 const uschoolOpenNextMenu = (settings, reason, force) => {
 if (!settings.autoNext) {
@@ -32941,6 +34080,7 @@ if (!force && Date.now() - uschoolContent.lastClickAt < 6000) return false;
 const cur = uschoolCurrentMenu();
 const next = uschoolNextMenu(cur, settings.skipDone !== false);
 if (!next) {
+if (uschoolAiReturnToCourseListWhenDone(settings)) return false;
 state.status = "本课程任务已全部完成";
 if (Date.now() - uschoolContent.lastLogAt > 60000) {
 uschoolContent.lastLogAt = Date.now();
@@ -32968,6 +34108,7 @@ if (nextTab) return uschoolClickStep(reason, nextTab, uschoolUsableLabel(nextTab
 const cur = curMenu || uschoolCurrentMenu();
 const next = uschoolNextMenu(cur, settings.skipDone !== false);
 if (!next) {
+if (uschoolAiReturnToCourseListWhenDone(settings)) return false;
 state.status = "本课程任务已全部完成";
 if (Date.now() - uschoolContent.lastLogAt > 60000) {
 uschoolContent.lastLogAt = Date.now();
@@ -32999,6 +34140,118 @@ if (playing) return playing;
 return pool.slice().sort((a, b) => (Number(b.duration) || 0) - (Number(a.duration) || 0))[0] || pool[0];
 } catch (_) { return null; }
 };
+const uschoolReadState = { key: "", vocabAutoAt: 0, vocabLastIndex: -1, vocabMoveAt: 0, vocabRetryAt: 0, vocabWarned: false, endedAt: 0, advanced: false, sawQuiz: false, audioLogged: false, playWarned: false, needGesture: false };
+// 页面里的音频组件每次更新都会把 audio.muted 重置回自己的状态，
+// 这里给当前音频元素加一层静音开关拦截：设置里开着「静音播放」时，平台改回 false 也保持静音
+const uschoolAudioMute = { pin: false };
+const uschoolPinnedAudios = new WeakSet();
+const uschoolPinAudioMuted = (audio, pin) => {
+if (!audio) return;
+try {
+if (!uschoolPinnedAudios.has(audio)) {
+const base = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, "muted");
+if (base && base.get && base.set) {
+Object.defineProperty(audio, "muted", {
+configurable: true,
+get() { try { return base.get.call(audio); } catch (_) { return false; } },
+set(v) { try { base.set.call(audio, uschoolAudioMute.pin ? true : !!v); } catch (_) {} }
+});
+uschoolPinnedAudios.add(audio);
+}
+}
+} catch (_) {}
+uschoolAudioMute.pin = !!pin;
+try {
+const base = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, "muted");
+if (base && base.set) base.set.call(audio, !!pin);
+} catch (_) {}
+};
+// 浏览器不允许 <audio> 在用户没点过页面前自动播放（连静音也不行，<video> 才允许）。
+// 被拦截时在页面顶部提示点击，并等用户第一次点击/按键后立刻接着播
+const uschoolAudioHintId = "xs-uschool-audio-hint";
+const uschoolShowAudioHint = () => {
+if (document.getElementById(uschoolAudioHintId)) return;
+try {
+const tip = document.createElement("button");
+tip.id = uschoolAudioHintId;
+tip.type = "button";
+tip.textContent = document.querySelector(".question-vocabulary") ? "点击这里继续播放词汇" : "点击这里开始播放听力";
+tip.style.cssText = "position:fixed;left:50%;top:18px;transform:translateX(-50%);z-index:2147483646;background:#1f2937;color:#fff;font:500 14px/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;padding:12px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.16);box-shadow:0 8px 24px rgba(0,0,0,.24);cursor:pointer;user-select:none;";
+tip.addEventListener("click", (e) => {
+e.preventDefault();
+e.stopPropagation();
+uschoolAudioGestureRetry();
+});
+(document.body || document.documentElement).appendChild(tip);
+} catch (_) {}
+};
+const uschoolHideAudioHint = () => {
+try {
+const tip = document.getElementById(uschoolAudioHintId);
+if (tip && tip.parentNode) tip.parentNode.removeChild(tip);
+} catch (_) {}
+};
+let uschoolGestureBound = false;
+const uschoolAudioGestureRetry = () => {
+if (!uschoolReadState.needGesture) return;
+try {
+const a = uschoolPickAudio();
+if (!a) return;
+if (!a.paused) { uschoolReadState.needGesture = false; uschoolHideAudioHint(); return; }
+const st = readWatchSettings();
+uschoolPinAudioMuted(a, st.mutePlayback !== false);
+const p = a.play();
+if (p && p.then) p.then(() => { uschoolReadState.needGesture = false; uschoolHideAudioHint(); }).catch(() => {});
+else { uschoolReadState.needGesture = false; uschoolHideAudioHint(); }
+} catch (_) {}
+};
+let uschoolMediaMuteBound = false;
+const uschoolBindMediaMute = () => {
+if (uschoolMediaMuteBound) return;
+uschoolMediaMuteBound = true;
+try {
+document.addEventListener("play", (ev) => {
+const el = ev && ev.target;
+if (!el || !el.tagName || !/^(AUDIO|VIDEO)$/.test(el.tagName)) return;
+try { if (readWatchSettings().mutePlayback === false) return; } catch (_) {}
+uschoolPinAudioMuted(el, true);
+}, true);
+} catch (_) {}
+};
+const uschoolBindAudioGesture = () => {
+if (uschoolGestureBound) return;
+uschoolGestureBound = true;
+["pointerdown", "keydown", "touchstart"].forEach((ev) => {
+try { window.addEventListener(ev, uschoolAudioGestureRetry, true); } catch (_) {}
+});
+};
+// 页面里有没有真正要作答的题目（阅读精读的富文本也包在 .question-abs-question 里，
+// 不能拿它当「有题目」；否则音频播完会一直停在「等待答题」，词汇卡片也不会自动翻）
+const uschoolHasQuizContent = () => {
+try {
+return !!document.querySelector(".question-common-abs-reply, .question-material-banked-cloze-scoop, .question-sequence, .question-common-abs-choice, .question-common-abs-scoop, .question-common-abs-textmatch, .layout-reply-container");
+} catch (_) { return false; }
+};
+// 内容监控闭包里判断本页是否题目页，不能引用后面答题闭包的 isUschoolQuizPage
+const uschoolReadQuizPresent = () => {
+try {
+if (uschoolHasQuizContent()) return true;
+return !!document.querySelector(".question-abs-question .question-material-banked-cloze-reply, .question-abs-question .question-material-banked-cloze-scoop, .question-abs-question .question-common-abs-reply, .question-abs-question .question-common-abs-choice, .question-abs-question .question-common-abs-scoop, .question-abs-question .question-common-abs-textmatch, .question-abs-question .question-sequence, .question-abs-question .layout-reply-container");
+} catch (_) { return false; }
+};
+// 看完当前页面后切下一个任务；刚点进来会有 6 秒防连点冷却，冷却期间不标记已切，等下一轮继续试
+const uschoolAdvanceRead = (settings, reason) => {
+if (uschoolReadState.advanced) return true;
+if (uschoolContentNext(settings, reason)) {
+uschoolReadState.advanced = true;
+return true;
+}
+if (!settings.autoNext) {
+uschoolReadState.advanced = true;
+state.status = "已完成（自动切换章节已关闭）";
+}
+return false;
+};
 const uschoolContentTick = async (profile, settings) => {
 if (!/\/courseware\//.test(String(location.hash || ""))) {
 state.media = "U 校园：等待进入课件";
@@ -33008,6 +34261,40 @@ const cur = uschoolCurrentMenu();
 if (!cur) {
 state.media = "U 校园：等待课程目录";
 return;
+}
+const pageKey = location.href;
+if (uschoolReadState.key !== pageKey) {
+uschoolReadState.key = pageKey;
+uschoolReadState.vocabAutoAt = 0;
+uschoolReadState.vocabLastIndex = -1;
+uschoolReadState.vocabMoveAt = 0;
+uschoolReadState.vocabRetryAt = 0;
+uschoolReadState.vocabWarned = false;
+uschoolReadState.endedAt = 0;
+uschoolReadState.advanced = false;
+uschoolReadState.sawQuiz = false;
+uschoolReadState.audioLogged = false;
+uschoolReadState.playWarned = false;
+uschoolReadState.needGesture = false;
+uschoolHideAudioHint();
+}
+// 刚提交的页面：平台提交成功后会重渲染/出「继续学习」，这期间由答题模块统一负责推进
+if (uschoolSubmitGuard.href === pageKey && Date.now() - uschoolSubmitGuard.at < 15000) {
+state.media = "U 校园：已提交，正在切换到下一节";
+state.progress = "";
+return;
+}
+// 这一页出现过题目后，提交瞬间题目区短暂卸载不能当成「说明页」自动翻走
+if (uschoolReadQuizPresent()) {
+uschoolReadState.sawQuiz = true;
+uschoolReadState.endedAt = 0;
+}
+// 静音播放开着时，U 校园页内所有音视频统一钉住静音，防止平台重建元素或把 muted 改回 false 后出声
+if (settings.mutePlayback !== false) {
+uschoolBindMediaMute();
+try {
+Array.from(document.querySelectorAll("audio, video")).forEach((el) => uschoolPinAudioMuted(el, true));
+} catch (_) {}
 }
 // 已完成任务自动跳过：当前节点进度已满就切下一个未完成节点，不再播放已完成的内容
 if (settings.skipDone && uschoolMenuDone(cur)) {
@@ -33021,44 +34308,181 @@ state.status = "运行中";
 uschoolContentNext(settings, "跳过手动任务");
 return;
 }
+// 词汇卡片：点平台自带的「自动播放」，它会逐个读音并翻到下一张；
+// 翻到最后一张平台自己上报完成，再等一会儿切到下一个子任务/目录节点
+const vocabRoot = document.querySelector(".question-vocabulary");
+if (vocabRoot) {
+const swEl = vocabRoot.querySelector(".swiper-container");
+const sw = (swEl && swEl.swiper) || null;
+const total = sw && sw.slides && sw.slides.length > 1 ? sw.slides.length - 1 : 0;
+const atEnd = !!(sw && sw.isEnd);
+const active = sw ? (atEnd ? total : Math.min((Number(sw.activeIndex) || 0) + 1, total || 1)) : 0;
+state.media = "U 校园词汇卡片";
+state.progress = total ? `${active} / ${total}` : "";
+// 静音播放开着时，词汇卡片读音也保持静音（平台翻卡时也会重置 muted）
+if (settings.mutePlayback !== false) {
+Array.from(vocabRoot.querySelectorAll("audio")).forEach((a) => uschoolPinAudioMuted(a, true));
+}
+const slideIdx = sw ? Number(sw.activeIndex) || 0 : -1;
+if (slideIdx !== uschoolReadState.vocabLastIndex || !uschoolReadState.vocabMoveAt) {
+uschoolReadState.vocabLastIndex = slideIdx;
+uschoolReadState.vocabMoveAt = Date.now();
+uschoolReadState.vocabRetryAt = 0;
+}
+if (atEnd) {
+if (!uschoolReadState.endedAt) uschoolReadState.endedAt = Date.now();
+state.status = "词汇卡片已浏览完，正在切换";
+if (Date.now() - uschoolReadState.endedAt >= 1200 && !uschoolReadState.advanced) {
+uschoolAdvanceRead(settings, "词汇卡片浏览完");
+}
+return;
+}
+const autoBtn = vocabRoot.querySelector(".action.auto");
+const autoText = String((autoBtn && (autoBtn.innerText || autoBtn.textContent)) || "");
+const autoOn = /暂停/.test(autoText);
+const audios = Array.from(vocabRoot.querySelectorAll("audio"));
+const playing = audios.some((a) => !a.paused);
+if (autoBtn && !autoOn && !uschoolReadState.vocabAutoAt) {
+uschoolReadState.vocabAutoAt = Date.now();
+try { autoBtn.click(); log("U 校园：词汇卡片已开启自动播放"); } catch (_) {}
+} else if (autoBtn && !autoOn && Date.now() - uschoolReadState.vocabAutoAt > 4000) {
+// 平台的自动播放被关掉了或还没生效：隔一会儿再点一次
+uschoolReadState.vocabAutoAt = Date.now();
+try { autoBtn.click(); } catch (_) {}
+}
+// 自动播放开着但卡片长时间不翻、读音也没在播：多半是浏览器拦了播放或平台播放停了，主动补一次播放
+const vocabAudio = vocabRoot.querySelector(".question-vocabulary-base audio")
+|| audios.find((a) => Number(a.duration) > 0)
+|| audios[0] || null;
+const stuckMs = Date.now() - (uschoolReadState.vocabMoveAt || Date.now());
+if (autoBtn && autoOn && !playing && vocabAudio && !vocabAudio.ended
+&& stuckMs >= 3500 && Date.now() - uschoolReadState.vocabRetryAt > 2500) {
+uschoolReadState.vocabRetryAt = Date.now();
+if (settings.mutePlayback !== false) uschoolPinAudioMuted(vocabAudio, true);
+const onVocabPlayFail = (err) => {
+const why = (err && (err.name || err.message)) || "";
+if (err && err.name === "NotAllowedError") {
+uschoolBindAudioGesture();
+uschoolReadState.needGesture = true;
+state.status = "请点击页面任意位置继续播放";
+uschoolShowAudioHint();
+if (!uschoolReadState.vocabWarned) {
+uschoolReadState.vocabWarned = true;
+log("U 校园：浏览器要求先点一下页面才能播放词汇，已暂停等待点击（点任意位置即可继续）");
+}
+return;
+}
+if (!uschoolReadState.vocabWarned) {
+uschoolReadState.vocabWarned = true;
+log(`U 校园：词汇卡片播放停住（${why || "未知原因"}），正在重试`);
+}
+};
+try {
+const result = vocabAudio.play();
+if (result && result.catch) result.catch(onVocabPlayFail);
+} catch (err) {
+onVocabPlayFail(err);
+}
+}
+state.status = uschoolReadState.needGesture ? "请点击页面任意位置继续播放" : "运行中";
+return;
+}
 const video = findVideo();
 if (!video) {
 // 听力课件只有音频：自动播放主音频；页面有题目时不自动跳走，交给答题助手
 const audio = uschoolPickAudio();
 if (audio) {
 state.media = "U 校园听力音频";
-const hasQuiz = !!document.querySelector(".question-abs-question");
+const hasQuiz = uschoolHasQuizContent();
 const duration = Number(audio.duration) || 0;
 const current = Number(audio.currentTime) || 0;
-if (audio.ended || (duration > 0 && current >= duration - 0.5)) {
+// 探索版听力音频以前没套设置倍速，只能 1 倍速硬放（6:50 的音频要等近 7 分钟，看起来像卡住没完成）；
+// 与阅读器/视频保持一致，按设置倍速播放（最高 2 倍）。
+try { setSpeed(audio, Math.min(2, Math.max(0.5, Number(settings.speed) || 1.5))); } catch (_) {}
+// 部分音频实际时长比 duration 短半秒左右，播完会停在末尾但 ended 仍是 false；末段 1.5 秒内都当已播完
+if (audio.ended || (duration > 0 && current >= duration - 1.5)) {
 if (!hasQuiz) {
+// 精读页没有题目，只有整段音频：播完后等平台记一笔再自动切到下一个子任务
+if (!uschoolReadState.endedAt) uschoolReadState.endedAt = Date.now();
 state.progress = "音频已播完，正在切换";
-uschoolContentNext(settings, "音频播完");
-} else {
+if (Date.now() - uschoolReadState.endedAt >= 1200 && !uschoolReadState.advanced) {
+uschoolAdvanceRead(settings, "音频播完");
+}
+return;
+}
 state.progress = duration > 0 ? `${formatTime(duration)} / ${formatTime(duration)}` : "";
 state.media = "U 校园听力音频（已播完，等待答题）";
 state.status = "运行中";
-}
 return;
 }
 state.progress = duration > 0 ? `${formatTime(current)} / ${formatTime(duration)}` : "";
+// 设置里的「静音播放」默认开启：先静音再播放，并拦截平台把 muted 改回 false
+const wantMute = settings.mutePlayback !== false;
+uschoolPinAudioMuted(audio, wantMute);
 if (audio.paused) {
-try {
-const result = audio.play();
-if (result && result.catch) {
-result.catch(() => {
-try { audio.muted = true; safePlay(audio); } catch (_) {}
-});
+if (!uschoolReadState.needGesture) {
+const onPlayFail = (err) => {
+const why = (err && (err.name || err.message)) || "";
+if (err && err.name === "NotAllowedError") {
+uschoolBindAudioGesture();
+uschoolReadState.needGesture = true;
+state.status = "请点击页面任意位置开始播放";
+uschoolShowAudioHint();
+if (!uschoolReadState.playWarned) {
+uschoolReadState.playWarned = true;
+log("U 校园：浏览器要求先点一下页面才能播放听力，已暂停等待点击（点任意位置即可继续）");
 }
-} catch (_) {
-try { audio.muted = true; safePlay(audio); } catch (_) {}
-}
-}
-pausedTicks = 0;
-state.status = "运行中";
 return;
 }
-state.media = document.querySelector(".question-abs-question") ? "U 校园：练习页，等待答题助手处理" : "U 校园：当前课件没有视频/音频";
+if (!uschoolReadState.playWarned) {
+uschoolReadState.playWarned = true;
+log(`U 校园：听力音频没能自动播放（${why || "未知原因"}），请在页面上点一下播放`);
+}
+};
+try {
+const result = audio.play();
+if (result && result.catch) result.catch(onPlayFail);
+} catch (err) {
+onPlayFail(err);
+}
+} else {
+state.status = "请点击页面任意位置开始播放";
+}
+} else {
+uschoolReadState.needGesture = false;
+uschoolHideAudioHint();
+if (!uschoolReadState.audioLogged) {
+uschoolReadState.audioLogged = true;
+log(`U 校园：听力音频已${audio.muted ? "静音" : ""}自动播放（${formatTime(duration)}）`);
+}
+state.status = "运行中";
+}
+pausedTicks = 0;
+return;
+}
+// 没有音视频的精读图文：看完停留一会儿后也自动切到下一个子任务
+if (!uschoolReadState.sawQuiz && document.querySelector(".question-rich-text-read") && !document.querySelector(".question-audio, audio")) {
+state.media = "U 校园：精读图文";
+state.progress = "";
+if (!uschoolReadState.endedAt) uschoolReadState.endedAt = Date.now();
+if (Date.now() - uschoolReadState.endedAt >= 1500 && !uschoolReadState.advanced) {
+uschoolAdvanceRead(settings, "图文看完");
+}
+return;
+}
+// 没有音视频、也没有要作答的题目（如 Sharpening your skills 的 Writing skills 说明页）：
+// 看一会儿后自动进入本节下一个任务（Task），不要停在说明页
+if (!uschoolReadState.sawQuiz && !uschoolHasQuizContent() && document.querySelector(".pc-task, .pc-header-tasks-container, .question-common-course-page")) {
+state.media = document.querySelector(".question-rich-text-read") ? "U 校园：精读图文" : "U 校园：课件说明页";
+state.progress = "";
+if (!uschoolReadState.endedAt) uschoolReadState.endedAt = Date.now();
+if (Date.now() - uschoolReadState.endedAt >= 2500 && !uschoolReadState.advanced) {
+state.status = "运行中";
+uschoolAdvanceRead(settings, "说明页看完");
+}
+return;
+}
+state.media = uschoolHasQuizContent() ? "U 校园：练习页，等待答题助手处理" : "U 校园：当前课件没有视频/音频";
 state.progress = "";
 return;
 }
@@ -33898,8 +35322,10 @@ weibanGuide.fbKey = fbKey;
 weibanGuide.fbIdx = 0;
 weibanGuide.fbAt = 0;
 }
-// 动画一般 0.2~3 秒播完；点太早平台没反应，先等一会儿再开始
-if (Date.now() - (weibanGuide.pageAt || 0) > 3500 && Date.now() - (weibanGuide.fbAt || 0) > 1200) {
+// 动画一般 0.2~3 秒播完；点太早平台没反应，先等一会儿再开始。
+// 两次点击必须留够动画时间：以前每 1.2 秒轮着点一遍，page-13 这类要点中热区
+// 才放出下一页的页面会在动画播完前被再次点中热区，按钮一直不出现（2026-12-19）。
+if (Date.now() - (weibanGuide.pageAt || 0) > 3500 && Date.now() - (weibanGuide.fbAt || 0) > 2600) {
 const cands = [];
 const seen = new Set();
 const addCand = (el) => {
@@ -33907,13 +35333,36 @@ if (!el || seen.has(el) || !wbIsVisible(el)) return;
 seen.add(el);
 cands.push(el);
 };
+// 当前页码对应的专属热区优先：page-13 的 .p13、page-5 的 .p5、page-aq01 的 .dtxA/.dtxB；
+// 背景大图和装饰图只是最后兜底，不能抢在热区前面乱点。
+let pageNum = "";
+try { pageNum = (String(active.className || "").match(/(?:^|\s)page-(\d+)(?:\s|$)/) || [])[1] || ""; } catch (e) {}
+const isPageHot = (el) => {
+if (!pageNum) return false;
 try {
+return Array.from(el.classList || []).some((c) => new RegExp("^p0*" + pageNum + "$", "i").test(String(c || "")));
+} catch (e) { return false; }
+};
+const addHot = (el) => {
+if (!el) return;
+if (wbIsVisible(el)) { addCand(el); return; }
+try { Array.from(el.querySelectorAll ? el.querySelectorAll("img") : []).forEach(addCand); } catch (e) {}
+};
+try {
+if (pageNum) {
+Array.from(active.querySelectorAll('[class*="p' + pageNum + '"]')).forEach((el) => {
+if (isPageHot(el)) addHot(el);
+});
+}
+Array.from(active.querySelectorAll('[class*="dtx"]')).forEach(addCand);
+} catch (e) {}
+try {
+if (!cands.length) {
 Array.from(active.querySelectorAll(".page-slide img")).forEach((img) => {
 if (!/pagebg/i.test(String(img.className || ""))) addCand(img);
 });
-} catch (e) {}
-try {
 Array.from(active.querySelectorAll('[class*="dtx"]')).forEach(addCand);
+}
 } catch (e) {}
 if (cands.length) {
 const idx = (weibanGuide.fbIdx || 0) % cands.length;
@@ -33946,20 +35395,57 @@ const cfg = useSettingStore().config;
 return !!cfg.examConfig.autoSubmit.value && !!cfg.basicConfig.autoAnswer.value;
 } catch (e) { return false; }
 };
-// 交卷确认框：各版本文案不一样，只在弹出层里找确认按钮，绝不碰选项
-const wbExamConfirmBtn = () => {
-const inLayer = (el) => !!el.closest(".ant-modal-confirm, .ant-modal, [class*=modal], [class*=dialog], [class*=popup], [class*=confirm], [class*=mask], [class*=overlay]");
-const btns = Array.from(document.querySelectorAll("button, [role=button], .ant-btn"))
-.filter((el) => wbIsVisible(el) && !el.closest(".quest-option-item"));
-const match = (el) => {
-const t = String(el.innerText || "").replace(/\s+/g, "");
-if (!t || t.length > 8) return false;
-if (/取消|返回|关闭|再想想|上一题/.test(t)) return false;
-return /^(确认交卷|确认提交|确定交卷|提交试卷|确认|确定|提交)$/.test(t);
+// 交卷确认框：各版本文案和组件库不一样（Ant/Element/自绘 div 都有），只在弹出层里找确认控件，绝不碰选项
+const WB_EXAM_LAYER_SEL = ".ant-modal-confirm, .ant-modal, .el-message-box, .van-dialog, [role=dialog], [role=alertdialog], [class*=modal], [class*=dialog], [class*=popup], [class*=confirm], [class*=mask], [class*=overlay]";
+const wbExamConfirmTxt = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, "");
+const wbExamIsCancelTxt = (t) => /取消|返回|关闭|再想想|上一题|暂不|先不|^否$/.test(t);
+const wbExamIsConfirmTxt = (t, strongOnly) => {
+if (!t || t.length > 10 || wbExamIsCancelTxt(t)) return false;
+if (/^(确认交卷|确认提交|确定交卷|提交试卷|确认并交卷|确认并提交|立即交卷|立即提交|继续交卷)$/.test(t)) return true;
+if (strongOnly) return false;
+return /^(交卷|提交|确认|确定|确定提交|继续|好的)$/.test(t);
 };
-return btns.find((el) => match(el) && inLayer(el))
-|| btns.find((el) => /^(确认交卷|确认提交|确定交卷|提交试卷)$/.test(String(el.innerText || "").replace(/\s+/g, "")) && !/取消/.test(String(el.innerText || "")))
-|| null;
+const wbExamConfirmBtn = () => {
+const visible = (el) => { try { return wbIsVisible(el); } catch (e) { return false; } };
+const notOption = (el) => { try { return !(el.closest && el.closest(".quest-option-item")); } catch (e) { return true; } };
+const layers = Array.from(document.querySelectorAll(WB_EXAM_LAYER_SEL)).filter(visible);
+const inLayer = (el) => { try { return !!el.closest(WB_EXAM_LAYER_SEL); } catch (e) { return false; } };
+const clickSel = "button, [role=button], input[type=button], input[type=submit], .ant-btn, .el-button, .van-button, a, [class*=btn], [class*=Btn], [class*=button], [onclick]";
+const btns = Array.from(document.querySelectorAll(clickSel)).filter((el) => visible(el) && notOption(el));
+// 1) 弹出层里能点的按钮/控件：优先强文案，再接受「确认/确定/提交」等短文案
+let hit = btns.find((el) => inLayer(el) && wbExamIsConfirmTxt(wbExamConfirmTxt(el), true))
+|| btns.find((el) => inLayer(el) && wbExamIsConfirmTxt(wbExamConfirmTxt(el), false));
+if (hit) return hit;
+// 2) 弹出层里的自定义 div/span 按钮（没有 button 标签和 btn 类名时）
+for (const layer of layers) {
+const inner = Array.from(layer.querySelectorAll("button, a, div, span, p, li, label, input[type=button], input[type=submit]"))
+.filter((el) => visible(el) && notOption(el));
+const leaves = inner.filter((el) => wbExamIsConfirmTxt(wbExamConfirmTxt(el), false)
+&& !Array.from(el.children || []).some((ch) => visible(ch) && wbExamIsConfirmTxt(wbExamConfirmTxt(ch), false)));
+if (leaves.length) return leaves[0];
+}
+// 3) 页面没有弹出层类名时，只认不会和主按钮混淆的强文案
+hit = btns.find((el) => wbExamIsConfirmTxt(wbExamConfirmTxt(el), true));
+return hit || null;
+};
+const wbExamVisibleControls = () => {
+try {
+const rows = [];
+const seen = new Set();
+const push = (el, kind) => {
+if (!el || seen.has(el) || !wbIsVisible(el)) return;
+const t = wbExamConfirmTxt(el);
+if (!t && kind !== "layer") return;
+const cls = String(el.getAttribute && el.getAttribute("class") || "").slice(0, 60);
+const sig = kind + "|" + String(el.tagName || "") + "|" + cls + "|" + t.slice(0, 20);
+if (seen.has(sig)) return;
+seen.add(sig);
+if (rows.length < 14) rows.push({ kind, tag: String(el.tagName || "").toLowerCase(), cls, text: t.slice(0, 30) });
+};
+Array.from(document.querySelectorAll(WB_EXAM_LAYER_SEL)).forEach((el) => push(el, "layer"));
+Array.from(document.querySelectorAll("button, [role=button], a, [class*=btn], [class*=button], input[type=button], input[type=submit]")).forEach((el) => push(el, "ctrl"));
+return rows;
+} catch (e) { return []; }
 };
 const wbExamNorm = (s) => String(s == null ? "" : s).normalize("NFKC").replace(/\s+/g, "")
 .replace(/^[A-Z][.、．)）:：]/, "").replace(/[，。、；：？！,.;:?!“”‘’（）()【】\[\]]/g, "").toLowerCase();
@@ -34164,7 +35650,20 @@ return true;
 if (weibanExam.submitAt && Date.now() - weibanExam.submitAt > 20000) {
 state.status = "安全微伴考试：没找到交卷确认按钮，请手动点交卷";
 log("安全微伴考试：点了交卷后没找到确认按钮，请手动完成交卷", "warning");
-wbExamReport("weiban_exam_submit_confirm_missing", { selector: "button", expected: "交卷确认框里有确认按钮", found: { hash: String(location.hash || "").slice(0, 120) }, nodes: [] });
+const diagLayers = [];
+try {
+Array.from(document.querySelectorAll(WB_EXAM_LAYER_SEL)).filter((el) => { try { return wbIsVisible(el); } catch (e) { return false; } }).slice(0, 2).forEach((el) => diagLayers.push(el));
+} catch (e) {}
+wbExamReport("weiban_exam_submit_confirm_missing", {
+selector: "button",
+expected: "交卷确认框里有确认按钮",
+found: {
+hash: String(location.hash || "").slice(0, 120),
+controls: wbExamVisibleControls(),
+body_text: String((document.body && (document.body.innerText || document.body.textContent)) || "").replace(/\s+/g, " ").slice(-400)
+},
+nodes: diagLayers
+});
 return true;
 }
 state.status = "安全微伴考试：正在交卷";
@@ -35775,6 +37274,574 @@ yktPpt.pendingFallback = false;
 state.status = "PPT：正在自动翻页";
 return true;
 };
+// ===== 雨课堂专业版 / 学堂云（gshubu.yuketang.cn 等）学习内容页 + AI 学习空间 =====
+// 学习内容页 /pro/lms/<sign>/<课>/studycontent 的每个 .leaf-detail 挂有 Vue 组件，
+// 从 leafData/schedule 读目录和平台记录的真实进度；自动打开第一个可学习的未完成任务。
+// AI 学习空间 /ai-workspace/lms-graph/<课>/<类型>/<任务> 左侧 .leaf-item 就是任务列表，
+// 点它走平台页内路由切任务。视频倍速和静音必须点播放器自己的 xt-speedbutton /
+// xt-volumebutton（直接改 video 属性会被播放器定时拉回），最高 2 倍速。
+// 播完/看完都等平台把侧栏任务真正标成完成后再切下一个，不伪造进度或完成请求。
+const isYktLmsHost = () => {
+try { return /(^|\.)yuketang\.cn$/i.test(location.hostname || ""); } catch (e) { return false; }
+};
+const isYktLmsStudyContent = () => {
+try {
+return isYktLmsHost() && /^\/pro\/lms\/[^/]+\/[^/]+\/studycontent\/?$/i.test(String(location.pathname || ""));
+} catch (e) { return false; }
+};
+const isYktLmsWorkspace = () => {
+try {
+return isYktLmsHost() && /^\/ai-workspace\/lms-graph\/[^/]+\/[^/]+\/[^/]+/i.test(String(location.pathname || ""));
+} catch (e) { return false; }
+};
+const yktLmsKindLabel = (kind) => {
+const k = String(kind || "").toLowerCase();
+if (k === "video") return "视频";
+if (k === "audio") return "音频";
+if (k === "graph") return "图文";
+if (k === "exercise") return "作业";
+if (k === "quiz") return "考试";
+if (k === "forum") return "讨论";
+if (k === "self-test") return "自测";
+if (k === "extend") return "拓展";
+if (k === "interactive") return "互动";
+return k || "任务";
+};
+const yktLmsTypeLabel = (type) => {
+const t = Number(type);
+if (t === 0) return "视频";
+if (t === 1) return "音频";
+if (t === 3) return "图文";
+if (t === 4) return "讨论";
+if (t === 5) return "考试";
+if (t === 6) return "作业";
+return "任务";
+};
+const yktLmsAutoAnswerOn = () => {
+try {
+const basic = useSettingStore().config.basicConfig;
+return !!(basic.autoAnswer && basic.autoAnswer.value);
+} catch (e) { return false; }
+};
+const yktLmsStore = () => {
+try {
+const seeds = [document.querySelector("#app"), document.querySelector(".leaf-item"), document.body && document.body.firstElementChild];
+for (const seed of seeds) {
+if (!seed) continue;
+let v = seed.__vue__;
+if (!v && seed.querySelectorAll) {
+const all = seed.querySelectorAll("*");
+for (let i = 0; i < all.length && i < 200; i++) {
+if (all[i].__vue__) { v = all[i].__vue__; break; }
+}
+}
+if (!v) continue;
+const root = v.$root || v;
+const store = root.$store;
+const cs = store && store.state && store.state.aiCloudStore;
+if (cs) return cs;
+}
+} catch (e) {}
+return null;
+};
+const yktLmsStoreProgress = (leaf, cs) => {
+if (!leaf || !cs) return null;
+try {
+const id = String(leaf.id);
+const map = cs.progressByLeafId || {};
+if (map[id] != null) return map[id];
+if (map[leaf.id] != null) return map[leaf.id];
+const ls = (cs.progressInfo && cs.progressInfo.leaf_schedules) || {};
+if (ls[id] != null) return ls[id];
+if (ls[leaf.id] != null) return ls[leaf.id];
+} catch (e) {}
+return null;
+};
+const yktLmsStoreDone = (leaf, cs) => {
+if (!leaf || !cs) return false;
+try {
+const t = Number(leaf.leaf_type);
+const p = yktLmsStoreProgress(leaf, cs);
+if (t === 5) {
+const st = p && typeof p === "object" ? Number(p.status || 0) : 0;
+return [3, 4, 5].indexOf(st) >= 0;
+}
+if (t === 6) {
+if (p && typeof p === "object") {
+if (Number(p.progress) >= 0.999) return true;
+if (p.done != null && p.total != null) return Number(p.total) > 0 && Number(p.done) >= Number(p.total);
+if (/已完成|已提交/.test(String(p.feProgressText1 || ""))) return true;
+}
+return false;
+}
+const raw = p && typeof p === "object" ? (p.progress != null ? p.progress : p.schedule) : p;
+const val = Number(raw);
+return !isNaN(val) && val >= 0.999;
+} catch (e) { return false; }
+};
+const yktLms = {
+key: "",
+kind: "",
+leafParam: "",
+arrivedAt: 0,
+contentSeenAt: 0,
+contentNavChecked: false,
+contentNavBack: false,
+lastOpenAt: 0,
+lastSwitchAt: 0,
+lastLogAt: 0,
+lastWarnAt: 0,
+loggedKey: "",
+warnedKey: "",
+speedNoticeAt: 0,
+arrivedDone: null,
+endedAt: 0,
+endedKey: "",
+replayKey: "",
+replayTries: 0
+};
+const yktLmsStudyEntries = () => {
+const out = [];
+let els = [];
+try { els = Array.from(document.querySelectorAll(".leaf-detail")); } catch (e) { els = []; }
+els.forEach((el, index) => {
+let comp = null;
+try {
+for (let v = el.__vue__; v && !comp; v = v.$parent) {
+const props = v.$props || {};
+if (props.leafData) comp = v;
+}
+} catch (e) {}
+if (!comp) return;
+const leaf = (comp.$props && comp.$props.leafData) || comp.leafData || {};
+const schedule = comp.schedule !== void 0 ? comp.schedule : (comp.$props && comp.$props.schedule);
+out.push({ el, index, leaf, schedule, id: leaf.id, type: Number(leaf.leaf_type), name: String(leaf.name || "") });
+});
+return out;
+};
+const yktLmsStudyDone = (entry) => {
+if (!entry) return false;
+const t = Number(entry.type);
+const sc = entry.schedule;
+if (t === 6) return !!(sc && Number(sc.total) > 0 && Number(sc.done) >= Number(sc.total));
+if (t === 5) return !!(sc && [3, 4, 5].indexOf(Number(sc.status)) >= 0);
+return Number(sc) >= 0.999;
+};
+const yktLmsStudySupported = (leaf, autoAnswer) => {
+if (!leaf || leaf.is_locked || leaf.is_show === false) return false;
+const t = Number(leaf.leaf_type);
+if (t === 0 || t === 3) return true;
+if (t === 6) return !!autoAnswer;
+return false;
+};
+const yktLmsWorkspaceUrl = (classroomId, leaf) => {
+if (!leaf || !leaf.id) return "";
+const t = Number(leaf.leaf_type);
+const kinds = { 0: "video", 1: "audio", 3: "graph", 4: "forum", 5: "quiz", 6: "exercise", 99: "self-test", 100: "extend", 101: "interactive" };
+const kind = kinds[t] || "";
+if (!kind) return "";
+const id = t === 101 ? (leaf.node_id || leaf.id) : leaf.id;
+const node = leaf.chapter_id || leaf.node_id || "";
+const query = "fromProIframe=1&isyth=1&is_chapter=1" + (node ? "&node_id=" + encodeURIComponent(node) : "");
+return location.origin + "/ai-workspace/lms-graph/" + encodeURIComponent(classroomId) + "/" + kind + "/" + encodeURIComponent(id) + "?" + query;
+};
+const yktLmsStudyContentTick = (settings) => {
+const pathMatch = String(location.pathname || "").match(/^\/pro\/lms\/([^/]+)\/([^/]+)\/studycontent\/?$/i);
+const classroomId = pathMatch ? pathMatch[2] : "";
+state.media = "雨课堂：学习内容";
+if (!yktLms.contentSeenAt) yktLms.contentSeenAt = Date.now();
+if (!yktLms.contentNavChecked) {
+yktLms.contentNavChecked = true;
+try {
+const nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+yktLms.contentNavBack = !!(nav && nav.type === "back_forward");
+} catch (e) {}
+}
+if (yktLms.contentNavBack) {
+state.status = "已返回课程目录，暂不自动进入（刷新页面可继续）";
+return;
+}
+const entries = yktLmsStudyEntries();
+if (!entries.length) {
+state.status = "等待课程目录加载";
+return;
+}
+const autoAnswer = yktLmsAutoAnswerOn();
+const skipDone = settings.skipDone !== false;
+let target = null;
+for (const entry of entries) {
+if (!yktLmsStudySupported(entry.leaf, autoAnswer)) continue;
+if (skipDone && yktLmsStudyDone(entry)) continue;
+target = entry;
+break;
+}
+const now = Date.now();
+if (!target) {
+state.status = "课程目录里能自动学习的任务都已完成";
+if (now - yktLms.lastLogAt > 60e3) {
+yktLms.lastLogAt = now;
+log("雨课堂：目录里能自动学习的视频、图文都已完成");
+}
+return;
+}
+if (!settings.autoNext) {
+state.status = "自动切换章节已关闭，请手动打开任务";
+return;
+}
+if (now - yktLms.contentSeenAt < 1200) {
+state.status = "读取课程目录";
+return;
+}
+let last = null;
+try { last = JSON.parse(yktPptSessionGet("xs-ykt-lms-open") || "null"); } catch (e) {}
+if (last && String(last.id) === String(target.id) && now - Number(last.at || 0) < 2500) {
+state.status = "刚刚已打开该任务";
+return;
+}
+const url = yktLmsWorkspaceUrl(classroomId, target.leaf);
+if (!url) {
+state.status = "当前任务地址无法生成";
+return;
+}
+yktPptSessionSet("xs-ykt-lms-open", JSON.stringify({ id: target.id, at: now, url }));
+yktLms.lastOpenAt = now;
+log(`雨课堂：自动进入「${target.name || target.id}」（${yktLmsTypeLabel(target.type)}）`);
+state.status = "正在打开第一个未完成任务";
+try { location.href = url; } catch (e) {}
+};
+const yktLmsSidebarItems = () => {
+let els = [];
+try { els = Array.from(document.querySelectorAll(".leaf-item")); } catch (e) { els = []; }
+const cs = yktLmsStore();
+const leaves = cs && Array.isArray(cs.allLeafInfo) ? cs.allLeafInfo : [];
+const mapOk = leaves.length > 0 && leaves.length === els.length;
+return els.map((el, i) => {
+const leaf = mapOk ? leaves[i] : null;
+const tag = textOf(el.querySelector(".leaf-item-tag"));
+const title = textOf(el.querySelector(".leaf-item-title")) || (leaf && String(leaf.name || "")) || "";
+const domDone = !!(el.querySelector(".icon-yuanquangou-mianzhuang, .icon-yuanquangou"));
+const locked = !!(el.querySelector(".icon-suoding")) || /(^|\s)(is-locked|disabled)(\s|$)/.test(String(el.className || ""));
+return {
+el,
+index: i,
+id: leaf ? leaf.id : String(i),
+type: leaf ? Number(leaf.leaf_type) : null,
+leaf,
+tag: tag || (leaf ? yktLmsTypeLabel(leaf.leaf_type) : ""),
+title,
+active: /(^|\s)is-active(\s|$)/.test(String(el.className || "")),
+done: domDone || yktLmsStoreDone(leaf, cs),
+locked
+};
+});
+};
+const yktLmsItemStudyable = (item, autoAnswer) => {
+if (!item || item.locked) return false;
+const t = item.type;
+if (t === 0 || t === 3) return true;
+if (t === 6) return !!autoAnswer;
+if (t === null) return /^(视频|图文)$/.test(item.tag) || (item.tag === "作业" && !!autoAnswer);
+return false;
+};
+const yktLmsNextSupported = (items, currentIdx, settings, autoAnswer) => {
+if (!items.length) return null;
+const skipDone = settings.skipDone !== false;
+const usable = (item) => !item.active && item.index !== currentIdx
+&& yktLmsItemStudyable(item, autoAnswer)
+&& (!skipDone || !item.done);
+for (let i = currentIdx + 1; i < items.length; i++) {
+if (usable(items[i])) return items[i];
+}
+for (let i = 0; i < currentIdx; i++) {
+if (usable(items[i])) return items[i];
+}
+if (currentIdx < 0) {
+for (let i = 0; i < items.length; i++) {
+if (usable(items[i])) return items[i];
+}
+}
+return null;
+};
+const yktLmsAdvance = (items, currentIdx, settings, reason) => {
+const autoAnswer = yktLmsAutoAnswerOn();
+if (!settings.autoNext) {
+state.status = "已完成（自动切换章节已关闭）";
+return false;
+}
+const next = yktLmsNextSupported(items, currentIdx, settings, autoAnswer);
+if (!next) {
+state.status = "课程任务已全部完成";
+if (Date.now() - yktLms.lastLogAt > 60e3) {
+yktLms.lastLogAt = Date.now();
+log("雨课堂：课程里能自动学习的视频、图文都已完成");
+}
+return false;
+}
+const now = Date.now();
+if (yktLms.lastSwitchAt && now - yktLms.lastSwitchAt < 4000) return false;
+try { next.el.scrollIntoView({ block: "center" }); } catch (e) {}
+try {
+next.el.click();
+} catch (e) {
+return false;
+}
+yktLms.lastSwitchAt = now;
+advanceGuard.at = now;
+advanceGuard.href = location.href;
+advanceGuard.src = "";
+state.segments += 1;
+prefs.segments = state.segments;
+xsWatchWritePrefs(prefs);
+log(`${reason}，接着打开「${next.title || next.id}」（${next.tag || "任务"}）`);
+state.status = "已切换到下一个任务";
+return true;
+};
+const yktLmsSpeedList = [2, 1.5, 1.25, 1, 0.5];
+const yktLmsVideoSpeed = (wanted) => {
+const value = Number(wanted) || 1;
+for (const speed of yktLmsSpeedList) {
+if (speed <= value + 0.01) return speed;
+}
+return 0.5;
+};
+const yktLmsApplyVideoSpeed = (video, wanted) => {
+if (!video) return;
+const target = yktLmsVideoSpeed(wanted);
+if (Number(wanted) > 2.01 && Date.now() - yktLms.speedNoticeAt > 60e3) {
+yktLms.speedNoticeAt = Date.now();
+log(`雨课堂：播放器最高支持 2 倍速，已按 ${target}x 播放`);
+}
+if (Math.abs(Number(video.playbackRate) - target) < 0.01) return;
+const box = document.querySelector("xt-speedbutton");
+const item = box && box.querySelector('li[data-speed="' + target + '"]');
+if (!box || !item) return;
+try {
+const rect = box.getBoundingClientRect();
+const x = rect.left + Math.max(1, rect.width / 2);
+const y = rect.top + Math.max(1, rect.height / 2);
+box.dispatchEvent(new MouseEvent("mouseover", { bubbles: true, clientX: x, clientY: y }));
+box.dispatchEvent(new MouseEvent("mousemove", { bubbles: true, clientX: x, clientY: y }));
+box.dispatchEvent(new MouseEvent("mousemove", { bubbles: true, clientX: x + 6, clientY: y + 6 }));
+item.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
+} catch (e) {}
+};
+// 播放器的音量插件会定时把 video.muted 改回 false，只能点它自己的音量按钮静音
+const yktLmsMuteVideo = (video) => {
+const icon = document.querySelector("xt-volumebutton .xt_video_player_common_icon");
+if (icon) {
+if (icon.classList.contains("xt_video_player_common_icon_muted")) return;
+if (video && Number(video.volume) === 0) return;
+const box = icon.closest("xt-volumebutton");
+try {
+const rect = (box || icon).getBoundingClientRect();
+const x = rect.left + Math.max(1, rect.width / 2);
+const y = rect.top + Math.max(1, rect.height / 2);
+(box || icon).dispatchEvent(new MouseEvent("mouseover", { bubbles: true, clientX: x, clientY: y }));
+(box || icon).dispatchEvent(new MouseEvent("mousemove", { bubbles: true, clientX: x, clientY: y }));
+(box || icon).dispatchEvent(new MouseEvent("mousemove", { bubbles: true, clientX: x + 6, clientY: y + 6 }));
+icon.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
+} catch (e) {}
+return;
+}
+try { if (video && !video.muted) video.muted = true; } catch (e) {}
+};
+const yktLmsEnsurePlaying = (video) => {
+if (!video || !video.paused || video.ended) return;
+try { safePlay(video); } catch (e) {}
+const btn = clickFirst([".xt_video_bit_play_btn", ".xt_video_player_play_btn", ".xt_video_player_big_play_layer"]);
+if (!btn) {
+setTimeout(() => {
+if (!state.running || !video.isConnected || !video.paused || video.ended) return;
+try { video.click(); } catch (e) {}
+}, 500);
+}
+};
+const yktLmsTick = async (settings) => {
+const path = String(location.pathname || "");
+const m = path.match(/^\/ai-workspace\/lms-graph\/[^/]+\/([^/]+)\/([^/]+)/i);
+if (!m) return;
+const kind = String(m[1] || "").toLowerCase();
+const leafParam = String(m[2] || "");
+const key = kind + "/" + leafParam;
+const now = Date.now();
+if (key !== yktLms.key) {
+yktLms.key = key;
+yktLms.kind = kind;
+yktLms.leafParam = leafParam;
+yktLms.arrivedAt = now;
+yktLms.arrivedDone = null;
+yktLms.endedAt = 0;
+yktLms.endedKey = "";
+yktLms.replayKey = "";
+yktLms.replayTries = 0;
+yktLms.loggedKey = "";
+yktLms.warnedKey = "";
+pausedTicks = 0;
+}
+const items = yktLmsSidebarItems();
+let cur = items.find((item) => item.active) || null;
+// 页内切换任务时地址可能先变、侧栏高亮后变：两者对不上时先等下一轮，别把上一项当成当前项
+if (cur && cur.leaf && String(cur.id) !== String(leafParam)) cur = null;
+const curDone = !!(cur && cur.done);
+if (cur && yktLms.arrivedDone === null) yktLms.arrivedDone = curDone;
+if (cur && yktLms.loggedKey !== key) {
+yktLms.loggedKey = key;
+log(`雨课堂：进入「${cur.title || cur.id}」（${cur.tag || yktLmsKindLabel(kind)}）`);
+}
+if (kind === "quiz") {
+state.media = "雨课堂：考试页，不自动开始";
+state.status = "考试需手动开始和作答";
+if (yktLms.warnedKey !== key) {
+yktLms.warnedKey = key;
+log("雨课堂：检测到考试任务，脚本不会自动开始或答题，请手动处理", "warning");
+}
+return;
+}
+if (kind === "forum") {
+state.media = "雨课堂：讨论页";
+state.status = "讨论任务需手动完成";
+return;
+}
+if (kind === "exercise") {
+state.media = "雨课堂：作业页，答题助手处理";
+state.status = !cur ? "等待当前任务标记" : curDone ? "作业已完成" : "作业待作答";
+if (cur && curDone && settings.skipDone && now - yktLms.arrivedAt > 2500) {
+yktLmsAdvance(items, cur.index, settings, `「${cur.title || cur.id}」已完成`);
+}
+return;
+}
+if (kind !== "video" && kind !== "graph") {
+state.media = `雨课堂：${yktLmsKindLabel(kind)}页`;
+state.status = "当前任务由对应功能处理，视频助手待命";
+return;
+}
+if (!items.length) {
+state.media = "雨课堂：等待课程目录";
+state.status = "等待课程目录加载";
+return;
+}
+if (!cur) {
+state.media = "雨课堂：等待任务定位";
+state.status = "等待当前任务标记";
+return;
+}
+if (settings.skipDone && curDone && now - yktLms.arrivedAt > 2500) {
+state.status = "已完成，跳过";
+yktLmsAdvance(items, cur.index, settings, `「${cur.title || cur.id}」已完成`);
+return;
+}
+if (kind === "graph") {
+state.media = "图文";
+state.progress = curDone ? "平台已记为已读" : "等待平台记为已读";
+if (curDone) {
+if (!settings.autoNext) {
+state.status = "图文已完成（自动切换章节已关闭）";
+return;
+}
+if (yktLms.arrivedDone && !settings.skipDone) {
+state.status = "图文已完成（跳过已完成章节已关闭）";
+return;
+}
+if (now - yktLms.arrivedAt < 2200) {
+state.status = "平台已记为已读，准备切换";
+return;
+}
+if (yktLmsAdvance(items, cur.index, settings, `「${cur.title || cur.id}」图文已完成`)) return;
+state.status = "图文已完成";
+return;
+}
+if (yktLms.lastSwitchAt && now - yktLms.lastSwitchAt < 1500) {
+state.status = "等待图文加载";
+return;
+}
+if (now - yktLms.arrivedAt > 12000) {
+state.status = "等平台记为已读";
+if (!yktLms.lastWarnAt || now - yktLms.lastWarnAt > 30e3) {
+yktLms.lastWarnAt = now;
+log(`雨课堂：图文「${cur.title || cur.id}」打开后平台还没记为已读，继续等待；如页面有需要手动操作的内容请处理`, "warning");
+}
+} else {
+state.status = "正在打开图文，等平台记为已读";
+}
+return;
+}
+// 视频任务
+if (yktLms.lastSwitchAt && now - yktLms.lastSwitchAt < 1200) {
+state.media = "视频";
+state.status = "等待视频加载";
+return;
+}
+const video = findVideo();
+state.media = "视频";
+if (!video) {
+state.status = "等待视频加载";
+state.progress = "";
+return;
+}
+const duration = Number(video.duration) || 0;
+const current = Number(video.currentTime) || 0;
+state.progress = duration > 0
+? `${formatTime(current)} / ${formatTime(duration)}（${Math.min(100, Math.floor(current / duration * 100))}%）`
+: "";
+yktLmsApplyVideoSpeed(video, settings.speed);
+if (settings.mutePlayback !== false) yktLmsMuteVideo(video);
+const nearEnd = duration > 0 && (video.ended || current >= duration - 0.6);
+if (nearEnd) {
+if (curDone) {
+if (!settings.autoNext) {
+state.status = "视频已完成（自动切换章节已关闭）";
+return;
+}
+if (yktLmsAdvance(items, cur.index, settings, `「${cur.title || cur.id}」视频已完成`)) return;
+state.status = "视频已完成";
+return;
+}
+if (now - yktLms.arrivedAt < 4000) {
+state.status = "等待新视频加载";
+return;
+}
+if (yktLms.endedKey !== key) {
+yktLms.endedKey = key;
+yktLms.endedAt = now;
+}
+const waited = now - (yktLms.endedAt || now);
+if (waited > 10000) {
+const tries = yktLms.replayKey === key ? yktLms.replayTries : 0;
+if (tries < 2) {
+yktLms.replayKey = key;
+yktLms.replayTries = tries + 1;
+yktLms.endedAt = 0;
+yktLms.endedKey = "";
+try {
+const d = Number(video.duration) || 0;
+const from = Math.max(0, d - 12);
+video.currentTime = from;
+if (Math.abs(Number(video.playbackRate) - 1) > 0.01) yktLmsApplyVideoSpeed(video, 1);
+safePlay(video);
+log(`雨课堂：视频已播完但平台还没记完成，从最后 12 秒补播第 ${yktLms.replayTries} 次`);
+} catch (e) {}
+state.status = "平台还没记完成，补播最后一段";
+return;
+}
+if (!yktLms.lastWarnAt || now - yktLms.lastWarnAt > 30e3) {
+yktLms.lastWarnAt = now;
+log(`雨课堂：视频「${cur.title || cur.id}」已补播 ${yktLms.replayTries} 次平台仍未记完成，继续等待（建议刷新页面或检查网络）`, "warning");
+}
+state.status = "等待平台确认完成";
+return;
+}
+state.status = "视频已播完，等待平台确认完成";
+return;
+}
+if (yktLms.endedKey === key) {
+yktLms.endedKey = "";
+yktLms.endedAt = 0;
+}
+if (video.paused) {
+yktLmsEnsurePlaying(video);
+}
+state.status = "运行中";
+};
 // ===== 湖北省专业技术人员继续教育平台（*.chinamde.cn / *.chinamde.net.cn）=====
 // 页面路由：/me/courses 我的课程、/play 视频学习、/me/exams 考试列表、/exam 考试作答。
 // 视频页是 Next.js + xgplayer + HLS：平台在 RATE_CHANGE 里强制把倍速拉回 1 倍；
@@ -37148,8 +39215,1655 @@ state.progress = "";
 state.status = "运行中";
 };
 
+// ===== 上海大学继续教育学院（www.learnin.com.cn）视频助手 / 接口捕获 =====
+// 学习平台是 Vue2 + Element UI + Polyv 播放器，视频和图文都在
+// #/user/student/course/<courseId>/learn/<sectionContentId> 页面里。
+// 平台自己加载目录接口 loadCourseOutlineData，播放时通过 record/video 上报学习时长，
+// 图文课件打开 1 秒后通过 record/section/content 记为完成；这里只接管页面请求结果，
+// 按真实播放推进，播放器最高 2 倍速，播完后等平台确认完成再切下一个未完成内容。
+const LEARNIN_HOST_RE = /(^|\.)learnin\.com\.cn$/i;
+const isLearninHost = () => LEARNIN_HOST_RE.test(String(location.hostname || ""));
+const isLearninWatch = (profile) => !!profile && profile.id === "learnin";
+// 上海大学继续教育门户（www.icce.shu.edu.cn）：ASP.NET MVC 服务端渲染，课程信息页
+// /StudentPortal/StudentSchedule 每门网课一行，「网上学习」按钮 onclick 调
+// BatchAddUserCourse(学期, 课程号)，由平台带着 SSO 在 learnin.com.cn 打开课程。
+// 门户本身不承载视频和作业，这里只负责挂面板、提示点「网上学习」，
+// 真正进入 learnin 后的视频/图文自动学习与作业答题仍走下面同一套 learnin 逻辑。
+const ICCE_HOST_RE = /(^|\.)icce\.shu\.edu\.cn$/i;
+const isIcceHost = () => ICCE_HOST_RE.test(String(location.hostname || ""));
+const iccePortal = { notedPath: "", scannedAt: 0, courses: [] };
+const icceReadCourses = () => {
+const out = [];
+try {
+Array.from(document.querySelectorAll('a[onclick*="BatchAddUserCourse"]')).forEach((a) => {
+const oc = String(a.getAttribute("onclick") || "");
+const m = oc.match(/BatchAddUserCourse\(\s*['"]?([^'",)]+)['"]?\s*,\s*['"]([^'"]+)['"]\s*\)/i);
+if (!m) return;
+let name = "";
+try {
+const tr = a.closest("tr");
+const tds = tr ? Array.from(tr.children) : [];
+if (tds[1]) name = String(tds[1].innerText || tds[1].textContent || "").replace(/\s+/g, " ").trim();
+} catch (_) {}
+out.push({ term: m[1], courseNo: m[2], name: name || ("课程 " + m[2]) });
+});
+} catch (_) {}
+return out;
+};
+const iccePortalTick = (settings) => {
+state.media = "";
+state.progress = "";
+const path = String(location.pathname || "");
+const now = Date.now();
+if (/\/StudentPortal\/StudentSchedule(?:[\/?#]|$)/i.test(path)) {
+if (!iccePortal.courses.length || now - iccePortal.scannedAt > 4000) {
+iccePortal.scannedAt = now;
+iccePortal.courses = icceReadCourses();
+}
+const count = iccePortal.courses.length;
+if (count > 0) {
+state.media = "网课 " + count + " 门";
+state.status = "请点击课程后的「网上学习」进入学习平台";
+if (iccePortal.notedPath !== path + "|" + count) {
+iccePortal.notedPath = path + "|" + count;
+log("上海大学继续教育：已进入学校门户，共检测到 " + count + " 门网课；点击课程后的「网上学习」进入学习平台，视频和作业助手会自动运行");
+}
+} else {
+state.status = "请在课程信息页点击课程后的「网上学习」进入学习平台";
+}
+return;
+}
+state.status = "请从「课程信息」点击相应课程的「网上学习」进入学习平台";
+if (iccePortal.notedPath !== path) {
+iccePortal.notedPath = path;
+log("上海大学继续教育：当前是学校门户页面，请在「课程信息」点击「网上学习」进入学习平台");
+}
+};
+const lnNet = { outline: null, overview: null, videoRecord: null, sectionContent: null, submit: null };
+const lnWatch = {
+courseId: "",
+catalogCourseId: "",
+chapters: [],
+sections: [],
+done: {},
+doneLocalAt: {},
+ratio: 80,
+catAt: 0,
+currentSid: "",
+lastRecSeen: 0,
+lastSectionSeen: 0,
+ended: { id: "", at: 0 },
+finishWait: null,
+nonVideoWait: null,
+allDoneNoted: "",
+lastPlayTryAt: 0,
+lastSwitchAt: 0,
+lastSwitchId: "",
+lastRateTryAt: 0,
+rateSetFor: "",
+rateLogShown: false,
+continueClickedFor: "",
+continueClickedAt: 0,
+muteNoted: false,
+blockDialogNotedAt: 0,
+warnAt: {}
+};
+const lwHash = () => String(location.hash || "");
+const lwCourseId = () => {
+const m = lwHash().match(/\/course\/([^/?#]+)/);
+return m ? m[1] : "";
+};
+const lwSectionId = () => {
+const m = lwHash().match(/\/learn\/([^/?#]+)/);
+return m ? m[1] : "";
+};
+// 「开始学习」等入口会打开 /learn/（后面不带内容 id），平台把当前内容放在 Vuex
+// 的 student.learn.currentSectionContent 里；从页面状态只读取它的 id，用于当前小节识别。
+const lwPageCurrentSid = () => {
+try {
+const root = document.querySelector("#app");
+const vm = root && root.__vue__;
+const st = vm && vm.$store && vm.$store.state;
+const cur = st && st.student && st.student.learn && st.student.learn.currentSectionContent;
+return String((cur && cur.id) || "");
+} catch (_) { return ""; }
+};
+const lwIsLearnRoute = () => /\/learn(?:\/[^/?#]+)?(?:[/?#]|$)/.test(lwHash());
+const lwIsTopicRoute = () => /\/topic\/[^/?#]+\/(?:do|redo)(?:[/?#]|$)/.test(lwHash());
+const lwIsExamRoute = () => /\/space\/exam\/(?:list|detail)(?:[/?#]|$)/.test(lwHash());
+const lwIsCourseEntryRoute = () => /\/course\/[^/?#]+\/space\/(?:overview\/home|video)(?:[/?#]|$)/.test(lwHash());
+const lwWarn = (key, text, gap) => {
+const now = Date.now();
+if (lnWatch.warnAt[key] && now - lnWatch.warnAt[key] < (gap || 60000)) return;
+lnWatch.warnAt[key] = now;
+log(text, "warning");
+};
+const lwParseParams = (body) => {
+const out = {};
+try {
+if (!body) return out;
+if (typeof body === "string") {
+const sp = new URLSearchParams(body);
+sp.forEach((v, k) => { out[k] = String(v); });
+} else if (typeof body === "object") {
+if (typeof body.forEach === "function") {
+body.forEach((v, k) => { if (typeof v !== "object") out[k] = String(v); });
+} else {
+Object.keys(body).forEach((k) => {
+const v = body[k];
+if (v != null && typeof v !== "object") out[k] = String(v);
+});
+}
+}
+} catch (_) {}
+return out;
+};
+const lwSuccess = (json) => !!(json && (json.responseCode === "SUCCESS" || json.errorCode === 0 || json.success === true));
+const lwCompleteState = (value) => {
+if (value === true) return true;
+const s = String(value == null ? "" : value).trim();
+return /^(completed|complete|finished|done)$/i.test(s) || /^已完成$/.test(s);
+};
+const lwSectionLabel = (section) => {
+if (!section) return "学习内容";
+return String(section.videoName || section.title || "学习内容").trim();
+};
+const lwApplyOutline = (json, courseId, at) => {
+try {
+const chapters = Array.isArray(json.chapters) ? json.chapters : [];
+const chapterOrder = {};
+chapters.forEach((c, i) => { chapterOrder[String((c && c.id) || "")] = i; });
+const list = (Array.isArray(json.sectionContents) ? json.sectionContents : []).map((s, i) => ({
+id: String((s && s.id) || ""),
+chapterId: String((s && s.chapterId) || ""),
+index: Number(s && s.index) || 0,
+order: i,
+type: String((s && s.additionTypeCode) || "").toUpperCase(),
+title: String((s && s.title) || ""),
+videoName: String((s && s.video && s.video.name) || ""),
+videoDuration: Number(s && s.video && s.video.videoDuration) || 0,
+fileId: String((s && s.video && s.video.fileId) || ""),
+hasVideoQuestion: !!(s && s.hasVideoQuestion)
+})).filter((s) => s.id);
+list.sort((a, b) => {
+const ca = chapterOrder[a.chapterId];
+const cb = chapterOrder[b.chapterId];
+const av = ca == null ? 1e9 : ca;
+const bv = cb == null ? 1e9 : cb;
+if (av !== bv) return av - bv;
+if (a.index !== b.index) return a.index - b.index;
+return a.order - b.order;
+});
+const done = {};
+(Array.isArray(json.learnRecords) ? json.learnRecords : []).forEach((r) => {
+if (r && r.sectionContentId) done[String(r.sectionContentId)] = String(r.completeState || "") === "Completed";
+});
+Object.keys(lnWatch.doneLocalAt || {}).forEach((sid) => {
+if (lnWatch.doneLocalAt[sid]) done[sid] = true;
+});
+lnWatch.chapters = chapters;
+lnWatch.sections = list;
+lnWatch.ratio = Number(json.videoCompleteRatio) || lnWatch.ratio || 80;
+lnWatch.done = done;
+lnWatch.catAt = at;
+if (courseId) lnWatch.catalogCourseId = String(courseId);
+} catch (_) {}
+};
+const lwOnApiResponse = (url, method, reqBody, text, status) => {
+let json = null;
+try {
+if (text && typeof text === "object") json = text;
+else if (text) json = JSON.parse(text);
+} catch (_) { json = null; }
+const now = Date.now();
+const u = String(url || "");
+if (/\/loadCourseOverviewData(?:\?|$)/.test(u)) {
+const ov = json && (json.overview && typeof json.overview === "object" ? json.overview : null);
+if (!ov) return;
+const body = lwParseParams(reqBody);
+const cid = String(body.courseId || lwCourseId() || lnWatch.courseId || "");
+const lr = ov.lastLearnRecord && typeof ov.lastLearnRecord === "object" ? ov.lastLearnRecord : null;
+lnNet.overview = {
+at: now,
+courseId: cid,
+lastLearnId: String((lr && lr.id) || ""),
+lastLearnTitle: String((lr && lr.title) || ""),
+progress: Number(ov.learnProgress) || 0
+};
+return;
+}
+if (/\/loadCourseOutlineData(?:\?|$)/.test(u)) {
+if (!json || (!Array.isArray(json.sectionContents) && !Array.isArray(json.chapters))) return;
+const body = lwParseParams(reqBody);
+const cid = String(body.courseId || lwCourseId() || lnWatch.courseId || "");
+lnNet.outline = { at: now, courseId: cid };
+lwApplyOutline(json, cid, now);
+return;
+}
+if (/\/communal\/student\/learn\/record\/video(?:\?|$)/.test(u)) {
+const body = lwParseParams(reqBody);
+const stateVal = json && (json.videoLearnCompleteState != null ? json.videoLearnCompleteState : (json.data && json.data.videoLearnCompleteState));
+lnNet.videoRecord = {
+at: now,
+resourceId: String(body.resourceId || ""),
+state: stateVal,
+stateText: stateVal == null ? "" : String(stateVal),
+ok: lwSuccess(json),
+responseCode: String((json && json.responseCode) || ""),
+message: String((json && (json.internationalMessage || json.message)) || "")
+};
+return;
+}
+if (/\/communal\/student\/learn\/record\/section\/content(?:\?|$)/.test(u)) {
+const body = lwParseParams(reqBody);
+lnNet.sectionContent = {
+at: now,
+sectionContentId: String(body.sectionContentId || ""),
+type: String(body.sectionContentType || "TEXT").toUpperCase(),
+ok: lwSuccess(json)
+};
+return;
+}
+if (/\/saveOrSubmitTopicData(?:\?|$)/.test(u)) {
+const body = lwParseParams(reqBody);
+lnNet.submit = {
+at: now,
+submitTopic: String(body.submitTopic || "").toLowerCase() === "true",
+ok: lwSuccess(json),
+message: String((json && (json.internationalMessage || json.message || json.msg)) || ""),
+state: String((json && json.state) || ""),
+topicScore: json && json.topicScore,
+responseCode: String((json && json.responseCode) || "")
+};
+return;
+}
+};
+const lwShouldCapture = (url) => /\/app\/.*(?:loadCourseOverviewData|loadCourseOutlineData|learn\/record\/(?:video|section\/content)|saveOrSubmitTopicData)/.test(String(url || ""));
+const lwHookNet = () => {
+try {
+const pw = _unsafeWindow || window;
+const XHR = pw.XMLHttpRequest;
+if (XHR && XHR.prototype && !XHR.prototype.__xsLearninHooked) {
+const origOpen = XHR.prototype.open;
+const origSend = XHR.prototype.send;
+XHR.prototype.open = function (method, url) {
+try {
+this.__xsLnUrl = String(url || "");
+this.__xsLnMethod = String(method || "GET");
+} catch (_) {}
+return origOpen.apply(this, arguments);
+};
+XHR.prototype.send = function (body) {
+try {
+const url = String(this.__xsLnUrl || "");
+if (lwShouldCapture(url)) {
+const method = String(this.__xsLnMethod || "GET");
+const reqBody = typeof body === "string" ? body : "";
+this.addEventListener("loadend", function () {
+let text = null;
+try {
+const rt = String(this.responseType || "");
+if (rt === "json" || (rt === "" && this.response && typeof this.response === "object")) text = this.response;
+else text = this.responseText || "";
+} catch (_) {
+try { text = this.response; } catch (__) { text = ""; }
+}
+lwOnApiResponse(url, method, reqBody, text, Number(this.status) || 0);
+});
+}
+} catch (_) {}
+return origSend.apply(this, arguments);
+};
+XHR.prototype.__xsLearninHooked = true;
+}
+const origFetch = pw.fetch;
+if (typeof origFetch === "function" && !origFetch.__xsLearninHooked) {
+const wrapped = function (input, init) {
+let url = "";
+let method = "GET";
+let reqBody = "";
+try {
+url = typeof input === "string" ? input : String((input && input.url) || "");
+method = String((init && init.method) || (input && input.method) || "GET");
+reqBody = typeof (init && init.body) === "string" ? init.body : "";
+} catch (_) {}
+const promise = origFetch.apply(pw, arguments);
+try {
+if (lwShouldCapture(url)) {
+Promise.resolve(promise).then((res) => {
+try {
+const clone = res.clone();
+clone.text().then((txt) => lwOnApiResponse(url, method, reqBody, txt, res.status)).catch(() => {});
+} catch (_) {}
+}).catch(() => {});
+}
+} catch (_) {}
+return promise;
+};
+wrapped.__xsLearninHooked = true;
+try { pw.fetch = wrapped; } catch (_) {}
+try { if (pw !== window) window.fetch = wrapped; } catch (_) {}
+}
+} catch (_) {}
+};
+try { LN_SHARED.net = lnNet; LN_SHARED.hook = lwHookNet; } catch (_) {}
+try { lwHookNet(); } catch (_) {}
+const lwIsVisible = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+const st = getComputedStyle(el);
+if (!st || st.display === "none" || st.visibility === "hidden" || Number(st.opacity) === 0) return false;
+return el.getClientRects().length > 0;
+} catch (_) { return false; }
+};
+const lwFindVideo = () => {
+try {
+const selectors = [".pv-video-wrap video.vjs-tech", ".pv-video-wrap video", ".video-playback video", "video"];
+for (const sel of selectors) {
+const list = Array.from(document.querySelectorAll(sel)).filter((v) => v && v.isConnected && (lwIsVisible(v) || Number(v.duration) > 0));
+if (list.length) return list.find((v) => !v.paused) || list[0];
+}
+} catch (_) {}
+return null;
+};
+const lwBlockingDialogText = () => {
+try {
+const dialogs = Array.from(document.querySelectorAll(".el-message-box, .el-dialog, .ant-modal, [role='dialog']")).filter(lwIsVisible);
+for (const d of dialogs) {
+const t = textOf(d);
+if (/人脸|活体|身份验证|验证码|拍照/.test(t)) return t.slice(0, 140);
+}
+} catch (_) {}
+return "";
+};
+const lwIsDone = (sid) => !!lnWatch.done[String(sid || "")];
+const lwIsWatchable = (s) => !!s && (s.type === "VIDEO" || s.type === "TEXT" || s.type === "IMAGE");
+const lwPickNext = (sid, skipDone) => {
+const list = lnWatch.sections;
+const idx = list.findIndex((s) => s.id === sid);
+const ok = (s) => lwIsWatchable(s) && (!skipDone || !lwIsDone(s.id));
+if (idx >= 0) {
+for (let i = idx + 1; i < list.length; i += 1) {
+if (ok(list[i])) return list[i];
+}
+}
+if (skipDone && idx !== -1) {
+for (let i = 0; i < idx; i += 1) {
+if (ok(list[i])) return list[i];
+}
+} else if (idx < 0) {
+for (let i = 0; i < list.length; i += 1) {
+if (ok(list[i])) return list[i];
+}
+}
+return null;
+};
+const lwTargetRate = (settings) => {
+const want = Math.min(2, Math.max(0.5, Number(settings && settings.speed) || 1));
+const avail = [0.5, 1, 1.2, 1.5, 2];
+let pick = avail[0];
+for (const r of avail) {
+if (r <= want + 0.001) pick = r;
+}
+return pick;
+};
+const lwRateButton = () => {
+try {
+const btn = Array.from(document.querySelectorAll(".pv-component-wrap button")).find((b) => /^\s*\d+(?:\.\d+)?\s*x\s*$/i.test(String((b.innerText || b.textContent || "")).trim()));
+return btn && lwIsVisible(btn) ? btn : null;
+} catch (_) { return null; }
+};
+const lwTryApplyRate = async (target) => {
+try {
+const btn = lwRateButton();
+if (!btn) return false;
+const curText = String((btn.innerText || btn.textContent || "")).trim();
+const cur = parseFloat(curText);
+if (Math.abs(cur - target) < 0.05) return true;
+try { btn.click(); } catch (_) {}
+await sleepMs(140);
+let opt = document.querySelector('.pv-select-option[data-rate="' + target + '"]');
+if (!opt) {
+opt = Array.from(document.querySelectorAll(".pv-select-option")).find((o) => {
+const val = parseFloat(o.getAttribute("data-rate") || o.textContent || "");
+return Math.abs(val - target) < 0.05;
+});
+}
+if (opt && lwIsVisible(opt)) {
+try { opt.click(); } catch (_) {}
+await sleepMs(220);
+return true;
+}
+try { btn.click(); } catch (_) {}
+return false;
+} catch (_) {
+return false;
+}
+};
+const lwSwitchTo = (section, reason) => {
+if (!section) return false;
+const now = Date.now();
+if (lnWatch.lastSwitchId === section.id && now - lnWatch.lastSwitchAt < 3000) return false;
+const cid = lwCourseId() || lnWatch.catalogCourseId;
+if (!cid) return false;
+lnWatch.lastSwitchId = section.id;
+lnWatch.lastSwitchAt = now;
+const next = "#/user/student/course/" + cid + "/learn/" + section.id + "?hideChapter=true";
+log("上海大学继续教育：" + reason + "「" + lwSectionLabel(section) + "」");
+try {
+location.hash = next;
+location.reload();
+} catch (_) {
+try { location.href = next; location.reload(); } catch (__) {}
+}
+return true;
+};
+const lwFindContinueEntry = (courseId) => {
+try {
+const cid = String(courseId || "");
+const hrefOf = (a) => {
+const href = String((a && a.getAttribute && a.getAttribute("href")) || "");
+if (!href) return "";
+if (cid && href.indexOf("/course/" + cid + "/learn/") < 0) return "";
+return href;
+};
+const links = Array.from(document.querySelectorAll('a[href*="/learn/"]')).filter(lwIsVisible);
+const cont = links.filter((a) => /继续学习|开始学习|再次学习/.test(textOf(a)) && hrefOf(a));
+if (cont.length) {
+const top = cont.find((a) => {
+try {
+if (a.closest && a.closest(".student-course-last-learn-record-course-space")) return true;
+} catch (_) {}
+return /panel-btn|learn-link-blank/.test(String(a.className || ""));
+});
+const pick = top || cont[0];
+return { href: hrefOf(pick), el: pick };
+}
+const clickables = Array.from(document.querySelectorAll("a.learn-link-blank, a.panel-btn, button, .el-button")).filter(lwIsVisible);
+const ctrl = clickables.find((el) => /^(继续学习|开始学习|再次学习)$/.test(textOf(el))) || clickables.find((el) => /继续学习|开始学习|再次学习/.test(textOf(el)) && textOf(el).length <= 12);
+if (ctrl) {
+const href = hrefOf(ctrl);
+if (href) return { href, el: ctrl };
+return { href: "", el: ctrl };
+}
+const fallback = links.find((a) => hrefOf(a));
+return fallback ? { href: hrefOf(fallback), el: fallback } : null;
+} catch (_) { return null; }
+};
+const learninTick = async (profile, settings) => {
+if (isIcceHost()) {
+iccePortalTick(settings);
+return;
+}
+try { lwHookNet(); } catch (_) {}
+if (lwIsTopicRoute()) {
+state.media = "";
+state.progress = "";
+state.status = "作业页面，由答题助手处理";
+return;
+}
+if (lwIsExamRoute()) {
+state.media = "";
+state.progress = "";
+state.status = "考试页面，由答题助手处理";
+return;
+}
+const courseId = lwCourseId();
+if (!courseId) {
+state.media = "";
+state.progress = "";
+state.status = "运行中";
+return;
+}
+if (lnWatch.courseId !== courseId) {
+lnWatch.courseId = courseId;
+lnWatch.currentSid = "";
+lnWatch.ended = { id: "", at: 0 };
+lnWatch.finishWait = null;
+lnWatch.nonVideoWait = null;
+lnWatch.allDoneNoted = "";
+lnWatch.lastSwitchId = "";
+lnWatch.lastSwitchAt = 0;
+lnWatch.rateSetFor = "";
+lnWatch.muteNoted = false;
+lnWatch.continueClickedFor = "";
+lnWatch.continueClickedAt = 0;
+if (lnWatch.catalogCourseId !== courseId) {
+lnWatch.sections = [];
+lnWatch.chapters = [];
+lnWatch.done = {};
+lnWatch.doneLocalAt = {};
+lnWatch.catAt = 0;
+lnWatch.catalogCourseId = "";
+lnWatch.lastRecSeen = 0;
+lnWatch.lastSectionSeen = 0;
+}
+}
+const now = Date.now();
+if (lnNet.videoRecord && lnNet.videoRecord.at > lnWatch.lastRecSeen) {
+const rec = lnNet.videoRecord;
+lnWatch.lastRecSeen = rec.at;
+const sid = rec.resourceId || lwSectionId() || lnWatch.currentSid;
+if (rec.ok && lwCompleteState(rec.state)) {
+lnWatch.done[sid] = true;
+lnWatch.doneLocalAt[sid] = rec.at;
+if (sid === lnWatch.currentSid) {
+const sec = lnWatch.sections.find((s) => s.id === sid) || null;
+log("上海大学继续教育：「" + lwSectionLabel(sec) + "」平台已确认学完");
+}
+} else if (!rec.ok && sid === lnWatch.currentSid && rec.responseCode) {
+lwWarn("rec-" + sid, "上海大学继续教育：学习记录上报失败" + (rec.message ? "（" + String(rec.message).slice(0, 50) + "）" : ""), 60000);
+}
+}
+if (lnNet.sectionContent && lnNet.sectionContent.at > lnWatch.lastSectionSeen) {
+const sc = lnNet.sectionContent;
+lnWatch.lastSectionSeen = sc.at;
+const sid = sc.sectionContentId || lwSectionId() || lnWatch.currentSid;
+if (sc.ok && sid) {
+lnWatch.done[sid] = true;
+lnWatch.doneLocalAt[sid] = sc.at;
+if (sid === lnWatch.currentSid) {
+const sec = lnWatch.sections.find((s) => s.id === sid) || null;
+log("上海大学继续教育：「" + lwSectionLabel(sec) + "」图文内容平台已记为完成");
+}
+}
+}
+if (!lnWatch.sections.length) {
+state.media = "";
+state.progress = "";
+if (!lwIsLearnRoute() && lwIsCourseEntryRoute()) {
+if (!settings.autoNext) {
+state.status = "请打开视频开始学习（自动切换章节已关闭）";
+return;
+}
+let continueSid = "";
+try {
+const ov = lnNet.overview;
+if (ov && (!ov.courseId || ov.courseId === courseId)) continueSid = String(ov.lastLearnId || "");
+} catch (_) {}
+if (continueSid) {
+state.status = "正在进入平台「继续学习」…";
+if (now - lnWatch.lastSwitchAt >= 1500) {
+lnWatch.lastSwitchAt = now;
+lnWatch.lastSwitchId = continueSid;
+const href = "#/user/student/course/" + courseId + "/learn/" + continueSid + "?hideChapter=true";
+log("上海大学继续教育：进入平台「继续学习」");
+try { location.hash = href; } catch (_) { try { location.href = href; } catch (__) {} }
+}
+return;
+}
+if (lnWatch.continueClickedFor === courseId) {
+state.status = "已打开平台学习页，请切换到新打开的标签页";
+return;
+}
+const entry = lwFindContinueEntry(courseId);
+if (entry && entry.href) {
+state.status = "正在进入平台「继续学习」…";
+if (now - lnWatch.lastSwitchAt >= 1500) {
+lnWatch.lastSwitchAt = now;
+log("上海大学继续教育：进入平台「继续学习」");
+try { location.hash = entry.href; } catch (_) { try { location.href = entry.href; } catch (__) {} }
+}
+return;
+}
+if (entry && entry.el) {
+lnWatch.continueClickedFor = courseId;
+lnWatch.continueClickedAt = now;
+state.status = "已打开平台学习页，请切换到新打开的标签页";
+log("上海大学继续教育：进入平台「继续学习」");
+try { entry.el.click(); } catch (_) {}
+return;
+}
+state.status = "请点击页面上的「继续学习」或「开始学习」打开课程内容";
+return;
+}
+state.status = "正在读取课程目录…";
+return;
+}
+if (!lwIsLearnRoute()) {
+if (!lwIsCourseEntryRoute()) {
+state.media = "";
+state.progress = "";
+state.status = "运行中";
+return;
+}
+if (!settings.autoNext) {
+state.media = "";
+state.progress = "";
+state.status = "请打开视频开始学习（自动切换章节已关闭）";
+return;
+}
+let target = null;
+if (settings.skipDone) {
+target = lnWatch.sections.find((s) => lwIsWatchable(s) && !lwIsDone(s.id)) || null;
+} else {
+target = lnWatch.sections.find((s) => lwIsWatchable(s)) || null;
+}
+if (!target) {
+state.media = "全部完成";
+state.progress = "100%";
+state.status = "本课程视频图文已全部学完（平台标记完成）";
+if (lnWatch.allDoneNoted !== courseId) {
+lnWatch.allDoneNoted = courseId;
+log("上海大学继续教育：本课程视频图文已全部学完（平台标记完成）");
+}
+return;
+}
+state.media = "准备学习：" + lwSectionLabel(target);
+if (now - lnWatch.lastSwitchAt < 1500) return;
+lwSwitchTo(target, "开始学习");
+return;
+}
+const sid = lwSectionId() || lwPageCurrentSid();
+const sec = sid ? (lnWatch.sections.find((s) => s.id === sid) || null) : null;
+if (!sid || !sec) {
+state.media = "";
+state.progress = "";
+state.status = "等待课程目录加载";
+return;
+}
+if (!lwIsWatchable(sec)) {
+state.media = sec.type === "TOPIC" ? "作业：" + lwSectionLabel(sec) : "其他内容：" + lwSectionLabel(sec);
+state.progress = "";
+if (!settings.autoNext) {
+state.status = "当前为作业或其他内容，请在对应页面处理";
+return;
+}
+const next = lwPickNext(sid, settings.skipDone);
+if (!next) {
+state.media = "全部完成";
+state.progress = "100%";
+state.status = "本课程视频图文已全部学完（平台标记完成）";
+if (lnWatch.allDoneNoted !== courseId) {
+lnWatch.allDoneNoted = courseId;
+log("上海大学继续教育：本课程视频图文已全部学完（平台标记完成）");
+}
+return;
+}
+state.status = "跳过作业或其他内容，准备切换下一个";
+if (now - lnWatch.lastSwitchAt < 1500) return;
+lwSwitchTo(next, "切换到");
+return;
+}
+if (lnWatch.currentSid !== sid) {
+lnWatch.currentSid = sid;
+lnWatch.ended = { id: "", at: 0 };
+lnWatch.finishWait = null;
+lnWatch.nonVideoWait = null;
+lnWatch.lastPlayTryAt = 0;
+lnWatch.rateSetFor = "";
+lnWatch.lastSwitchId = "";
+log("上海大学继续教育：当前学习内容「" + lwSectionLabel(sec) + "」" + (lwIsDone(sid) ? "（已完成）" : ""));
+}
+state.media = (sec.type === "VIDEO" ? "视频：" : "课件：") + lwSectionLabel(sec);
+if (lwIsDone(sid)) {
+state.progress = "已完成";
+if (!settings.autoNext) {
+state.status = "当前内容已完成（自动切换章节已关闭）";
+return;
+}
+const next = lwPickNext(sid, settings.skipDone);
+if (!next) {
+state.media = "全部完成";
+state.progress = "100%";
+state.status = "本课程视频图文已全部学完（平台标记完成）";
+if (lnWatch.allDoneNoted !== courseId) {
+lnWatch.allDoneNoted = courseId;
+log("上海大学继续教育：本课程视频图文已全部学完（平台标记完成）");
+}
+return;
+}
+state.status = "当前内容已完成，准备切换下一个";
+if (now - lnWatch.lastSwitchAt < 1500) return;
+lwSwitchTo(next, "切换到");
+return;
+}
+if (sec.type !== "VIDEO") {
+state.progress = "";
+if (sec.type === "TEXT" || sec.type === "IMAGE") {
+state.status = "图文内容自动学习，等待平台确认完成";
+if (!lnWatch.nonVideoWait || lnWatch.nonVideoWait.id !== sid) {
+lnWatch.nonVideoWait = { id: sid, startedAt: now, warned: false };
+}
+if (now - lnWatch.nonVideoWait.startedAt > 15000 && !lnWatch.nonVideoWait.warned) {
+lnWatch.nonVideoWait.warned = true;
+lwWarn("nonvideo-" + sid, "上海大学继续教育：「" + lwSectionLabel(sec) + "」平台还没记为完成，请刷新页面重试", 60000);
+}
+return;
+}
+state.status = "当前为非视频内容，等待平台处理";
+return;
+}
+const video = lwFindVideo();
+if (!video) {
+state.progress = "";
+state.status = "等待视频加载";
+return;
+}
+if (video.readyState < 1) {
+state.progress = "";
+state.status = "视频加载中";
+return;
+}
+const dur = Number(video.duration) || Number(sec.videoDuration) || 0;
+const cur = Number(video.currentTime) || 0;
+state.progress = dur > 0 ? formatTime(cur) + " / " + formatTime(dur) + "（" + Math.floor(cur / dur * 100) + "%）" : formatTime(cur);
+const blockText = lwBlockingDialogText();
+if (blockText) {
+state.status = "平台要求人脸验证，请手动完成验证";
+if (now - lnWatch.blockDialogNotedAt > 60000) {
+lnWatch.blockDialogNotedAt = now;
+log("上海大学继续教育：平台弹出人脸验证/身份验证，请手动完成后再继续", "warning");
+}
+return;
+}
+const rateBtn = lwRateButton();
+const wantRate = lwTargetRate(settings);
+const targetRate = rateBtn ? wantRate : 1;
+const rateKey = sid + "@" + targetRate + "@" + (rateBtn ? "ui" : "locked");
+if (lnWatch.rateSetFor !== rateKey && now - lnWatch.lastRateTryAt > 2500) {
+lnWatch.lastRateTryAt = now;
+if (!rateBtn) {
+lnWatch.rateSetFor = rateKey;
+if (Math.abs((Number(video.playbackRate) || 1) - 1) > 0.05) {
+try { video.playbackRate = 1; } catch (_) {}
+}
+if (!lnWatch.rateLogShown) {
+lnWatch.rateLogShown = true;
+log("上海大学继续教育：平台该视频未开放倍速，按 1 倍速真实播放");
+}
+} else {
+const changed = await lwTryApplyRate(targetRate);
+if (changed && Math.abs((Number(video.playbackRate) || 1) - targetRate) <= 0.05) {
+lnWatch.rateSetFor = rateKey;
+if (!lnWatch.rateLogShown) {
+lnWatch.rateLogShown = true;
+log("上海大学继续教育：已按 " + targetRate + " 倍速播放" + (targetRate > 1 ? "（平台允许倍速）" : ""));
+}
+}
+}
+}
+const ended = !!video.ended || (dur > 0 && cur >= dur - 0.4);
+if (ended) {
+state.progress = "已播完";
+if (!lnWatch.finishWait || lnWatch.finishWait.id !== sid) {
+lnWatch.finishWait = { id: sid, startedAt: now, warned: false };
+log("上海大学继续教育：「" + lwSectionLabel(sec) + "」已播完，等待平台确认完成");
+}
+state.status = "视频已播完，等待平台确认完成…";
+if (!lnWatch.finishWait.warned && now - lnWatch.finishWait.startedAt > 12000) {
+lnWatch.finishWait.warned = true;
+lwWarn("finish-" + sid, "上海大学继续教育：「" + lwSectionLabel(sec) + "」已播完，但平台还没确认完成，请查看页面提示或稍后刷新", 60000);
+state.status = "视频已播完，平台尚未确认完成";
+}
+return;
+}
+if (lnWatch.finishWait && lnWatch.finishWait.id === sid) lnWatch.finishWait = null;
+if (video.paused) {
+if (now - lnWatch.lastPlayTryAt > 1200) {
+lnWatch.lastPlayTryAt = now;
+if (!video.muted) {
+try { video.muted = true; } catch (_) {}
+}
+const cover = document.querySelector(".pv-cover span");
+if (cover && lwIsVisible(cover)) {
+try { cover.click(); } catch (_) {}
+}
+safePlay(video);
+if (!lnWatch.muteNoted) {
+lnWatch.muteNoted = true;
+log("上海大学继续教育：已静音自动播放，需要声音可在播放器里手动打开");
+}
+}
+state.status = "准备播放";
+return;
+}
+state.status = "运行中";
+};
+
+// ===== 小象学习平台（www.xiaoxiangedu.com）视频助手 / 接口捕获 =====
+// Nuxt + Vue 3 + Naive UI + ArtPlayer。课程页 /course/<courseId> 的章节树是虚拟列表，
+// 默认只渲染前 30 多行；这里用签名接口读完整目录和完成状态，再靠伪造虚拟列表 scrollTop
+// 逐段定位、展开分支并点击目标章节。平台所有课程限制 1 倍速、按实际播放完成，
+// 所以固定 1 倍速静音播放，播完后等平台 /api/course/state 返回 isFinished 再切下一节。
+const XIAOXIANG_HOST_RE = /(^|\.)xiaoxiangedu\.com$/i;
+const isXiaoxiangHost = () => XIAOXIANG_HOST_RE.test(String(location.hostname || ""));
+const isXiaoxiangWatch = (profile) => !!profile && profile.id === "xiaoxiang";
+const isXiaoxiangExamPage = () => {
+try {
+return isXiaoxiangHost() && /^\/exam\/answer\/?$/i.test(String(location.pathname || ""));
+} catch (_) { return false; }
+};
+const xxText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+const xxShown = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+const st = getComputedStyle(el);
+if (st.display === "none" || st.visibility === "hidden" || Number(st.opacity) === 0) return false;
+return el.getClientRects().length > 0;
+} catch (_) { return false; }
+};
+const xxWarn = (bucket, key, text, gap) => {
+const now = Date.now();
+const box = bucket.warnAt || (bucket.warnAt = {});
+if (now - (box[key] || 0) < (gap || 60000)) return;
+box[key] = now;
+log(text, "warning");
+};
+const xxNormTitle = (value) => String(value == null ? "" : value)
+.replace(/<[^>]*>/g, " ")
+.replace(/&nbsp;|&#160;/gi, " ")
+.replace(/[\s\u3000（）()【】\[\]{}，,。.、；;：:！!？?\"'“”‘’·]/g, "")
+.toLowerCase();
+const xxBodyText = (body) => {
+try {
+if (body == null) return "";
+if (typeof body === "string") return body;
+if (typeof URLSearchParams !== "undefined" && body instanceof URLSearchParams) return body.toString();
+return String(body);
+} catch (_) { return ""; }
+};
+const xxNet = {
+paper: null,
+submit: null,
+lastAuth: null,
+lastState: null,
+lastRecordAt: 0
+};
+const xxOnApiResponse = (url, method, reqBody, resText, status) => {
+let json = null;
+try { json = resText ? JSON.parse(resText) : null; } catch (_) { json = null; }
+const cleanUrl = String(url || "");
+const now = Date.now();
+try {
+if (/\/api\/course\/auth(?:[?#]|$)/i.test(cleanUrl)) {
+let body = null;
+try { body = reqBody ? JSON.parse(reqBody) : null; } catch (_) { body = null; }
+const data = json && json.data ? json.data : null;
+const record = data && (data.record || data);
+const sectionId = (body && body.sectionId) || (record && record.courseDetailId) || "";
+xxNet.lastAuth = { at: now, sectionId: String(sectionId || ""), courseId: (body && body.id) || "", record: record || null };
+return;
+}
+if (/\/api\/course\/state(?:[?#]|$)/i.test(cleanUrl) && !/catalogs\/state/i.test(cleanUrl)) {
+let body = null;
+try { body = reqBody ? JSON.parse(reqBody) : null; } catch (_) { body = null; }
+const sectionId = String((body && body.courseDetailId) || "");
+const finished = !!(json && json.data && json.data.isFinished === true);
+xxNet.lastState = { at: now, sectionId, finished, raw: json };
+if (sectionId) {
+const rec = xxWatch.states[sectionId] || {};
+xxWatch.states[sectionId] = Object.assign({}, rec, {
+courseDetailId: sectionId,
+isFinished: finished,
+lastWatchSeconds: body && body.lastWatchSeconds != null ? body.lastWatchSeconds : rec.lastWatchSeconds
+});
+if (finished) xxWatch.localDone[sectionId] = true;
+}
+return;
+}
+if (/\/api\/course\/record(?:[?#]|$)/i.test(cleanUrl)) {
+xxNet.lastRecordAt = now;
+return;
+}
+if (/\/api\/coursePaper\/answer(?:[?#]|$)/i.test(cleanUrl)) {
+const ok = json
+? (json.success === true || json.code === "ok" || json.code === 200 || json.code === 0)
+: (status >= 200 && status < 300);
+xxNet.submit = {
+at: now,
+ok,
+message: (json && (json.message || json.msg)) || "",
+data: json && json.data,
+raw: json
+};
+return;
+}
+const pm = cleanUrl.match(/\/api\/coursePaper\/([^\/?#]+)/i);
+if (pm && String(pm[1]).toLowerCase() !== "list") {
+if (json && json.data && json.data.paper && Array.isArray(json.data.paper.questions)) {
+const paper = json.data.paper;
+xxNet.paper = {
+id: String(paper.id || pm[1]),
+recordId: String(pm[1]),
+name: String(paper.name || ""),
+questions: paper.questions,
+totalScore: json.data.totalScore,
+submitMinSeconds: json.data.submitMinSeconds || 0,
+submitMinCount: json.data.submitMinCount || 0,
+at: now
+};
+}
+return;
+}
+} catch (_) {}
+};
+const xxHookNet = () => {
+try {
+const pw = _unsafeWindow || window;
+const XHR = pw.XMLHttpRequest;
+if (XHR && XHR.prototype && !XHR.prototype.__xsXxHooked) {
+const origOpen = XHR.prototype.open;
+const origSend = XHR.prototype.send;
+XHR.prototype.open = function (method, url) {
+try {
+this.__xsXxUrl = String(url || "");
+this.__xsXxMethod = String(method || "GET");
+} catch (_) {}
+return origOpen.apply(this, arguments);
+};
+XHR.prototype.send = function (body) {
+try {
+const url = String(this.__xsXxUrl || "");
+if (/\/api\/(?:coursePaper|course)\//i.test(url)) {
+const method = String(this.__xsXxMethod || "GET");
+const reqBody = xxBodyText(body);
+this.addEventListener("loadend", function () {
+let text = "";
+try { text = this.responseText || ""; } catch (_) { text = ""; }
+xxOnApiResponse(url, method, reqBody, text, Number(this.status) || 0);
+});
+}
+} catch (_) {}
+return origSend.apply(this, arguments);
+};
+XHR.prototype.__xsXxHooked = true;
+}
+const origFetch = pw.fetch;
+if (typeof origFetch === "function" && !origFetch.__xsXxHooked) {
+const wrapped = function (input, init) {
+let url = "";
+let method = "GET";
+let reqBody = "";
+try {
+url = typeof input === "string" ? input : String((input && input.url) || "");
+method = String((init && init.method) || (input && input.method) || "GET");
+reqBody = xxBodyText(init && init.body);
+} catch (_) {}
+const promise = origFetch.apply(pw, arguments);
+try {
+if (/\/api\/(?:coursePaper|course)\//i.test(url)) {
+Promise.resolve(promise).then((res) => {
+try {
+const clone = res.clone();
+clone.text().then((txt) => xxOnApiResponse(url, method, reqBody, txt, res.status)).catch(() => {});
+} catch (_) {}
+}).catch(() => {});
+}
+} catch (_) {}
+return promise;
+};
+wrapped.__xsXxHooked = true;
+try { pw.fetch = wrapped; } catch (_) {}
+}
+} catch (_) {}
+};
+try { xxHookNet(); } catch (_) {}
+try {
+XX_SHARED.net = xxNet;
+XX_SHARED.hook = xxHookNet;
+XX_SHARED.isExam = isXiaoxiangExamPage;
+XX_SHARED.text = xxText;
+XX_SHARED.shown = xxShown;
+XX_SHARED.warn = xxWarn;
+XX_SHARED.normTitle = xxNormTitle;
+} catch (_) {}
+const xxReadUser = () => {
+try {
+const raw = localStorage.getItem("user");
+if (!raw) return null;
+const u = JSON.parse(raw);
+const token = (u.token && u.token.accessToken) || u.token || "";
+const userId = (u.userInfo && u.userInfo.userId) || u.userId || "";
+const tenant = u.tenant != null ? String(u.tenant) : "";
+if (!token) return null;
+return { token: String(token), tenant, userId: String(userId) };
+} catch (_) { return null; }
+};
+const xxApi = async (url, method, body) => {
+const user = xxReadUser();
+if (!user) throw new Error("未读取到登录信息");
+const bodyStr = body !== undefined ? JSON.stringify(body) : "";
+const ts = Date.now();
+const nonce = Math.random().toString(36).slice(-8);
+const q = url.indexOf("?") >= 0 ? url.slice(url.indexOf("?")) : "";
+const sig = md5(ts + "|" + nonce + "|" + user.userId + "|" + encodeURI(q) + "|" + bodyStr);
+const headers = {
+Authorization: user.token,
+"Content-Tenant": user.tenant,
+"X-Security-Noncestr": nonce,
+"X-Security-Timestamp": String(ts),
+"X-Security-Signature": sig,
+"X-App-Version": "2.1.0",
+"Content-Client": "3",
+"Content-AppId": "wx57177852649bf9b1"
+};
+if (body !== undefined) headers["Content-Type"] = "application/json";
+const xxPageWin = _unsafeWindow || window;
+const xxFetchFn = xxPageWin.fetch;
+const res = await xxFetchFn.call(xxPageWin, location.origin + url, {
+method: method || "GET",
+headers,
+body: body !== undefined ? bodyStr : undefined
+});
+const text = await res.text();
+let json = null;
+try { json = text ? JSON.parse(text) : null; } catch (_) { json = null; }
+if (!res.ok) throw new Error("接口返回 " + res.status);
+if (json && json.success === false) throw new Error(json.message || "接口返回失败");
+return json;
+};
+const xxFlattenCatalog = (data) => {
+const leaves = [];
+const walk = (items, path) => {
+(items || []).forEach((node) => {
+if (!node) return;
+const hasChildren = Array.isArray(node.items) && node.items.length > 0;
+if (node.type === 0 || hasChildren) {
+if (hasChildren) walk(node.items, path.concat([String(node.name || "")]));
+return;
+}
+leaves.push({
+id: String(node.id || ""),
+name: String(node.name || ("章节" + (leaves.length + 1))),
+path: path.slice(),
+parentId: String(node.parentId || ""),
+disabled: !!node.isDisabled,
+sequence: node.sequence
+});
+});
+};
+walk(data && data.items, []);
+return leaves;
+};
+const xxCatalog = { courseId: "", leaves: [], at: 0, loading: false, loadingAt: 0 };
+const xxRefreshStates = async (courseId, leaves) => {
+const ids = Array.from(new Set((leaves || []).map((l) => l && l.id).filter(Boolean)));
+const chunks = [];
+for (let i = 0; i < ids.length; i += 50) chunks.push(ids.slice(i, i + 50));
+const groups = await Promise.all(chunks.map((part) => xxApi("/api/course/catalogs/state", "POST", { courseId, sectionIds: part })));
+const map = {};
+groups.forEach((g) => {
+const list = g && g.data;
+if (Array.isArray(list)) {
+list.forEach((rec) => {
+if (rec && rec.courseDetailId) map[String(rec.courseDetailId)] = rec;
+});
+}
+});
+Object.keys(xxWatch.localDone || {}).forEach((id) => {
+if (xxWatch.localDone[id]) map[id] = Object.assign({}, map[id] || { courseDetailId: id }, { isFinished: true });
+});
+xxWatch.states = map;
+xxWatch.statesAt = Date.now();
+return map;
+};
+const xxLoadCatalog = async (courseId) => {
+if (xxCatalog.loading && Date.now() - xxCatalog.loadingAt < 15000) return false;
+xxCatalog.loading = true;
+xxCatalog.loadingAt = Date.now();
+try {
+const res = await xxApi("/api/course/catalogs?CourseId=" + encodeURIComponent(courseId));
+const leaves = xxFlattenCatalog(res && res.data);
+if (!leaves.length) throw new Error("目录为空");
+xxCatalog.courseId = courseId;
+xxCatalog.leaves = leaves;
+xxCatalog.at = Date.now();
+await xxRefreshStates(courseId, leaves);
+return true;
+} finally {
+xxCatalog.loading = false;
+}
+};
+const xxWatch = {
+key: "",
+courseId: "",
+states: {},
+statesAt: 0,
+localDone: {},
+currentId: "",
+pendingClick: null,
+lastAuthSeenAt: 0,
+lastClickAt: 0,
+lastClickFailAt: 0,
+lastLoadFailAt: 0,
+lastPlayTryAt: 0,
+ended: { id: "", at: 0 },
+finishWait: null,
+doneLogged: {},
+rateNoted: "",
+muteNoted: false,
+completedNoted: "",
+warnAt: {}
+};
+const xxIsDone = (id) => !!(id && ((xxWatch.states[id] && xxWatch.states[id].isFinished === true) || xxWatch.localDone[id] === true));
+const xxCourseIdFromPath = () => {
+try {
+const m = String(location.pathname || "").match(/^\/course\/([^/?#]+)/i);
+return m ? m[1] : "";
+} catch (_) { return ""; }
+};
+const xxCatalogTab = () => {
+try { return document.querySelector('.n-tabs-tab[data-name="catalog"]'); } catch (_) { return null; }
+};
+const xxEnsureCatalogTab = async () => {
+const tab = xxCatalogTab();
+if (!tab) return false;
+if (/n-tabs-tab--active/.test(String(tab.className || ""))) return true;
+try { (tab.querySelector(".n-tabs-tab__label") || tab).click(); } catch (_) {}
+await sleep(0.3);
+return /n-tabs-tab--active/.test(String(tab.className || ""));
+};
+const xxTreeEls = () => {
+try {
+const vl = document.querySelector(".v-vl");
+if (!vl) return null;
+const items = vl.querySelector(".v-vl-items");
+if (!items) return null;
+return { vl, items };
+} catch (_) { return null; }
+};
+const xxWaitTree = async () => {
+for (let i = 0; i < 24; i += 1) {
+const els = xxTreeEls();
+if (els && els.vl.querySelector(".n-tree-node-wrapper")) return els;
+await sleep(0.15);
+}
+return null;
+};
+const xxVSetScroll = async (vl, y) => {
+try {
+Object.defineProperty(vl, "scrollTop", {
+configurable: true,
+get() { return y; },
+set() {}
+});
+vl.dispatchEvent(new Event("scroll"));
+} catch (_) {}
+await sleep(0.12);
+};
+const xxVRestore = (vl) => {
+try { delete vl.scrollTop; } catch (_) {}
+try { vl.dispatchEvent(new Event("scroll")); } catch (_) {}
+};
+const xxReadVisibleRows = () => {
+const els = xxTreeEls();
+if (!els) return { els: null, rows: [], totalRows: 0 };
+const { vl, items } = els;
+let baseTop = 0;
+let totalRows = 0;
+try {
+baseTop = items.getBoundingClientRect().top;
+const st = getComputedStyle(items);
+const minH = parseFloat(st.minHeight) || 0;
+const h = minH || items.getBoundingClientRect().height || 0;
+totalRows = Math.max(0, Math.round(h / 30));
+} catch (_) {}
+const rows = [];
+try {
+Array.from(vl.querySelectorAll(".n-tree-node-wrapper")).forEach((wrapper) => {
+const node = wrapper.querySelector(".n-tree-node");
+const textEl = wrapper.querySelector(".n-tree-node-content__text");
+const suffixEl = wrapper.querySelector(".n-tree-node-content__suffix");
+const sw = wrapper.querySelector(".n-tree-node-switcher");
+const title = xxText(textEl || node || wrapper);
+if (!title) return;
+let rowIndex = 0;
+try { rowIndex = Math.round((wrapper.getBoundingClientRect().top - baseTop) / 30); } catch (_) {}
+rows.push({
+wrapper,
+node,
+textEl,
+sw,
+title,
+suffix: xxText(suffixEl),
+branch: !!sw,
+expanded: !!(sw && /n-tree-node-switcher--expanded/.test(String(sw.className || ""))),
+selected: !!(node && /n-tree-node--selected/.test(String(node.className || ""))),
+rowIndex
+});
+});
+} catch (_) {}
+rows.sort((a, b) => a.rowIndex - b.rowIndex);
+return { els, rows, totalRows };
+};
+const xxWithTreeAction = async (predicate, action) => {
+const els = xxTreeEls();
+if (!els || !predicate) return null;
+const vl = els.vl;
+try {
+let y = 0;
+let guard = 0;
+let totalRows = 0;
+while (guard < 80) {
+guard += 1;
+await xxVSetScroll(vl, y);
+const snap = xxReadVisibleRows();
+if (!snap.els) break;
+totalRows = snap.totalRows || snap.rows.length;
+for (const row of snap.rows) {
+if (predicate(row)) {
+try {
+return await action(row, snap);
+} catch (_) { return null; }
+}
+}
+if (!totalRows) break;
+const maxY = Math.max(0, (totalRows - 1) * 30);
+if (y >= maxY) break;
+y = Math.min(y + 600, maxY);
+}
+return null;
+} finally {
+xxVRestore(vl);
+await sleep(0.06);
+}
+};
+const xxExpandBranch = async (branchName) => {
+const target = xxNormTitle(branchName);
+if (!target) return "missing";
+return await xxWithTreeAction(
+(row) => row.branch && xxNormTitle(row.title) === target,
+async (row) => {
+if (row.expanded) return "already";
+try { row.sw.click(); } catch (_) {}
+await sleep(0.65);
+return "clicked";
+}
+);
+};
+const xxClickLeafRow = async (leaf) => {
+const target = xxNormTitle(leaf.name);
+if (!target) return false;
+const result = await xxWithTreeAction(
+(row) => !row.branch && xxNormTitle(row.title) === target,
+async (row) => {
+try {
+const el = row.textEl || row.node || row.wrapper;
+if (el && typeof el.click === "function") el.click();
+else if (el) el.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
+return true;
+} catch (_) { return false; }
+}
+);
+return result === true;
+};
+const xxSelectLeaf = async (leaf) => {
+for (const branchName of leaf.path || []) {
+const res = await xxExpandBranch(branchName);
+if (res === null || res === "missing") return { ok: false, reason: "没找到章节分组「" + branchName + "」" };
+}
+const clicked = await xxClickLeafRow(leaf);
+if (!clicked) return { ok: false, reason: "没在章节列表里找到「" + leaf.name + "」" };
+return { ok: true };
+};
+const xxReadSelectedLeafName = () => {
+try {
+const node = document.querySelector(".n-tree-node--selected");
+if (!node) return "";
+const wrapper = node.closest(".n-tree-node-wrapper") || node;
+const textEl = wrapper.querySelector(".n-tree-node-content__text");
+return xxText(textEl || wrapper);
+} catch (_) { return ""; }
+};
+const xxPickNextLeaf = (cur, skipDone) => {
+const leaves = xxCatalog.leaves || [];
+if (!leaves.length) return null;
+const idx = leaves.findIndex((l) => l.id === cur.id);
+const order = [];
+for (let i = 1; i <= leaves.length; i += 1) {
+const l = leaves[(idx + i) % leaves.length];
+if (l && l.id !== cur.id) order.push(l);
+}
+const usable = order.filter((l) => !l.disabled);
+if (!usable.length) return null;
+if (skipDone !== false) return usable.find((l) => !xxIsDone(l.id)) || null;
+// 关闭「已完成跳过」：按顺序继续，但整门课都已完成时不再空转
+if (!usable.some((l) => !xxIsDone(l.id)) && xxIsDone(cur.id)) return null;
+return usable[0] || null;
+};
+const xxPickFirstUnfinished = () => (xxCatalog.leaves || []).find((l) => !l.disabled && !xxIsDone(l.id)) || null;
+const xxFindVideo = () => {
+try {
+const list = Array.from(document.querySelectorAll("video.art-video, .art-video video, video"));
+return list.find((v) => !v.paused) || list.find((v) => v.readyState >= 1) || list[0] || null;
+} catch (_) { return null; }
+};
+const xxMuteWanted = () => {
+try {
+const cfg = useSettingStore().config;
+const field = cfg && cfg.basicConfig && cfg.basicConfig.mutePlayback;
+return !field || field.value !== false;
+} catch (_) { return true; }
+};
+const xxEnsureMutedBeforePlay = (video) => {
+if (!xxMuteWanted()) return;
+try {
+if (!video.muted) video.muted = true;
+} catch (_) {}
+if (!xxWatch.muteNoted) {
+xxWatch.muteNoted = true;
+log("小象学习平台：已静音自动播放，需要声音可在播放器里手动打开");
+}
+};
+const xxClickPlay = (video) => {
+try {
+const icons = Array.from(document.querySelectorAll(".art-icon-play")).filter(xxShown);
+const icon = icons.find((el) => el.closest(".art-control-playAndPause")) || icons[0];
+if (icon) { icon.click(); return true; }
+} catch (_) {}
+try { safePlay(video); return true; } catch (_) { return false; }
+};
+const xxScheduleLeafClick = async (leaf, reasonText) => {
+const now = Date.now();
+xxWatch.pendingClick = { id: leaf.id, name: leaf.name, at: now, tries: 1 };
+xxWatch.lastClickAt = now;
+state.status = (reasonText || "正在打开") + "「" + leaf.name + "」";
+const result = await xxSelectLeaf(leaf);
+if (!result.ok) {
+xxWatch.pendingClick = null;
+xxWatch.lastClickFailAt = now;
+xxWatch.lastLoadFailAt = 0;
+xxWarn(xxWatch, "select-" + leaf.id, "小象学习平台：" + result.reason + "，请确认章节目录已展开", 60000);
+state.status = "小象学习平台：" + result.reason;
+return false;
+}
+return true;
+};
+const xxResetWatchPage = () => {
+xxWatch.states = {};
+xxWatch.statesAt = 0;
+xxWatch.localDone = {};
+xxWatch.currentId = "";
+xxWatch.pendingClick = null;
+xxWatch.lastAuthSeenAt = 0;
+xxWatch.lastClickAt = 0;
+xxWatch.lastClickFailAt = 0;
+xxWatch.lastLoadFailAt = 0;
+xxWatch.lastPlayTryAt = 0;
+xxWatch.ended = { id: "", at: 0 };
+xxWatch.finishWait = null;
+xxWatch.doneLogged = {};
+xxWatch.rateNoted = "";
+xxWatch.muteNoted = false;
+xxWatch.completedNoted = "";
+xxCatalog.courseId = "";
+xxCatalog.leaves = [];
+xxCatalog.at = 0;
+xxNet.paper = null;
+xxNet.submit = null;
+xxNet.lastAuth = null;
+xxNet.lastState = null;
+};
+const xiaoxiangTick = async (profile, settings) => {
+xxHookNet();
+const path = String(location.pathname || "");
+if (isXiaoxiangExamPage()) {
+state.media = "";
+state.progress = "";
+state.status = "考试页面，由答题助手处理";
+return;
+}
+const courseId = xxCourseIdFromPath();
+if (!courseId) {
+state.media = "";
+state.progress = "";
+state.status = "运行中";
+return;
+}
+const pageKey = path;
+if (xxWatch.key !== pageKey) {
+xxWatch.key = pageKey;
+xxResetWatchPage();
+}
+if (xxWatch.courseId !== courseId) {
+xxWatch.courseId = courseId;
+xxCatalog.courseId = "";
+xxCatalog.leaves = [];
+xxCatalog.at = 0;
+xxWatch.states = {};
+xxWatch.currentId = "";
+xxWatch.pendingClick = null;
+xxWatch.ended = { id: "", at: 0 };
+xxWatch.finishWait = null;
+xxWatch.doneLogged = {};
+xxWatch.completedNoted = "";
+}
+// 读取当前课程目录和每节学习状态
+if (!xxCatalog.leaves.length || xxCatalog.courseId !== courseId) {
+const now = Date.now();
+if (xxWatch.lastLoadFailAt && now - xxWatch.lastLoadFailAt < 8000) {
+state.status = "读取课程目录失败，稍后重试";
+return;
+}
+state.media = "课程页";
+state.progress = "";
+state.status = "正在读取课程目录…";
+try {
+const ok = await xxLoadCatalog(courseId);
+if (!ok) { state.status = "正在读取课程目录…"; return; }
+} catch (e) {
+xxWatch.lastLoadFailAt = Date.now();
+state.status = "读取课程目录失败，稍后重试";
+xxWarn(xxWatch, "catalog", "小象学习平台：读取课程目录失败：" + String((e && e.message) || e).slice(0, 60), 60000);
+return;
+}
+}
+if (!(await xxEnsureCatalogTab())) {
+state.media = "课程页";
+state.status = "等待章节目录";
+return;
+}
+const treeReady = await xxWaitTree();
+if (!treeReady) {
+state.media = "课程页";
+state.progress = "";
+state.status = "等待章节目录加载";
+return;
+}
+// 处理平台接口 hook 到的章节切换与完成状态
+const now = Date.now();
+const auth = xxNet.lastAuth;
+if (auth && auth.at > (xxWatch.lastAuthSeenAt || 0)) {
+xxWatch.lastAuthSeenAt = auth.at;
+if (auth.sectionId) {
+const changed = auth.sectionId !== xxWatch.currentId;
+if (changed) {
+const leaf = xxCatalog.leaves.find((l) => l.id === auth.sectionId) || null;
+if (!xxWatch.pendingClick) log("小象学习平台：当前章节「" + (leaf ? leaf.name : "未知章节") + "」");
+xxWatch.currentId = auth.sectionId;
+xxWatch.ended = { id: "", at: 0 };
+xxWatch.finishWait = null;
+xxWatch.lastPlayTryAt = 0;
+xxWatch.rateNoted = "";
+xxWatch.doneLogged[xxWatch.currentId] = xxWatch.doneLogged[xxWatch.currentId] || false;
+if (auth.record && auth.record.isFinished === true) xxWatch.localDone[auth.sectionId] = true;
+}
+}
+}
+if (xxWatch.pendingClick) {
+const pending = xxWatch.pendingClick;
+const matched = auth && auth.sectionId === pending.id && auth.at >= pending.at - 500;
+const otherAuth = auth && auth.sectionId && auth.sectionId !== pending.id && auth.at >= pending.at - 500;
+if (matched) {
+xxWatch.pendingClick = null;
+xxWatch.currentId = pending.id;
+log("小象学习平台：已打开「" + pending.name + "」");
+} else if (otherAuth) {
+xxWatch.pendingClick = null;
+} else if (now - pending.at > 8000) {
+const selTitle = xxReadSelectedLeafName();
+const targetLeaf = xxCatalog.leaves.find((l) => l.id === pending.id);
+if (selTitle && targetLeaf && xxNormTitle(selTitle) === xxNormTitle(targetLeaf.name)) {
+xxWatch.pendingClick = null;
+xxWatch.currentId = pending.id;
+log("小象学习平台：已打开「" + pending.name + "」");
+} else {
+xxWatch.pendingClick = null;
+xxWatch.lastClickFailAt = now;
+xxWarn(xxWatch, "click-" + pending.id, "小象学习平台：点击「" + pending.name + "」后页面没有切换章节，稍后重试", 60000);
+state.status = "切换章节超时，稍后重试";
+return;
+}
+} else {
+state.status = "正在打开「" + pending.name + "」";
+return;
+}
+}
+// 页面刷新后没有 hook 到点击，用当前选中节点补齐当前章节
+if (!xxWatch.currentId) {
+const selTitle = xxReadSelectedLeafName();
+if (selTitle) {
+const norm = xxNormTitle(selTitle);
+const leaf = xxCatalog.leaves.find((l) => xxNormTitle(l.name) === norm) || null;
+if (leaf) xxWatch.currentId = leaf.id;
+}
+}
+const leafById = (id) => xxCatalog.leaves.find((l) => l.id === id) || null;
+let leaf = leafById(xxWatch.currentId);
+if (!leaf) {
+// 进入课程页后平台默认没有选中章节：打开第一个未完成的小节
+const first = xxPickFirstUnfinished();
+if (!first) {
+state.media = "";
+state.progress = "100%";
+state.status = "本课程全部章节已学完";
+if (xxWatch.completedNoted !== courseId) {
+xxWatch.completedNoted = courseId;
+log("小象学习平台：本课程全部章节已学完");
+}
+return;
+}
+if (xxWatch.pendingClick) return;
+if (now - xxWatch.lastClickFailAt < 5000) {
+state.status = "等待重新打开章节";
+return;
+}
+state.media = "视频：" + first.name;
+await xxScheduleLeafClick(first, "开始学习");
+return;
+}
+state.media = "视频：" + leaf.name;
+// 已完成的章节：记录完成并切到下一节
+if (xxIsDone(leaf.id)) {
+state.progress = "100%";
+if (!xxWatch.doneLogged[leaf.id] && xxWatch.ended.id === leaf.id) {
+xxWatch.doneLogged[leaf.id] = true;
+log("小象学习平台：「" + leaf.name + "」已学完");
+}
+if (!settings.autoNext) {
+state.status = "本节已完成（自动切换章节已关闭）";
+return;
+}
+const next = xxPickNextLeaf(leaf, settings.skipDone);
+if (!next) {
+state.status = "本课程全部章节已学完";
+if (xxWatch.completedNoted !== courseId) {
+xxWatch.completedNoted = courseId;
+log("小象学习平台：本课程全部章节已学完");
+}
+return;
+}
+if (xxWatch.pendingClick) return;
+if (now - xxWatch.lastClickAt < 1600) {
+state.status = "本节已完成，准备切换到「" + next.name + "」";
+return;
+}
+if (now - xxWatch.lastClickFailAt < 5000) {
+state.status = "等待重新打开章节";
+return;
+}
+log("小象学习平台：「" + leaf.name + "」已完成，切换到「" + next.name + "」");
+await xxScheduleLeafClick(next, "正在切换");
+return;
+}
+// 当前章节视频控制
+const video = xxFindVideo();
+if (!video) {
+state.progress = "";
+state.status = "等待视频加载";
+return;
+}
+if (video.readyState < 1) {
+state.progress = "";
+state.status = "视频加载中";
+return;
+}
+const duration = Number(video.duration) || 0;
+const currentTime = Number(video.currentTime) || 0;
+state.progress = duration > 0
+? formatTime(currentTime) + " / " + formatTime(duration) + "（" + Math.floor(currentTime / duration * 100) + "%）"
+: "";
+if (Math.abs((Number(video.playbackRate) || 1) - 1) > 0.01) {
+try { video.playbackRate = 1; } catch (_) {}
+}
+if (xxWatch.rateNoted !== leaf.id) {
+xxWatch.rateNoted = leaf.id;
+log("小象学习平台：平台限制 1 倍速，已按 1 倍速播放「" + leaf.name + "」");
+}
+if (xxWatch.ended.id === leaf.id && !video.ended && duration > 0 && currentTime < duration - 0.4) {
+xxWatch.ended = { id: "", at: 0 };
+xxWatch.finishWait = null;
+}
+// 播完流程：等平台确认 isFinished
+if (xxWatch.ended.id === leaf.id) {
+state.progress = "已播完";
+state.status = "等待平台确认学完…";
+if (!xxWatch.finishWait || xxWatch.finishWait.id !== leaf.id) {
+xxWatch.finishWait = { id: leaf.id, startedAt: now, nextAt: now + 1200, tries: 0, warned: false };
+}
+const fw = xxWatch.finishWait;
+if (now >= fw.nextAt) {
+fw.nextAt = now + 2500;
+fw.tries += 1;
+try {
+await xxRefreshStates(courseId, xxCatalog.leaves);
+} catch (_) {}
+if (xxIsDone(leaf.id)) {
+xxWatch.doneLogged[leaf.id] = true;
+log("小象学习平台：「" + leaf.name + "」平台已确认学完");
+return;
+}
+}
+if (!fw.warned && now - fw.startedAt > 30000) {
+fw.warned = true;
+xxWarn(xxWatch, "finish-" + leaf.id, "小象学习平台：「" + leaf.name + "」已播完，但平台还没确认学完，请查看页面提示或手动切换到下一节", 60000);
+}
+if (!fw.warned) state.status = "等待平台确认学完…";
+else state.status = "视频已播完，平台尚未确认学完";
+return;
+}
+const ended = !!video.ended || (duration > 0 && currentTime >= duration - 0.4);
+if (!ended) {
+if (video.paused) {
+if (now - xxWatch.lastPlayTryAt > 1500) {
+xxWatch.lastPlayTryAt = now;
+xxEnsureMutedBeforePlay(video);
+xxClickPlay(video);
+}
+state.status = "准备播放";
+} else {
+state.status = "运行中";
+}
+return;
+}
+xxWatch.ended = { id: leaf.id, at: now };
+xxWatch.finishWait = { id: leaf.id, startedAt: now, nextAt: now + 1200, tries: 0, warned: false };
+log("小象学习平台：「" + leaf.name + "」已播完，等待平台确认学完");
+state.progress = "已播完";
+state.status = "等待平台确认学完…";
+};
+
 // ===== 鲁东大学继续教育（ludongcjcdn.sccchina.net 内容帧）视频助手 =====
 const isLudongWatch = (profile) => !!profile && (profile.id === "ludong" || profile.id === "rspcourse");
+const ludongStackTag = () => {
+let origins = "";
+try { origins = Array.from(location.ancestorOrigins || []).map(String).join(" "); } catch (_) {}
+const both = origins + " " + String(document.referrer || "");
+if (/lmshzdz\.sccchina\.net|hdu\.edu\.cn/i.test(both)) return "杭电继教";
+if (/jsgccj/i.test(both)) return "江苏工程继教";
+return "学起Plus";
+};
 const ludongWatch = {
 doneKey: "",
 doneSet: new Set(),
@@ -37164,7 +40878,8 @@ lastRateWarnAt: 0,
 tag: "鲁东",
 justSwitchedId: "",
 justSwitchedAt: 0,
-justSeekedId: ""
+justSeekedId: "",
+hduMutedId: ""
 };
 const ludongBridgePost = (msg) => {
 try {
@@ -37212,17 +40927,27 @@ const ludongResources = () => {
 const w = _unsafeWindow || window;
 const out = [];
 const seen = new Set();
-const walk = (node, col) => {
+const walk = (node, col, trail) => {
 if (!node) return;
+const nodeName = String(node.name || "").trim();
+const nextTrail = trail.concat(nodeName && String(node.class || "") !== "res" ? [nodeName] : []);
+const treeLabel = (() => {
+try { return nextTrail.slice(1).filter(Boolean).slice(-2).join(" - "); } catch (_) { return ""; }
+})();
 if (Array.isArray(node.res)) {
 node.res.forEach((r) => {
 if (!r || !r.id) return;
 const id = String(r.id);
 if (seen.has(id)) return;
 seen.add(id);
+const rawName = String(r.name || "").trim();
+// 杭电等弘成课件资源名可能是「-1」「index.html」，用目录节点名兜底，面板和日志更好认
+const name = rawName && !/^-\d+$/.test(rawName) && !/^index\.(?:html?|jsp)$/i.test(rawName)
+? rawName
+: (treeLabel || rawName);
 out.push({
 id,
-name: String(r.name || "").trim(),
+name,
 type: String(r.type || "video").toLowerCase(),
 url: String(r.url || ""),
 colId: col && col.id ? String(col.id) : "",
@@ -37230,11 +40955,14 @@ colName: col && col.name ? String(col.name) : ""
 });
 });
 }
-if (Array.isArray(node.child)) node.child.forEach((c) => walk(c, col || node));
+if (Array.isArray(node.child)) node.child.forEach((c) => walk(c, col || node, nextTrail));
 };
 try {
 const ci = w.courseInfo;
-if (ci && Array.isArray(ci.child)) ci.child.forEach((col) => walk(col, col));
+if (ci && Array.isArray(ci.child)) {
+const rootName = String(ci.name || "").trim();
+ci.child.forEach((col) => walk(col, col, rootName ? [rootName] : []));
+}
 } catch (e) {}
 if (!out.length) {
 try {
@@ -37326,7 +41054,7 @@ if (!document.body) return;
 try {
 if (window.name === "frameVideo" || /\/com\/video\.html$/i.test(location.pathname)) return;
 } catch (e) {}
-ludongWatch.tag = profile && profile.id === "rspcourse" ? "江苏工程继教" : "鲁东";
+ludongWatch.tag = profile && profile.id === "rspcourse" ? ludongStackTag() : "鲁东";
 if (!ludongWatch.doneKey) ludongLoadDone();
 const list = ludongResources();
 state.media = "";
@@ -37442,6 +41170,10 @@ const vdoc = frame && frame.contentDocument;
 video = vdoc ? vdoc.querySelector("video") : null;
 } catch (e) { video = null; }
 if (!video) video = findVideo();
+if (video && ludongWatch.tag === "杭电继教" && settings.mutePlayback !== false && ludongWatch.hduMutedId !== cur.id) {
+ludongWatch.hduMutedId = cur.id;
+try { if (!video.muted) video.muted = true; } catch (e) {}
+}
 state.media = `视频：${currentName}`;
 if (!video) {
 state.progress = "";
@@ -37547,6 +41279,7 @@ if (location.ancestorOrigins && location.ancestorOrigins.length) origin = String
 const both = origin + " " + String(document.referrer || "");
 if (/ludong\.tv/i.test(both)) return "鲁东";
 if (/jsgccj/i.test(both)) return "江苏工程继教";
+if (/tsu\.edu\.cn/i.test(both)) return "泰山学院继教";
 if (/wust\.edu\.cn/i.test(both)) return "武汉科技大学继教";
 return "学起Plus";
 };
@@ -37935,8 +41668,8 @@ return false;
 };
 const wustTick = async (profile, settings) => {
 try {
-wustWatch.tag = (window.top !== window && /jsgccj\.sccchina\.net/i.test(String(document.referrer || "")))
-? "江苏工程继教"
+wustWatch.tag = (window.top !== window && /(^|\.)sccchina\.net/i.test(String(document.referrer || "")))
+? (/jsgccj\./i.test(String(document.referrer || "")) ? "江苏工程继教" : "学起Plus")
 : "武汉科技大学继续教育";
 } catch (e) {}
 const vm = wustVm();
@@ -38098,6 +41831,1461 @@ state.status = "运行中";
 }
 wustWatch.prev = { video: curVideo, duration: dur, currentTime: now };
 };
+// ===== U 校园 5.0 新教材阅读器（ipub.unipus.cn）与外壳页（ucontent.unipus.cn）=====
+// 阅读器在一个很长的 Lexical 页面里懒加载内容：本模块只做三件事：
+// 1）像人阅读一样缓慢向下滚动，让平台自己加载后续内容并上报段落完成；
+// 2）把带锚点的视频/音频真实播放到结束（最高 2 倍速），让平台自己上报媒体完成；
+// 3）本单元内容全部看完且音视频都播完后，按目录切到下一个 Unit（顶层的确认弹窗由外壳页处理）。
+const u5ReaderWatch = {
+chapterKey: "",
+initialized: false,
+playingAnchor: "",
+played: Object.create(null),
+cooldownUntil: 0,
+lastScrollAt: 0,
+lastHeight: 0,
+stableSince: 0,
+doneChapter: "",
+doneStatus: "",
+lastPushAt: 0,
+nextClickAt: 0,
+pendingNextId: "",
+mediaWait: Object.create(null),
+warnedHiddenAt: 0,
+skippedLogged: Object.create(null),
+blockedAnchor: "",
+blockedAt: 0,
+gesturePrompted: false,
+gestureHooked: false,
+seenGroups: Object.create(null),
+holdScroll: false,
+shellLastLogAt: 0
+};
+const isUschool5ReaderWatch = (profile) => !!profile && profile.id === "uschool" && USCHOOL5.isReaderPage();
+const isUschool5ShellWatch = (profile) => !!profile && profile.id === "uschool" && USCHOOL5.isShellHost()
+&& USCHOOL5.isShellPage();
+const u5ChapterLabel = (chapterId) => {
+try {
+const entry = USCHOOL5.getChapter(chapterId);
+const ch = (entry && entry.chapter) || {};
+let num = USCHOOL5.cleanText(String(ch.chapterShowNumber || ""));
+let name = USCHOOL5.cleanText(String(ch.name || ""));
+if ((!num || !name) && ch.styledChapterName) {
+const st = USCHOOL5.parseJson(ch.styledChapterName);
+if (st && typeof st === "object") {
+if (!num && st.richNumberHtml) num = USCHOOL5.lexicalPlain(st.richNumberHtml);
+if (!name && st.richNameHtml) name = USCHOOL5.lexicalPlain(st.richNameHtml);
+}
+}
+const label = [num, name].filter(Boolean).join(" · ") || name || num;
+return label ? `「${label.slice(0, 40)}」` : "新单元";
+} catch (_) { return "新单元"; }
+};
+const u5PushWatchState = (page, media, progress, status) => {
+try {
+if (page !== undefined) state.page = String(page || "");
+if (media !== undefined) state.media = String(media || "");
+if (progress !== undefined) state.progress = String(progress || "");
+if (status !== undefined) state.status = String(status || "");
+if (window.top && window.top !== window) {
+window.top.postMessage({
+__xsWatchBridge: true,
+kind: "state",
+page: state.page,
+media: state.media,
+progress: state.progress,
+status: state.status,
+running: state.running
+}, "*");
+}
+} catch (_) {}
+};
+const u5MediaRate = (settings) => Math.min(2, Math.max(0.5, Number(settings && settings.speed) || 1.5));
+const u5GetScroller = () => {
+try {
+const direct = document.querySelector('.pc_center-left__MPwlq, [class*="pc_center-left"]');
+if (direct && direct.scrollHeight > direct.clientHeight + 20) return direct;
+} catch (_) {}
+try {
+const all = Array.from(document.querySelectorAll("div")).filter((el) => {
+try {
+const st = getComputedStyle(el);
+return /(auto|scroll)/.test(String(st.overflowY || "")) && el.clientHeight > 260 && el.scrollHeight > el.clientHeight + 20;
+} catch (_) { return false; }
+});
+all.sort((a, b) => (b.clientHeight * b.clientWidth) - (a.clientHeight * a.clientWidth));
+if (all[0]) return all[0];
+} catch (_) {}
+return document.scrollingElement || document.documentElement || null;
+};
+const u5AnchoredMedia = () => {
+try {
+// 阅读器里的主听力音频（不在题目组内的）没有 data-lexical-node-anchor，只有 data-node-key；
+// 旧选择器要求必须有 anchor，导致整页主音频全被忽略，点了学习也一直不播放。这里改成全部收集，
+// 由 u5MediaAnchor 统一生成稳定标识（优先 anchor，没有就用 node-key）。
+return Array.from(document.querySelectorAll('[data-lexical-node-type="insert-video"], [data-lexical-node-type="insert-audio"]')).filter((el) => {
+const anchor = u5MediaAnchor(el);
+if (!anchor) return false;
+const type = String(el.getAttribute("data-lexical-node-type") || "");
+if (type === "insert-audio") {
+if (el.getAttribute("data-media-inline") === "true") return false;
+const dur = Number(el.getAttribute("data-media-duration") || 0);
+if (dur > 0 && dur <= 4000) return false;
+}
+return true;
+});
+} catch (_) { return []; }
+};
+const u5MediaAnchor = (node) => {
+try {
+if (!node || !node.getAttribute) return "";
+const direct = String(node.getAttribute("data-lexical-node-anchor") || "").trim();
+if (direct) return direct;
+const key = String(node.getAttribute("data-node-key") || "").trim();
+if (!key) return "";
+let chapterKey = "";
+try { chapterKey = String(location.pathname || "").split("/chapter/").pop() || ""; } catch (_) {}
+return "nk:" + chapterKey + ":" + key;
+} catch (_) { return ""; }
+};
+const u5MediaTitle = (node) => {
+try {
+const t = String(node.getAttribute("data-title") || "").trim();
+if (t) return t.slice(0, 40);
+const type = String(node.getAttribute("data-lexical-node-type") || "");
+return type === "insert-video" ? "视频" : "听力音频";
+} catch (_) { return "媒体"; }
+};
+const u5MediaNearViewport = (node, scroller) => {
+try {
+if (!node || !scroller) return true;
+const nr = node.getBoundingClientRect();
+const sr = scroller.getBoundingClientRect();
+if (!nr || !sr) return true;
+if (!nr.width && !nr.height) return false;
+return nr.bottom >= sr.top - 180 && nr.top <= sr.bottom + 360;
+} catch (_) { return true; }
+};
+const u5CatalogUnitNodes = () => {
+try {
+return Array.from(document.querySelectorAll("[data-marker-id]")).filter((el) => {
+const id = String(el.getAttribute("data-marker-id") || "");
+if (!id || id.indexOf("#") !== -1) return false;
+return /i-tree-menu_all-area/i.test(String(el.className || ""));
+});
+} catch (_) { return []; }
+};
+const u5UnitTitle = (el) => {
+try {
+const t = el.querySelector('a[class*="i-tree-menu_title-flex"], [class*="i-tree-menu_title-flex"]');
+const text = String((t && (t.innerText || t.textContent)) || (el && el.innerText) || "").replace(/\s+/g, " ").trim();
+return text;
+} catch (_) { return ""; }
+};
+const u5SwitchNextUnit = async (chapterId) => {
+const st = u5ReaderWatch;
+if (Date.now() - st.nextClickAt < 8000) return "cooldown";
+let nodes = u5CatalogUnitNodes();
+if (!nodes.length) {
+const openBtn = document.querySelector('[class*="catalog_area-open-menu"], [data-ipublish-event-type="menu-close"], [class*="catalog_area-close-menu"], [class*="catalog_menu"]');
+if (openBtn) {
+try { openBtn.click(); } catch (_) {}
+await sleep(0.6);
+nodes = u5CatalogUnitNodes();
+if (!nodes.length) {
+await sleep(0.5);
+nodes = u5CatalogUnitNodes();
+}
+}
+}
+if (!nodes.length) return "no-catalog";
+const units = nodes.filter((el) => /^\s*Unit\s*\d+/i.test(u5UnitTitle(el)));
+let curIdx = units.findIndex((el) => String(el.getAttribute("data-marker-id") || "") === chapterId);
+if (curIdx < 0) {
+curIdx = units.findIndex((el) => {
+try { return !!el.closest('[class*="i-tree-menu_chapter-selected"]') || !!el.querySelector('[class*="chapter-selected"]'); } catch (_) { return false; }
+});
+}
+const next = curIdx >= 0 ? units[curIdx + 1] : null;
+if (!next) return "done";
+const nextId = String(next.getAttribute("data-marker-id") || "");
+const titleEl = next.querySelector('a[class*="i-tree-menu_title-flex"], [class*="i-tree-menu_title-flex"]') || next;
+st.pendingNextId = nextId;
+st.nextClickAt = Date.now();
+st.mediaWait = Object.create(null);
+try { if (window.top && window.top !== window) window.top.postMessage({ __xsU5Next: true }, "*"); } catch (_) {}
+try { titleEl.click(); } catch (_) {}
+log(`U校园：点击下一单元「${u5UnitTitle(next).slice(0, 36) || "Unit"}」`);
+await sleep(0.55);
+try {
+const closeBtn = document.querySelector('a.catalog_drawer-close__Vl2BT, [class*="catalog_drawer-close"]');
+if (closeBtn) closeBtn.click();
+} catch (_) {}
+return "switching";
+};
+const u5HookMediaGesture = () => {
+const st = u5ReaderWatch;
+if (st.gestureHooked) return;
+st.gestureHooked = true;
+const retry = () => {
+try {
+document.removeEventListener("pointerdown", retry, true);
+document.removeEventListener("keydown", retry, true);
+document.removeEventListener("touchstart", retry, true);
+} catch (_) {}
+st.gestureHooked = false;
+const anchor = st.playingAnchor;
+if (!anchor) return;
+try {
+const node = u5AnchoredMedia().find((n) => u5MediaAnchor(n) === anchor);
+const media = node && node.querySelector("video, audio");
+if (!media) return;
+try { media.playbackRate = u5MediaRate(useSettingStore().config.basicConfig); } catch (_) {}
+st.blockedAnchor = "";
+u5MediaPlayNow(node, media);
+} catch (_) {}
+};
+for (const ev of ["pointerdown", "keydown", "touchstart"]) {
+try { document.addEventListener(ev, retry, true); } catch (_) {}
+}
+};
+const u5MediaPlayNow = (node, media) => {
+const st = u5ReaderWatch;
+const anchor = u5MediaAnchor(node);
+const isVideo = String((node && node.getAttribute("data-lexical-node-type")) || "") === "insert-video";
+const request = (muted) => {
+try { media.muted = muted; } catch (_) {}
+try {
+const p = media.play();
+return p && typeof p.then === "function" ? p : Promise.resolve();
+} catch (e) { return Promise.reject(e); }
+};
+const first = request(isVideo);
+return first.then(() => {
+if (st.blockedAnchor === anchor) st.blockedAnchor = "";
+st.gesturePrompted = false;
+}).catch(() => {
+if (isVideo) return Promise.reject(new Error("blocked"));
+return request(true);
+}).then(() => {
+if (st.blockedAnchor === anchor) st.blockedAnchor = "";
+st.gesturePrompted = false;
+}).catch(() => {
+st.blockedAnchor = anchor;
+st.blockedAt = Date.now();
+if (!st.gesturePrompted) {
+st.gesturePrompted = true;
+log("U校园：浏览器阻止了自动播放，请点击页面任意位置开始播放", "warning");
+u5HookMediaGesture();
+}
+});
+};
+const uschool5ReaderTick = async (profile, settings) => {
+const chapterId = USCHOOL5.getChapterId() || "";
+if (!chapterId) return;
+const st = u5ReaderWatch;
+if (st.chapterKey !== chapterId) {
+const prev = st.chapterKey;
+st.chapterKey = chapterId;
+st.lastScrollAt = 0;
+st.lastHeight = 0;
+st.stableSince = 0;
+st.doneChapter = "";
+st.doneStatus = "";
+st.playingAnchor = "";
+st.blockedAnchor = "";
+st.pendingNextId = "";
+st.seenGroups = Object.create(null);
+st.mediaWait = Object.create(null);
+USCHOOL5.state.holdScroll = false;
+if (prev) log(`U校园：已切换到${u5ChapterLabel(chapterId)}`);
+else if (!st.initialized) log("U校园：已连接新教材阅读器，按真实播放与自然阅读进度学习");
+st.initialized = true;
+}
+if (st.pendingNextId) {
+if (st.pendingNextId === chapterId) {
+st.pendingNextId = "";
+st.nextClickAt = 0;
+log(`U校园：已切换到${u5ChapterLabel(chapterId)}`);
+} else if (!document.hidden && Date.now() - st.nextClickAt > 9000) {
+st.pendingNextId = "";
+st.nextClickAt = Date.now();
+st.doneChapter = chapterId;
+st.doneStatus = "切换单元超时，请手动点击目录里的下一单元";
+log("U校园：切换单元等待超时，如未切换请手动点击目录里的下一单元", "warning");
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", st.doneStatus);
+return;
+}
+}
+if (st.doneChapter === chapterId) {
+if (st.doneStatus) u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", st.doneStatus);
+return;
+}
+if (document.hidden) {
+st.stableSince = Date.now();
+if (Date.now() - st.warnedHiddenAt > 60000) {
+st.warnedHiddenAt = Date.now();
+log("U校园：页面在后台或浏览器最小化时平台不会加载后续内容，已暂停阅读；请保持教材标签页可见", "warning");
+}
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", "页面在后台，已暂停阅读（请保持教材页面可见）");
+return;
+}
+const scroller = u5GetScroller();
+if (!scroller) {
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", "等待教材内容加载…");
+return;
+}
+try {
+for (const g of document.querySelectorAll("[data-ipublish-question-group-type][id]")) {
+const gid = String(g.id || "");
+if (gid) st.seenGroups[gid] = true;
+}
+} catch (_) {}
+const rate = u5MediaRate(settings);
+const nodes = u5AnchoredMedia();
+for (const node of nodes) {
+const anchor = u5MediaAnchor(node);
+if (!anchor || st.played[anchor]) continue;
+if (String(node.getAttribute("data-lexical-node-status") || "") === "done") {
+st.played[anchor] = "platform";
+}
+}
+if (st.playingAnchor) {
+const curAnchor = st.playingAnchor;
+const curNode = nodes.find((n) => u5MediaAnchor(n) === curAnchor);
+const media = curNode && curNode.querySelector("video, audio");
+if (!media) {
+st.playingAnchor = "";
+} else {
+try { if (Math.abs((Number(media.playbackRate) || 1) - rate) > 0.01) media.playbackRate = rate; } catch (_) {}
+const durAttr = Number(curNode.getAttribute("data-media-duration") || 0) / 1000;
+const dur = Number.isFinite(media.duration) && media.duration > 0 ? media.duration : durAttr;
+const cur = Number(media.currentTime || 0);
+const typeName = String(curNode.getAttribute("data-lexical-node-type") || "") === "insert-video" ? "视频" : "音频";
+const title = u5MediaTitle(curNode);
+if (media.ended) {
+st.played[curAnchor] = "played";
+st.playingAnchor = "";
+st.cooldownUntil = Date.now() + 1600;
+st.stableSince = 0;
+st.mediaWait = Object.create(null);
+log(`U校园：${typeName}「${title}」播放完毕，等待平台确认完成`);
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, `${typeName}：${title}`, `${formatTime(dur)} / ${formatTime(dur)}`, "教材阅读中");
+return;
+}
+if (media.paused && st.blockedAnchor !== curAnchor) {
+u5MediaPlayNow(curNode, media);
+}
+const pageLabel = `U校园 ${u5ChapterLabel(chapterId)}`;
+const mediaLabel = `${typeName}：${title}`;
+const progressLabel = `${formatTime(cur)} / ${formatTime(dur)}`;
+const blocked = media.paused && st.blockedAnchor === curAnchor;
+const statusLabel = blocked ? "请点击页面任意位置继续播放（浏览器拦截了自动播放）" : `正在播放${typeName}（${rate}x）`;
+if (Date.now() - st.lastPushAt > 900) {
+st.lastPushAt = Date.now();
+u5PushWatchState(pageLabel, mediaLabel, progressLabel, statusLabel);
+}
+return;
+}
+}
+if (Date.now() < st.cooldownUntil) {
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", "等待平台确认完成");
+return;
+}
+const pendingNodes = nodes.filter((n) => {
+const anchor = u5MediaAnchor(n);
+if (!anchor || st.played[anchor]) return false;
+if (String(n.getAttribute("data-lexical-node-status") || "") === "done") return false;
+try {
+const nr = n.getBoundingClientRect();
+const sr = scroller.getBoundingClientRect();
+if (!nr.width && !nr.height) return false;
+if (nr.bottom < sr.top - 240) return false;
+if (nr.top > sr.bottom + 900) return false;
+} catch (_) { return false; }
+return true;
+});
+const nearNodes = pendingNodes.filter((n) => u5MediaNearViewport(n, scroller) && n.querySelector("video, audio"));
+for (const node of nearNodes) {
+const anchor = u5MediaAnchor(node);
+const media = node.querySelector("video, audio");
+if (!media) continue;
+st.playingAnchor = anchor;
+st.blockedAnchor = "";
+st.mediaWait = Object.create(null);
+const isVideo = String(node.getAttribute("data-lexical-node-type") || "") === "insert-video";
+const title = u5MediaTitle(node);
+try { media.playbackRate = rate; } catch (_) {}
+try { media.preload = "auto"; } catch (_) {}
+log(`U校园：开始播放${isVideo ? "视频" : "音频"}「${title}」，倍速 ${rate}x`);
+u5MediaPlayNow(node, media);
+const pageLabel = `U校园 ${u5ChapterLabel(chapterId)}`;
+const mediaLabel = `${isVideo ? "视频" : "音频"}：${title}`;
+const statusLabel = `正在播放${isVideo ? "视频" : "音频"}（${rate}x）`;
+u5PushWatchState(pageLabel, mediaLabel, "", statusLabel);
+return;
+}
+const now = Date.now();
+const height = Number(scroller.scrollHeight || 0);
+if (height !== st.lastHeight) {
+st.lastHeight = height;
+st.stableSince = now;
+}
+const clientH = Number(scroller.clientHeight || 0);
+const maxTop = Math.max(0, height - clientH);
+const atBottom = Number(scroller.scrollTop || 0) >= maxTop - 28;
+// 已经滚到底但后台答题还没跑完：停在底部等它答完，别提前切到下一单元
+// 答题状态在 xsQuiz 闭包里，阅读器这边只能通过 quizApi 查，不能直接引用 u5Quiz
+let waitingAnswer = false;
+if (atBottom) {
+try { waitingAnswer = !!(xsQuiz && typeof xsQuiz.u5WaitingAnswer === "function" && xsQuiz.u5WaitingAnswer()); } catch (_) {}
+}
+if (waitingAnswer) {
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "100%", "正在填写本页题目…");
+return;
+}
+if (USCHOOL5.state.holdScroll) {
+const pct = Math.round(Math.min(100, maxTop > 0 ? (Number(scroller.scrollTop || 0) / maxTop) * 100 : 100));
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", `${pct}%`, "正在等待本页题目填写…");
+return;
+}
+const pendingLoad = pendingNodes.find((n) => {
+if (n.querySelector("video, audio")) return false;
+try {
+const nr = n.getBoundingClientRect();
+const sr = scroller.getBoundingClientRect();
+return nr.bottom >= sr.top && nr.top <= sr.bottom && u5MediaNearViewport(n, scroller);
+} catch (_) { return false; }
+});
+if (pendingLoad) {
+const anchor = u5MediaAnchor(pendingLoad);
+if (!st.mediaWait[anchor]) st.mediaWait[anchor] = now;
+const waited = now - st.mediaWait[anchor];
+if (waited >= 7000) {
+st.played[anchor] = "unavailable";
+if (!st.skippedLogged[anchor]) {
+st.skippedLogged[anchor] = true;
+log(`U校园：一个媒体节点未加载出播放器，已跳过（${u5MediaTitle(pendingLoad)}）`, "warning");
+}
+} else {
+const typeName = String(pendingLoad.getAttribute("data-lexical-node-type") || "") === "insert-video" ? "视频" : "音频";
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", `正在等待${typeName}播放器加载…`);
+return;
+}
+}
+if (settings.autoScroll && now - st.lastScrollAt >= 650) {
+st.lastScrollAt = now;
+const step = 200 + Math.floor(Math.random() * 70);
+const nextTop = atBottom ? maxTop : Math.min(maxTop, Math.round((Number(scroller.scrollTop) || 0) + step));
+try {
+scroller.scrollTop = nextTop;
+scroller.dispatchEvent(new Event("scroll", { bubbles: true }));
+} catch (_) {}
+}
+let unseenGroups = 0;
+try {
+const chInfo = USCHOOL5.getChapter(chapterId);
+const list = Array.isArray(chInfo && chInfo.questionList) ? chInfo.questionList : [];
+for (const g of list) {
+const gid = String((g && g.groupId) || "");
+if (!gid || st.seenGroups[gid]) continue;
+if (String((g && g.groupType) || "") === "multi_choice_group") {
+const items = Array.isArray(g.list) ? g.list : [];
+const displayOnly = items.length > 0 && items.every((it) => {
+const chs = Array.isArray(it && it.children) ? it.children : [];
+return chs.length > 0 && chs.every((c) => c && c.isScoring === false);
+});
+if (displayOnly) continue;
+}
+unseenGroups++;
+}
+} catch (_) {}
+const stable = atBottom && unseenGroups === 0 && now - st.stableSince > 8000;
+if (!stable) {
+const pageLabel = `U校园 ${u5ChapterLabel(chapterId)}`;
+const statusLabel = atBottom && unseenGroups > 0 ? "等待后续题目内容加载…" : "自动阅读中";
+u5PushWatchState(pageLabel, "教材阅读", `${Math.round(Math.min(100, maxTop > 0 ? (Number(scroller.scrollTop || 0) / maxTop) * 100 : 100))}%`, statusLabel);
+return;
+}
+st.doneChapter = chapterId;
+if (!settings.autoNext) {
+st.doneStatus = "本单元学习内容已看完（自动切换章节已关闭）";
+log("U校园：本单元学习内容已看完，自动切换章节已关闭");
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", st.doneStatus);
+return;
+}
+log(`U校园：${u5ChapterLabel(chapterId)}内容已学完，准备切换下一单元`);
+st.doneStatus = "正在切换下一单元…";
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", st.doneStatus);
+let result = "";
+try { result = await u5SwitchNextUnit(chapterId); } catch (_) { result = "error"; }
+if (result === "done") {
+st.doneStatus = "本书单元已全部学完";
+log("U校园：已是最后一个单元，本书学习完成");
+u5PushWatchState(`U校园 ${u5ChapterLabel(chapterId)}`, "教材阅读", "", st.doneStatus);
+try { stop("U校园：本书单元已全部学完"); } catch (_) {}
+} else if (result === "switching") {
+st.doneStatus = "正在切换下一单元…";
+} else if (result === "cooldown") {
+st.doneChapter = "";
+} else {
+st.doneChapter = "";
+st.cooldownUntil = Date.now() + 6000;
+if (result === "no-catalog") log("U校园：没有找到章节目录，切换下一单元失败（可手动点击目录切换）", "warning");
+}
+};
+const uschool5ShellTick = async (profile, settings) => {
+try {
+const visible = (el) => {
+try {
+const r = el.getBoundingClientRect();
+return !!r && r.width > 0 && r.height > 0;
+} catch (_) { return false; }
+};
+const rulesModal = Array.from(document.querySelectorAll(".ant-modal")).find((el) => visible(el) && /本单元学习规则/.test(String(el.innerText || el.textContent || "")));
+if (rulesModal) {
+const btn = Array.from(rulesModal.querySelectorAll("button")).find((b) => /我知道了/.test(String(b.innerText || b.textContent || "")));
+if (btn) {
+try { btn.click(); } catch (_) {}
+log("U校园：已关闭本单元学习规则提示");
+}
+state.page = "U校园新教材";
+if (!state.media) state.media = "教材阅读";
+return;
+}
+const okBtn = Array.from(document.querySelectorAll(".ipublish-modal-footer-ok, button")).find((b) => visible(b) && /^\s*去学习\s*$/.test(String(b.innerText || b.textContent || "")));
+if (okBtn && Date.now() - USCHOOL5.state.nextRequestAt < 25000) {
+USCHOOL5.state.nextRequestAt = 0;
+try { okBtn.click(); } catch (_) {}
+log("U校园：已确认进入下一单元");
+state.page = "U校园新教材";
+state.status = "正在切换下一单元";
+return;
+}
+state.page = "U校园新教材";
+if (!state.media) state.media = "教材阅读";
+if (Date.now() - u5ReaderWatch.shellLastLogAt > 15000 && /^空闲$/.test(String(state.status || ""))) {
+u5ReaderWatch.shellLastLogAt = Date.now();
+state.status = "教材阅读器运行中";
+}
+} catch (_) {}
+};
+// ===== U 校园 AI 版（ucloud.unipus.cn / uai.unipus.cn）：AI 版门户 → 我的教程 → 教程详情 → 进入学习 =====
+// 新版门户首页（ucloud / uai）的「我的教程」跳到 uai.unipus.cn 的微前端课程管理，
+// 选教程后点「开始学习 / 继续学习」仍进入平台自己的 ucontent 探索版课件页，
+// 课件学习与答题继续交给下面的旧版 U 校园逻辑；这里只负责把入口自动走通。
+const uschoolAiWatch = {
+lastNavKey: "",
+lastNavAt: 0,
+lastClickKey: "",
+lastClickAt: 0,
+lastLogKey: "",
+lastLogAt: 0,
+lastTabAt: 0,
+inFlight: false,
+listTriedAt: 0,
+allDoneKey: ""
+};
+const uschoolAiHost = () => {
+try { return /^(uai|ucloud)\.unipus\.cn$/i.test(location.hostname); } catch (_) { return false; }
+};
+const uschoolAiPath = () => {
+try { return String(location.pathname || "").replace(/\/+$/, "") || "/"; } catch (_) { return ""; }
+};
+const uschoolAiPortalPage = () => uschoolAiHost() && (uschoolAiPath() === "/" || uschoolAiPath() === "/portal");
+const uschoolAiCourseListPage = () => uschoolAiHost() && /^\/app\/cmgt\/course-management$/i.test(uschoolAiPath());
+const uschoolAiResourcePage = () => uschoolAiHost() && /^\/app\/cmgt\/resource-detail\/[^/]+/i.test(uschoolAiPath());
+const isUschoolAiWatch = (profile) => !!profile && profile.id === "uschool" && (uschoolAiPortalPage() || uschoolAiCourseListPage() || uschoolAiResourcePage());
+const uschoolAiText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+const uschoolAiVisible = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+const r = el.getBoundingClientRect();
+if (!r || (r.width <= 0 && r.height <= 0)) return false;
+const st = getComputedStyle(el);
+return st.display !== "none" && st.visibility !== "hidden" && Number(st.opacity || 1) > 0.05;
+} catch (_) { return false; }
+};
+const uschoolAiNotice = (key, text, status) => {
+if (status) state.status = status;
+const now = Date.now();
+if (uschoolAiWatch.lastLogKey === key && now - uschoolAiWatch.lastLogAt < 20000) return;
+uschoolAiWatch.lastLogKey = key;
+uschoolAiWatch.lastLogAt = now;
+if (text) log(text);
+};
+const uschoolAiGoto = (url, why) => {
+try {
+const target = new URL(url, location.href);
+const cur = location.origin + location.pathname + location.search;
+const href = target.origin + target.pathname + target.search;
+if (href === cur) return false;
+const now = Date.now();
+if (uschoolAiWatch.lastNavKey === href && now - uschoolAiWatch.lastNavAt < 8000) return false;
+uschoolAiWatch.lastNavKey = href;
+uschoolAiWatch.lastNavAt = now;
+if (why) log(why);
+state.status = why || "正在前往教程";
+location.href = href;
+return true;
+} catch (_) { return false; }
+};
+const uschoolAiPushRes = (list, item, type) => {
+if (!item || typeof item !== "object") return;
+const id = String(item.id || item.courseResourceId || "").trim();
+if (!id || id === "-1") return;
+const total = Number(item.totalPointNum || 0);
+const done = Number(item.finishPointNum || 0);
+list.push({ id, name: String(item.name || "").trim(), done: total > 0 ? done : 0, total, type });
+};
+const uschoolAiFetchList = async () => {
+const get = async (url) => {
+const r = await fetch(url, { credentials: "include", cache: "no-store" });
+if (!r.ok) throw new Error("HTTP " + r.status);
+const j = await r.json();
+if (!j) throw new Error("empty");
+if (j.code !== undefined && Number(j.code) !== 1) throw new Error(String(j.msg || j.message || "code"));
+return j.value || j.data || {};
+};
+const out = [];
+const enrolled = await get("/api/cmgt/course/getCourseListByStudent");
+((enrolled && enrolled.courseList) || []).forEach((course) => {
+((course && course.courseResourceList) || []).forEach((item) => uschoolAiPushRes(out, item, "course"));
+});
+const self = await get("/api/cmgt/selfLearningCourse/getAllSelfLearningCourse");
+((self && self.courseList) || []).forEach((course) => {
+const res = course && course.selfCourseResource;
+if (Array.isArray(res)) res.forEach((item) => uschoolAiPushRes(out, item, "self"));
+else uschoolAiPushRes(out, res, "self");
+});
+return out;
+};
+const uschoolAiCardInfo = (card) => {
+const nameEl = card.querySelector(".course-name p, .course-name");
+const name = uschoolAiText(nameEl) || String((nameEl && nameEl.getAttribute("title")) || "").trim();
+const info = uschoolAiText(card.querySelector(".study-info"));
+const m = /(\d+)\s*\/\s*(\d+)/.exec(info);
+const pctText = uschoolAiText(card.querySelector(".ant-progress-text"));
+const pct = Number(String(pctText || "").replace(/[^\d.]/g, "")) || 0;
+const total = m ? Number(m[2]) : 0;
+const done = m ? Number(m[1]) : 0;
+return { card, name, done, total, pct };
+};
+const uschoolAiCardPending = (x) => (x.total > 0 ? x.done < x.total : x.pct < 100);
+const uschoolAiClickPendingCard = (cards, remark) => {
+const parsed = cards.map(uschoolAiCardInfo);
+const pick = parsed.find(uschoolAiCardPending);
+if (!pick) return false;
+const now = Date.now();
+const key = location.href + "#" + (pick.name || "");
+if (uschoolAiWatch.lastClickKey === key && now - uschoolAiWatch.lastClickAt < 1800) return true;
+uschoolAiWatch.lastClickKey = key;
+uschoolAiWatch.lastClickAt = now;
+const target = pick.card.querySelector(".link-to-course") || pick.card.querySelector(".ant-card") || pick.card;
+log(`U校园AI版：打开教程「${pick.name || "未命名"}」${remark || ""}`);
+state.status = "正在进入教程…";
+try { target.click(); } catch (_) { return false; }
+return true;
+};
+const uschoolAiSelfTab = () => Array.from(document.querySelectorAll('[role="tab"], .ant-tabs-tab-btn'))
+.find((el) => uschoolAiVisible(el) && /自学教程/.test(uschoolAiText(el)));
+const uschoolAiIsSelfTabActive = (tab) => {
+try { return !!tab && (tab.getAttribute("aria-selected") === "true" || /ant-tabs-tab-active/.test(String(tab.className || ""))); } catch (_) { return false; }
+};
+const uschoolAiTick = async (profile, settings) => {
+if (uschoolAiPortalPage()) {
+state.media = "U校园AI版";
+state.progress = "";
+const hasEntry = !!document.querySelector('a[href*="/app/cmgt/"], [class*="TeachingSection_loggedInTop"], [class*="MyCoursesList_courseCard"]');
+const loginBtn = Array.from(document.querySelectorAll("button, a")).some((el) => uschoolAiVisible(el) && /^(登\s*录|立即登录)$/.test(uschoolAiText(el)));
+if (!hasEntry) {
+if (loginBtn) uschoolAiNotice("portal-login", "U校园AI版：请先登录后再开启助手", "等待登录 U 校园 AI 版");
+else state.status = "正在读取 U 校园 AI 版…";
+return;
+}
+const target = "https://uai.unipus.cn/app/cmgt/course-management";
+if (!uschoolAiGoto(target, "U校园AI版：进入我的教程")) state.status = "正在进入我的教程…";
+return;
+}
+if (uschoolAiCourseListPage()) {
+state.media = "U校园AI版";
+state.progress = "";
+const now = Date.now();
+if (uschoolAiWatch.inFlight || now - uschoolAiWatch.listTriedAt < 1200) {
+if (!state.status) state.status = "正在读取我的教程…";
+return;
+}
+uschoolAiWatch.inFlight = true;
+uschoolAiWatch.listTriedAt = now;
+try {
+let list = null;
+try { list = await uschoolAiFetchList(); } catch (_) { list = null; }
+if (list && list.length) {
+const pick = list.find((item) => item.total > 0 && item.done < item.total);
+if (pick) {
+const target = "https://uai.unipus.cn/app/cmgt/resource-detail/" + encodeURIComponent(pick.id);
+if (!uschoolAiGoto(target, `U校园AI版：打开教程「${pick.name || pick.id}」`)) state.status = "正在进入教程…";
+return;
+}
+const doneKey = list.map((item) => item.id + ":" + item.done + "/" + item.total).join(",");
+if (uschoolAiWatch.allDoneKey !== doneKey) {
+uschoolAiWatch.allDoneKey = doneKey;
+log("U校园AI版：我的教程已全部完成");
+}
+state.status = "我的教程已全部完成";
+return;
+}
+if (list) {
+// 列表接口返回空：继续尝试页面按钮，避免接口字段变动导致停在列表页
+}
+const cards = Array.from(document.querySelectorAll(".course-card-stu")).filter(uschoolAiVisible);
+if (cards.length) {
+if (uschoolAiClickPendingCard(cards)) return;
+const selfTab = uschoolAiSelfTab();
+if (selfTab && !uschoolAiIsSelfTabActive(selfTab)) {
+if (Date.now() - uschoolAiWatch.lastTabAt > 2500) {
+uschoolAiWatch.lastTabAt = Date.now();
+try { selfTab.click(); } catch (_) {}
+}
+state.status = "正在查看自学教程…";
+return;
+}
+if (selfTab && uschoolAiIsSelfTabActive(selfTab)) {
+if (uschoolAiWatch.allDoneKey !== "self-done") {
+uschoolAiWatch.allDoneKey = "self-done";
+log("U校园AI版：我的教程已全部完成");
+}
+state.status = "我的教程已全部完成";
+return;
+}
+state.status = "正在读取我的教程…";
+return;
+}
+const selfTab = uschoolAiSelfTab();
+const activeTab = Array.from(document.querySelectorAll('[role="tab"], .ant-tabs-tab-btn')).find((el) => uschoolAiVisible(el) && (el.getAttribute("aria-selected") === "true" || /ant-tabs-tab-active/.test(String(el.className || ""))));
+if (selfTab && activeTab && activeTab !== selfTab && Date.now() - uschoolAiWatch.lastTabAt > 2500) {
+uschoolAiWatch.lastTabAt = Date.now();
+try { selfTab.click(); } catch (_) {}
+}
+state.status = "正在读取我的教程…";
+return;
+} finally {
+uschoolAiWatch.inFlight = false;
+}
+}
+if (uschoolAiResourcePage()) {
+state.media = "U校园AI版";
+state.progress = "";
+const btn = Array.from(document.querySelectorAll("button")).find((b) => {
+if (!uschoolAiVisible(b)) return false;
+const txt = uschoolAiText(b);
+return txt === "继续学习" || txt === "开始学习";
+});
+if (!btn) {
+state.status = "正在打开教程学习页…";
+return;
+}
+const now = Date.now();
+const key = location.href + "#" + uschoolAiText(btn);
+if (uschoolAiWatch.lastClickKey === key && now - uschoolAiWatch.lastClickAt < 4000) return;
+uschoolAiWatch.lastClickKey = key;
+uschoolAiWatch.lastClickAt = now;
+log(`U校园AI版：点击「${uschoolAiText(btn)}」进入教程学习`);
+state.status = "正在进入教程学习…";
+try { btn.click(); } catch (_) {}
+return;
+}
+};
+// ===== 智慧航安（www.smartirsecurity.com）：学习计划 → 课程 → 课时逐页学习 =====
+// 平台是 ASP.NET MVC 服务端渲染：计划页 /my/mytrainingplan、课程列表 /My/TrainingPlanCourses、
+// 课程详情 /course/show/<id>、课时学习 /course/learn/<id>?LessonId=...。
+// 知识学习按图文页、识图学习按图片逐页学习，平台在每页加载时自己上报学习记录；
+// 练习/考试进入后由答题助手（xsQuiz 的 smartir 适配器）逐题作答，默认只填不交卷。
+const smartirWatch = {
+skipCheckedKey: "",
+currentKey: "",
+enteredAt: 0,
+lastAdvanceKey: "",
+lastAdvanceAt: 0,
+lastNavKey: "",
+lastNavAt: 0,
+lastNoticeKey: "",
+lastNoticeAt: 0,
+lastStartClickKey: "",
+lastStartClickAt: 0,
+lessonStartedKey: "",
+menuCache: Object.create(null),
+allDoneNoted: "",
+confirmUntil: 0
+};
+const smartirText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+const smartirVisible = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+const r = el.getBoundingClientRect();
+if (!r || (r.width <= 0 && r.height <= 0)) return false;
+const st = getComputedStyle(el);
+return st.display !== "none" && st.visibility !== "hidden" && st.opacity !== "0";
+} catch (_) { return false; }
+};
+const smartirSessionGet = (key, fallback = "") => {
+try { const v = window.sessionStorage.getItem(key); return v == null ? fallback : v; } catch (_) { return fallback; }
+};
+const smartirSessionSet = (key, value) => {
+try {
+if (value == null || value === "") window.sessionStorage.removeItem(key);
+else window.sessionStorage.setItem(key, String(value));
+} catch (_) {}
+};
+const smartirSkipState = () => {
+try {
+const obj = JSON.parse(smartirSessionGet("xs_smartir_skip_plans", "{}") || "{}");
+return obj && typeof obj === "object" && !Array.isArray(obj) ? obj : {};
+} catch (_) { return {}; }
+};
+const smartirSkipPlan = (id) => {
+const key = String(id || "").trim();
+if (!key) return;
+const obj = smartirSkipState();
+obj[key] = Date.now();
+smartirSessionSet("xs_smartir_skip_plans", JSON.stringify(obj));
+};
+const smartirPlanSkipped = (id) => {
+const at = Number((smartirSkipState()[String(id || "").trim()] || 0)) || 0;
+return at > 0 && Date.now() - at < 10 * 60 * 1e3;
+};
+const smartirSetPlan = (id) => { if (id) smartirSessionSet("xs_smartir_plan", String(id)); };
+const smartirPlanId = () => {
+try {
+const q = new URLSearchParams(location.search || "");
+return String(q.get("TrainingPlanId") || q.get("trainingPlanId") || "").trim() || String(smartirSessionGet("xs_smartir_plan", "") || "").trim();
+} catch (_) { return String(smartirSessionGet("xs_smartir_plan", "") || "").trim(); }
+};
+const smartirAutoAnswerOn = () => {
+try {
+const basic = useSettingStore().config.basicConfig;
+return !!(basic && basic.autoAnswer && basic.autoAnswer.value);
+} catch (_) { return false; }
+};
+const smartirMutexVisible = () => {
+const el = document.querySelector("#__mutex__");
+if (!el || !smartirVisible(el)) return false;
+return /终端重复|重复进入|另一个终端/.test(smartirText(el));
+};
+const smartirNotice = (key, text, status) => {
+if (status) state.status = status;
+const now = Date.now();
+if (smartirWatch.lastNoticeKey === key && now - smartirWatch.lastNoticeAt < 20000) return;
+smartirWatch.lastNoticeKey = key;
+smartirWatch.lastNoticeAt = now;
+log(text);
+};
+const smartirGoto = (url, why) => {
+try {
+const target = new URL(url, location.href);
+const cur = location.origin + location.pathname + location.search;
+const targetHref = target.origin + target.pathname + target.search;
+if (targetHref === cur) return false;
+const now = Date.now();
+if (smartirWatch.lastNavKey === targetHref && now - smartirWatch.lastNavAt < 5000) return false;
+smartirWatch.lastNavKey = targetHref;
+smartirWatch.lastNavAt = now;
+if (why) log(why);
+state.status = why || "正在前往下一个学习任务";
+location.href = targetHref;
+return true;
+} catch (_) { return false; }
+};
+const smartirArmConfirm = () => {
+smartirWatch.confirmUntil = Date.now() + 12e3;
+const w = _unsafeWindow || window;
+try {
+if (w.__xsSmartirConfirmOrig) return;
+const orig = w.confirm;
+w.__xsSmartirConfirmOrig = orig;
+w.confirm = function (msg) {
+if (Date.now() < smartirWatch.confirmUntil) {
+smartirWatch.confirmUntil = 0;
+const text = String(msg == null ? "" : msg).replace(/\s+/g, " ").slice(0, 60);
+log("智慧航安：已确认平台提示" + (text ? "（" + text + "）" : ""));
+return true;
+}
+return orig.apply(w, arguments);
+};
+} catch (_) {}
+};
+const smartirFetchMenu = async (courseId) => {
+const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+const timer = ctrl ? setTimeout(() => { try { ctrl.abort(); } catch (_) {} }, 5000) : null;
+try {
+const res = await fetch("/Course/Menu?Id=" + encodeURIComponent(courseId), {
+credentials: "include",
+cache: "no-store",
+signal: ctrl ? ctrl.signal : void 0
+});
+if (!res.ok) throw new Error("HTTP " + res.status);
+const html = await res.text();
+const doc = new DOMParser().parseFromString(html, "text/html");
+const lessons = [];
+doc.querySelectorAll("li.item-lesson").forEach((li) => {
+const id = String(li.getAttribute("data-id") || (li.id || "").replace(/^lesson-/, "") || "").trim();
+const a = li.querySelector('a[href*="/course/learn/"]');
+const href = a ? String(a.getAttribute("href") || "").trim() : "";
+if (!id || !href) return;
+const full = !!li.querySelector(".percent-icon.full");
+const bulb = !!li.querySelector("i.icon-bulb");
+const loop = !!li.querySelector("i.icon-loop");
+const text = smartirText(li);
+const name = (smartirText(a) || text).replace(/^课时\s*\d+\s*[：:]\s*/, "") || text;
+const isPractice = !bulb && (loop || /练习|考试|测验|测试|专项|模拟/.test(text));
+lessons.push({ id, href, full, isPractice, name: name.slice(0, 80), raw: text });
+});
+return lessons;
+} finally {
+if (timer) clearTimeout(timer);
+}
+};
+const smartirChooseLesson = (lessons, autoAnswer) => {
+const unfinished = (lessons || []).filter((item) => !item.full);
+if (!unfinished.length) return { done: true };
+let practice = null;
+for (const item of unfinished) {
+if (item.isPractice) {
+if (!autoAnswer) continue;
+if (/指明位置|仿真|模拟训练/.test(item.name + " " + item.raw)) continue;
+if (!practice) practice = item;
+continue;
+}
+return { lesson: item };
+}
+if (practice) return { lesson: practice };
+return { blocked: true };
+};
+const smartirPlanTick = () => {
+state.media = "学习计划";
+state.progress = "";
+const items = Array.from(document.querySelectorAll("li.btnShowCourseList_li[data-id]"));
+if (!items.length) {
+smartirNotice("plan-empty", "智慧航安：未找到学习计划入口", "未找到学习计划入口");
+return;
+}
+const plans = items.map((li) => ({ id: String(li.getAttribute("data-id") || "").trim() })).filter((p) => p.id);
+const chosen = plans.find((p) => !smartirPlanSkipped(p.id));
+if (!chosen) {
+const key = "all-" + plans.map((p) => p.id).join(",");
+if (smartirWatch.allDoneNoted !== key) {
+smartirWatch.allDoneNoted = key;
+log("智慧航安：暂时没有可自动继续的学习计划（可能已完成，或剩余练习需要手动完成）");
+}
+state.status = "没有可自动继续的学习计划";
+return;
+}
+smartirSetPlan(chosen.id);
+const target = "/My/TrainingPlanCourses?TrainingPlanId=" + encodeURIComponent(chosen.id);
+if (!smartirGoto(target, "智慧航安：进入学习计划")) state.status = "正在进入学习计划…";
+};
+const smartirPlanCoursesTick = async (settings) => {
+state.media = "学习计划";
+state.progress = "";
+const planId = smartirPlanId();
+const courses = Array.from(document.querySelectorAll(".block-item[data-id]")).map((el) => ({
+id: String(el.getAttribute("data-id") || "").trim(),
+title: (smartirText(el.querySelector("a.title, .title")) || smartirText(el)).slice(0, 60)
+})).filter((c) => c.id);
+if (!courses.length) {
+if (planId) smartirSkipPlan(planId);
+smartirGoto("/my/mytrainingplan", "智慧航安：当前学习计划没有课程，查看下一个计划");
+return;
+}
+const autoAnswer = smartirAutoAnswerOn();
+const results = await Promise.all(courses.map(async (course) => {
+try { return { course, lessons: await smartirFetchMenu(course.id) }; } catch (_) { return { course, lessons: null }; }
+}));
+let failed = 0;
+let blockedCourses = 0;
+for (const item of results) {
+if (!item.lessons) { failed += 1; continue; }
+smartirWatch.menuCache[item.course.id] = { at: Date.now(), lessons: item.lessons };
+const pick = smartirChooseLesson(item.lessons, autoAnswer);
+if (pick.lesson) {
+const target = pick.lesson.href;
+if (!smartirGoto(target, `智慧航安：进入课程「${item.course.title}」的「${pick.lesson.name}」`)) {
+state.status = "正在进入课程…";
+}
+return;
+}
+if (pick.blocked) blockedCourses += 1;
+}
+if (failed === results.length) {
+smartirNotice("menu-fail", "智慧航安：读取课程目录失败，稍后重试", "读取课程目录失败，稍后重试");
+return;
+}
+if (planId) smartirSkipPlan(planId);
+const note = blockedCourses
+? `智慧航安：当前计划还有 ${blockedCourses} 门课程/练习需要手动完成，先继续其他计划`
+: "智慧航安：当前学习计划已处理完，查看下一个计划";
+smartirGoto("/my/mytrainingplan", note);
+};
+const smartirCourseShowTick = async (settings) => {
+state.media = "课程目录";
+state.progress = "";
+const m = String(location.pathname || "").match(/^\/course\/show\/(\d+)/i);
+const courseId = m ? m[1] : "";
+if (!courseId) { state.status = "非学习页面，待命"; return; }
+let lessons = null;
+try { lessons = await smartirFetchMenu(courseId); } catch (_) {}
+if (!lessons) {
+smartirNotice("show-menu-" + courseId, "智慧航安：读取课程目录失败，稍后重试", "读取课程目录失败，稍后重试");
+return;
+}
+const pick = smartirChooseLesson(lessons, smartirAutoAnswerOn());
+if (pick.lesson) {
+if (!smartirGoto(pick.lesson.href, `智慧航安：进入课时「${pick.lesson.name}」`)) state.status = "正在进入课时…";
+return;
+}
+const planId = smartirPlanId();
+const back = planId ? "/My/TrainingPlanCourses?TrainingPlanId=" + encodeURIComponent(planId) : "/my/mytrainingplan";
+if (pick.blocked) {
+smartirGoto(back, "智慧航安：这门课剩余练习需要手动完成，返回继续其他课程");
+return;
+}
+smartirGoto(back, "智慧航安：本课程已完成，返回继续下一门");
+};
+const smartirLearnTick = async (profile, settings) => {
+const logUrl = location.pathname + location.search;
+const cm = String(location.pathname || "").match(/^\/course\/learn\/(\d+)/i);
+const courseId = cm ? cm[1] : "";
+let lessonId = "";
+try {
+const q = new URLSearchParams(location.search || "");
+lessonId = String(q.get("LessonId") || q.get("lessonId") || "").trim();
+} catch (_) {}
+const lessonKey = courseId + "|" + lessonId;
+const logEl = document.querySelector("a.learning-log");
+const paperType = String((logEl && logEl.getAttribute("data-papertype")) || "");
+const isPaper = /练习|考试|测验|测试/.test(paperType) || !!document.querySelector("#btnStartTest, #btnStartImageTest, #question-content, .paperinfo-content");
+if (isPaper) {
+state.media = paperType || "练习";
+state.progress = "";
+state.status = (paperType || "练习") + "页面，由答题助手处理";
+if (smartirWatch.lastNoticeKey !== "paper-" + logUrl) {
+smartirWatch.lastNoticeKey = "paper-" + logUrl;
+smartirWatch.lastNoticeAt = Date.now();
+log(`智慧航安：进入${paperType || "练习"}页面，由答题助手处理`);
+}
+return;
+}
+const captchaInput = document.querySelector("#inputCheckCode");
+const captchaImg = document.querySelector("#imgCheckCode");
+if (smartirVisible(captchaInput) || smartirVisible(captchaImg)) {
+smartirNotice("captcha-" + logUrl, "智慧航安：页面弹出验证码，请手动输入后自动继续", "请手动输入页面验证码");
+return;
+}
+if (settings.skipDone && courseId && lessonId && smartirWatch.skipCheckedKey !== lessonKey) {
+smartirWatch.skipCheckedKey = lessonKey;
+let lessons = null;
+try { lessons = await smartirFetchMenu(courseId); } catch (_) {}
+if (lessons && lessons.length) {
+const cur = lessons.find((item) => String(item.id) === String(lessonId));
+if (cur && cur.full) {
+const pick = smartirChooseLesson(lessons, smartirAutoAnswerOn());
+if (pick.lesson) {
+smartirGoto(pick.lesson.href, `智慧航安：课时「${cur.name}」已完成，进入未完成课时「${pick.lesson.name}」`);
+} else {
+smartirGoto("/course/show/" + courseId, `智慧航安：课时「${cur.name}」已完成，返回课程页`);
+}
+return;
+}
+}
+}
+const startBtn = Array.from(document.querySelectorAll(".jconfirm-buttons button, .jconfirm button"))
+.find((btn) => smartirVisible(btn) && /^\s*开始学习\s*$/.test(smartirText(btn)));
+if (startBtn) {
+state.media = "等待开始";
+if (smartirWatch.lastStartClickKey !== logUrl || Date.now() - smartirWatch.lastStartClickAt > 4000) {
+smartirWatch.lastStartClickKey = logUrl;
+smartirWatch.lastStartClickAt = Date.now();
+log("智慧航安：点击「开始学习」");
+try { startBtn.click(); } catch (_) {}
+}
+state.status = "已点击开始学习，等待进入学习";
+return;
+}
+const imageBox = document.querySelector("#image-content");
+const pageBox = document.querySelector(".page-content[data-id]");
+const isImage = !!(imageBox || document.querySelector("#btnNextLearnImage"));
+const kind = isImage ? "image" : (pageBox || document.querySelector("#btnNextPage") ? "knowledge" : "");
+if (!kind) {
+state.media = "";
+state.status = "等待学习内容加载";
+return;
+}
+const pageKind = isImage ? "识图学习" : "知识学习";
+const curEl = document.querySelector(".c-page .current");
+const totEl = document.querySelector(".c-page .total");
+const cur = Number(smartirText(curEl)) || 0;
+const total = Number(smartirText(totEl)) || 0;
+const nextBtn = document.querySelector(isImage ? "#btnNextLearnImage" : "#btnNextPage");
+const contentId = isImage
+? String((imageBox && imageBox.getAttribute("data-imageid")) || (nextBtn && nextBtn.getAttribute("data-imageid")) || "")
+: String((pageBox && pageBox.getAttribute("data-id")) || (logEl && logEl.getAttribute("data-page")) || "");
+const contentKey = logUrl + "|" + (isImage ? "image" : "paper") + "|" + contentId + "|" + cur;
+if (smartirWatch.currentKey !== contentKey) {
+smartirWatch.currentKey = contentKey;
+smartirWatch.enteredAt = Date.now();
+smartirWatch.lastAdvanceKey = "";
+const headerEl = document.querySelector(".preview-header .course-name, .course-name");
+const lessonName = smartirText(headerEl);
+if (smartirWatch.lessonStartedKey !== lessonKey) {
+smartirWatch.lessonStartedKey = lessonKey;
+log(`智慧航安：开始学习${lessonName ? "「" + lessonName + "」" : pageKind}（${pageKind}${total ? "，共 " + total + " 页" : ""}）`);
+} else if (cur > 0 && (cur === 1 || cur === total || cur % 10 === 0)) {
+log(`智慧航安：${pageKind} 第 ${cur}${total ? "/" + total : ""} 页`);
+}
+}
+state.media = pageKind;
+state.progress = total ? `${cur}/${total}` : (isImage ? "识图" : "图文");
+const dwellMs = isImage ? 6000 : 8000;
+const elapsed = Date.now() - smartirWatch.enteredAt;
+if (elapsed < dwellMs) {
+state.status = `正在${isImage ? "看图" : "阅读"}（${Math.max(0, Math.ceil((dwellMs - elapsed) / 1000))} 秒后翻页）`;
+return;
+}
+if (!settings.autoNext) {
+state.status = "本页已学习，自动切换章节已关闭，请手动翻页";
+return;
+}
+if (!nextBtn) {
+smartirNotice("next-missing-" + contentKey, "智慧航安：没找到翻页按钮，请手动翻页", "没找到翻页按钮，请手动翻页");
+return;
+}
+const disabled = /\bdisabled\b/i.test(String(nextBtn.className || "")) || nextBtn.getAttribute("aria-disabled") === "true";
+if (disabled) {
+smartirNotice("next-disabled-" + contentKey, "智慧航安：翻页按钮不可用，请手动处理", "翻页按钮不可用，请手动处理");
+return;
+}
+const now = Date.now();
+if (smartirWatch.lastAdvanceKey === contentKey && now - smartirWatch.lastAdvanceAt < 10000) {
+state.status = "正在切换下一页…";
+return;
+}
+const isLast = (total > 0 && cur >= total) || String(nextBtn.getAttribute("data-next") || "").toLowerCase() === "false";
+if (isLast) smartirArmConfirm();
+smartirWatch.lastAdvanceKey = contentKey;
+smartirWatch.lastAdvanceAt = now;
+state.status = isLast ? "已看完最后一页，正在进入下一课时…" : `正在翻到第 ${cur + 1}${total ? "/" + total : ""} 页…`;
+try {
+nextBtn.click();
+} catch (_) {
+smartirWatch.lastAdvanceAt = 0;
+smartirNotice("next-click-fail-" + contentKey, "智慧航安：点击翻页按钮失败，请手动翻页", "点击翻页按钮失败，请手动翻页");
+}
+};
+const smartirTick = async (profile, settings) => {
+if (!document.body) return;
+const now = Date.now();
+let mutexUntil = 0;
+try { mutexUntil = Number(smartirSessionGet("xs_smartir_mutex_until", "0")) || 0; } catch (_) {}
+if (mutexUntil > now) {
+stop("智慧航安：检测到另一个终端正在学习，已暂停自动学习，请关闭其他终端后刷新页面再开启视频助手");
+return;
+}
+if (mutexUntil) smartirSessionSet("xs_smartir_mutex_until", "");
+if (smartirMutexVisible()) {
+smartirSessionSet("xs_smartir_mutex_until", String(now + 20000));
+stop("智慧航安：检测到另一个终端正在学习，已暂停自动学习，请关闭其他终端后刷新页面再开启视频助手");
+return;
+}
+const path = String(location.pathname || "");
+if (/^\/my\/mytrainingplan\/?$/i.test(path)) {
+smartirPlanTick();
+return;
+}
+if (/^\/my\/trainingplancourses\/?$/i.test(path)) {
+await smartirPlanCoursesTick(settings);
+return;
+}
+if (/^\/course\/show\/\d+/i.test(path)) {
+await smartirCourseShowTick(settings);
+return;
+}
+if (/^\/course\/learn\/\d+/i.test(path)) {
+await smartirLearnTick(profile, settings);
+return;
+}
+state.media = "";
+state.status = "非学习页面，待命";
+};
+// ===== 杭州电子科技大学继续教育学院（lmshzdz.sccchina.net，弘成 venus）=====
+const hduWatch = {
+lastNavKey: "",
+lastNavAt: 0,
+lastAutoAt: 0,
+pausedTicks: 0,
+lastContinueAt: 0,
+lastBlockedKey: "",
+lastBlockedAt: 0,
+autoplayKey: "",
+autoplayAt: 0,
+autoplayAlertLogged: ""
+};
+const hduVisible = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+if (el.hidden) return false;
+const view = el.ownerDocument && el.ownerDocument.defaultView;
+const style = view && view.getComputedStyle ? view.getComputedStyle(el) : null;
+if (style && (style.display === "none" || style.visibility === "hidden")) return false;
+return !el.getClientRects || el.getClientRects().length > 0;
+} catch (_) { return false; }
+};
+const hduText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+const hduParseBegin = (el) => {
+try {
+const onclick = String((el && el.getAttribute && el.getAttribute("onclick")) || "");
+const m = /beginStudy\s*\(\s*['"]?(\d+)['"]?\s*,\s*['"]([^'"]+)['"]/.exec(onclick);
+if (!m) return null;
+return { type: m[1], id: m[2], el };
+} catch (_) { return null; }
+};
+const hduEntryName = (el) => {
+try {
+const wrap = el.closest(".course-learn-wrap, .lc-learn-frame__catalog li, ul.activity li, li");
+const titleEl = wrap && (wrap.querySelector("a[title]") || wrap.querySelector("[title]"));
+const text = titleEl ? String(titleEl.getAttribute("title") || titleEl.textContent || "") : "";
+if (text.trim()) return text.replace(/\s+/g, " ").trim().slice(0, 80);
+} catch (_) {}
+return hduText(el).slice(0, 80) || "学习内容";
+};
+const hduOpenActivity = (entry, why) => {
+if (!entry) return false;
+if (entry.type !== "1" && entry.type !== "4") {
+log(`杭电继教：该学习活动类型（${entry.type}）暂不支持自动打开，请手动处理`, "warning");
+return false;
+}
+const name = entry.name || "学习内容";
+try {
+const w = _unsafeWindow || window;
+if (typeof w.beginStudy === "function") {
+log(`杭电继教：${why || "进入学习"}「${name}」`);
+w.beginStudy(entry.type, entry.id);
+return true;
+}
+} catch (_) {}
+try {
+if (entry.el && typeof entry.el.click === "function") {
+log(`杭电继教：${why || "进入学习"}「${name}」`);
+entry.el.click();
+return true;
+}
+} catch (_) {}
+return false;
+};
+const hduIndexTick = (settings) => {
+if (!document.body) return;
+state.page = "课程学习";
+// 当前在「在线作业」标签页时不抢着跳去课件/视频
+try {
+const activeTabs = Array.from(document.querySelectorAll("li.cur, .cur")).filter(hduVisible);
+if (activeTabs.some((el) => /在线作业|作业/.test(hduText(el)) && hduText(el).length <= 12)) {
+state.media = "在线作业";
+state.status = "作业/考试列表，请手动打开";
+return;
+}
+} catch (_) {}
+state.media = "课程目录";
+let entry = null;
+try {
+const selectors = ["#button-courseware", ".course-learn-wrap a.layui-btn", ".course-learn-wrap .majorButton", "a.layui-btn", ".majorButton"];
+for (const sel of selectors) {
+const el = Array.from(document.querySelectorAll(sel)).find((node) => hduVisible(node) && /beginStudy\s*\(/.test(String(node.getAttribute("onclick") || "")));
+const parsed = el ? hduParseBegin(el) : null;
+if (parsed) {
+if (parsed.type === "6") continue;
+if (parsed.type !== "1" && parsed.type !== "4") continue;
+entry = { ...parsed, name: hduEntryName(el) };
+break;
+}
+}
+} catch (_) {}
+if (!entry) {
+state.status = "请在课程目录里选择要学习的内容";
+return;
+}
+if (!settings.autoNext) {
+state.status = "自动切换章节已关闭，请手动进入学习内容";
+return;
+}
+let onceKey = "";
+try {
+const q = new URLSearchParams(String(location.search || ""));
+onceKey = "xs_hdu_auto_entry_v1:" + String(q.get("userCourseId") || (location.pathname + location.search));
+const lastAt = Number(sessionStorage.getItem(onceKey) || 0) || 0;
+if (lastAt && Date.now() - lastAt < 30 * 60 * 1000) {
+state.status = "已自动进入过，请在目录里选择学习内容";
+return;
+}
+} catch (_) {}
+const now = Date.now();
+if (now - hduWatch.lastAutoAt < 1500) return;
+hduWatch.lastAutoAt = now;
+try { if (onceKey) sessionStorage.setItem(onceKey, String(now)); } catch (_) {}
+state.status = "正在打开学习内容…";
+hduOpenActivity(entry, "自动打开");
+};
+const hduVideoTick = async (settings) => {
+let title = "";
+try {
+const el = document.querySelector(".lc-learn-frame__title, .lc-course-title, .course-title, .lc-learn-frame__hd h1, .lc-learn-frame__hd h2, h1, h2");
+title = hduText(el);
+} catch (_) {}
+if (!title) {
+try {
+const cur = document.querySelector("ul.activity li.cur, .lc-learn-frame__catalog li.cur, li.cur");
+title = hduText(cur);
+} catch (_) {}
+}
+if (!title) title = document.title || "课程视频";
+state.page = title;
+let activityId = "";
+try { activityId = String(new URLSearchParams(String(location.search || "")).get("courseActivityId") || ""); } catch (_) {}
+// 视频里的「图片事件」暂停后出现继续学习按钮，点页面自己的按钮接着播
+try {
+const cont = document.querySelector(".continueStudyBtn");
+if (cont && hduVisible(cont) && Date.now() - hduWatch.lastContinueAt > 3000) {
+hduWatch.lastContinueAt = Date.now();
+cont.click();
+log("杭电继教：已点击「继续学习」继续播放");
+state.status = "继续播放";
+return;
+}
+} catch (_) {}
+// 平台弹出的答题、人脸等拦截窗口不绕过，提示用户手动处理
+let blocker = "";
+try {
+const layers = Array.from(document.querySelectorAll(".layui-layer-dialog .layui-layer-content, .layui-layer-page .layui-layer-content")).filter(hduVisible);
+blocker = layers.map(hduText).filter((t) => /请答题|人脸|人像|检测|验证/.test(t)).join(" ");
+} catch (_) {}
+if (blocker) {
+state.media = `视频：${title}`;
+state.status = "平台弹出答题/验证窗口，请手动处理";
+if (hduWatch.lastBlockedKey !== blocker.slice(0, 80) || Date.now() - hduWatch.lastBlockedAt > 60000) {
+hduWatch.lastBlockedKey = blocker.slice(0, 80);
+hduWatch.lastBlockedAt = Date.now();
+log(`杭电继教：平台弹出「${blocker.slice(0, 40)}」，请手动处理后再继续学习`, "warning");
+}
+return;
+}
+// 已经调用过平台 autoplay()，把平台返回的提示展示出来（全部看完/前边有未完成内容）
+if (hduWatch.autoplayKey) {
+let alertText = "";
+try {
+const alertEl = Array.from(document.querySelectorAll(".layui-layer-dialog .layui-layer-content, .layui-layer-msg .layui-layer-content")).filter(hduVisible)[0];
+alertText = hduText(alertEl);
+} catch (_) {}
+if (alertText && /全部观看|无法学习下一个|未完成/.test(alertText)) {
+if (hduWatch.autoplayAlertLogged !== alertText) {
+hduWatch.autoplayAlertLogged = alertText;
+log(`杭电继教：${alertText}`);
+}
+state.media = `视频：${title}`;
+state.status = alertText;
+return;
+}
+}
+let video = null;
+try { video = findVideo(); } catch (_) {}
+if (!video) {
+try { video = document.querySelector("#video video, .video-js video, video"); } catch (_) {}
+}
+state.media = `视频：${title}`;
+if (!video) {
+state.progress = "";
+state.status = "等待视频加载";
+return;
+}
+const dur = Number(video.duration) || 0;
+const cur = Number(video.currentTime) || 0;
+state.progress = `${formatTime(cur)} / ${dur > 0 ? formatTime(dur) : "--:--"}`;
+if (Math.abs(Number(video.playbackRate || 1) - 1) > 0.01) {
+try { video.playbackRate = 1; } catch (_) {}
+}
+const ended = !!video.ended || (dur > 0 && cur >= dur - 0.3 && video.paused);
+if (ended) {
+hduWatch.pausedTicks = 0;
+if (!settings.autoNext) {
+state.status = "本节已播完（自动切换章节已关闭）";
+return;
+}
+const key = activityId || location.pathname + location.search;
+if (hduWatch.autoplayKey !== key) {
+hduWatch.autoplayKey = key;
+hduWatch.autoplayAt = Date.now();
+hduWatch.autoplayAlertLogged = "";
+state.status = "本节已播完，正在请求下一节…";
+const w = _unsafeWindow || window;
+if (typeof w.autoplay === "function") {
+try {
+w.autoplay();
+log("杭电继教：本节已播完，已请求平台切换到下一节");
+} catch (_) {
+log("杭电继教：切换下一节失败，请手动点击下一节", "warning");
+}
+} else {
+log("杭电继教：没找到平台的下一节入口，请手动点击下一节", "warning");
+}
+} else {
+state.status = "本节已播完，等待平台切换下一节";
+}
+return;
+}
+hduWatch.autoplayKey = "";
+if (video.paused) {
+hduWatch.pausedTicks += 1;
+// 浏览器拦截有声自动播放时，按「静音播放」设置补一次静音再播
+if (hduWatch.pausedTicks >= 4 && settings.mutePlayback !== false && !video.muted) {
+try { video.muted = true; } catch (_) {}
+}
+safePlay(video);
+state.status = "准备播放";
+} else {
+hduWatch.pausedTicks = 0;
+state.status = "运行中";
+}
+};
+const hduCoursewareTick = async () => {
+if (!document.body) return;
+// 课件内容在跨域子帧 fjshare → rspcourse 里，由子帧 ludongTick 通过桥接上报状态
+if (childBridgeLastAt && Date.now() - childBridgeLastAt < 5000) return;
+state.page = "课程课件";
+state.media = "课件学习";
+state.progress = "";
+state.status = "等待课件加载";
+};
+const hduTick = async (profile, settings) => {
+if (!document.body) return;
+const path = String(location.pathname || "");
+if (/^\/venus\/study\/activity\/video\/study\.do$/i.test(path)) {
+await hduVideoTick(settings);
+return;
+}
+if (/^\/venus\/study\/activity\/webpage\/studyCourseware\.do$/i.test(path)) {
+await hduCoursewareTick();
+return;
+}
+if (/^\/venus\/study\/index\/study\.do$/i.test(path)) {
+hduIndexTick(settings);
+return;
+}
+if (/^\/venus\/study\/activity\/exam\/study\.do$/i.test(path)) {
+state.page = "在线作业";
+state.media = "";
+state.status = "作业/考试页，请在新窗口作答";
+return;
+}
+state.media = "";
+state.status = "非学习页面，待命";
+};
 const tick = async (profile) => {
 if (!state.running) return;
 // 上一轮卡在慢请求上时不要一直占着锁，超过 15 秒就放开重来
@@ -38118,7 +43306,9 @@ if (!settings.enabled) {
 stop("视频助手已关闭，如需自动播放请到「设置 → 视频与学习」开启「视频助手」");
 return;
 }
+if (!(profile && profile.id === "hdu" && /^\/venus\/study\/activity\/webpage\/studyCourseware\.do$/i.test(String(location.pathname || "")) && childBridgeLastAt && Date.now() - childBridgeLastAt < 5000)) {
 state.page = location.pathname || "/";
+}
 // 国开：每秒跟随地址里的任务号，进入新任务时重置节流，并从平台接口读完成度
 if (isOuchnWatch(profile)) {
 await ouchnRefreshReads();
@@ -38203,6 +43393,15 @@ if (handleQuizPopup(profile)) return;
 // 雨课堂 PPT 课件页：逐页计时观看、自动翻页、完成后回未完成列表续看
 if (profile.id === "ykt") {
 if (yktPptTick(settings)) return;
+// 雨课堂专业版 / 学堂云：学习内容页自动进第一个未完成任务，AI 学习空间自动连播/切任务
+if (isYktLmsStudyContent()) {
+yktLmsStudyContentTick(settings);
+return;
+}
+if (isYktLmsWorkspace()) {
+await yktLmsTick(settings);
+return;
+}
 }
 // 鲁东大学继续教育：内容帧里的 sccchina 旧版播放页，按资源列表自动播放/切节
 if (isLudongWatch(profile)) {
@@ -38250,6 +43449,26 @@ if (isScgbWatch(profile)) {
 await scgbTick(profile, settings);
 return;
 }
+// 上海大学继续教育学院：Vue2 + Element UI + Polyv，接口捕获目录和完成状态，按设置倍速播放切节
+if (isLearninWatch(profile)) {
+await learninTick(profile, settings);
+return;
+}
+// 杭州电子科技大学继续教育学院（lmshzdz.sccchina.net）：目录自动进入、视频连播、课件子帧桥接
+if (profile && profile.id === "hdu") {
+await hduTick(profile, settings);
+return;
+}
+// 智慧航安：计划 → 课程 → 知识/识图逐页学习（练习页交给答题助手）
+if (profile && profile.id === "smartir") {
+await smartirTick(profile, settings);
+return;
+}
+// 小象学习平台：Nuxt/Vue3 + Naive UI + ArtPlayer，虚拟章节树、固定 1 倍速
+if (isXiaoxiangWatch(profile)) {
+await xiaoxiangTick(profile, settings);
+return;
+}
 // 医学类继续教育：平台按时长记进度，只能 1 倍速，切课逻辑各家不同
 if (isMedWatch(profile)) {
 await medWatchTick(profile, settings);
@@ -38270,9 +43489,23 @@ if (isXtzxWatch(profile)) {
 await xtzxTick(profile, settings);
 return;
 }
-// U 校园课件：video.js 播放器 + 右侧目录切节，没有「下一节」按钮
+// U 校园 5.0 新教材：阅读器在跨域 iframe 里自己滚动+播放，顶层外壳只处理学习规则与切单元确认
+if (isUschool5ReaderWatch(profile)) {
+await uschool5ReaderTick(profile, settings);
+return;
+}
+if (isUschool5ShellWatch(profile)) {
+await uschool5ShellTick(profile, settings);
+return;
+}
+// U 校园旧课件：video.js 播放器 + 右侧目录切节，没有「下一节」按钮
 if (isUschoolContentWatch(profile)) {
 await uschoolContentTick(profile, settings);
+return;
+}
+// U 校园 AI 版：新版门户 / 我的教程 / 教程详情，自动进入平台自己的课件学习页
+if (isUschoolAiWatch(profile)) {
+await uschoolAiTick(profile, settings);
 return;
 }
 // 国开考试入口/作答页：交给答题助手，视频助手不要在这里找「继续学习」，
@@ -38925,7 +44158,7 @@ return start(profile);
 // 武汉科技大学继续教育：视频在第三方课件页，课程学习页的确认弹窗要自动点开新页
 openWustEntry: () => {
 try {
-if (!/(^|\.)cjstudent\.wust\.edu\.cn$/i.test(location.hostname) && !/(^|\.)jsgccj\.sccchina\.net$/i.test(location.hostname)) return false;
+if (!/(^|\.)cjstudent\.wust\.edu\.cn$/i.test(location.hostname) && !/(^|\.)sccchina\.net$/i.test(location.hostname)) return false;
 const btn = document.querySelector(".tip-win .openNewPage, .openNewPage");
 if (!btn || !isVisible(btn)) return false;
 const mark = "xs_wust_entry_clicked";
@@ -38952,6 +44185,28 @@ markDone: (id) => { try { xtzxWatch.localDone[id] = true; } catch (e) {} }
 // U 校园答题提交完后由答题模块调用：按 下一题按钮 → 下一个顶部标签 → 下一节目录 的顺序推进
 uschoolNext: (reason) => {
 try { return uschoolContentNext(readWatchSettings(), reason || "答题完成", true); } catch (e) { return false; }
+},
+// 答题闭包不在内容监控闭包里，提交保护期状态通过这里通知内容监控
+uschoolSubmitMark: () => {
+try {
+uschoolSubmitGuard.at = Date.now();
+uschoolSubmitGuard.href = location.href;
+return true;
+} catch (e) { return false; }
+},
+// U 校园 5.0：跨域阅读器里的日志和进度同步到顶层主面板
+u5AppendLog: (text) => {
+try { log(String(text || "")); } catch (_) {}
+},
+u5ApplyState: (data) => {
+try {
+if (!data) return;
+if (data.page !== undefined) state.page = String(data.page || "");
+if (data.media !== undefined) state.media = String(data.media || "");
+if (data.progress !== undefined) state.progress = String(data.progress || "");
+if (data.status !== undefined) state.status = String(data.status || "");
+if (data.running !== undefined) state.running = !!data.running;
+} catch (_) {}
 },
 autoStart: () => {
 const profile = xsWatchProfileFor(location.hostname);
@@ -39843,8 +45098,26 @@ extraDropped: matched.picked.length > picked.length ? matched.picked.length - pi
 };
 };
 
+// 下拉选择题当前选中状态：读页面上 .user-answer 的 selected/empty 和显示文字
+const uschoolSelectState = (block) => {
+try {
+const wrap = block && block.el;
+if (!wrap) return { selected: false, value: "", label: "", text: "" };
+const ua = wrap.querySelector(".input-wrapper .user-answer, .user-answer");
+if (!ua) return { selected: false, value: "", label: "", text: "" };
+const cls = String(ua.className || "");
+const text = uschoolTextOf(ua.querySelector(".user-answer-text") || ua);
+const selected = !/(^|\s)empty(\s|$)/.test(cls) && !!text && text !== "点击选择";
+if (!selected) return { selected: false, value: "", label: "", text };
+const norm = (s) => String(s || "").replace(/\s+/g, " ").trim().toLowerCase();
+const hit = (block.options || []).find((o) => norm(o.text) === norm(text) || norm(o.letter) === norm(text));
+return { selected: true, value: hit ? String(hit.letter) : "", label: text, text };
+} catch (_) { return { selected: false, value: "", label: "", text: "" }; }
+};
 const isAnswered = (block) => {
 if (!block) return false;
+// U 校园下拉选择题：选项文字始终显示，看 .user-answer 是否有 selected 选中态
+if (block.uschool && block.uschool.kind === "select") return uschoolSelectState(block).selected;
 // U 校园排序匹配题：选项始终有显示，不能按「有没有文字」判断，要看组件里是否真的保存了作答
 if (block.uschool && block.uschool.kind === "sequence") return uschoolSequenceAnswered(block);
 if (block.kind === "input") {
@@ -39934,6 +45207,40 @@ useLogStore().insertLog(String(text), level);
 
 // 扫一遍页面，题目有变化才更新列表
 const scan = (silent) => {
+// U 校园 5.0 新教材：题目由阅读器内的专用答题流程维护，通用扫描不参与
+if (USCHOOL5.isReaderPage() || isUschool5ShellHost()) {
+if (USCHOOL5.isReaderPage()) {
+try {
+if (u5EnsureEntries()) u5LogManualGroups();
+u5PostSnapshot(false);
+} catch (_) {}
+}
+return [];
+}
+// 智慧航安（smartirsecurity.com）练习/考试：练习页一屏一题，同步到超星同款答题面板
+if (isSmartirHost()) {
+if (!isSmartirQuizDom()) return [];
+if (!state.running) {
+try {
+const page = smartirQuizReadPage();
+if (page && page.kind !== "unsupported") {
+smartirQuizEnsureRecord(page);
+smartirQuizSyncPanel(page, false);
+} else if (!page) {
+const intro = smartirQuizIntro();
+if (intro) {
+const info = smartirQuizIntroInfo(intro);
+if (info.total) {
+smartirQuiz.total = info.total;
+state.total = info.total;
+}
+if (!state.running) state.status = "智慧航安：练习入口，点击开始答题";
+}
+}
+} catch (_) {}
+}
+return [];
+}
 // 成都职业培训：考试整卷在 Vue 组件里，一屏一题，按组件数据同步面板
 if (isWlxyQuizHost() && wlxyExamVm()) {
 if (!state.running) {
@@ -39974,6 +45281,35 @@ if (page) {
 if (page.total) scgbExam.total = Math.max(scgbExam.total || 0, page.total);
 scgbExam.total = Math.max(scgbExam.total || 0, page.num);
 scgbExamSyncPanel(page, false);
+}
+} catch (_) {}
+}
+return [];
+}
+// 小象学习平台课后练习：整卷在 DOM 里，平台参考答案来自捕获的 coursePaper 详情，
+// 同步到超星同款答题面板；自动做题由 xxExamStep 负责。
+if (isXiaoxiangExamPage()) {
+if (!state.running) {
+try {
+xxHookNet();
+const blocks = xxReadExamDom();
+if (blocks.length) {
+const listBlocks = xxExamEnsureBlocks(blocks);
+xxExamSyncPanel(listBlocks, false);
+}
+} catch (_) {}
+}
+return [];
+}
+// 上海大学继续教育学院作业/考试页：整卷在 DOM 里，同步到超星同款答题面板
+if (isLearninExamPage()) {
+if (!state.running) {
+try {
+lnqHookNet();
+const blocks = lnqReadExamDom();
+if (blocks.length) {
+const listBlocks = lnqExamEnsureBlocks(blocks);
+lnqExamSyncPanel(listBlocks, false);
 }
 } catch (_) {}
 }
@@ -40187,7 +45523,7 @@ return !!document.querySelector("input[name^='qAnswer'], input[name^='qanswer'],
 };
 // 弘成学起Plus 的 OTS 作业/考试页（鲁东大学、武汉科技大学等共用 exam.chinaedu.net/oxer）
 const isOtsExamHost = () => {
-try { return /(^|\.)exam\.chinaedu\.net$/i.test(location.hostname || ""); } catch (_) { return false; }
+try { return /(^|\.)exam(?:tx)?\.chinaedu\.net$/i.test(location.hostname || ""); } catch (_) { return false; }
 };
 const otsPageVm = () => {
 try {
@@ -40233,6 +45569,21 @@ try { return isScgbHost() && /^\/h5\/evaluation\/?$/i.test(String(location.pathn
 const isScgbExamPage = () => {
 try { return isScgbEvaluationRoute() && !!document.querySelector(".view-box .evaluation-top"); } catch (_) { return false; }
 };
+// 智慧航安（smartirsecurity.com）：练习/考试页一屏一题，题目在 DOM 里，走 smartir 适配器
+const isSmartirHost = () => {
+try { return /(^|\.)smartirsecurity\.com$/i.test(location.hostname || ""); } catch (_) { return false; }
+};
+const isSmartirQuizDom = () => {
+try {
+if (!isSmartirHost()) return false;
+// 练习/考试只存在于课时学习页里；回查试卷 /paper/review、/imagepaper/review
+// 和成绩详情页也有 #question-content，不能被当成作答页误判成「最后一题」。
+if (!/^\/course\/learn\/\d+/i.test(String(location.pathname || ""))) return false;
+if (document.querySelector("#question-content")) return true;
+if (document.querySelector("#btnStartTest, #btnStartImageTest")) return true;
+return false;
+} catch (_) { return false; }
+};
 const isStoreQuizPage = () => isOuchnHost() || isUschoolQuizPage() || isUlearningQuizPage()
 || isMoocQuizPage() || isYktQuizPage() || isYktAiQuizPage() || isYktAiExercisePage()
 || isMsktQuizPage() || isIcveAiQuizPage() || zjyHost() || isIcveSpocJobPage()
@@ -40240,7 +45591,9 @@ const isStoreQuizPage = () => isOuchnHost() || isUschoolQuizPage() || isUlearnin
 // 浙江在线开放课程：单题/整卷作答页也同步到共享答题面板（超星那套题目结果界面）
 || (/(^|\.)zjooc\.cn$/i.test(location.hostname || "")
 && /\/(singleQuestion\/do\/|(?:homework|test|exam)\/(?:do|redo)\/)/.test(String(location.pathname || "")))
-|| isChinahrtExamPage() || isScgbExamPage();
+|| isChinahrtExamPage() || isScgbExamPage() || isXiaoxiangExamPage() || isLearninExamPage()
+|| isSmartirQuizDom()
+|| USCHOOL5.isReaderPage() || isUschool5ShellHost();
 const syncStoreItem = (index, patch, specialized = false) => {
 if (!specialized && !isStoreQuizPage()) return;
 const store = useQuestionStore();
@@ -40266,7 +45619,13 @@ return picked;
 }
 // U 校园：单选题是点击式选项，判断题/填空题/段落匹配是输入框，排序匹配题读右侧字母顺序
 if (block && block.uschool) {
+if (block.uschool.kind === "select") {
+const st = uschoolSelectState(block);
+return st.selected ? [st.value || st.label] : [];
+}
 if (block.uschool.kind === "sequence") {
+// 排序题右侧字母默认就是 A B C D E，不代表已作答；只有组件 userAnswer 真有值才算答过
+if (!uschoolSequenceAnswered(block)) return picked;
 try {
 Array.from((block.el || document).querySelectorAll(".sequence-reply-view-item-text")).forEach((el) => {
 const text = uschoolTextOf(el);
@@ -40437,7 +45796,7 @@ type: block.type === "排序题"
 : block.type === "匹配题" && block.kind !== "input"
 ? "匹配题"
 : block.kind === "input"
-? (block.type === "简答" ? "简答题" : block.type === "判断题" ? "判断题" : block.type === "选词填空" ? "选词填空" : "填空题")
+? (block.uschool && block.uschool.kind === "writing" ? "写作题" : block.type === "简答" ? "简答题" : block.type === "判断题" ? "判断题" : block.type === "选词填空" ? "选词填空" : "填空题")
 : (block.type === "多选" ? "多选题" : block.type === "判断" ? "判断题" : "单选题"),
 // 阅读类大题的材料单独放 context：题目本身照样进题库匹配，材料只给模型当题面
 context: block.context || "",
@@ -40512,18 +45871,44 @@ unmatched: matched.unmatched
 // 页面一屏显示整卷（不切题），逐题处理即可，无需 changeActive。
 const EXAM_SHEET_TYPE = { 1: "单选题", 2: "多选题", 3: "单选题", 4: "填空题", 5: "简答题", 6: "判断题" };
 const isExamSheetHost = () => {
-try { return /(^|\.)examination\.xuetangx\.com$/i.test(location.hostname); } catch (_) { return false; }
+try {
+// 学堂在线考试系统和雨课堂长江考试系统（changjiang-exam.yuketang.cn）用的是同一套
+// exam 1.0.x 前端：根节点 div.exam.exam-answer、$data.problems、submitAnswer 完全一致，
+// 只是域名不同（2026-12-22 用户 fu 回传的接口与 DOM 样本确认）。
+return /(^|\.)examination\.xuetangx\.com$|^changjiang-exam\.yuketang\.cn$/i.test(location.hostname);
+} catch (_) { return false; }
 };
 const isExamSheetPage = () => {
 try { return isExamSheetHost() && /\/exam\/\d+/.test(String(location.pathname || "")); } catch (_) { return false; }
 };
+// 新版考试页（2026-12 起的 1.0.x 前端）组件根节点是 div.exam.exam-answer，
+// .exam-main 只是根节点里面的滚动区域子节点，__vue__ 只挂在组件根节点上；
+// 所以不能只看 .exam-main.__vue__，要从它往上找带 problems 的组件实例。
+// 整卷还可能是按题型分组的（has_problem_dict，problems 里每项是 {problems:[...]}），这里统一摊平成题目列表。
+const examSheetProblems = (vm) => {
+try {
+const raw = (vm && vm.$data && vm.$data.problems) || [];
+if (!Array.isArray(raw)) return [];
+const flat = [];
+raw.forEach((item) => {
+if (!item) return;
+if (Array.isArray(item.problems)) item.problems.forEach((q) => { if (q) flat.push(q); });
+else flat.push(item);
+});
+return flat;
+} catch (_) { return []; }
+};
 const examSheetVm = () => {
 try {
 if (!isExamSheetPage()) return null;
-const el = document.querySelector(".exam-main");
-const vm = el && el.__vue__;
-if (!vm || !vm.$data || !Array.isArray(vm.$data.problems) || !vm.$data.problems.length) return null;
-return vm;
+const start = document.querySelector(".exam-main") || document.querySelector(".exam-answer") || document.querySelector(".exam");
+let node = start;
+while (node && node !== document.documentElement) {
+const vm = node.__vue__;
+if (vm && vm.$data && Array.isArray(vm.$data.problems) && examSheetProblems(vm).length) return vm;
+node = node.parentElement;
+}
+return null;
 } catch (_) { return null; }
 };
 const examSheetHtmlText = (html) => {
@@ -40598,7 +45983,7 @@ const examSheetState = { key: "", busy: false, origins: new Map(), done: {}, ski
 const examSheetStep = async () => {
 const vm = examSheetVm();
 if (!vm) return "idle";
-const problems = vm.$data.problems || [];
+const problems = examSheetProblems(vm);
 try { examSheetSyncPanel(vm); } catch (_) {}
 // 找第一道没答也没跳过的题
 let target = -1;
@@ -40622,7 +46007,7 @@ const q = problems[target];
 const id = examSheetQid(q, target);
 const question = examSheetQuestion(q);
 const run = quizGeneration, page = location.href;
-const stillCurrent = () => run === quizGeneration && page === location.href && (state.running || useSettingStore().config.basicConfig.autoAnswer.value) && examSheetVm() === vm && vm.$data.problems[target] === q;
+const stillCurrent = () => run === quizGeneration && page === location.href && (state.running || useSettingStore().config.basicConfig.autoAnswer.value) && examSheetVm() === vm && examSheetProblems(vm).indexOf(q) >= 0;
 setItem(target, { status: "running", title: `第 ${target + 1} 题 · ${question.type} · ${question.title.slice(0, 80)}` });
 syncStoreItem(target, { answer: searchingAnswer() }, true);
 const res = await askAnswer(question);
@@ -40699,7 +46084,7 @@ return "filled";
 };
 // 面板同步（复用超星题目结果界面）
 const examSheetSyncPanel = (vm) => {
-const problems = (vm && vm.$data && vm.$data.problems) || [];
+const problems = examSheetProblems(vm);
 state.total = problems.length;
 const list = problems.map((item, i) => {
 const id = examSheetQid(item, i);
@@ -41869,7 +47254,22 @@ try { return /(^|\.)unipus\.cn$/i.test(location.hostname); } catch (_) { return 
 const uschoolManualTaskPresent = (root) => {
 try {
 const scope = root || document;
-return !!scope.querySelector(".abs-discussion, .discussion-view, .question-multi-file-upload, .question-video-dub-pc, .question-u-listen-speak-singlechoice-pc, .question-word-dictation, .question-state-record-pc, .question-role-play");
+// 只认页面上真正可见的手动任务节点：新版探索版 SPA 会把其它页签/未激活任务的组件也挂在 DOM 里并隐藏，
+// 只看 querySelector 会把正常可自动完成的 Vocabulary / Banked cloze 等页面误判成手动任务直接跳过。
+return Array.from(scope.querySelectorAll(".abs-discussion, .discussion-view, .question-multi-file-upload, .question-video-dub-pc, .question-u-listen-speak-singlechoice-pc, .question-word-dictation, .question-state-record-pc, .question-role-play, .p-oral-personal-state, .oral-paragraph-container, .oral-dialogue-container, .ucomp-recorder, .record-sentence-container")).some((el) => {
+try {
+// 词汇卡片页自带的跟读录音按钮（.ucomp-recorder）只是选做练习，浏览完卡片平台就会记完成；
+// 不能因为它把手动任务误判成必须人工完成而整页跳过，否则词汇任务点一直不完成。
+if (el.closest && el.closest(".question-vocabulary")) return false;
+const doc = el.ownerDocument || document;
+const win = doc.defaultView;
+const style = win && win.getComputedStyle ? win.getComputedStyle(el) : null;
+if (style && (style.display === "none" || style.visibility === "hidden" || Number(style.opacity) === 0)) return false;
+const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
+if (rect && rect.width <= 0 && rect.height <= 0) return false;
+return true;
+} catch (_) { return true; }
+});
 } catch (_) { return false; }
 };
 // 课件页（ucontent.unipus.cn）的练习也是同一套 question-abs 组件，只是没有 /homework/ 路径
@@ -41886,7 +47286,7 @@ if (!isUschoolHost()) return false;
 if (!/\/homework\//.test(location.pathname) && !isUschoolCoursewarePage()) return false;
 // 讨论/上传附件/配音这类要公开发帖或录音的题，不归自动答题处理
 if (uschoolManualTaskPresent(document)) return false;
-return !!document.querySelector(".question-abs-question .question-common-abs-reply, .question-abs-question .question-material-banked-cloze-scoop, .question-abs-question .question-sequence, .question-abs-question .question-common-abs-choice");
+return !!document.querySelector(".question-abs-question .question-common-abs-reply, .question-abs-question .question-material-banked-cloze-scoop, .question-abs-question .question-sequence, .question-abs-question .question-common-abs-choice, .question-abs-question .layout-reply-container");
 } catch (_) { return false; }
 };
 // 课件视频/音频大多带 .vtt 字幕，平台播放时用 XHR 拉取。这里记下地址，
@@ -41975,6 +47375,18 @@ let node = start;
 for (let i = 0; node && i < (maxUp || 30); i++, node = node.return) {
 const props = node.memoizedProps;
 if (props && typeof props === "object" && typeof props[name] === "function") return props;
+}
+}
+return null;
+};
+// 下拉选择题这类组件：往上找同时带 options 数组和 onChange 回调的 props，避免误拿到别层同名回调
+const uschoolPropsWithOptions = (el, name, maxUp) => {
+const fiber = uschoolFiber(el);
+for (const start of [fiber, fiber && fiber.alternate]) {
+let node = start;
+for (let i = 0; node && i < (maxUp || 16); i++, node = node.return) {
+const props = node.memoizedProps;
+if (props && typeof props === "object" && Array.isArray(props.options) && props.options.length && typeof props[name] === "function") return props;
 }
 }
 return null;
@@ -42095,22 +47507,144 @@ const clone = el.cloneNode(true);
 clone.querySelectorAll(".question-number, .comp-abs-input, .option-wrap").forEach((node) => node.remove());
 return uschoolTextOf(clone);
 };
+// 材料里的表格按行保留（如搭配框：左列动词、右列常跟名词）；整段压成一行会让 AI
+// 看不出词与词的搭配关系，多空填空容易答错（2026-12-21 新视野搭配填空）。
+const uschoolMaterialLines = (root) => {
+if (!root) return "";
+const hasLeafTable = Array.from(root.querySelectorAll("table")).some((t) => !t.querySelector("table"));
+if (!hasLeafTable) {
+// 写作题/阅读材料通常由多段 <p>、<li> 组成，保留段落换行，模板和提示不会挤成一团
+const blocks = Array.from(root.querySelectorAll("p, li, h1, h2, h3, h4, h5, h6"))
+.map((node) => uschoolTextOf(node))
+.filter(Boolean);
+if (blocks.length > 1) return blocks.join("\n");
+return uschoolTextOf(root);
+}
+const lines = [];
+const visit = (node) => {
+if (!node) return;
+if (node.nodeType === 3) {
+const t = String(node.textContent || "").replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
+if (t) lines.push(t);
+return;
+}
+if (node.nodeType !== 1) return;
+const tag = node.tagName;
+if (tag === "TABLE") {
+if (node.querySelector("table")) { Array.from(node.childNodes).forEach(visit); return; }
+Array.from(node.querySelectorAll("tr")).forEach((tr) => {
+const cellNodes = Array.from(tr.children || []).filter((td) => td.tagName === "TD" || td.tagName === "TH");
+const cells = cellNodes.map((td) => uschoolTextOf(td)).filter(Boolean);
+if (!cells.length) return;
+if (cells.length === 1) {
+// 单格表格常被平台拿来装邮件模板/多段范文：按段落拆开保留换行
+const td = cellNodes.find((node) => node.tagName === "TD" || node.tagName === "TH");
+const blocks = td ? Array.from(td.querySelectorAll("p, li")).map((node) => uschoolTextOf(node)).filter(Boolean) : [];
+if (blocks.length > 1) blocks.forEach((line) => lines.push(line));
+else lines.push(cells[0]);
+}
+else if (cells.length === 2) lines.push(cells[0] + "：" + cells[1]);
+else lines.push(cells.join(" | "));
+});
+return;
+}
+if (/^(P|DIV|LI|H[1-6]|SECTION|BLOCKQUOTE)$/.test(tag) && !node.querySelector("table")) {
+const t = uschoolTextOf(node);
+if (t) lines.push(t);
+return;
+}
+Array.from(node.childNodes).forEach(visit);
+};
+visit(root);
+return lines.join("\n");
+};
+const uschoolWritingMaxLen = (area) => {
+try {
+const fiber = uschoolFiber(area);
+for (const start of [fiber, fiber && fiber.alternate]) {
+let node = start;
+for (let i = 0; node && i < 18; i++, node = node.return) {
+const cfg = node.memoizedProps && node.memoizedProps.questionConfig;
+const n = cfg && Number(cfg.maxWriteLen || cfg.maxShortAnsLen || 0);
+if (n > 0) return n;
+}
+}
+const container = area && area.closest && (area.closest(".question-textarea-container, .question-inputbox-input-container") || area.closest("[data-count]"));
+const m = String((container && container.getAttribute("data-count")) || "").match(/\/\s*(\d+)/);
+if (m) return Number(m[1]);
+} catch (_) {}
+return 1000;
+};
+const uschoolQuestionQid = (el) => {
+try {
+const fiber = uschoolFiber(el);
+for (const start of [fiber, fiber && fiber.alternate]) {
+let node = start;
+for (let i = 0; node && i < 24; i++, node = node.return) {
+const props = node.memoizedProps;
+if (!props || typeof props !== "object") continue;
+if (typeof props.quesId === "string" && props.quesId) return props.quesId;
+if (props.userAnswer && typeof props.userAnswer.quesId === "string" && props.userAnswer.quesId) return props.userAnswer.quesId;
+}
+}
+} catch (_) {}
+return "";
+};
+// 「修改邮件」页只给参考表达，不给上一题的原邮件；尝试从本机保存的答题记录里找同一主题的草稿
+const uschoolPreviousWritingDraft = (area, promptText) => {
+try {
+const qid = uschoolQuestionQid(area);
+const names = [];
+const dear = promptText.match(/Dear\s+([A-Z][A-Za-z]+)/);
+if (dear) names.push(dear[1]);
+const sign = promptText.match(/Yours\s+(?:sincerely|faithfully|truly)\s*[,，]?\s*([A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+)?)/i);
+if (sign) names.push(sign[1]);
+const candidates = [];
+for (let i = 0; i < localStorage.length; i += 1) {
+const key = localStorage.key(i);
+if (!key || key.indexOf("-answer-") < 0) continue;
+if (qid && key.slice(-(qid.length + 8)) === "-answer-" + qid) continue;
+let obj;
+try { obj = JSON.parse(localStorage.getItem(key) || ""); } catch (_) { continue; }
+const children = obj && obj.answer && obj.answer.content && obj.answer.content.children;
+if (!Array.isArray(children)) continue;
+const pieces = [];
+children.forEach((child) => {
+const vals = child && Array.isArray(child.value) ? child.value : [];
+vals.forEach((v) => { if (typeof v === "string" && v.trim()) pieces.push(v.trim()); });
+});
+const text = pieces.join("\n").trim();
+if (text.length < 60) continue;
+const hit = names.length ? names.filter((n) => text.indexOf(n) >= 0).length : 0;
+const looksEmail = /Dear\s+[A-Za-z]+/i.test(text) || /Yours\s+(?:sincerely|faithfully|truly)/i.test(text);
+if (!hit && !(looksEmail && !names.length)) continue;
+candidates.push({ text, score: hit * 10 + (looksEmail ? 3 : 0) + Math.min(text.length, 1200) / 10000 });
+}
+candidates.sort((a, b) => b.score - a.score);
+return candidates.length ? candidates[0].text.slice(0, 4000) : "";
+} catch (_) { return ""; }
+};
 const uschoolBlocks = () => {
 const blocks = [];
 Array.from(document.querySelectorAll(".question-abs-question")).forEach((section) => {
 if (uschoolManualTaskPresent(section)) return;
 const materialEl = section.querySelector(".question-common-abs-material");
-const materialRaw = materialEl ? uschoolTextOf(materialEl).slice(0, 9000) : "";
+const materialRaw = materialEl ? uschoolMaterialLines(materialEl).slice(0, 9000) : "";
 const materialText = materialRaw
 .replace(/\d{1,2}:\d{2}(?:\s*\/\s*\d{1,2}:\d{2})?\s*[\d.]+x\s*Words\s*&\s*tips/gi, " ")
 .replace(/Your browser does not support the audio element\.?/gi, " ")
-.replace(/\s+/g, " ")
-.trim();
+.split(/\r?\n/)
+.map((line) => line.replace(/\s+/g, " ").trim())
+.filter(Boolean)
+.join("\n");
 const direction = uschoolDirectionText(section);
 const tips = uschoolTipsText(section);
 const contextParts = [];
 if (direction) contextParts.push("题目要求：" + direction);
 if (materialText) contextParts.push(materialText);
+if (/collocation\s+box|NOUNS\s+WHICH\s+OFTEN\s+GO\s+AFTER/i.test(direction + "\n" + materialText)) {
+contextParts.push("搭配框说明：每行冒号左边是动词，右边是常跟在它后面的名词（同一行是一组搭配）。只能用框里的词，可加冠词 a/an/the，并按句意改变时态或单复数，不要换成框外近义词；空前后的已有单词不要写进答案，同一个搭配不要重复使用。空里缺谓语动词时把动词和名词一起写出来（例如词库有 break / silence，句子「He ___ to stop the noise.」要填 broke the silence，不能只填 silence；句子「His loud ___ surprised us.」已有动词，只填 silence）；动词和名词分处两个空时分别填到各自空里。");
+}
 if (tips) contextParts.push("生词/提示：" + tips);
 const context = contextParts.join("\n").slice(0, 9000);
 const cloze = section.querySelector(".question-material-banked-cloze-scoop");
@@ -42123,6 +47657,13 @@ if (word && words.indexOf(word) < 0) words.push(word);
 });
 // 把每个空换成 ___1___ 标记，交给 AI 的是完整短文
 const toMarkers = cloze.cloneNode(true);
+// 替换划线词的题：把 <u> 等内容标成「划线词」，否则题面里看不出要替换哪里
+const underlined = Array.from(toMarkers.querySelectorAll("u, .underline"));
+underlined.forEach((el) => {
+const mark = document.createElement("span");
+mark.textContent = "〔划线词：" + uschoolTextOf(el) + "〕";
+if (el.parentNode) el.parentNode.replaceChild(mark, el);
+});
 toMarkers.querySelectorAll(".scoop-wrapper").forEach((wrap, index) => {
 const holder = document.createElement("span");
 holder.textContent = ` ___${index + 1}___ `;
@@ -42130,9 +47671,14 @@ if (wrap.parentNode) wrap.parentNode.replaceChild(holder, wrap);
 });
 const passage = uschoolTextOf(toMarkers);
 if (!inputs.length || !passage) return;
+const replaceUnderlined = underlined.length > 0 || /underlined/i.test(direction);
+const clozeHint = replaceUnderlined
+? "答题说明：把每句里「划线词」替换成词库里最合适的表达，并按句子语法调整词形（第三人称单数、过去时、人称 one's/yourself 等）；每空只写替换后的表达，按顺序每行一个，不要输出 JSON、引号、题号或解释；空位于句首时首字母大写。"
+: "答题说明：从词库中为每个空选词，并按句子语法改变词形（时态、单复数、比较级等）；每空只写最终答案，按顺序每行一个，不要输出 JSON、引号、题号或解释；空位于句首时首字母大写。";
 const clozeContext = [
 direction ? "题目要求：" + direction : "",
 words.length ? "词库：" + words.join(" / ") : "",
+clozeHint,
 tips ? "生词/提示：" + tips : ""
 ].filter(Boolean).join("\n");
 blocks.push({
@@ -42148,7 +47694,12 @@ uschool: { kind: "cloze", words }
 });
 return;
 }
-Array.from(section.querySelectorAll(".question-common-abs-reply")).forEach((reply) => {
+// 旧题型答题区是 .question-common-abs-reply；探索版新式 BasicScoopContent（如 Exercise 1
+// 「List 10 English words...」的大文本框）直接挂在 .layout-reply-container 下，没有旧的 reply 类名。
+// 只取最内层匹配，避免两层都存在时同一批输入框被重复识别成两题。
+const replyContainers = Array.from(section.querySelectorAll(".question-common-abs-reply, .layout-reply-container"))
+.filter((el) => !el.querySelector(".question-common-abs-reply, .layout-reply-container"));
+Array.from(replyContainers).forEach((reply) => {
 // 排序匹配题（新视野视听说）：左列是题干，右列是带字母的匹配项，拖拽换顺序
 const seqEl = (reply.matches && reply.matches(".question-sequence") ? reply : null)
 || reply.querySelector(".question-sequence")
@@ -42188,6 +47739,79 @@ uschool: { kind: "sequence", letters, leftCount: leftItems.length }
 });
 return;
 }
+}
+// 下拉选择题（探索版课件「点击选择」段落匹配）：每个空是一个 .scoop-select-wrapper，
+// 选项列表和已选值在组件 props（options/value/onChange）里，页面 DOM 只显示当前选中的文字。
+// 旧逻辑只认 input，整题被跳过，扫描结果 0 题，面板显示「未检测到活动任务」。
+const selectWraps = Array.from(reply.querySelectorAll(".scoop-select-wrapper")).filter((el) => {
+try { return !!uschoolPropsWithOptions(el, "onChange"); } catch (_) { return false; }
+});
+if (selectWraps.length) {
+const htmlText = (html) => {
+let s = String(html == null ? "" : html);
+try {
+const box = document.createElement("div");
+box.innerHTML = s;
+s = String(box.textContent || box.innerText || "");
+} catch (_) {}
+return s.replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
+};
+const wrapsByP = new Map();
+selectWraps.forEach((wrap) => {
+const holder = (wrap.closest && wrap.closest("p")) || reply;
+let list = wrapsByP.get(holder);
+if (!list) { list = []; wrapsByP.set(holder, list); }
+list.push(wrap);
+});
+wrapsByP.forEach((list, holder) => {
+list.forEach((wrap, wrapIdx) => {
+const props = uschoolPropsWithOptions(wrap, "onChange");
+if (!props) return;
+const rawOpts = Array.isArray(props.options) ? props.options : [];
+const options = [];
+rawOpts.forEach((o, index) => {
+if (!o) return;
+const value = String(o.value != null ? o.value : (o.name != null ? o.name : String.fromCharCode(65 + index))).trim();
+const label = htmlText(o.text != null ? o.text : o.name);
+if (value && !options.some((x) => x.value === value)) options.push({ value, label: label || value });
+});
+if (options.length < 2) return;
+const clone = holder.cloneNode(true);
+const cloneWraps = Array.from(clone.querySelectorAll(".scoop-select-wrapper"));
+if (cloneWraps.length) {
+cloneWraps.forEach((el) => {
+const mark = document.createElement("span");
+mark.textContent = " ___ ";
+if (el.parentNode) el.parentNode.replaceChild(mark, el);
+});
+} else {
+Array.from(clone.querySelectorAll(".fe-scoop")).forEach((el) => {
+const mark = document.createElement("span");
+mark.textContent = " ___ ";
+if (el.parentNode) el.parentNode.replaceChild(mark, el);
+});
+}
+let statement = uschoolQuestionText(clone);
+if (!statement) return;
+if (list.length > 1) statement = `第 ${wrapIdx + 1} 空：` + statement;
+const optionLines = options.map((o) => `${o.value}. ${o.label}`);
+const selectContext = (context ? context + "\n" : "")
++ "可选项：\n" + optionLines.join("\n")
++ "\n请为这个空选择最合适的选项，只写一个选项字母（例如 " + options[0].value + "），不要解释。";
+blocks.push({
+el: wrap,
+kind: "click",
+type: "匹配题",
+title: statement,
+context: selectContext,
+options: options.map((o) => ({ el: null, input: null, letter: o.value, text: o.label })),
+controls: [],
+inputs: [],
+uschool: { kind: "select", options: options.map((o) => ({ value: o.value, label: o.label })) }
+});
+});
+});
+return;
 }
 // U 校园云作业（ucloud.unipus.cn /app/homework）：整段材料下面一列陈述句，
 // 每句一个空，填的是段落字母（A/B/C/D）。结构和课件里的段落匹配不同，单独处理。
@@ -42239,6 +47863,42 @@ uschool: { kind: "text", letters }
 });
 return;
 }
+}
+// 写作题（探索版邮件写作/修改）：输入框是 .question-textarea textarea.question-textarea-content，
+// 不是 input，也不是 .question-inputbox；旧逻辑直接跳过，页面显示「不能识别题目」
+const writingAreas = Array.from(new Set(Array.from(reply.querySelectorAll("textarea.question-textarea-content, .question-textarea textarea")).filter((area) => !area.closest(".question-inputbox") && !area.closest(".option-wrap") && !area.readOnly && !area.disabled)));
+if (writingAreas.length && !reply.querySelector(".option-wrap")) {
+const promptText = [direction, materialRaw, tips].filter(Boolean).join("\n");
+const firstLine = (direction || materialRaw.split(/\r?\n/).map((line) => line.trim()).find(Boolean) || "写作题").slice(0, 200);
+const revise = /revise|revis(?:ing|ed)\b|修改|润色/i.test(promptText);
+const emailLike = /e-?mail|邮件|Dear\s+[A-Za-z]+|Yours\s+(?:sincerely|faithfully|truly)/i.test(promptText);
+const pageWritingCount = Math.max(writingAreas.length, document.querySelectorAll(".question-abs-question textarea.question-textarea-content, .question-abs-question .question-inputbox textarea").length);
+const pageWritingLabels = Array.from(new Set(Array.from(document.querySelectorAll(".question-abs-question .question-inputbox-header")).map((el) => uschoolQuestionText(el)).filter(Boolean)));
+writingAreas.forEach((area, idx) => {
+const maxLen = uschoolWritingMaxLen(area);
+const prevDraft = revise ? uschoolPreviousWritingDraft(area, promptText) : "";
+const hints = [
+"写作题作答要求：直接写出最终要提交的完整内容，只输出正文，不要解释、不要中文、不要 Markdown 代码块、不要引号。",
+emailLike ? "这是英文邮件写作：按邮件格式写完整（Dear ... 开头，落款 Yours sincerely 等，署名齐全），自然用上题目给的模板和参考表达，把模板里的省略号补成连贯完整的句子。" : "内容要连贯完整，覆盖题目要求的全部要点。",
+revise ? (prevDraft ? "这是修改邮件任务：请结合下面之前保存的草稿进行润色修改，保留原意和要点，修正语法、用词和衔接，写出完整的修改后邮件。" : "这是修改邮件任务：如果题目没有给原邮件，就围绕邮件主题和参考表达写一封通顺、完整、语法正确的修改后邮件，称呼和落款写全。") : "",
+`长度不超过 ${maxLen} 个字符（含空格和标点）。`
+];
+if (/\bList\s+(?:at\s+least\s+)?\d+|列举|列出/i.test(promptText)) hints.push("题目要求列举多个词或要点时，按题目要求的数量逐项写出，每项单独一行，不要只写概括。");
+if (pageWritingCount > 1) hints.push(`本题页面上共有 ${pageWritingCount} 个写作空，当前只填写第 ${idx + 1} 个，只输出这一空对应的内容，不要把其它空的答案和小标题一起写进来，不要带序号。`);
+if (prevDraft) hints.push("之前保存的草稿：\n" + prevDraft);
+blocks.push({
+el: area,
+kind: "input",
+type: "简答",
+title: writingAreas.length > 1 ? `写作题 ${idx + 1}：${firstLine}` : firstLine,
+context: [context, hints.filter(Boolean).join("\n")].filter(Boolean).join("\n"),
+options: [],
+controls: [],
+inputs: [area],
+uschool: { kind: "writing", maxLen, part: idx + 1, partTotal: pageWritingCount, labels: pageWritingLabels, label: "" }
+});
+});
+return;
 }
 // 段落匹配（课件常见）：左边文章、右边 10 个句子各一个输入框，填的是段落字母
 const textmatch = reply.querySelector(".question-common-abs-textmatch");
@@ -42295,7 +47955,7 @@ el: reply,
 kind: "input",
 type: "填空题",
 title,
-context: context + "\n本题有 " + inputs.length + " 个空，请按顺序给出每个空的答案，每行一个，不要解释。",
+context: context + "\n本题有 " + inputs.length + " 个空，请按顺序给出每个空的答案，每行一个，不要解释。每个空可能填一个词或一个搭配短语（多个词用空格连接），必要时按句意变形；不要输出题号和思考过程。",
 options: [],
 controls: [],
 inputs,
@@ -42303,14 +47963,47 @@ uschool: { kind: "text" }
 });
 return;
 }
-// 开放题/摘要题：一个大文本框
+// 开放题/摘要题/写作题：一个大文本框
+// 探索版 Unit project 的写作页（如 Give your suggestions）输入框是
+// .question-inputbox textarea.question-inputbox-input，但 .question-inputbox-header 是空的，
+// 题目和写作要求都放在 .question-common-abs-material；旧逻辑取不到标题直接跳过，
+// 整页识别成 0 道题不处理。这里没有 header 时用材料首行作标题，长文本按写作题填写。
 const inputBoxes = Array.from(reply.querySelectorAll(".question-inputbox"));
 if (inputBoxes.length && !reply.querySelector(".option-wrap")) {
-inputBoxes.forEach((box) => {
+const pageWritingTotal = Math.max(inputBoxes.length, document.querySelectorAll(".question-abs-question .question-inputbox textarea, .question-abs-question textarea.question-textarea-content").length);
+const pageWritingLabels = Array.from(new Set(Array.from(document.querySelectorAll(".question-abs-question .question-inputbox-header")).map((el) => uschoolQuestionText(el)).filter(Boolean)));
+inputBoxes.forEach((box, idx) => {
 const input = box.querySelector("textarea");
-if (!input) return;
-const title = uschoolQuestionText(box.querySelector(".question-inputbox-header") || box);
-if (!title) return;
+if (!input || input.readOnly || input.disabled) return;
+const headerTitle = uschoolQuestionText(box.querySelector(".question-inputbox-header"));
+const materialFirstLine = String(materialRaw || "").split(/\r?\n/).map((line) => line.trim()).find(Boolean) || "";
+const title = headerTitle || materialFirstLine || `写作题 ${idx + 1}`;
+if (!headerTitle && !materialFirstLine && !materialText) return;
+const maxLen = uschoolWritingMaxLen(input);
+const isWriting = !headerTitle || maxLen >= 200;
+if (isWriting) {
+const promptText = [title, direction, materialText].filter(Boolean).join("\n");
+const emailLike = /e-?mail|邮件|Dear\s+[A-Za-z]+|Yours\s+(?:sincerely|faithfully|truly)/i.test(promptText);
+const hints = [
+"写作题作答要求：直接写出最终要提交的完整内容，只输出正文，不要解释、不要中文、不要 Markdown 代码块、不要引号。",
+emailLike ? "这是英文邮件写作：按邮件格式写完整（Dear ... 开头，落款 Yours sincerely 等，署名齐全），自然用上题目给的模板和参考表达，把模板里的省略号补成连贯完整的句子。" : "内容要连贯完整，覆盖题目要求的全部要点。",
+`长度不超过 ${maxLen} 个字符（含空格和标点）。`
+];
+if (/\bList\s+(?:at\s+least\s+)?\d+|列举|列出/i.test(promptText)) hints.push("题目要求列举多个词或要点时，按题目要求的数量逐项写出，每项单独一行，不要只写概括。");
+if (pageWritingTotal > 1) hints.push(`本题页面上共有 ${pageWritingTotal} 个写作空，当前只填写第 ${idx + 1} 个${title ? `（${title}）` : ""}，只输出这一空对应的内容，不要把其它空的答案和小标题一起写进来，不要带序号。`);
+blocks.push({
+el: box,
+kind: "input",
+type: "简答",
+title,
+context: [context, hints.filter(Boolean).join("\n")].filter(Boolean).join("\n"),
+options: [],
+controls: [],
+inputs: [input],
+uschool: { kind: "writing", maxLen, part: idx + 1, partTotal: pageWritingTotal, labels: pageWritingLabels.length ? pageWritingLabels : [title], label: title }
+});
+return;
+}
 blocks.push({
 el: box,
 kind: "input",
@@ -42330,7 +48023,12 @@ if (optionWrap) {
 const multiple = !!((reply.closest && reply.closest(".multipleChoice"))
 || (optionWrap.closest && optionWrap.closest(".multipleChoice"))
 || (reply.querySelector && reply.querySelector(".multipleChoice")));
-const title = uschoolQuestionText(reply.querySelector(".ques-title") || reply);
+// 新版 course-v2 视听说选择题的 .ques-title 是空节点，题干放在 Directions（材料上方的说明区）；
+// 旧逻辑拿空标题直接跳过，整页扫描出 0 道题，表现为脚本没反应
+const title = uschoolQuestionText(reply.querySelector(".ques-title") || reply)
+|| direction
+|| materialText.split(/\r?\n/).map((line) => line.trim()).find(Boolean)
+|| "选择题";
 const options = Array.from(optionWrap.querySelectorAll(".option")).map((opt, index) => {
 const caption = uschoolTextOf(opt.querySelector(".caption"));
 const capLetter = (caption.match(/[A-Za-z]/) || [""])[0].toUpperCase();
@@ -42342,7 +48040,7 @@ letter: capLetter || String.fromCharCode(65 + index),
 text: uschoolTextOf(opt.querySelector(".content")) || uschoolTextOf(opt)
 };
 }).filter((opt) => opt.text);
-if (options.length < 2 || !title) return;
+if (options.length < 2) return;
 const choiceContext = multiple
 ? (context ? context + "\n" : "") + "本题为多选题：可能有多个正确选项，请选出所有正确选项，只写选项字母（多个用逗号分隔），不要解释。"
 : context;
@@ -42398,6 +48096,7 @@ s = s.replace(/^(?:答案|answer|解|解析|分析|explanation)\s*[:：]\s*/i, "
 return s;
 };
 const uschoolStripNumberLabel = (line) => String(line == null ? "" : line)
+.replace(/^\s*(?:[-*•·]\s+)/, "")
 .replace(/^\s*(?:[（(\[【]\s*\d{1,2}\s*[）)\]】]|第\s*\d{1,2}\s*(?:空|题)\s*[:：、.．]?|\d{1,2}\s*[.、．)）:：]|blank\s*\d{1,2}\s*[:：.．]?)\s*/i, "")
 .replace(/^["'“”‘’]+|["'“”‘’]+$/g, "")
 .trim();
@@ -42424,6 +48123,17 @@ return parts;
 const uschoolSplitBlankValues = (raw, count) => {
 let text = uschoolExtractFinalAnswer(raw).replace(/```[a-z]*\s*/gi, "").replace(/```/g, "").replace(/\*\*/g, "").trim();
 if (!text) return [];
+// 模型偶尔直接输出 JSON 数组（["a", "b", ...]），先按数组拆，避免把方括号和引号写进输入框
+if (/^\[[\s\S]*\]$/.test(text)) {
+try {
+const parsed = JSON.parse(text);
+if (Array.isArray(parsed)) {
+const arr = parsed.map((x) => uschoolStripNumberLabel(String(x == null ? "" : x).trim())).filter(Boolean);
+if (arr.length) return arr.slice(0, count);
+}
+} catch (_) {}
+text = text.replace(/^\s*\[|\]\s*$/g, "").trim();
+}
 // 先按编号拆（「1. a 2. b ...」挤在一行时最准，且必须在去掉行首编号之前做）
 const numberedWhole = uschoolSplitNumbered(text.replace(/\r?\n/g, " "));
 if (numberedWhole.length >= count) return numberedWhole.slice(0, count);
@@ -42447,6 +48157,23 @@ if (parts.length > lines.length) lines = parts;
 return lines.slice(0, count);
 };
 const uschoolIsRefusal = (text) => /i\s+(?:do\s+not|don['’]t)\s+have\s+enough\s+information|not\s+enough\s+information\s+to\s+(?:determine|answer)|无法(?:确定|判断)|信息不足/i.test(String(text || ""));
+// 模型把英文思考过程（We need answer... / Let's identify...）当答案返回时不能填进空里
+const uschoolLooksLikeReasoning = (text, count) => {
+const s = String(text || "").trim();
+if (!s) return false;
+if (count >= 2 && s.length > Math.max(600, count * 120)) return true;
+if (s.length < 200) return false;
+const hits = [
+/we need (?:to )?(?:answer|fill|parse|choose|decide|determine|find|provide|identify)/i,
+/(?:let's|let us) (?:identify|parse|see|solve|check|reconsider|analy[sz]e|look|figure)/i,
+/\bwait\s*[,:.!?]/i,
+/\bmaybe the\b/i,
+/\bthe (?:sentence|question|user|box|blank|answer) (?:asks|wants|says|means|reads|is|might|could|should)\b/i,
+/\bblank\s*\d*\s*(?:=|is|should be|could be)/i,
+/\bneed (?:to )?be precise\b/i
+].filter((re) => re.test(s)).length;
+return hits >= 3;
+};
 // 选词填空的答案可能给字母（A-O）也可能直接给单词，统一换成词库里的词
 const uschoolClozeWords = (answer, words, count) => {
 const bank = words || [];
@@ -42525,9 +48252,96 @@ unmatched: (matched.unmatched || []).concat(unmatched)
 }
 return matched;
 };
+const uschoolPickWritingValue = (value, meta) => {
+const total = Number(meta && meta.partTotal) || 1;
+const part = Math.min(Math.max(Number(meta && meta.part) || 1, 1), total);
+if (total <= 1 || part <= 0) return value;
+const cleanLabel = (s) => String(s || "")
+.replace(/^\s*(?:\d{1,2}\s*[.、．)）:：]\s*|第\s*\d{1,2}\s*(?:空|题)\s*[:：、.．]?\s*)/, "")
+.replace(/[:：]\s*$/, "")
+.trim();
+const currentLabel = cleanLabel(meta && meta.label);
+const stripCurrent = (s) => {
+let out = String(s || "").trim();
+if (!currentLabel) return out;
+const esc = currentLabel.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const re = new RegExp("^\\s*(?:\\d{1,2}\\s*[.、．)）:：]\\s*)?" + esc + "\\s*[:：\\-–—]?\\s*", "i");
+if (re.test(out)) out = out.replace(re, "").trim();
+return out;
+};
+const numbered = uschoolSplitNumbered(value);
+if (numbered.length >= total) return stripCurrent(numbered[part - 1] || value);
+const labels = Array.from(new Set((Array.isArray(meta && meta.labels) ? meta.labels : [])
+.map(cleanLabel).filter(Boolean)));
+if (labels.length >= 2) {
+const hits = [];
+labels.forEach((label) => {
+const esc = label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const re = new RegExp("(?:^|\\n|\\s)(?:\\d{1,2}\\s*[.、．)）:：]\\s*)?" + esc + "\\s*[:：]", "i");
+const m = re.exec(value);
+if (m) hits.push({ label, index: m.index, end: m.index + m[0].length });
+});
+hits.sort((a, b) => a.index - b.index);
+const cur = currentLabel ? hits.find((h) => h.label.toLowerCase() === currentLabel.toLowerCase()
+|| currentLabel.toLowerCase().indexOf(h.label.toLowerCase()) >= 0
+|| h.label.toLowerCase().indexOf(currentLabel.toLowerCase()) >= 0) : null;
+if (cur) {
+const next = hits.find((h) => h.index > cur.index);
+const piece = value.slice(cur.end, next ? next.index : value.length).trim();
+if (piece) return stripCurrent(piece);
+}
+}
+return value;
+};
 const uschoolFillBlock = async (block, answer) => {
 if (!block || !block.uschool) return null;
 const meta = block.uschool;
+// 写作题（邮件写作/修改）：textarea 走原生 setter + input/change 事件，必要时再用组件 onChange 补写
+if (meta.kind === "writing") {
+const input = (block.inputs || [])[0];
+if (!input) return { ok: false, reason: "没有写作输入框" };
+let list = (Array.isArray(answer) ? answer : [answer])
+.map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item))
+.replace(/^```[a-zA-Z]*\s*/, "").replace(/```\s*$/, "").replace(/\*\*/g, "").trim())
+.filter(Boolean);
+if (!list.length) return { ok: false, reason: "答案为空" };
+if (list.some(uschoolIsRefusal)) return { ok: false, reason: "AI 没给出确定答案，请手动核对" };
+let value = list.join("\n").replace(/\r\n/g, "\n").trim();
+value = uschoolPickWritingValue(value, meta);
+if (value.length > 2 && /^["“][\s\S]*["”]$/.test(value)) value = value.slice(1, -1).trim();
+const maxLen = Number(meta.maxLen) || 1000;
+if (value.length > maxLen) {
+let cut = value.slice(0, maxLen);
+const cutAt = Math.max(cut.lastIndexOf("\n"), cut.lastIndexOf(" "));
+if (cutAt > maxLen * 0.7) cut = cut.slice(0, cutAt);
+value = cut.trim();
+}
+if (!value) return { ok: false, reason: "答案为空" };
+const writeArea = (val) => {
+try {
+const view = input.ownerDocument.defaultView;
+const proto = view.HTMLTextAreaElement.prototype;
+const setter = Object.getOwnPropertyDescriptor(proto, "value").set;
+setter.call(input, val);
+input.focus();
+input.dispatchEvent(new view.Event("input", { bubbles: true }));
+input.dispatchEvent(new view.Event("change", { bubbles: true }));
+try { input.blur(); } catch (_) {}
+} catch (_) {}
+};
+writeArea(value);
+await sleep(0.3);
+if (String(input.value || "").trim() !== value.trim()) {
+try {
+const props = uschoolPropsWith(input, "onChange", 4);
+if (props) props.onChange({ target: { value }, currentTarget: { value } });
+} catch (_) {}
+await sleep(0.2);
+if (String(input.value || "").trim() !== value.trim()) writeArea(value);
+}
+const got = String(input.value || "").trim().length;
+return { ok: got > 0, filled: got > 0 ? 1 : 0, letters: [value.slice(0, 120)], reason: got > 0 ? "" : "写作答案没写进去" };
+}
 // 课件里的普通输入框（段落匹配等）：走原生 value setter + input 事件，
 // React 才会把它当成用户输入写进组件状态；直接 props.onChange 会因为缺少事件字段被忽略
 if (meta.kind === "text") {
@@ -42539,6 +48353,9 @@ let list = (Array.isArray(answer) ? answer : [answer])
 .filter(Boolean);
 if (!list.length) return { ok: false, reason: "答案为空" };
 if (list.some(uschoolIsRefusal)) return { ok: false, reason: "AI 没给出确定答案，请手动核对" };
+if (block.type !== "简答" && block.type !== "匹配题" && uschoolLooksLikeReasoning(list.join("\n"), inputs.length)) {
+return { ok: false, reason: "AI 返回的是思考过程不是答案，未填写" };
+}
 let values = [];
 if (block.type === "匹配题") {
 // 模型有时只给 "L"，有时给 "L. 第四段"、"答案是 L"：从文本里挑出合法的段落字母
@@ -42562,15 +48379,14 @@ values = [uschoolExtractFinalAnswer(list.join(" ")).replace(/\s+/g, " ").trim()]
 if (list.length < inputs.length) list = uschoolSplitBlankValues(list.join("\n"), inputs.length);
 else list = list.map(uschoolStripNumberLabel).filter(Boolean);
 values = list.slice(0, inputs.length);
-if (values.length < inputs.length) {
+// 模型偶尔少给一个空：能填几个先填几个，剩下的留给用户补，别整题都不填还把答案扔掉
+if (!values.length) {
 return { ok: false, reason: `应填 ${inputs.length} 个空，只给了 ${values.length} 个答案` };
 }
 }
 let wrote = 0;
-for (let i = 0; i < values.length && i < inputs.length; i += 1) {
-const input = inputs[i];
-const value = values[i];
-if (!input || !value) continue;
+const writeInput = (input, value) => {
+if (!input || !value) return;
 try {
 const view = input.ownerDocument.defaultView;
 const proto = input.tagName === "TEXTAREA" ? view.HTMLTextAreaElement.prototype : view.HTMLInputElement.prototype;
@@ -42583,12 +48399,28 @@ input.dispatchEvent(new view.Event("change", { bubbles: true }));
 try { input.blur(); } catch (_) {}
 wrote += 1;
 } catch (_) {}
+};
+for (let i = 0; i < values.length && i < inputs.length; i += 1) {
+writeInput(inputs[i], values[i]);
 }
 await sleep(0.25);
+// 个别 React 受控输入框对原生事件不认账，值会被组件状态冲回空：再用组件自己的 onChange 补写一次
+for (let i = 0; i < values.length && i < inputs.length; i += 1) {
+const input = inputs[i];
+const value = values[i];
+if (!input || !value || String(input.value || "").trim() === String(value).trim()) continue;
+try {
+const props = uschoolPropsWith(input, "onChange", 4);
+if (props) props.onChange({ target: { value }, currentTarget: { value } });
+} catch (_) {}
+await sleep(0.12);
+if (String(input.value || "").trim() !== String(value).trim()) writeInput(input, value);
+}
+await sleep(0.15);
 const got = inputs.filter((input) => String(input.value || "").trim()).length;
 const complete = got >= inputs.length;
 return {
-ok: wrote > 0,
+ok: wrote > 0 || got > 0,
 filled: got,
 letters: values,
 missing: Math.max(0, inputs.length - got),
@@ -42626,18 +48458,171 @@ missing: Math.max(0, block.inputs.length - got),
 reason: complete ? "" : got ? `词库只填上了 ${got}/${block.inputs.length} 个空` : "选词填空没写进去"
 };
 }
+// 下拉选择题（探索版「点击选择」）：调组件 props.onChange(选项 value)，页面自己更新显示和作答状态
+if (meta.kind === "select") {
+const options = Array.isArray(meta.options) ? meta.options : [];
+const list = (Array.isArray(answer) ? answer : [answer])
+.map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)).replace(/```[a-z]*|```|\*\*/gi, " ").trim())
+.filter(Boolean);
+if (!list.length) return { ok: false, reason: "答案为空" };
+if (list.some(uschoolIsRefusal)) return { ok: false, reason: "AI 没给出确定答案，请手动核对" };
+const raw = list.join(" ").replace(/\s+/g, " ").trim();
+const upper = raw.replace(/^(?:答案|answer|选项|选|choose|option)\s*(?:是|为|is)?\s*[:：]?\s*/i, "").trim();
+const loose = (s) => String(s || "").toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, "");
+const findOpt = () => {
+if (!upper) return null;
+const pickValue = (val) => options.find((o) => String(o.value).toUpperCase() === String(val).toUpperCase());
+// 有些模型会按题号前缀作答（如「1-B」「3. B」「4、A」），先剥掉题号再认选项字母
+const numLetter = upper.match(/^(?:第\s*)?\d{1,2}\s*(?:题|空|项)?\s*[-—–_/.:：、)）]?\s*([A-Za-z])(?![A-Za-z])/);
+if (numLetter) {
+const hit = pickValue(numLetter[1]);
+if (hit) return hit;
+}
+if (/^[A-Za-z0-9]{1,4}$/.test(upper)) {
+const hit = pickValue(upper);
+if (hit) return hit;
+}
+const nl = loose(upper);
+let hit = options.find((o) => loose(o.label) === nl);
+if (hit) return hit;
+hit = options.find((o) => { const l = loose(o.label); return l.length >= 2 && nl.includes(l); });
+if (hit) return hit;
+let num = "";
+let m = upper.match(/第\s*(\d{1,2})\s*(?:段|个|项|空)?/);
+if (!m) m = upper.match(/^\s*(\d{1,2})(?:\s*[.、．)）:：]|\s|$)/);
+if (!m) m = upper.match(/(?:para(?:graph)?|item|option|no\.?)\s*\.?\s*(\d{1,2})/i);
+if (m) num = m[1];
+if (num) {
+hit = options.find((o) => { const mm = String(o.label || "").match(/(\d{1,2})/); return !!mm && mm[1] === num; });
+if (hit) return hit;
+}
+m = upper.match(/^([A-Za-z])(?![A-Za-z])/);
+if (m) {
+hit = options.find((o) => String(o.value).toUpperCase() === m[1].toUpperCase());
+if (hit) return hit;
+}
+return null;
+};
+const opt = findOpt();
+if (!opt) return { ok: false, reason: "答案没匹配到下拉选项", unmatched: list };
+const props = uschoolPropsWithOptions(block.el, "onChange");
+if (props) {
+try { props.onChange(opt.value); } catch (_) {}
+}
+await sleep(0.35);
+const readOk = (state) => !!state && state.selected
+&& (loose(state.label) === loose(opt.label) || String(state.value).toUpperCase() === String(opt.value).toUpperCase());
+let st = uschoolSelectState(block);
+let ok = readOk(st);
+if (!ok) {
+await sleep(0.35);
+st = uschoolSelectState(block);
+ok = readOk(st);
+}
+if (!ok) {
+try {
+const fresh = uschoolPropsWithOptions(block.el, "onChange");
+ok = !!fresh && String(fresh.value) === String(opt.value) && readOk(uschoolSelectState(block));
+} catch (_) {}
+}
+// 组件回调没生效时，模拟真实点击：点开下拉触发器，再点菜单里的目标选项
+if (!ok) {
+try {
+const trigger = block.el.querySelector(".ant-dropdown-trigger, .user-answer");
+if (trigger) {
+trigger.click();
+await sleep(0.3);
+const visible = (el) => {
+try { const r = el.getBoundingClientRect(); return !!r && r.width > 0 && r.height > 0; } catch (_) { return false; }
+};
+const items = Array.from(document.querySelectorAll(".ant-dropdown-menu-item, .ant-dropdown-menu-title-content, .ant-select-item-option")).filter(visible);
+const target = items.find((el) => {
+const txt = String((el.innerText || el.textContent) || "").replace(/\s+/g, " ").trim();
+return loose(txt) === loose(opt.label) || txt === opt.label;
+});
+if (target) {
+target.click();
+await sleep(0.35);
+}
+}
+} catch (_) {}
+st = uschoolSelectState(block);
+ok = readOk(st);
+}
+return {
+ok,
+filled: ok ? 1 : 0,
+letters: [opt.value],
+reason: ok ? "" : "下拉选项没有选中"
+};
+}
 // 排序匹配题：组件按 state.options 的排列生成答题顺序，改顺序后调 updateAnswer 保存
 if (meta.kind === "sequence") {
 const allowed = (block.options || []).map((o) => String(o.letter || "").toUpperCase()).filter(Boolean);
 const allowedSet = {};
 allowed.forEach((letter) => { allowedSet[letter] = true; });
+// 模型/题库常直接返回右侧选项原文（按左侧顺序，如 ["relation","affect","clever","wealth"]），
+// 旧解析只认字母，会从英文单词里误捡 A/B/C/D 字母（如 relation 捡出 A），导致只识别到 2 个字母。
+// 先把答案里的选项原文精确映射回对应的右侧选项字母，再走字母解析。
+const normOptText = (s) => String(s == null ? "" : s).toLowerCase()
+.replace(/[“”"'‘’]/g, "").replace(/\u00a0/g, " ")
+.replace(/\s+/g, " ").trim().replace(/[.。!！]+$/, "");
+const textToLetter = {};
+(block.options || []).forEach((o) => {
+const letter = String((o && o.letter) || "").toUpperCase();
+const text = normOptText(o && o.text);
+if (letter && allowedSet[letter] && text && !textToLetter[text]) textToLetter[text] = letter;
+});
+const mapOptionWord = (raw) => {
+let t = normOptText(raw);
+if (!t) return "";
+if (textToLetter[t]) return textToLetter[t];
+t = t.replace(/^(?:第?\s*)?\d{1,2}\s*(?:项|题|空)?\s*[.、．)）:：\-]\s*/, "").trim();
+if (textToLetter[t]) return textToLetter[t];
+const parts = t.split(/\s*(?:->|=>|→|—|–|-|:|：)\s*/).map((x) => x.trim()).filter(Boolean);
+for (let i = parts.length - 1; i >= 0; i -= 1) {
+if (textToLetter[parts[i]]) return textToLetter[parts[i]];
+}
+return "";
+};
 const parseLetters = (rawAnswer) => {
-const raws = (Array.isArray(rawAnswer) ? rawAnswer : [rawAnswer])
-.map((item) => uschoolExtractFinalAnswer(String(item == null ? "" : item)).replace(/```[a-z]*|```|\*\*/gi, "").trim())
-.filter(Boolean);
+const raws = [];
+(Array.isArray(rawAnswer) ? rawAnswer : [rawAnswer]).forEach((item) => {
+let text = uschoolExtractFinalAnswer(String(item == null ? "" : item)).replace(/```[a-z]*|```|\*\*/gi, "").trim();
+if (!text) return;
+// 答案可能是 JSON 数组字符串，如 ["relation", "affect", "clever", "wealth"]
+if (/^\[[\s\S]*\]$/.test(text)) {
+try {
+const arr = JSON.parse(text);
+if (Array.isArray(arr)) {
+arr.forEach((v) => { const t = String(v == null ? "" : v).trim(); if (t) raws.push(t); });
+return;
+}
+} catch (_) {}
+}
+raws.push(text);
+});
 if (!raws.length) return [];
 const extractTokens = (text) => {
 const tokens = [];
+// 0) 答案本来就是右侧选项原文（可能换行/逗号分隔，或带题号、左右项配对格式）
+const mapAllWords = (arr) => {
+if (!arr.length) return null;
+const mapped = arr.map(mapOptionWord);
+return mapped.every(Boolean) ? mapped : null;
+};
+const rawText = String(text);
+const segs = rawText.split(/\r?\n|[,，;；、]+/).map((s) => s.trim()).filter(Boolean);
+const mappedSegs = mapAllWords(segs);
+if (mappedSegs) return mappedSegs;
+// 拼在一行的编号文字答案：1. relation 2. affect 3. clever 4. wealth
+const numberedSegs = rawText.split(/(?:^|\s+)(?:第?\s*)?\d{1,2}\s*(?:项|题|空)?\s*[.、．)）:：\-]\s*/).map((s) => s.trim()).filter(Boolean);
+const mappedNumbered = numberedSegs.length > 1 ? mapAllWords(numberedSegs) : null;
+if (mappedNumbered) return mappedNumbered;
+// 空格分隔的原文答案：relation affect clever wealth
+const spaceSegs = rawText.trim().split(/\s+/).filter(Boolean);
+const mappedSpace = spaceSegs.length > 1 ? mapAllWords(spaceSegs) : null;
+if (mappedSpace) return mappedSpace;
 // 1) 编号答案：「1. B 2. C 3. A」或无空格「1.B2.C3.A」
 const pairs = [];
 const reNum = /(\d{1,2})\s*(?:项|题|空)?\s*[.、．)）:：\-]?\s*([A-Za-z])(?![A-Za-z])/g;
@@ -42923,6 +48908,23 @@ return location.href + "::" + body;
 const uschoolFootText = () => {
 try { return String((document.querySelector("#pc-foot") || {}).innerText || "").replace(/\s+/g, " ").trim(); } catch (_) { return ""; }
 };
+// U 校园提交结果页底部的判定信息：出现提交时间/平均分/「继续学习」说明平台已记录本次提交。
+// 注意：页面底部正常编辑态只有「提交」按钮，不能用「有提交按钮」当作未提交的依据。
+const uschoolSubmitResultInfo = () => {
+const foot = uschoolFootText();
+const scoreMatch = foot.match(/(?:提交平均分|最高平均分|首次平均分|平均分)\s*[:：]?\s*([\d.]+)/);
+const hasTime = /(?:提交时间|首次提交时间|最高成绩提交时间|完成时间)/.test(foot);
+const hasContinue = !!uschoolFootButton(["继续学习"]);
+return {
+foot,
+hasTime,
+hasScore: !!scoreMatch,
+score: scoreMatch ? Number(scoreMatch[1]) : null,
+hasContinue,
+hasReturn: !!uschoolFootButton(["返回修改", "重新作答"]),
+submitted: hasTime || !!scoreMatch || hasContinue
+};
+};
 const uschoolVisibleConfirm = () => {
 try {
 const modals = Array.from(document.querySelectorAll(".system-info-cloud-modal, .ant-modal-confirm"));
@@ -42953,13 +48955,56 @@ return { modal, text, okBtn, cancelBtn };
 } catch (_) {}
 return null;
 };
+const uschoolModalActive = (modal) => {
+try {
+if (!modal) return false;
+for (let p = modal, depth = 0; p && depth < 4; p = p.parentElement, depth += 1) {
+const cls = String(p.className || "");
+if (/ant-(?:zoom|fade)-leave/.test(cls)) return false;
+if (p.getAttribute && (p.getAttribute("aria-hidden") === "true" || p.style && (p.style.display === "none" || p.style.visibility === "hidden"))) return false;
+}
+const rect = modal.getBoundingClientRect();
+if (!rect || !rect.width || !rect.height) return false;
+const cs = getComputedStyle(modal);
+return cs.display !== "none" && cs.visibility !== "hidden";
+} catch (_) { return false; }
+};
+// 进入 U 校园单元时平台会弹「本单元学习时间/是否必修/我知道了」告知框，挡住整页点击；
+// 只关这种告知框，提交确认框等其它弹窗不动（用户反馈每个单元都要手动点一下）
+const uschoolDismissInfoModal = () => {
+try {
+const modals = Array.from(document.querySelectorAll(".system-info-cloud-modal, .ant-modal-confirm"));
+for (let i = modals.length - 1; i >= 0; i -= 1) {
+const modal = modals[i];
+if (!uschoolModalActive(modal)) continue;
+const text = String(modal.innerText || modal.textContent || "").replace(/\s+/g, " ").trim();
+if (!/(本单元学习时间|是否必修)/.test(text)) continue;
+if (/还有.*(?:没有|未).*作答|确认.*(?:提交|交卷)|是否.*(?:提交|交卷)/.test(text)) continue;
+const btns = Array.from(modal.querySelectorAll("button, a.btn, .btn"));
+const btn = btns.find((b) => {
+try {
+const r = b.getBoundingClientRect();
+if (!r || !r.width || !r.height) return false;
+return /^(我知道了|知道了)$/.test(String((b.innerText || b.textContent) || "").replace(/\s+/g, ""));
+} catch (_) { return false; }
+});
+if (btn) {
+try { btn.click(); return true; } catch (_) {}
+}
+}
+} catch (_) {}
+return false;
+};
+// 已填好的口径：AI 作答会标成 warn + msg「建议核对」，但 issue=false 表示确实已经填上；
+// 只有 issue=true 才是真的漏填/没点上，不能被误判成「没答出来」
+const uschoolEntryFilled = (it) => !!it && (it.status === "done" || (it.status === "warn" && !it.issue));
 const uschoolAutoSubmitNow = async () => {
 try {
 const basic = useSettingStore().config.basicConfig;
 if (basic.autoAnswer && !basic.autoAnswer.value) return false;
 const items = (state.items || []).slice();
 if (!items.length) return false;
-const bad = items.filter((it) => it.status !== "done");
+const bad = items.filter((it) => !uschoolEntryFilled(it));
 if (bad.length) {
 log(`U 校园：还有 ${bad.length} 题没答出来，先停在本题，请手动处理后继续`, "warning");
 return false;
@@ -42986,17 +49031,59 @@ const canConfirm = () => current() && basic.uschoolAutoSubmit.value;
 if (!canConfirm()) return false;
 const footBefore = uschoolFootText();
 const hrefBefore = location.href;
+try {
+if (typeof xsWatch !== "undefined" && xsWatch && typeof xsWatch.uschoolSubmitMark === "function") xsWatch.uschoolSubmitMark();
+} catch (_) {}
 try { btn.click(); } catch (_) { return false; }
+// 确认框里提示还有未作答题目才停手；「还有 0 题未作答」这种是正常的确认框，不能误拦截
+const uschoolConfirmHasUnanswered = (text) => {
+const t = String(text || "").replace(/\s+/g, " ");
+if (/(?:还有|剩余|尚有)\s*[0０]\s*(?:道|题|个)?\s*(?:没|未)/.test(t)) return false;
+if (/没有作答|未作答|未完成/.test(t)) return true;
+const m = t.match(/(?:还有|剩余|尚有)\s*(\d+)\s*(?:道|题|个)?\s*(?:没|未)/);
+return !!m && Number(m[1]) > 0;
+};
+// 提交被平台拦下时弹的是「还有 N 道题没有作答，请完成后提交」+「我知道了」。
+// 以前只认带「确定」的确认框，这种提示框被忽略，页面没变还会误报已提交，
+// 脚本紧接着切走任务，平台实际没记上成绩（U 校园 Step 5 提交后仍显示未完成）。
+const uschoolUnansweredHint = () => {
+try {
+const modals = Array.from(document.querySelectorAll(".system-info-cloud-modal, .ant-modal-confirm"));
+for (let i = modals.length - 1; i >= 0; i -= 1) {
+const modal = modals[i];
+if (!uschoolModalActive(modal)) continue;
+const text = String(modal.innerText || modal.textContent || "").replace(/\s+/g, " ").trim();
+if (!uschoolConfirmHasUnanswered(text)) continue;
+const btn = Array.from(modal.querySelectorAll("button, a.btn, .btn")).find((b) => {
+try {
+const r = b.getBoundingClientRect();
+if (!r || !r.width || !r.height) return false;
+return /^(我知道了|知道了|确定|确认)$/.test(String((b.innerText || b.textContent) || "").replace(/\s+/g, ""));
+} catch (_) { return false; }
+});
+return { modal, text, btn };
+}
+} catch (_) {}
+return null;
+};
 // 新版课件提交弹窗用系统的 .system-info-cloud-modal，等它出现再点确定
 let confirmInfo = null;
+let unansweredHint = null;
 for (let i = 0; i < 12; i += 1) {
 await sleep(0.25);
 if (!canConfirm()) return false;
 confirmInfo = uschoolVisibleConfirm();
 if (confirmInfo) break;
+unansweredHint = uschoolUnansweredHint();
+if (unansweredHint) break;
+}
+if (unansweredHint && !confirmInfo) {
+log("U 校园：页面提示还有题没有作答，已停止自动提交，请检查页面后再试", "warning");
+try { if (unansweredHint.btn) unansweredHint.btn.click(); } catch (_) {}
+return false;
 }
 if (confirmInfo) {
-if (/(还有|没有作答|未作答|未完成)/.test(confirmInfo.text) && /确认|提交|吗/.test(confirmInfo.text)) {
+if (uschoolConfirmHasUnanswered(confirmInfo.text) && /确认|提交|吗/.test(confirmInfo.text)) {
 log("U 校园：页面提示还有题没有作答，已停止自动提交，请检查页面后再试", "warning");
 try { if (confirmInfo.cancelBtn) confirmInfo.cancelBtn.click(); } catch (_) {}
 return false;
@@ -43006,7 +49093,7 @@ await sleep(0.6);
 if (!canConfirm()) return false;
 const second = uschoolVisibleConfirm();
 if (second && second.okBtn && second.text && second.text !== confirmInfo.text) {
-if (/(还有|没有作答|未作答|未完成)/.test(second.text) && /确认|提交|吗/.test(second.text)) {
+if (uschoolConfirmHasUnanswered(second.text) && /确认|提交|吗/.test(second.text)) {
 try { if (second.cancelBtn) second.cancelBtn.click(); } catch (_) {}
 log("U 校园：页面提示还有题没有作答，已停止自动提交", "warning");
 return false;
@@ -43014,16 +49101,43 @@ return false;
 try { second.okBtn.click(); } catch (_) {}
 }
 }
+// 提交后平台还要判分/保存，Step 5 这类修改邮件可能要十几秒才有结果；
+// 等满 30 秒，确认页面底部出现提交结果或地址变化才算真的提交成功。
 let changed = false;
-for (let i = 0; i < 18; i += 1) {
+let weakChangedAt = 0;
+let resultInfo = null;
+for (let i = 0; i < 75; i += 1) {
 await sleep(0.4);
-if (uschoolFootText() !== footBefore || location.href !== hrefBefore) { changed = true; break; }
+if (i % 5 === 0) {
+try { if (typeof xsWatch !== "undefined" && xsWatch && typeof xsWatch.uschoolSubmitMark === "function") xsWatch.uschoolSubmitMark(); } catch (_) {}
 }
-if (!changed && !confirmInfo) {
-log("U 校园：点了提交但页面没有变化，请手动确认是否提交成功", "warning");
+if (location.href !== hrefBefore) { changed = true; break; }
+const laterHint = uschoolUnansweredHint();
+if (laterHint) {
+log("U 校园：页面提示还有题没有作答，已停止自动提交，请检查页面后再试", "warning");
+try { if (laterHint.btn) laterHint.btn.click(); } catch (_) {}
 return false;
 }
-log("U 校园：已自动点提交，请以页面显示的结果为准");
+const info = uschoolSubmitResultInfo();
+const footNow = uschoolFootText();
+// 只有提交后底部真的变了、且变成提交结果才算成功；
+// 有些页面提交前底部本来就带上次的提交时间/平均分，不能直接当成这次已经提交。
+if (info.submitted && footNow !== footBefore) { changed = true; resultInfo = info; break; }
+if (footNow !== footBefore) {
+if (!weakChangedAt) weakChangedAt = Date.now();
+// 底部有变化但一直没读到提交时间/平均分，可能结果页结构不同；持续 8 秒仍算已提交，避免误判卡住
+if (Date.now() - weakChangedAt >= 8000) { changed = true; break; }
+} else {
+weakChangedAt = 0;
+}
+}
+if (!changed) {
+log("U 校园：点了提交但页面没有变化，可能还没提交成功，请检查页面后手动确认", "warning");
+return false;
+}
+log(resultInfo && resultInfo.score != null
+? `U 校园：已自动点提交（提交平均分 ${resultInfo.score}），请以页面显示的结果为准`
+: "U 校园：已自动点提交，请以页面显示的结果为准");
 return true;
 } catch (e) {
 log("U 校园：自动提交出错 " + String((e && e.message) || e).slice(0, 60), "warning");
@@ -43049,6 +49163,44 @@ return false;
 // 同一份作业只自动跑一轮，避免定时器反复重填
 let uschoolAutoKey = "";
 let uschoolAutoBusy = false;
+let uschoolEmptyKey = "";
+let uschoolEmptyAt = 0;
+let uschoolContinueAt = 0;
+let uschoolContinueBusy = false;
+// 提交后的结果页右下角会出现「继续学习」：用户手动提交后也要自动点进下一个任务
+const uschoolAutoContinue = async () => {
+if (uschoolContinueBusy) return false;
+if (!isUschoolHost()) return false;
+if (!/\/courseware\//.test(String(location.hash || ""))) return false;
+const btn = uschoolFootButton(["继续学习"]);
+if (!btn) return false;
+const now = Date.now();
+if (now - uschoolContinueAt < 6000) return false;
+uschoolContinueAt = now;
+uschoolContinueBusy = true;
+const hrefBefore = location.href;
+const sigBefore = uschoolPageSig();
+const prevAutoKey = uschoolAutoKey;
+try {
+try { btn.click(); } catch (_) { return false; }
+log("U 校园：已自动点击「继续学习」");
+for (let i = 0; i < 20; i += 1) {
+await sleep(0.4);
+if (location.href !== hrefBefore || uschoolPageSig() !== sigBefore) {
+// 换到下一个任务后清掉上一页的去重标记，新页面才能重新自动答题
+uschoolAutoKey = "";
+state.uschoolSubmitHinted = false;
+return true;
+}
+}
+// 没点动就把刚才的去重标记还原，避免同页又当成新作业重答一遍、还提示找不到提交按钮
+uschoolAutoKey = prevAutoKey;
+log("U 校园：点了「继续学习」但页面没有变化，请手动进入下一节", "warning");
+return false;
+} finally {
+uschoolContinueBusy = false;
+}
+};
 // 中国大学 MOOC 测验页同样只自动跑一轮（用户反馈进测验页不知道要点「开始答题」，2026-12-05）
 let moocAutoKey = "";
 let moocAutoBusy = false;
@@ -43934,6 +50086,19 @@ return () => generation === quizGeneration && page === location.href && stoppedP
 useSettingStore().config.basicConfig.autoAnswer.value && !state.pick && !hasPendingManualPick();
 };
 const start = async (opts) => {
+if (isUschool5ShellHost()) {
+u5PostShellCmd("start");
+return;
+}
+if (USCHOOL5.isReaderPage()) {
+if (opts && opts.auto && u5Canceled(USCHOOL5.getChapterId() || "")) return;
+if (!(opts && opts.auto)) {
+u5StartFromPanel();
+return;
+}
+void uschool5QuizTick();
+return;
+}
 if (opts?.auto && stoppedPage === location.href) return;
 if (!opts?.auto) stoppedPage = "";
 // 弘成学起Plus 作业/考试页：整卷同时渲染，逐题搜索并填入，默认只填不交卷
@@ -43958,6 +50123,31 @@ log("弘成学起Plus：开始自动作答");
 void otsStep();
 return;
 }
+// 智慧航安（smartirsecurity.com）练习/考试：一屏一题，走专用逐题流程
+if (isSmartirHost() && isSmartirQuizDom()) {
+if (state.running || smartirQuiz.manual) return;
+smartirQuiz.manual = true;
+smartirQuiz.manualSubmitHinted = false;
+smartirQuiz.submitTimeoutNoted = false;
+smartirQuiz.modalWarnedAt = 0;
+smartirQuiz.finishedKey = "";
+smartirQuiz.submitting = false;
+smartirQuiz.submitClickedAt = 0;
+smartirQuiz.confirmClickedAt = 0;
+smartirQuiz.submitted = false;
+smartirQuiz.unsupportedNoted = "";
+for (const rec of Object.values(smartirQuiz.records || {})) {
+if (rec && rec.code === -1 && rec.asked) {
+rec.asked = false;
+rec.msg = "";
+rec.storeAnswer = { code: -1, answer: [], msg: "" };
+}
+}
+state.running = true;
+log("智慧航安：开始自动作答");
+void smartirExamTick();
+return;
+}
 // 湖北省专业技术人员继续教育平台：考试页一屏一题，走专用逐题流程
 if (isHubeiExamPage()) {
 if (state.running) return;
@@ -43965,6 +50155,45 @@ hubeiExam.manual = true;
 state.running = true;
 log("湖北继续教育：开始自动作答");
 void hubeiXStep();
+return;
+}
+// 小象学习平台课后练习：整卷渲染，走专用整卷填写流程
+if (isXiaoxiangExamPage()) {
+if (state.running || xxExam.manual) return;
+xxExam.manual = true;
+xxExam.manualSubmitHinted = false;
+xxExam.submitTimeoutNoted = false;
+for (const rec of Object.values(xxExam.records || {})) {
+if (rec && rec.code === -1 && rec.asked) {
+rec.asked = false;
+rec.msg = "";
+rec.storeAnswer = { code: -1, answer: [], msg: "" };
+}
+}
+state.running = true;
+log("小象学习平台：开始自动作答");
+void xxExamStep();
+return;
+}
+// 上海大学继续教育学院作业/考试页：整卷渲染，走专用整卷填写流程
+if (isLearninExamPage()) {
+if (state.running || lnqExam.manual) return;
+lnqExam.manual = true;
+lnqExam.manualSubmitHinted = false;
+lnqExam.submitTimeoutNoted = false;
+lnqExam.submitBlocked = false;
+lnqExam.submitBlockedNoted = false;
+lnqExam.readOnlyNoted = false;
+for (const rec of Object.values(lnqExam.records || {})) {
+if (rec && rec.code === -1 && rec.asked) {
+rec.asked = false;
+rec.msg = "";
+rec.storeAnswer = { code: -1, answer: [], msg: "" };
+}
+}
+state.running = true;
+log("上海大学继续教育：开始自动作答");
+void lnqExamStep();
 return;
 }
 // 成都职业培训：考试整卷在 Vue 组件里，按组件数据逐题填写
@@ -44205,6 +50434,7 @@ setItem(item.index, { status: "fail", msg });
 syncStoreItem(item.index, { answer: { code: 0, answer: [], msg } });
 log(`第 ${item.index + 1} 题出错`, "warning");
 }
+USCHOOL5.state.holdScroll = false;
 // sleep 的单位是秒，这里每题之间停 1 秒，给页面留出更新时间
 await sleep(1);
 }
@@ -44271,10 +50501,36 @@ return true;
 };
 
 const stop = () => {
+if (isUschool5ShellHost()) {
+u5PostShellCmd("stop");
+return;
+}
 quizGeneration++;
 stoppedPage = location.href;
 examSubmitRetryAt = 0;
+if (USCHOOL5.isReaderPage()) {
+u5Quiz.manual = false;
+u5Quiz.stoppedChapter = USCHOOL5.getChapterId() || "";
+state.running = false;
+u5PostSnapshot(true);
+}
 if (isHubeiExamPage()) hubeiExam.manual = false;
+if (isSmartirHost()) {
+smartirQuiz.manual = false;
+smartirQuiz.submitting = false;
+smartirQuiz.confirmClickedAt = 0;
+smartirQuiz.submitClickedAt = 0;
+smartirQuiz.finishedKey = "";
+smartirQuiz.unsupportedNoted = "";
+}
+if (isXiaoxiangExamPage()) {
+xxExam.manual = false;
+xxExam.submitPending = null;
+}
+if (isLearninExamPage()) {
+lnqExam.manual = false;
+lnqExam.submitPending = null;
+}
 if (isOtsExamPage()) {
 otsExam.manual = false;
 otsExam.pendingSubmit = null;
@@ -45125,6 +51381,29 @@ if (!loadedNames.some((k) => k.indexOf(base) >= 0)) hit = 1;
 } catch (_) {}
 return hit;
 };
+// 字体下载失败时换页面 fetch 再试一次（雨课堂字体 CDN 带 CORS 头），
+// 不能因为 GM 请求偶发超时就丢掉整份字体。
+const yktDownloadFontBytes = async (url) => {
+let lastErr = null;
+try {
+return await yktRequest(url, "arraybuffer");
+} catch (e) { lastErr = e; }
+if (typeof GM_xmlhttpRequest === "function" && typeof fetch === "function") {
+try {
+await sleep(0.5);
+const controller = typeof AbortController === "function" ? new AbortController() : null;
+const timer = controller ? setTimeout(() => { try { controller.abort(); } catch (_) {} }, 15000) : 0;
+try {
+const res = await fetch(url, { credentials: "omit", signal: controller ? controller.signal : undefined });
+if (res && res.ok) return new Uint8Array(await res.arrayBuffer());
+if (res) lastErr = new Error("HTTP " + res.status);
+} finally {
+if (timer) clearTimeout(timer);
+}
+} catch (e) { lastErr = e; }
+}
+throw lastErr || new Error("字体下载失败");
+};
 const yktEnsureFonts = async () => {
 const lookup = await yktLoadLookup();
 if (!lookup) return false;
@@ -45133,7 +51412,14 @@ const urls = [];
 yktDocList().forEach((doc) => {
 yktCollectFontUrls(doc).forEach((url) => {
 if (urls.indexOf(url) >= 0) return;
-if (yktFontState.fonts[url] || yktFontState.failed[url]) return;
+if (yktFontState.fonts[url]) return;
+const failed = yktFontState.failed[url];
+if (failed) {
+const tried = typeof failed === "number" ? failed : Number(failed.count || 0);
+const at = typeof failed === "object" && failed ? Number(failed.at || 0) : 0;
+// 偶发网络失败不再永久跳过：同一轮先跳过，过 8 秒可重试，最多 3 次
+if (tried >= 3 || !at || Date.now() - at < 8000) return;
+}
 urls.push(url);
 });
 });
@@ -45144,12 +51430,15 @@ if (urls.length > 8) urls.length = 8;
 yktFontState.loadingFonts = (async () => {
 for (const url of urls) {
 try {
-const font = new Font_1(await yktRequest(url, "arraybuffer"));
+const font = new Font_1(await yktDownloadFontBytes(url));
 yktFontState.fonts[url] = font;
 yktFontState.tables[url] = yktFontState.tables[url] || {};
 yktFontState.built[url] = yktFontState.built[url] || {};
+delete yktFontState.failed[url];
 } catch (_) {
-yktFontState.failed[url] = 1;
+const prev = yktFontState.failed[url];
+const tried = typeof prev === "number" ? prev : Number(prev && prev.count) || 0;
+yktFontState.failed[url] = { count: tried + 1, at: Date.now() };
 }
 }
 return Object.keys(yktFontState.fonts).length > 0;
@@ -45591,7 +51880,7 @@ if (typeof origFetch === "function") {
 pageWin.fetch = function (...args) {
 const first = args[0];
 const reqUrl = typeof first === "string" ? first : (first && first.url) || "";
-const p = origFetch.apply(this, args);
+const p = origFetch.apply(pageWin, args);
 if (isPaperUrl(reqUrl)) {
 try {
 p.then((res) => {
@@ -49428,9 +55717,4195 @@ scgbExam.busy = false;
 }
 };
 
+// ===== 小象学习平台课后练习（/exam/answer）整卷答题 =====
+// 课程页点「开始答题」时先 GET /api/coursePaper/<id>，由 xxHookNet 捕获 paper.questions
+// （含平台 rightAnswer / analysis）；答题页整卷渲染在 #answerPage，全部题目都是 Vue 组件，
+// 这里只通过 DOM 读题、点选项/输入/点按钮，答案优先用平台参考答案，缺的再走 askAnswer。
+// 小象学习平台课后练习作答：共用视频助手模块里的接口捕获和工具函数
+const isXiaoxiangExamPage = (host, path) => {
+try { return !!(XX_SHARED.isExam && XX_SHARED.isExam()); } catch (_) { return false; }
+};
+const xxNet = XX_SHARED.net || {};
+const xxHookNet = () => { try { if (XX_SHARED.hook) XX_SHARED.hook(); } catch (_) {} };
+const xxText = (el) => (XX_SHARED.text ? XX_SHARED.text(el) : "");
+const xxShown = (el) => (XX_SHARED.shown ? XX_SHARED.shown(el) : false);
+const xxWarn = (bucket, key, text, gap) => { try { if (XX_SHARED.warn) XX_SHARED.warn(bucket, key, text, gap); } catch (_) {} };
+const xxNormTitle = (value) => (XX_SHARED.normTitle ? XX_SHARED.normTitle(value) : "");
+const xxExam = {
+domSig: "",
+records: {},
+listBlocks: [],
+questions: [],
+total: 0,
+panelSig: "",
+manual: false,
+busy: false,
+submitted: false,
+submittedAt: 0,
+submitPending: null,
+submitStartedAt: 0,
+submitConfirmClickedAt: 0,
+submitFailNoted: 0,
+submitTimeoutNoted: false,
+lastEndClickAt: 0,
+manualSubmitHinted: false,
+currentIndex: 0,
+warnAt: {}
+};
+const xxCleanVal = (value) => {
+const t = String(value == null ? "" : value).trim();
+if (!t || /^(none|null|undefined|\[object object\])$/i.test(t)) return "";
+return t;
+};
+const xxJudgeNorm = (value) => {
+const t = String(value == null ? "" : value).trim();
+if (/^(正确|对|對|是|√|t|true|a)$/i.test(t)) return "正确";
+if (/^(错误|错|錯|否|×|x|f|false|b|不正确|不对)$/i.test(t)) return "错误";
+return "";
+};
+const xxHtmlText = (value) => {
+const raw = String(value == null ? "" : value);
+if (!raw) return "";
+try {
+const d = document.createElement("div");
+d.innerHTML = raw;
+return String(d.textContent || "").replace(/\s+/g, " ").trim();
+} catch (_) {
+return raw.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+}
+};
+const xxReadExamDom = () => {
+let headers = [];
+try { headers = Array.from(document.querySelectorAll("#answerPage .warp-config")); } catch (_) { headers = []; }
+if (!headers.length) {
+try { headers = Array.from(document.querySelectorAll(".warp-config")); } catch (_) { headers = []; }
+}
+const blocks = [];
+headers.forEach((header, order) => {
+if (!header || !header.isConnected) return;
+const titleEl = header.querySelector(".ql-editor") || header.querySelector(".font-bold:not(.text-orange-500)");
+const titleHtml = titleEl ? String(titleEl.innerHTML || "") : "";
+const title = xxText(titleEl || header).replace(/\s*\(\d+(?:\.\d+)?\s*分\)\s*$/, "").trim();
+const typeEl = header.querySelector("span.bg-primary") || header.querySelector("span.rounded-full");
+const typeLabel = xxText(typeEl);
+const inner = header.parentElement || header;
+const rawId = String(inner.id || "");
+const qid = rawId.indexOf("question-") === 0 ? rawId.slice(9) : rawId;
+let root = inner;
+for (let i = 0; i < 4 && root && root.parentElement && rawId && root.parentElement.id === rawId; i += 1) root = root.parentElement;
+if (!rawId) {
+let up = inner;
+for (let i = 0; i < 3 && up && up.parentElement; i += 1) {
+const par = up.parentElement;
+if (par.id || par.querySelectorAll(".warp-config").length !== 1) break;
+up = par;
+}
+root = up || inner;
+}
+let nested = [];
+try { nested = Array.from(root.querySelectorAll(".warp-config")).filter((h) => h !== header); } catch (_) { nested = []; }
+if (nested.length > 0) {
+blocks.push({ order, header, root, qid, title, titleHtml, typeLabel, compositeParent: true, options: [], inputs: [], textarea: null, editable: null, buttons: [], entry: null });
+return;
+}
+let optionEls = [];
+try { optionEls = Array.from(root.querySelectorAll(".option-item")); } catch (_) { optionEls = []; }
+const options = [];
+optionEls.forEach((el, idx) => {
+const letterEl = el.querySelector("span.font-bold");
+const textEl = el.querySelector("span.ql-editor") || el.querySelector("span.flex-1");
+const raw = xxText(el);
+let letter = xxText(letterEl).toUpperCase();
+if (!/^[A-Z]$/.test(letter)) {
+const m = raw.match(/^([A-Za-z])\s*(?:[.、．)）:：]|\s)/);
+letter = m ? m[1].toUpperCase() : "";
+}
+let text = textEl ? xxText(textEl) : "";
+if (!text) text = raw.replace(/^[A-Za-z]\s*[.、．)）:：]?\s*/, "");
+const cls = String(el.className || "");
+options.push({
+el, idx, letter, text, raw,
+selected: /(^|\s)option-item-answered(\s|$)/.test(cls)
+});
+});
+const bodyOptions = options.filter((o) => o.raw || o.text);
+if (bodyOptions.length && bodyOptions.every((o) => !o.letter) && !/判断|是非/.test(typeLabel) && !/判断|是非/.test(title)) {
+bodyOptions.forEach((o, i) => { o.letter = String.fromCharCode(65 + i); });
+}
+let inputs = [];
+try {
+const naiveInputs = Array.from(root.querySelectorAll("input.n-input__input-el"));
+const allInputs = Array.from(root.querySelectorAll("input")).filter((inp) => {
+const tp = String(inp.type || "text").toLowerCase();
+return ["text", "number", "search", "email", "tel", "url"].includes(tp);
+});
+inputs = naiveInputs.length ? naiveInputs : allInputs;
+} catch (_) { inputs = []; }
+inputs = inputs.filter((el, i, arr) => arr.indexOf(el) === i);
+let textarea = null;
+try { textarea = root.querySelector("textarea"); } catch (_) { textarea = null; }
+let editable = null;
+try { editable = root.querySelector('[contenteditable="true"]'); } catch (_) { editable = null; }
+const buttons = [];
+try {
+Array.from(root.querySelectorAll("button, .n-button")).forEach((b) => {
+if (buttons.some((x) => x.el === b)) return;
+const text = xxText(b);
+if (!text) return;
+const cls = String(b.className || "");
+buttons.push({ el: b, text, disabled: !!b.disabled || /n-button--disabled/.test(cls) });
+});
+} catch (_) {}
+blocks.push({ order, header, root, qid, title, titleHtml, typeLabel, compositeParent: false, options: bodyOptions, inputs, textarea, editable, buttons, entry: null });
+});
+return blocks;
+};
+const xxBlockType = (block, entry) => {
+let type = Number((entry && entry.type) || 0);
+if (!type || type < 1 || type > 5) type = 0;
+const label = String((entry && entry.typeName === 12 ? "名词解释题" : "") || block.typeLabel || "");
+if (!type) {
+if (/多选|多项/.test(label)) type = 2;
+else if (/判断|是非/.test(label)) type = 3;
+else if (/填空/.test(label)) type = 4;
+else if (/单选|单项/.test(label)) type = 1;
+else if (/简答|名词|论述|问答/.test(label)) type = 5;
+}
+if (!type) {
+if (block.inputs && block.inputs.length) type = 4;
+else if (block.textarea || block.editable) type = 5;
+else if (block.options && block.options.length === 2 && /正确|错误|对|错/.test(block.options.map((o) => o.raw).join(""))) type = 3;
+else if (block.options && block.options.length) type = 1;
+}
+const kind = (type === 1 || type === 2 || type === 3) ? "choice" : type === 4 ? "fill" : "discuss";
+const typeLabel = block.typeLabel || (type === 1 ? "单选题" : type === 2 ? "多选题" : type === 3 ? "判断题" : type === 4 ? "填空题" : type === 5 && entry && Number(entry.typeName) === 12 ? "名词解释题" : type === 5 ? "简答题" : "综合题");
+return { type, kind, typeLabel };
+};
+const xxPaperEntries = () => {
+const paper = xxNet.paper;
+if (!paper || !Array.isArray(paper.questions)) return { byId: {}, list: [], paper: null };
+const list = [];
+const walk = (q, parent) => {
+if (!q) return;
+const subs = Array.isArray(q.questions) ? q.questions : [];
+const options = Array.isArray(q.options) ? q.options : [];
+const entry = {
+raw: q,
+id: String(q.id || ""),
+parentId: q.parentId || (parent && parent.id) || "",
+title: xxHtmlText(q.name || ""),
+type: Number(q.type || 0),
+typeName: Number(q.typeName || 0),
+rightAnswer: q.rightAnswer,
+analysis: q.analysis,
+options,
+subs
+};
+list.push(entry);
+subs.forEach((sub) => walk(Object.assign({}, sub, {
+type: sub.type || q.type,
+typeName: sub.typeName || q.typeName,
+options: (Array.isArray(sub.options) && sub.options.length) ? sub.options : options
+}), entry));
+};
+paper.questions.forEach((q) => walk(q, null));
+const byId = {};
+list.forEach((e) => { if (e.id && !byId[e.id]) byId[e.id] = e; });
+return { byId, list, paper };
+};
+const xxAttachEntries = (blocks) => {
+const idx = xxPaperEntries();
+const flat = idx.list.filter((e) => e.type >= 1 && e.type <= 5);
+const unused = flat.slice();
+blocks.forEach((block) => {
+if (block.compositeParent) {
+block.key = block.qid || ("p:" + xxNormTitle(block.title) || block.order);
+return;
+}
+let entry = block.qid && idx.byId[block.qid] ? idx.byId[block.qid] : null;
+if (entry) {
+const k = unused.indexOf(entry);
+if (k >= 0) unused.splice(k, 1);
+} else {
+const norm = xxNormTitle(block.title);
+if (norm && norm.length >= 4) {
+entry = unused.find((e) => {
+const et = xxNormTitle(e.title);
+if (!et) return false;
+return et === norm || (et.length >= 6 && norm.length >= 6 && (et.includes(norm) || norm.includes(et)));
+}) || null;
+if (entry) {
+const k = unused.indexOf(entry);
+if (k >= 0) unused.splice(k, 1);
+}
+}
+}
+block.entry = entry || null;
+const info = xxBlockType(block, entry);
+block.type = info.type;
+block.kind = info.kind;
+block.typeLabel = info.typeLabel;
+block.optionsText = (block.options || []).map((o) => o.text);
+block.key = block.qid || ("t:" + xxNormTitle(block.title)) || ("i:" + block.order);
+});
+return blocks;
+};
+const xxPlatformAnswer = (entry, block) => {
+if (!entry) return null;
+const raw = xxCleanVal(entry.rightAnswer);
+const info = xxBlockType(block, entry);
+if (raw) {
+if (info.type === 3) {
+const j = xxJudgeNorm(raw) || raw;
+if (block.options && block.options.length) {
+const hit = block.options.find((o) => (xxJudgeNorm(o.raw) && xxJudgeNorm(o.raw) === xxJudgeNorm(j)) || xxNormTitle(o.raw) === xxNormTitle(j));
+if (hit) return { answer: [hit.raw], src: "reference" };
+}
+return { answer: [j], src: "reference" };
+}
+if (info.type === 1 || info.type === 2) {
+const parts = raw.split(/[;；]/).map((x) => x.trim()).filter(Boolean);
+return { answer: parts.length ? parts : [raw], src: "reference" };
+}
+if (info.type === 4) {
+const parts = raw.split(/[;；]/).map((x) => x.trim()).filter(Boolean);
+return parts.length ? { answer: parts, src: "reference" } : null;
+}
+return { answer: [raw], src: "reference" };
+}
+if (entry.options && entry.options.length && info.kind === "choice") {
+const right = entry.options.filter((o) => o && o.isRight === true).map((o) => String(o.name || "").trim()).filter(Boolean);
+if (right.length) return { answer: right, src: "reference" };
+}
+if (info.kind === "discuss") {
+const analysis = xxCleanVal(xxHtmlText(entry.analysis));
+if (analysis) return { answer: [analysis], src: "reference" };
+}
+return null;
+};
+const xxBtnIn = (block, re) => {
+try {
+return (block.buttons || []).find((b) => re.test(String(b.text || "").trim())) || null;
+} catch (_) { return null; }
+};
+const xxFindFreshBlock = (orig) => {
+const blocks = xxAttachEntries(xxReadExamDom());
+if (!orig) return null;
+if (orig.qid) {
+const hit = blocks.find((b) => !b.compositeParent && b.qid === orig.qid);
+if (hit) return hit;
+}
+const norm = xxNormTitle(orig.title);
+if (norm) {
+const hit = blocks.find((b) => !b.compositeParent && xxNormTitle(b.title) === norm);
+if (hit) return hit;
+}
+return null;
+};
+const xxChoiceMatchBlock = (block, info) => ({
+kind: "choice",
+type: info.type === 2 ? "多选" : info.type === 3 ? "判断" : "单选",
+options: (block.options || []).map((o) => ({
+idx: o.idx,
+letter: o.letter,
+text: o.text || o.raw,
+el: o.el
+}))
+});
+const xxApplyChoice = async (block, matchBlock, answerList, info) => {
+if (!block.options || !block.options.length) return { ok: false, reason: "没找到选项" };
+const matched = pickOptions(matchBlock, answerList);
+if (matched.unmatched && matched.unmatched.length) {
+return { ok: false, reason: `有 ${matched.unmatched.length} 个答案没对上选项`, unmatched: matched.unmatched };
+}
+let picked = matched.picked.filter(Boolean);
+if (info.type === 1 || info.type === 3) picked = picked.slice(0, 1);
+if (!picked.length) return { ok: false, reason: "答案没匹配到任何选项" };
+const wantIdx = Array.from(new Set(picked.map((o) => o.idx))).sort((a, b) => a - b);
+const fresh = () => xxFindFreshBlock(block);
+if (info.type === 1 || info.type === 3) {
+for (let guard = 0; guard < 6; guard += 1) {
+const b = fresh();
+if (!b) return { ok: false, reason: "题目已刷新" };
+const want = (b.options || []).find((o) => o.idx === wantIdx[0]);
+if (!want) return { ok: false, reason: "答案选项不存在" };
+if (want.selected) return { ok: true, filled: 1 };
+try { want.el.click(); } catch (_) { return { ok: false, reason: "选项点击失败" }; }
+await sleep(0.2);
+}
+const b = fresh();
+const want = b && (b.options || []).find((o) => o.idx === wantIdx[0]);
+if (want && want.selected) return { ok: true, filled: 1 };
+return { ok: false, reason: "点了选项但页面没有选中" };
+}
+for (let guard = 0; guard < 16; guard += 1) {
+const b = fresh();
+if (!b) return { ok: false, reason: "题目已刷新" };
+const selNow = (b.options || []).filter((o) => o.selected).map((o) => o.idx).sort((a, c) => a - c);
+const same = selNow.length === wantIdx.length && selNow.every((v, i) => v === wantIdx[i]);
+const btnUpdate = xxBtnIn(b, /^更新$/);
+const btnConfirm = xxBtnIn(b, /^确认$/);
+if (btnUpdate) {
+if (same) return { ok: true, filled: wantIdx.length };
+if (btnUpdate.disabled) return { ok: false, reason: "「更新」按钮不可点" };
+try { btnUpdate.el.click(); } catch (_) {}
+await sleep(0.3);
+continue;
+}
+if (same) {
+if (!btnConfirm) return { ok: true, filled: wantIdx.length };
+if (btnConfirm.disabled) { await sleep(0.25); continue; }
+try { btnConfirm.el.click(); } catch (_) {}
+await sleep(0.3);
+continue;
+}
+let target = (b.options || []).find((o) => wantIdx.includes(o.idx) !== o.selected);
+if (!target) target = (b.options || []).find((o) => wantIdx.includes(o.idx) && !o.selected);
+if (!target) return { ok: false, reason: "多选项不一致" };
+try { target.el.click(); } catch (_) { return { ok: false, reason: "选项点击失败" }; }
+await sleep(0.2);
+}
+const b = fresh();
+const selNow = b ? (b.options || []).filter((o) => o.selected).map((o) => o.idx).sort((a, c) => a - c) : [];
+const same = selNow.length === wantIdx.length && selNow.every((v, i) => v === wantIdx[i]);
+if (same && b && xxBtnIn(b, /^更新$/)) return { ok: true, filled: wantIdx.length };
+return { ok: false, reason: "多选题没有确认上" };
+};
+const xxApplyFill = async (block, answerList) => {
+let parts = answerList.map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+if (!parts.length) return { ok: false, reason: "答案为空" };
+const fresh = () => xxFindFreshBlock(block);
+let b = fresh();
+if (!b) return { ok: false, reason: "题目已刷新" };
+const count = (b.inputs || []).length;
+if (!count) return { ok: false, reason: "没找到填空输入框" };
+if (parts.length === 1 && count > 1) {
+const sp = parts[0].split(/[;；\n]/).map((x) => x.trim()).filter(Boolean);
+if (sp.length > 1) parts = sp;
+}
+if (parts.length < count) return { ok: false, reason: `填空需要 ${count} 个答案，只拿到 ${parts.length} 个` };
+const sameValues = (bb) => {
+if (!bb || !bb.inputs || bb.inputs.length !== count) return false;
+return bb.inputs.every((inp, i) => String(inp.value || "").trim() === String(parts[i] || "").trim());
+};
+const savedNow = (bb) => {
+if (!bb) return false;
+const hasUndo = !!xxBtnIn(bb, /^撤销$/);
+const hasSave = !!xxBtnIn(bb, /^保存$/);
+const ro = !!(bb.inputs && bb.inputs.length) && bb.inputs.every((inp) => inp.readOnly || inp.disabled);
+return hasUndo || (!hasSave && ro);
+};
+const btnUndo0 = xxBtnIn(b, /^撤销$/);
+if (btnUndo0) {
+if (savedNow(b) && sameValues(b)) return { ok: true, filled: count };
+if (btnUndo0.disabled) return { ok: false, reason: "「撤销」按钮不可点" };
+try { btnUndo0.el.click(); } catch (_) {}
+await sleep(0.25);
+}
+b = fresh();
+if (!b) return { ok: false, reason: "题目已刷新" };
+if (!b.inputs || b.inputs.length < count) return { ok: false, reason: "填空输入框数量变化" };
+for (let i = 0; i < count; i += 1) {
+try {
+b.inputs[i].focus();
+setInputValueNative(b.inputs[i], parts[i]);
+} catch (_) { return { ok: false, reason: "填写第 " + (i + 1) + " 空失败" }; }
+await sleep(0.1);
+}
+await sleep(0.2);
+b = fresh();
+if (!b) return { ok: false, reason: "题目已刷新" };
+const clickSave = async () => {
+const cur = fresh();
+const btnSave = cur && xxBtnIn(cur, /^保存$/);
+if (!btnSave || btnSave.disabled) return false;
+try { btnSave.el.click(); } catch (_) { return false; }
+await sleep(0.35);
+return true;
+};
+await clickSave();
+let after = fresh();
+if (!savedNow(after)) await clickSave();
+after = fresh();
+if (sameValues(after) && savedNow(after)) return { ok: true, filled: count };
+if (sameValues(after) && !xxBtnIn(after, /^保存$/)) return { ok: true, filled: count };
+return { ok: false, reason: "填完后没有保存成功" };
+};
+const xxApplyDiscuss = async (block, answerList) => {
+const text = answerList.map((x) => String(x == null ? "" : x)).filter((x) => x.trim()).join("\n").trim();
+if (!text) return { ok: false, reason: "答案为空" };
+let b = xxFindFreshBlock(block);
+if (!b) return { ok: false, reason: "题目已刷新" };
+const field = b.textarea || b.editable;
+if (!field) return { ok: false, reason: "没找到作答输入框" };
+try {
+if (b.textarea) {
+b.textarea.focus();
+setInputValueNative(b.textarea, text);
+} else if (!richTextWrite(b.editable, text)) {
+return { ok: false, reason: "填写答案失败" };
+}
+} catch (_) { return { ok: false, reason: "填写答案失败" }; }
+await sleep(0.2);
+b = xxFindFreshBlock(block);
+if (!b) return { ok: false, reason: "题目已刷新" };
+const curVal = b.textarea ? String(b.textarea.value || "").trim() : (richTextRead(b.editable) || "");
+if (!curVal) return { ok: false, reason: "答案没有写入输入框" };
+let btn = xxBtnIn(b, /^完成$/) || xxBtnIn(b, /^(确定|保存)$/);
+if (!btn) return { ok: false, reason: "没找到「完成」按钮" };
+if (btn.disabled) {
+await sleep(0.3);
+const f2 = xxFindFreshBlock(block);
+const b2 = f2 && (xxBtnIn(f2, /^完成$/) || xxBtnIn(f2, /^(确定|保存)$/));
+if (!b2 || b2.disabled) return { ok: false, reason: "「完成」按钮不可点" };
+btn = b2;
+}
+try { btn.el.click(); } catch (_) { return { ok: false, reason: "提交答案失败" }; }
+await sleep(0.35);
+return { ok: true, filled: 1 };
+};
+const xxApplyBlockAnswer = async (block, answer) => {
+const list = (Array.isArray(answer) ? answer : [answer]).map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+if (!list.length) return { ok: false, reason: "答案为空" };
+const fresh = xxFindFreshBlock(block);
+if (!fresh) return { ok: false, reason: "题目已刷新" };
+if (fresh.kind === "choice") return await xxApplyChoice(fresh, xxChoiceMatchBlock(fresh, fresh), list, fresh);
+if (fresh.kind === "fill") return await xxApplyFill(fresh, list);
+return await xxApplyDiscuss(fresh, list);
+};
+const xxEnsureRec = (block, num) => {
+const key = block.key;
+let rec = xxExam.records[key];
+if (!rec) {
+rec = {
+key,
+num,
+qid: block.qid,
+title: block.title,
+type: block.type,
+typeLabel: block.typeLabel,
+optionsText: block.optionsText || [],
+answer: [],
+src: "",
+code: -1,
+msg: "",
+storeAnswer: { code: -1, answer: [], msg: "" },
+asked: false,
+askTries: 0,
+fromPage: false,
+updatedAt: Date.now()
+};
+if (block.kind === "choice") {
+const sel = (block.options || []).filter((o) => o.selected);
+if (block.type === 2) {
+const btnUpdate = xxBtnIn(block, /^更新$/);
+if (btnUpdate && sel.length) {
+const picked = sel.map((o) => o.letter || o.raw || o.text).filter(Boolean);
+rec.answer = picked.slice();
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.fromPage = true;
+rec.storeAnswer = { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" };
+}
+} else if (sel.length) {
+const o = sel[0];
+const picked = block.type === 3 ? (o.raw || o.text) : (o.letter || o.raw || o.text);
+rec.answer = [picked];
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.fromPage = true;
+rec.storeAnswer = { code: 1, answer: [picked], src: "page", msg: "页面已作答" };
+}
+} else if (block.kind === "fill") {
+const btnUndo = xxBtnIn(block, /^撤销$/);
+const btnSave = xxBtnIn(block, /^保存$/);
+const vals = (block.inputs || []).map((inp) => String(inp.value || "").trim());
+if (btnUndo && !btnSave && vals.length && vals.every(Boolean)) {
+rec.answer = vals.slice();
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.fromPage = true;
+rec.storeAnswer = { code: 1, answer: vals.slice(), src: "page", msg: "页面已作答" };
+}
+} else if (block.kind === "discuss") {
+const field = block.textarea || block.editable;
+let val = "";
+try {
+if (block.textarea) val = String(block.textarea.value || "").trim();
+else if (block.editable) val = String(richTextRead(block.editable) || "").trim();
+} catch (_) { val = ""; }
+if (val) {
+rec.answer = [val];
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.fromPage = true;
+rec.storeAnswer = { code: 1, answer: [val], src: "page", msg: "页面已作答" };
+}
+}
+xxExam.records[key] = rec;
+} else {
+rec.num = num;
+rec.qid = block.qid || rec.qid;
+rec.title = block.title || rec.title;
+rec.type = block.type;
+rec.typeLabel = block.typeLabel;
+rec.optionsText = block.optionsText || [];
+}
+return rec;
+};
+const xxExamEnsureBlocks = (blocks) => {
+const attached = xxAttachEntries(blocks || []);
+const sig = attached.map((b) => (b.compositeParent ? "P" : "Q") + ":" + (b.qid || xxNormTitle(b.title))).join("|")
++ "|" + (xxNet.paper ? (String(xxNet.paper.id || "") + ":" + xxNet.paper.questions.length) : "");
+if (sig !== xxExam.domSig) {
+xxExam.domSig = sig;
+xxExam.records = {};
+xxExam.panelSig = "";
+xxExam.total = 0;
+xxExam.questions = [];
+xxExam.submitted = false;
+xxExam.submittedAt = 0;
+xxExam.submitPending = null;
+xxExam.submitStartedAt = 0;
+xxExam.submitConfirmClickedAt = 0;
+xxExam.submitFailNoted = 0;
+xxExam.submitTimeoutNoted = false;
+xxExam.lastEndClickAt = 0;
+xxExam.manualSubmitHinted = false;
+xxExam.currentIndex = 0;
+xxExam.warnAt = {};
+}
+const listBlocks = attached.filter((b) => !b.compositeParent);
+listBlocks.forEach((b, idx) => xxEnsureRec(b, idx + 1));
+xxExam.listBlocks = listBlocks;
+return listBlocks;
+};
+const xxExamSyncPanel = (blocks, force) => {
+const listBlocks = (blocks && blocks.length ? blocks : xxExam.listBlocks || []).filter((b) => !b.compositeParent);
+const total = listBlocks.length;
+let sig = String(total) + "|";
+listBlocks.forEach((b, idx) => {
+const rec = xxExam.records[b.key];
+sig += (b.key || idx) + ":" + (rec ? rec.code + "|" + answerSourceText(rec.storeAnswer) + "|" + (rec.answer || []).join(",") + "|" + (rec.msg || "") : "-") + ";";
+});
+if (!force && sig === xxExam.panelSig) {
+try { state.total = total; } catch (_) {}
+return;
+}
+xxExam.panelSig = sig;
+const store = useQuestionStore();
+const list = [];
+const questions = [];
+const items = [];
+listBlocks.forEach((block, idx) => {
+const rec = xxExam.records[block.key] || null;
+const ans = rec ? (rec.storeAnswer || { code: -1, answer: [], msg: "" }) : { code: -1, answer: [], msg: "" };
+const title = block.title || ("第 " + (idx + 1) + " 题");
+const typeLabel = (rec && rec.typeLabel) || block.typeLabel || "";
+const optionsText = (rec && rec.optionsText) || (block.optionsText || []);
+list.push({
+index: idx,
+title: escapeHtml(title),
+titleText: title,
+type: typeLabel,
+optionsText,
+answer: Object.assign({}, ans)
+});
+const q = {
+num: idx + 1,
+title,
+type: typeLabel,
+optionsText,
+answer: rec ? Object.assign({}, ans) : null
+};
+questions.push(q);
+const answerText = (ans.answer || []).join(" ");
+items.push({
+index: idx,
+title,
+type: typeLabel,
+answer: answerText,
+...answerOrigin(ans),
+status: ans.code === 1 ? "done" : ans.code === 0 ? "pick" : ans.code === 2 ? "warn" : "pending",
+msg: ans.msg || ""
+});
+});
+xxExam.questions = questions;
+xxExam.total = total;
+store.questionList = list;
+const cur = total ? Math.min(Math.max(1, xxExam.currentIndex + 1), total) : 1;
+store.currentQuestionIndex = cur;
+store.accuracy = -1;
+state.total = total;
+state.items = items;
+registerQuestionFillHook({
+refreshesPanel: true,
+questions,
+fillQuestion: (question, index) => xxExamFillFromHook(question, index)
+});
+};
+const xxExamFillFromHook = async (question, index) => {
+const block = (xxExam.listBlocks || [])[index];
+if (!block || xxExam.submitted) return false;
+const answer = (question && question.answer && question.answer.answer) || [];
+if (!answer.length) return false;
+const fresh = xxFindFreshBlock(block);
+if (!fresh) return false;
+const filled = await xxApplyBlockAnswer(fresh, answer);
+const listBlocks = xxExamEnsureBlocks(xxReadExamDom());
+const rec = xxExam.records[block.key] || (listBlocks[index] && xxExam.records[listBlocks[index].key]);
+if (!rec) return false;
+if (!filled.ok) {
+rec.code = 0;
+rec.msg = filled.reason || "候选答案没点上去";
+rec.storeAnswer = Object.assign({}, rec.storeAnswer || {}, { code: 0, src: "pick", msg: rec.msg, picked: false });
+xxExamSyncPanel(xxExam.listBlocks, true);
+return false;
+}
+rec.answer = (Array.isArray(answer) ? answer : [answer]).map((x) => String(x == null ? "" : x)).filter(Boolean);
+rec.src = (question.answer && (question.answer.src || question.answer.source)) || "bank";
+rec.code = 1;
+rec.msg = "已按你选中的候选题填入答案";
+rec.storeAnswer = Object.assign({}, panelAnswer(question.answer, rec.answer.slice(), rec.src), { msg: rec.msg, picked: true });
+rec.updatedAt = Date.now();
+xxExamSyncPanel(xxExam.listBlocks, true);
+log(`小象学习平台：第 ${rec.num} 题${rec.msg}`);
+return true;
+};
+const xxExamFinishManual = () => {
+if (!xxExam.manual) return;
+xxExam.manual = false;
+state.running = false;
+};
+const xxExamProcessBlock = async (block, rec) => {
+const cfg = useSettingStore().config;
+const generation = quizGeneration;
+const route = location.href;
+const expectedPath = location.pathname;
+const active = () => generation === quizGeneration
+&& route === location.href
+&& location.pathname === expectedPath
+&& xxExam.records[rec.key] === rec
+&& (xxExam.manual || !!(useSettingStore().config.basicConfig.autoAnswer && useSettingStore().config.basicConfig.autoAnswer.value))
+&& !xxExam.submitted;
+let answer = [];
+let chosenData = null;
+const platform = xxPlatformAnswer(block.entry, block);
+if (platform && platform.answer && platform.answer.length) {
+answer = platform.answer.slice();
+chosenData = { src: "reference" };
+} else {
+rec.asked = true;
+rec.askTries = (rec.askTries || 0) + 1;
+rec.storeAnswer = searchingAnswer();
+xxExamSyncPanel(xxExam.listBlocks, true);
+state.status = `小象学习平台：正在作答第 ${rec.num} 题`;
+try {
+const question = {
+title: rec.title,
+optionsText: rec.optionsText || [],
+type: rec.typeLabel || "",
+context: "",
+refer: location.href
+};
+const res = await askAnswer(question);
+if (!active()) return { cancelled: true };
+const data = res && res.data;
+const candidates = (data && data.candidates) || [];
+if (res && res.code === 1 && data && data.multimatch && candidates.length) {
+if (getManualWaitMode() === "skip") {
+rec.code = -1;
+rec.answer = [];
+rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`小象学习平台：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
+xxExamSyncPanel(xxExam.listBlocks, true);
+return { ok: false, skipped: true };
+}
+rec.code = 0;
+rec.answer = [];
+rec.msg = `有 ${candidates.length} 道相似题，请选择后继续`;
+rec.storeAnswer = { code: 0, answer: [], src: "pick", msg: rec.msg, candidates };
+log(`小象学习平台：第 ${rec.num} 题有 ${candidates.length} 道相似题，请在答题面板选择后继续`, "warning");
+state.status = `第 ${rec.num} 题有相似题，请到答题面板选择`;
+xxExamSyncPanel(xxExam.listBlocks, true);
+return { ok: false, pendingPick: true };
+}
+let arr = data && data.answer;
+if (!Array.isArray(arr)) arr = arr == null ? [] : [arr];
+arr = arr.map((x) => String(x == null ? "" : x)).filter((x) => x.trim());
+if (!res || res.code !== 1 || !arr.length) {
+rec.code = -1;
+rec.answer = [];
+rec.msg = (res && res.msg) || "未搜到答案";
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`小象学习平台：第 ${rec.num} 题未搜到答案${rec.msg ? "（" + String(rec.msg).slice(0, 40) + "）" : ""}`, "warning");
+state.status = `第 ${rec.num} 题未搜到答案`;
+xxExamSyncPanel(xxExam.listBlocks, true);
+return { ok: false, failed: true };
+}
+answer = arr.slice();
+chosenData = data || { src: "bank" };
+} catch (e) {
+if (!active()) return { cancelled: true };
+rec.code = -1;
+rec.answer = [];
+rec.msg = String((e && e.message) || e).slice(0, 80);
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`小象学习平台：第 ${rec.num} 题作答出错：${rec.msg}`, "warning");
+state.status = `第 ${rec.num} 题作答出错`;
+xxExamSyncPanel(xxExam.listBlocks, true);
+return { ok: false, failed: true };
+}
+}
+const fresh = xxFindFreshBlock(block);
+if (!fresh) {
+if (!active()) return { cancelled: true };
+rec.code = -1;
+rec.msg = "题目已刷新";
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+return { ok: false, failed: true };
+}
+const filled = await xxApplyBlockAnswer(fresh, answer);
+if (!active()) return { cancelled: true };
+if (!filled.ok) {
+rec.code = -1;
+rec.answer = answer.slice();
+rec.src = (chosenData && (chosenData.src || chosenData.source)) || rec.src;
+rec.msg = filled.reason || "填写失败";
+const originData = chosenData || { src: "reference" };
+rec.storeAnswer = Object.assign({}, panelAnswer(originData, answer.slice(), rec.src || "reference"), { code: -1, issue: true, msg: rec.msg });
+log(`小象学习平台：第 ${rec.num} 题${rec.msg}`, "warning");
+state.status = `第 ${rec.num} 题填写失败，请手动处理`;
+xxExamSyncPanel(xxExam.listBlocks, true);
+return { ok: false, failed: true };
+}
+rec.answer = answer.slice();
+rec.src = (chosenData && (chosenData.src || chosenData.source)) || "reference";
+rec.code = 1;
+const fromAI = isModelSource(rec.src);
+rec.msg = fromAI ? "AI 作答，建议核对" : "";
+rec.storeAnswer = Object.assign({}, panelAnswer(chosenData || { src: "reference" }, answer.slice(), rec.src), { msg: rec.msg });
+rec.updatedAt = Date.now();
+log(`小象学习平台：第 ${rec.num} 题已作答：${answer.join(" ")}${rec.msg ? "（" + rec.msg + "）" : ""}`);
+state.status = `小象学习平台：第 ${rec.num} / ${xxExam.listBlocks.length} 题已填`;
+xxExamSyncPanel(xxExam.listBlocks, true);
+return { ok: true };
+};
+const xxSubmitSuccessVisible = () => {
+try {
+const text = String((document.body && document.body.innerText) || "");
+if (/答题结果提交成功/.test(text)) return true;
+return Array.from(document.querySelectorAll("button, .n-button")).some((b) => xxShown(b) && /^(完成并退出|退出页面)$/.test(xxText(b)));
+} catch (_) { return false; }
+};
+const xxSubmitModal = () => {
+try {
+const list = Array.from(document.querySelectorAll(".n-modal-container, .n-modal, .n-dialog")).filter(xxShown);
+return list.find((el) => /确定要结束答题吗|请仔细检查核对后再提交/.test(xxText(el))) || null;
+} catch (_) { return null; }
+};
+const xxModalButton = (modal, re) => {
+try {
+const list = Array.from(modal.querySelectorAll("button, .n-button")).filter(xxShown);
+for (const el of list) {
+if (!re.test(xxText(el))) continue;
+const cls = String(el.className || "");
+return { el, disabled: !!el.disabled || /n-button--disabled/.test(cls) };
+}
+} catch (_) {}
+return null;
+};
+const xxFindButton = (re, scope) => {
+try {
+const list = Array.from(document.querySelectorAll("button, .n-button")).filter((el) => {
+if (!xxShown(el)) return false;
+if (!re.test(xxText(el))) return false;
+const inModal = !!el.closest(".n-modal-container, .n-modal, .n-dialog");
+if (scope === "outside" && inModal) return false;
+if (scope === "inside" && !inModal) return false;
+return true;
+});
+for (const el of list) {
+const cls = String(el.className || "");
+return { el, disabled: !!el.disabled || /n-button--disabled/.test(cls) };
+}
+} catch (_) {}
+return null;
+};
+const xxExamTrySubmit = async (blocks, autoOn) => {
+const cfg = useSettingStore().config;
+const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && (autoOn || xxExam.manual);
+if (!autoSubmitOn) {
+state.status = "小象学习平台：答案已全部填好，请核对后手动点「结束答题」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）";
+if (!xxExam.manualSubmitHinted) {
+xxExam.manualSubmitHinted = true;
+log("小象学习平台：试卷答案已全部填好，请核对后手动点「结束答题」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）");
+}
+xxExamFinishManual();
+return;
+}
+const now = Date.now();
+if (xxExam.submitStartedAt && now - xxExam.submitStartedAt > 15000 && !xxExam.submitted) {
+if (!xxExam.submitTimeoutNoted) {
+xxExam.submitTimeoutNoted = true;
+log("小象学习平台：已点结束答题，但还没看到提交结果，请手动检查是否已提交", "warning");
+}
+state.status = "小象学习平台：等待提交结果，请手动查看";
+xxExam.submitPending = null;
+xxExamFinishManual();
+return;
+}
+const modal = xxSubmitModal();
+if (modal) {
+const pos = xxModalButton(modal, /^结束答题$/);
+if (!pos) {
+state.status = "小象学习平台：等待提交确认弹窗";
+return;
+}
+if (pos.disabled) {
+state.status = "小象学习平台：确认按钮不可点";
+return;
+}
+if (!xxExam.submitStartedAt) xxExam.submitStartedAt = now;
+if (!xxExam.submitPending || xxExam.submitPending.stage !== "confirm") {
+xxExam.submitPending = { at: now, stage: "confirm", tries: 0 };
+}
+if (!xxExam.submitConfirmClickedAt || now - xxExam.submitConfirmClickedAt > 6000) {
+if ((xxExam.submitPending.tries || 0) >= 2) {
+state.status = "小象学习平台：等待提交结果，请手动查看";
+return;
+}
+xxExam.submitConfirmClickedAt = now;
+xxExam.submitPending.tries = (xxExam.submitPending.tries || 0) + 1;
+try {
+pos.el.click();
+log("小象学习平台：答案已全部填好，正在提交试卷");
+state.status = "小象学习平台：正在提交试卷…";
+} catch (_) {}
+}
+return;
+}
+const endBtn = xxFindButton(/^结束答题$/, "outside");
+if (!endBtn) {
+state.status = "小象学习平台：答案已填好，但没找到「结束答题」按钮，请手动提交";
+xxWarn(xxExam, "no-end", "小象学习平台：没找到「结束答题」按钮，请手动提交", 60000);
+return;
+}
+if (endBtn.disabled) {
+state.status = "小象学习平台：「结束答题」按钮不可点，请稍候";
+return;
+}
+if (xxExam.submitPending && xxExam.submitPending.stage === "end" && now - xxExam.submitPending.at < 3500) return;
+if (now - (xxExam.lastEndClickAt || 0) < 3000) return;
+xxExam.lastEndClickAt = now;
+xxExam.submitStartedAt = now;
+xxExam.submitPending = { at: now, stage: "end", tries: 0 };
+try {
+endBtn.el.click();
+state.status = "小象学习平台：正在打开提交确认…";
+} catch (_) {}
+};
+const xxExamStep = async () => {
+if (xxExam.busy) return;
+const cfg = useSettingStore().config;
+const basic = (cfg && cfg.basicConfig) || {};
+const autoOn = !!(basic.autoAnswer && basic.autoAnswer.value);
+if (xxExam.manual && !state.running) xxExam.manual = false;
+if (!autoOn && !xxExam.manual) return;
+if (xxExam.submitted) {
+state.status = "小象学习平台：试卷已提交";
+xxExamFinishManual();
+return;
+}
+xxExam.busy = true;
+try {
+xxHookNet();
+const submit = xxNet.submit;
+if (xxExam.submitStartedAt && submit && submit.at >= xxExam.submitStartedAt) {
+if (submit.ok) {
+xxExam.submitted = true;
+xxExam.submittedAt = Date.now();
+xxExam.submitPending = null;
+log("小象学习平台：答题结果提交成功");
+state.status = "小象学习平台：答题结果已提交";
+xxExamFinishManual();
+return;
+}
+if (xxExam.submitFailNoted !== submit.at) {
+xxExam.submitFailNoted = submit.at;
+log("小象学习平台：提交失败" + (submit.message ? "（" + String(submit.message).slice(0, 60) + "）" : ""), "warning");
+}
+state.status = "小象学习平台：提交失败，请手动处理";
+xxExam.submitPending = null;
+xxExamFinishManual();
+return;
+}
+if (xxExam.submitted || xxSubmitSuccessVisible()) {
+if (!xxExam.submitted) {
+xxExam.submitted = true;
+log("小象学习平台：答题结果提交成功");
+}
+state.status = "小象学习平台：试卷已提交";
+xxExamFinishManual();
+return;
+}
+const blocks0 = xxReadExamDom();
+if (!blocks0.length) {
+state.status = "小象学习平台：等待试卷加载";
+return;
+}
+const listBlocks = xxExamEnsureBlocks(blocks0);
+if (!listBlocks.length) {
+state.status = "小象学习平台：等待题目加载";
+return;
+}
+try { if (useSettingStore().tabIndex !== "2") useSettingStore().tabIndex = "2"; } catch (_) {}
+xxExamSyncPanel(listBlocks, false);
+const startedAt = Date.now();
+let processed = 0;
+while (Date.now() - startedAt < 5000 && processed < 8) {
+if (!(xxExam.manual || !!(useSettingStore().config.basicConfig.autoAnswer && useSettingStore().config.basicConfig.autoAnswer.value))) return;
+if (xxExam.submitted) return;
+const blocks = xxExamEnsureBlocks(xxReadExamDom());
+let target = null;
+let pendingPick = null;
+let failedCount = 0;
+for (const b of blocks) {
+const rec = xxExam.records[b.key];
+if (!rec) continue;
+if (rec.code === 1) continue;
+if (rec.code === 0 && rec.storeAnswer && rec.storeAnswer.src === "pick") {
+if (!pendingPick) pendingPick = rec;
+continue;
+}
+if (rec.code === -1 && rec.asked) {
+failedCount += 1;
+continue;
+}
+target = b;
+break;
+}
+if (!target) {
+const allDone = blocks.every((b) => {
+const r = xxExam.records[b.key];
+return r && r.code === 1;
+});
+if (allDone) {
+await xxExamTrySubmit(blocks, autoOn);
+return;
+}
+if (pendingPick) {
+state.status = `小象学习平台：第 ${pendingPick.num} 题有相似题，请在答题面板选择后继续`;
+return;
+}
+state.status = `小象学习平台：已填完可答题目，还有 ${failedCount} 题未作答，请手动处理`;
+xxWarn(xxExam, "incomplete", `小象学习平台：还有 ${failedCount} 题没有答出来，未自动提交，请手动处理后提交`, 120000);
+xxExamFinishManual();
+return;
+}
+const rec = xxExam.records[target.key];
+xxExam.currentIndex = Math.max(0, (rec.num || 1) - 1);
+const outcome = await xxExamProcessBlock(target, rec);
+processed += 1;
+if (outcome && outcome.cancelled) return;
+}
+state.status = "小象学习平台：正在填写答案…";
+} catch (e) {
+log("小象学习平台自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+} finally {
+xxExam.busy = false;
+}
+};
+
+// ===== 上海大学继续教育学院（www.learnin.com.cn）作业/考试整卷答题 =====
+// 作业页路由 #/user/student/course/<cid>/topic/<topicId>/do，
+// 题目容器 .store-question-item-container，选项选中态是 .option-index.active，
+// 可作答时 .option-index 带 .can-do；主观题是 AmEditor（contenteditable）。
+// 默认只填不提交，只有打开「自动交卷」才点「提交作业」；遇到还有未做题的提示立即取消。
+const lnqHost = () => /(^|\.)learnin\.com\.cn$/i.test(location.hostname || "");
+const isLearninExamPage = () => {
+try {
+if (!lnqHost()) return false;
+const hash = String(location.hash || "");
+const routeOk = /\/topic\/[^/?#]+\/(?:do|redo)(?:[/?#]|$)/.test(hash)
+|| /\/space\/exam\/(?:detail|do|answer)(?:[/?#]|$)/.test(hash);
+if (!routeOk) return false;
+return !!document.querySelector(".store-question-item-container");
+} catch (_) { return false; }
+};
+const lnqNet = () => {
+try { return (LN_SHARED && LN_SHARED.net) || {}; } catch (_) { return {}; }
+};
+const lnqHookNet = () => {
+try { if (LN_SHARED && LN_SHARED.hook) LN_SHARED.hook(); } catch (_) {}
+};
+const lnqText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+const lnqShown = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+const st = getComputedStyle(el);
+if (!st || st.display === "none" || st.visibility === "hidden" || Number(st.opacity) === 0) return false;
+return el.getClientRects().length > 0;
+} catch (_) { return false; }
+};
+const lnqNormTitle = (value) => String(value == null ? "" : value).toLowerCase()
+.replace(/[\s\u3000"'“”‘’`~!@#$%^&*()_\-+=[\]{};:'",.<>/?\\|，。；：！？、（）【】《》—–·…]+/g, "");
+const lnqCleanVal = (value) => {
+const t = String(value == null ? "" : value).trim();
+if (!t || /^(none|null|undefined|\[object object\])$/i.test(t)) return "";
+return t;
+};
+const lnqJudgeText = (value) => {
+const t = String(value == null ? "" : value).trim();
+if (/^(正确|对|對|是|√|t|true)$/i.test(t)) return "正确";
+if (/^(错误|错|錯|否|×|x|f|false|不正确|不对)$/i.test(t)) return "错误";
+return "";
+};
+const lnqExam = {
+domSig: "",
+records: {},
+listBlocks: [],
+questions: [],
+total: 0,
+panelSig: "",
+manual: false,
+busy: false,
+submitted: false,
+submittedAt: 0,
+submitPending: null,
+submitStartedAt: 0,
+submitConfirmClickedAt: 0,
+submitFailNoted: 0,
+submitTimeoutNoted: false,
+lastEndClickAt: 0,
+manualSubmitHinted: false,
+submitBlocked: false,
+submitBlockedNoted: false,
+successCloseAt: 0,
+currentIndex: 0,
+warnAt: {},
+readOnlyNoted: false
+};
+const lnqWarn = (key, text, gap) => {
+const now = Date.now();
+if (lnqExam.warnAt[key] && now - lnqExam.warnAt[key] < (gap || 60000)) return;
+lnqExam.warnAt[key] = now;
+log(text, "warning");
+};
+const lnqQuestionTitle = (root) => {
+try {
+const el = root.querySelector(".question-title");
+if (!el) return "";
+const clone = el.cloneNode(true);
+clone.querySelectorAll(".topic-subjective-attachment-exhibition-wrapper, script, style, .hidden, [aria-hidden='true']").forEach((n) => n.remove());
+return String(clone.textContent || "").replace(/\s+/g, " ").trim();
+} catch (_) { return ""; }
+};
+const lnqReadExamDom = () => {
+let containers = [];
+try {
+containers = Array.from(document.querySelectorAll(".store-question-item-container"));
+} catch (_) { containers = []; }
+containers = containers.filter((el) => el && el.isConnected && !(el.parentElement && el.parentElement.closest(".store-question-item-container")));
+const blocks = [];
+containers.forEach((root, order) => {
+const header = root.querySelector(".item-question-header .header-left") || root.querySelector(".item-question-header") || root.querySelector(".header-left");
+const headerText = lnqText(header);
+const typeMatch = headerText.match(/【([^】]+)】/);
+const rawLabel = typeMatch ? typeMatch[1].trim() : "";
+const numMatch = headerText.match(/(\d+)/);
+const num = numMatch ? Number(numMatch[1]) : (order + 1);
+const title = lnqQuestionTitle(root);
+const optEls = Array.from(root.querySelectorAll(".question-option-list .option-item"));
+const options = [];
+let anyCanDo = false;
+let hasCheckbox = false;
+optEls.forEach((el, idx) => {
+const indexEl = el.querySelector(".option-index") || el.querySelector(".option-index-wrap .option-index") || el.firstElementChild;
+const indexText = lnqText(indexEl);
+const cls = String((indexEl && indexEl.className) || "");
+if (/\bcan-do\b/.test(cls)) anyCanDo = true;
+if (/\bcheckbox\b/.test(cls)) hasCheckbox = true;
+let letter = indexText.toUpperCase();
+let textEl = el.querySelector(".option-content") || el.querySelector(".option-text") || el.querySelector(".option-label") || el.querySelector(".option-title");
+const raw = lnqText(el);
+let text = textEl ? lnqText(textEl) : "";
+if (!text) {
+text = raw.replace(new RegExp("^\\s*" + indexText.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*[.、．:：)）]?\\s*"), "").trim();
+}
+if (!/^[A-Z]$/.test(letter)) {
+if (/^(T|F)$/i.test(indexText)) letter = indexText.toUpperCase();
+}
+if (!letter) {
+const m = raw.match(/^([A-Za-z])\s*(?:[.、．)）:：]|\s)/);
+if (m) letter = m[1].toUpperCase();
+}
+if (!letter) letter = /判断|是非/.test(rawLabel) ? (idx === 0 ? "T" : "F") : String.fromCharCode(65 + idx);
+options.push({
+el,
+indexEl: indexEl || el,
+idx,
+letter,
+text,
+raw,
+selected: /\bactive\b/.test(cls),
+canDo: /\bcan-do\b/.test(cls)
+});
+});
+let inputs = [];
+try {
+inputs = Array.from(root.querySelectorAll("input")).filter((inp) => {
+const tp = String(inp.type || "text").toLowerCase();
+return ["text", "number", "search", "email", "tel", "url"].includes(tp) && !inp.disabled && !inp.readOnly;
+});
+} catch (_) { inputs = []; }
+let textarea = null;
+try { textarea = root.querySelector("textarea"); } catch (_) { textarea = null; }
+if (textarea && (textarea.readOnly || textarea.disabled)) textarea = null;
+let editable = null;
+try {
+editable = root.querySelector(".subjective-answer-info.edit-mode .am-engine[contenteditable='true']")
+|| root.querySelector(".subjective-answer-info .am-engine[contenteditable='true']")
+|| root.querySelector(".am-engine[contenteditable='true']")
+|| root.querySelector("[contenteditable='true']");
+} catch (_) { editable = null; }
+let typeLabel = rawLabel;
+let type = 0;
+let kind = "";
+if (!typeLabel) {
+if (editable || textarea) typeLabel = "主观题";
+else if (options.length === 2 && /^(T|F|对|错|正确|错误)$/i.test(options.map((o) => o.letter || o.raw).join(""))) typeLabel = "判断题";
+else if (hasCheckbox) typeLabel = "多选题";
+else if (options.length) typeLabel = "单选题";
+}
+if (/多选|多项|不定项/.test(typeLabel) || (hasCheckbox && !/判断/.test(typeLabel))) {
+type = 2; kind = "choice"; typeLabel = typeLabel || "多选题";
+} else if (/判断|是非/.test(typeLabel)) {
+type = 3; kind = "choice"; typeLabel = typeLabel || "判断题";
+} else if (/单选|单项|选择/.test(typeLabel)) {
+type = 1; kind = "choice"; typeLabel = typeLabel || "单选题";
+} else if (/主观|简答|论述|问答|名词解释|计算|分析/.test(typeLabel)) {
+type = 5; kind = "discuss"; typeLabel = typeLabel || "主观题";
+} else if (/填空/.test(typeLabel) && inputs.length) {
+type = 4; kind = "fill"; typeLabel = typeLabel || "填空题";
+} else if (inputs.length && !options.length) {
+type = 4; kind = "fill"; typeLabel = typeLabel || "填空题";
+} else if (options.length) {
+type = 1; kind = "choice"; typeLabel = typeLabel || "单选题";
+} else if (textarea || editable) {
+type = 5; kind = "discuss"; typeLabel = typeLabel || "主观题";
+} else {
+type = 5; kind = "discuss"; typeLabel = typeLabel || "主观题";
+}
+const canDo = kind === "choice" ? anyCanDo : (kind === "fill" ? inputs.length > 0 : !!(textarea || editable));
+blocks.push({
+order,
+num,
+root,
+header,
+headerText,
+rawLabel,
+title,
+type,
+kind,
+typeLabel,
+options,
+inputs,
+textarea,
+editable,
+canDo,
+readOnly: !canDo && (options.length > 0 || !!(textarea || editable)),
+optionsText: options.map((o) => o.text || o.raw).filter(Boolean),
+key: ""
+});
+});
+blocks.forEach((b) => {
+b.key = "ln:" + (b.num || (b.order + 1)) + ":" + lnqNormTitle(b.title);
+});
+return blocks;
+};
+const lnqFindFreshBlock = (orig) => {
+if (!orig) return null;
+const blocks = lnqReadExamDom();
+if (orig.key) {
+const hit = blocks.find((b) => b.key === orig.key);
+if (hit) return hit;
+}
+const norm = lnqNormTitle(orig.title);
+if (norm) {
+const hit = blocks.find((b) => lnqNormTitle(b.title) === norm);
+if (hit) return hit;
+}
+return null;
+};
+const lnqChoiceMatchBlock = (block) => ({
+kind: "choice",
+options: (block.options || []).map((o) => ({
+idx: o.idx,
+letter: o.letter,
+text: o.text || o.raw,
+el: o.el
+}))
+});
+const lnqNormalizeChoiceAnswers = (block, answerList) => {
+let list = (Array.isArray(answerList) ? answerList : [answerList]).map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+if (!list.length) return list;
+if (block.type === 3) {
+list = list.map((x) => {
+const j = lnqJudgeText(x);
+if (j) return j;
+const u = x.toUpperCase();
+if (u === "A") return (block.options && block.options[0] && (block.options[0].text || block.options[0].raw)) || "正确";
+if (u === "B") return (block.options && block.options[1] && (block.options[1].text || block.options[1].raw)) || "错误";
+if (u === "T") return "正确";
+if (u === "F") return "错误";
+return x;
+});
+return list;
+}
+if (block.type === 2) {
+const out = [];
+list.forEach((x) => {
+const raw = String(x).trim();
+if (/^[A-H](?:[\s,，、;；\/]*[A-H])+$/i.test(raw)) {
+raw.toUpperCase().replace(/[^A-H]/g, "").split("").forEach((ch) => out.push(ch));
+} else {
+out.push(raw);
+}
+});
+return out;
+}
+return list;
+};
+const lnqApplyChoice = async (block, answerList) => {
+if (!block.options || !block.options.length) return { ok: false, reason: "没找到选项" };
+if (!block.canDo) return { ok: false, reason: "当前题目不可作答（可能已提交或未开始）" };
+const normAnswers = lnqNormalizeChoiceAnswers(block, answerList);
+const matched = pickOptions(lnqChoiceMatchBlock(block), normAnswers);
+if (matched.unmatched && matched.unmatched.length) {
+return { ok: false, reason: `有 ${matched.unmatched.length} 个答案没对上选项`, unmatched: matched.unmatched };
+}
+let picked = matched.picked.filter(Boolean);
+if (block.type === 1 || block.type === 3) picked = picked.slice(0, 1);
+if (!picked.length) return { ok: false, reason: "答案没匹配到任何选项" };
+const wantIdx = Array.from(new Set(picked.map((o) => o.idx))).sort((a, b) => a - b);
+const fresh = () => lnqFindFreshBlock(block);
+if (block.type === 1 || block.type === 3) {
+for (let guard = 0; guard < 6; guard += 1) {
+const b = fresh();
+if (!b) return { ok: false, reason: "题目已刷新" };
+if (!b.canDo) return { ok: false, reason: "当前题目不可作答" };
+const want = (b.options || []).find((o) => o.idx === wantIdx[0]);
+if (!want) return { ok: false, reason: "答案选项不存在" };
+if (want.selected) return { ok: true, filled: 1 };
+try { want.indexEl.click(); } catch (_) { try { want.el.click(); } catch (__) { return { ok: false, reason: "选项点击失败" }; } }
+await sleep(0.22);
+}
+const b = fresh();
+const want = b && (b.options || []).find((o) => o.idx === wantIdx[0]);
+if (want && want.selected) return { ok: true, filled: 1 };
+return { ok: false, reason: "点了选项但页面没有选中" };
+}
+for (let guard = 0; guard < 16; guard += 1) {
+const b = fresh();
+if (!b) return { ok: false, reason: "题目已刷新" };
+if (!b.canDo) return { ok: false, reason: "当前题目不可作答" };
+const selNow = (b.options || []).filter((o) => o.selected).map((o) => o.idx).sort((a, c) => a - c);
+const same = selNow.length === wantIdx.length && selNow.every((v, i) => v === wantIdx[i]);
+if (same) return { ok: true, filled: wantIdx.length };
+let target = (b.options || []).find((o) => wantIdx.includes(o.idx) !== o.selected);
+if (!target) target = (b.options || []).find((o) => wantIdx.includes(o.idx) && !o.selected);
+if (!target) return { ok: false, reason: "多选项不一致" };
+try { target.indexEl.click(); } catch (_) { try { target.el.click(); } catch (__) { return { ok: false, reason: "选项点击失败" }; } }
+await sleep(0.22);
+}
+const b = fresh();
+const selNow = b ? (b.options || []).filter((o) => o.selected).map((o) => o.idx).sort((a, c) => a - c) : [];
+const same = selNow.length === wantIdx.length && selNow.every((v, i) => v === wantIdx[i]);
+if (same) return { ok: true, filled: wantIdx.length };
+return { ok: false, reason: "多选题没有全部选中" };
+};
+const lnqApplyFill = async (block, answerList) => {
+let parts = answerList.map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+if (!parts.length) return { ok: false, reason: "答案为空" };
+let b = lnqFindFreshBlock(block);
+if (!b) return { ok: false, reason: "题目已刷新" };
+const count = (b.inputs || []).length;
+if (!count) return { ok: false, reason: "没找到填空输入框" };
+if (parts.length === 1 && count > 1) {
+const sp = parts[0].split(/[;；\n]/).map((x) => x.trim()).filter(Boolean);
+if (sp.length > 1) parts = sp;
+}
+if (parts.length < count) return { ok: false, reason: `填空需要 ${count} 个答案，只拿到 ${parts.length} 个` };
+for (let i = 0; i < count; i += 1) {
+b = lnqFindFreshBlock(block);
+if (!b || (b.inputs || []).length < count) return { ok: false, reason: "填空输入框数量变化" };
+try {
+b.inputs[i].focus();
+setInputValueNative(b.inputs[i], parts[i]);
+} catch (_) { return { ok: false, reason: "填写第 " + (i + 1) + " 空失败" }; }
+await sleep(0.1);
+}
+await sleep(0.2);
+b = lnqFindFreshBlock(block);
+const okVals = b && (b.inputs || []).length >= count && b.inputs.every((inp, i) => String(inp.value || "").trim() === String(parts[i] || "").trim());
+if (!okVals) return { ok: false, reason: "填写后内容没有保留" };
+return { ok: true, filled: count };
+};
+const lnqApplyDiscuss = async (block, answerList) => {
+const text = answerList.map((x) => String(x == null ? "" : x)).filter((x) => x.trim()).join("\n").trim();
+if (!text) return { ok: false, reason: "答案为空" };
+let b = lnqFindFreshBlock(block);
+if (!b) return { ok: false, reason: "题目已刷新" };
+const field = b.textarea || b.editable;
+if (!field) return { ok: false, reason: "没找到作答输入框" };
+if (b.textarea) {
+try {
+b.textarea.focus();
+setInputValueNative(b.textarea, text);
+} catch (_) { return { ok: false, reason: "填写答案失败" }; }
+} else {
+let wrote = false;
+try {
+field.focus();
+if (typeof document.execCommand === "function") {
+const sel = window.getSelection && window.getSelection();
+if (sel) {
+const range = document.createRange();
+range.selectNodeContents(field);
+sel.removeAllRanges();
+sel.addRange(range);
+}
+try { wrote = document.execCommand("insertText", false, text); } catch (_) { wrote = false; }
+}
+} catch (_) { wrote = false; }
+let read = "";
+try { read = String(richTextRead(field) || "").trim(); } catch (_) { read = ""; }
+if (!read || read !== text) {
+try { wrote = richTextWrite(field, text) || wrote; } catch (_) { wrote = wrote || false; }
+}
+try {
+field.dispatchEvent(new Event("input", { bubbles: true }));
+field.dispatchEvent(new Event("change", { bubbles: true }));
+field.dispatchEvent(new Event("blur", { bubbles: true }));
+} catch (_) {}
+}
+await sleep(0.25);
+b = lnqFindFreshBlock(block);
+if (!b) return { ok: false, reason: "题目已刷新" };
+const curVal = b.textarea ? String(b.textarea.value || "").trim() : String(richTextRead(b.editable) || "").trim();
+if (!curVal) return { ok: false, reason: "答案没有写入输入框" };
+return { ok: true, filled: 1 };
+};
+const lnqApplyBlockAnswer = async (block, answer) => {
+const list = (Array.isArray(answer) ? answer : [answer]).map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+if (!list.length) return { ok: false, reason: "答案为空" };
+let fresh = lnqFindFreshBlock(block);
+if (!fresh) return { ok: false, reason: "题目已刷新" };
+if (fresh.kind === "choice") {
+const normalized = lnqNormalizeChoiceAnswers(fresh, list);
+return await lnqApplyChoice(fresh, normalized);
+}
+if (fresh.kind === "fill") return await lnqApplyFill(fresh, list);
+return await lnqApplyDiscuss(fresh, list);
+};
+const lnqEnsureRec = (block, num) => {
+const key = block.key;
+let rec = lnqExam.records[key];
+if (!rec) {
+rec = {
+key,
+num,
+qid: "",
+title: block.title,
+type: block.type,
+kind: block.kind,
+typeLabel: block.typeLabel,
+optionsText: block.optionsText || [],
+answer: [],
+src: "",
+code: -1,
+msg: "",
+storeAnswer: { code: -1, answer: [], msg: "" },
+asked: false,
+askTries: 0,
+fromPage: false,
+canDo: block.canDo,
+updatedAt: Date.now()
+};
+if (block.kind === "choice") {
+const sel = (block.options || []).filter((o) => o.selected);
+if (sel.length) {
+const picked = sel.map((o) => (block.type === 3 ? (o.letter || o.text || o.raw) : (o.letter || o.text || o.raw))).filter(Boolean);
+rec.answer = picked.slice();
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.fromPage = true;
+rec.storeAnswer = { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" };
+}
+} else if (block.kind === "fill") {
+const vals = (block.inputs || []).map((inp) => String(inp.value || "").trim());
+if (vals.length && vals.every(Boolean)) {
+rec.answer = vals.slice();
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.fromPage = true;
+rec.storeAnswer = { code: 1, answer: vals.slice(), src: "page", msg: "页面已作答" };
+}
+} else if (block.kind === "discuss") {
+const field = block.textarea || block.editable;
+let val = "";
+try {
+if (block.textarea) val = String(block.textarea.value || "").trim();
+else if (block.editable) val = String(richTextRead(block.editable) || "").trim();
+} catch (_) { val = ""; }
+if (val) {
+rec.answer = [val];
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.fromPage = true;
+rec.storeAnswer = { code: 1, answer: [val], src: "page", msg: "页面已作答" };
+}
+}
+lnqExam.records[key] = rec;
+} else {
+rec.num = num;
+rec.title = block.title || rec.title;
+rec.type = block.type;
+rec.kind = block.kind || rec.kind;
+rec.typeLabel = block.typeLabel;
+rec.optionsText = block.optionsText || [];
+rec.canDo = block.canDo;
+if (rec.fromPage && rec.code === 1 && !block.canDo) rec.msg = rec.msg || "页面已作答";
+}
+return rec;
+};
+const lnqExamEnsureBlocks = (blocks) => {
+const list = blocks || [];
+const sig = list.map((b) => b.key).join("|") + "|" + (location.hash || "");
+if (sig !== lnqExam.domSig) {
+lnqExam.domSig = sig;
+lnqExam.records = {};
+lnqExam.panelSig = "";
+lnqExam.total = 0;
+lnqExam.questions = [];
+lnqExam.submitted = false;
+lnqExam.submittedAt = 0;
+lnqExam.submitPending = null;
+lnqExam.submitStartedAt = 0;
+lnqExam.submitConfirmClickedAt = 0;
+lnqExam.submitFailNoted = 0;
+lnqExam.submitTimeoutNoted = false;
+lnqExam.lastEndClickAt = 0;
+lnqExam.manualSubmitHinted = false;
+lnqExam.submitBlocked = false;
+lnqExam.submitBlockedNoted = false;
+lnqExam.successCloseAt = 0;
+lnqExam.currentIndex = 0;
+lnqExam.warnAt = {};
+}
+list.forEach((b, idx) => lnqEnsureRec(b, b.num || (idx + 1)));
+lnqExam.listBlocks = list;
+return list;
+};
+const lnqExamSyncPanel = (blocks, force) => {
+const listBlocks = (blocks && blocks.length ? blocks : lnqExam.listBlocks || []);
+const total = listBlocks.length;
+let sig = String(total) + "|";
+listBlocks.forEach((b, idx) => {
+const rec = lnqExam.records[b.key];
+sig += (b.key || idx) + ":" + (rec ? rec.code + "|" + answerSourceText(rec.storeAnswer) + "|" + (rec.answer || []).join(",") + "|" + (rec.msg || "") : "-") + ";";
+});
+if (!force && sig === lnqExam.panelSig) {
+try { state.total = total; } catch (_) {}
+return;
+}
+lnqExam.panelSig = sig;
+const store = useQuestionStore();
+const list = [];
+const questions = [];
+const items = [];
+listBlocks.forEach((block, idx) => {
+const rec = lnqExam.records[block.key] || null;
+const ans = rec ? (rec.storeAnswer || { code: -1, answer: [], msg: "" }) : { code: -1, answer: [], msg: "" };
+const title = block.title || ("第 " + (idx + 1) + " 题");
+const typeLabel = (rec && rec.typeLabel) || block.typeLabel || "";
+const optionsText = (rec && rec.optionsText) || (block.optionsText || []);
+list.push({
+index: idx,
+title: escapeHtml(title),
+titleText: title,
+type: typeLabel,
+optionsText,
+answer: Object.assign({}, ans)
+});
+const q = {
+num: idx + 1,
+title,
+type: typeLabel,
+optionsText,
+answer: rec ? Object.assign({}, ans) : null
+};
+questions.push(q);
+const answerText = (ans.answer || []).join(" ");
+items.push({
+index: idx,
+title,
+type: typeLabel,
+answer: answerText,
+...answerOrigin(ans),
+status: ans.code === 1 ? "done" : ans.code === 0 ? "pick" : ans.code === 2 ? "warn" : "pending",
+msg: ans.msg || ""
+});
+});
+lnqExam.questions = questions;
+lnqExam.total = total;
+store.questionList = list;
+const cur = total ? Math.min(Math.max(1, lnqExam.currentIndex + 1), total) : 1;
+store.currentQuestionIndex = cur;
+store.accuracy = -1;
+state.total = total;
+state.items = items;
+registerQuestionFillHook({
+refreshesPanel: true,
+questions,
+fillQuestion: (question, index) => lnqExamFillFromHook(question, index)
+});
+};
+const lnqExamFillFromHook = async (question, index) => {
+const block = (lnqExam.listBlocks || [])[index];
+if (!block || lnqExam.submitted) return false;
+const answer = (question && question.answer && question.answer.answer) || [];
+if (!answer.length) return false;
+const fresh = lnqFindFreshBlock(block);
+if (!fresh) return false;
+const filled = await lnqApplyBlockAnswer(fresh, answer);
+const listBlocks = lnqExamEnsureBlocks(lnqReadExamDom());
+const rec = lnqExam.records[block.key] || (listBlocks[index] && lnqExam.records[listBlocks[index].key]);
+if (!rec) return false;
+if (!filled.ok) {
+rec.code = 0;
+rec.msg = filled.reason || "候选答案没填上去";
+rec.storeAnswer = Object.assign({}, rec.storeAnswer || {}, { code: 0, src: "pick", msg: rec.msg, picked: false });
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return false;
+}
+rec.answer = (Array.isArray(answer) ? answer : [answer]).map((x) => String(x == null ? "" : x)).filter(Boolean);
+rec.src = (question.answer && (question.answer.src || question.answer.source)) || "bank";
+rec.code = 1;
+rec.msg = "已按你选中的候选题填入答案";
+rec.storeAnswer = Object.assign({}, panelAnswer(question.answer, rec.answer.slice(), rec.src), { msg: rec.msg, picked: true });
+rec.updatedAt = Date.now();
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+log(`上海大学继续教育：第 ${rec.num} 题${rec.msg}`);
+return true;
+};
+const lnqExamFinishManual = () => {
+if (!lnqExam.manual) return;
+lnqExam.manual = false;
+state.running = false;
+};
+const lnqAskType = (block) => {
+const label = String(block.typeLabel || "");
+if (block.kind === "discuss") {
+if (/论述/.test(label)) return "论述题";
+if (/名词解释/.test(label)) return "名词解释题";
+if (/计算/.test(label)) return "计算题";
+return "简答题";
+}
+if (block.kind === "fill") return "填空题";
+if (block.type === 2) return "多选题";
+if (block.type === 3) return "判断题";
+if (block.type === 1) return "单选题";
+return label || "单选题";
+};
+const lnqExamProcessBlock = async (block, rec) => {
+const generation = quizGeneration;
+const route = location.href;
+const expectedPath = location.pathname;
+const active = () => generation === quizGeneration
+&& route === location.href
+&& location.pathname === expectedPath
+&& lnqExam.records[rec.key] === rec
+&& (lnqExam.manual || !!(useSettingStore().config.basicConfig.autoAnswer && useSettingStore().config.basicConfig.autoAnswer.value))
+&& !lnqExam.submitted;
+if (!block.canDo) {
+rec.code = -1;
+rec.answer = [];
+rec.msg = "当前题目不可作答，请刷新页面或确认作业状态";
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+lnqWarn("readonly-" + rec.key, "上海大学继续教育：第 " + rec.num + " 题当前不可作答，请刷新页面或确认作业是否已提交", 120000);
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return { ok: false, skipped: true };
+}
+let answer = [];
+let chosenData = null;
+rec.asked = true;
+rec.askTries = (rec.askTries || 0) + 1;
+rec.storeAnswer = searchingAnswer();
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+state.status = `上海大学继续教育：正在作答第 ${rec.num} 题`;
+try {
+const question = {
+title: rec.title,
+optionsText: rec.optionsText || [],
+type: lnqAskType(block),
+context: "",
+refer: location.href
+};
+const res = await askAnswer(question);
+if (!active()) return { cancelled: true };
+const data = res && res.data;
+const candidates = (data && data.candidates) || [];
+if (res && res.code === 1 && data && data.multimatch && candidates.length) {
+if (getManualWaitMode() === "skip") {
+rec.code = -1;
+rec.answer = [];
+rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`上海大学继续教育：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return { ok: false, skipped: true };
+}
+rec.code = 0;
+rec.answer = [];
+rec.msg = `有 ${candidates.length} 道相似题，请选择后继续`;
+rec.storeAnswer = { code: 0, answer: [], src: "pick", msg: rec.msg, candidates };
+log(`上海大学继续教育：第 ${rec.num} 题有 ${candidates.length} 道相似题，请在答题面板选择后继续`, "warning");
+state.status = `第 ${rec.num} 题有相似题，请到答题面板选择`;
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return { ok: false, pendingPick: true };
+}
+let arr = data && data.answer;
+if (!Array.isArray(arr)) arr = arr == null ? [] : [arr];
+arr = arr.map((x) => String(x == null ? "" : x)).filter((x) => x.trim());
+if (!res || res.code !== 1 || !arr.length) {
+rec.code = -1;
+rec.answer = [];
+rec.msg = (res && res.msg) || "未搜到答案";
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`上海大学继续教育：第 ${rec.num} 题未搜到答案${rec.msg ? "（" + String(rec.msg).slice(0, 40) + "）" : ""}`, "warning");
+state.status = `第 ${rec.num} 题未搜到答案`;
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return { ok: false, failed: true };
+}
+answer = arr.slice();
+chosenData = data || { src: "bank" };
+} catch (e) {
+if (!active()) return { cancelled: true };
+rec.code = -1;
+rec.answer = [];
+rec.msg = String((e && e.message) || e).slice(0, 80);
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`上海大学继续教育：第 ${rec.num} 题作答出错：${rec.msg}`, "warning");
+state.status = `第 ${rec.num} 题作答出错`;
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return { ok: false, failed: true };
+}
+const fresh = lnqFindFreshBlock(block);
+if (!fresh) {
+if (!active()) return { cancelled: true };
+rec.code = -1;
+rec.msg = "题目已刷新";
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+return { ok: false, failed: true };
+}
+const filled = await lnqApplyBlockAnswer(fresh, answer);
+if (!active()) return { cancelled: true };
+if (!filled.ok) {
+rec.code = -1;
+rec.answer = answer.slice();
+rec.src = (chosenData && (chosenData.src || chosenData.source)) || rec.src;
+rec.msg = filled.reason || "填写失败";
+const originData = chosenData || { src: "bank" };
+rec.storeAnswer = Object.assign({}, panelAnswer(originData, answer.slice(), rec.src || "bank"), { code: -1, issue: true, msg: rec.msg });
+log(`上海大学继续教育：第 ${rec.num} 题${rec.msg}`, "warning");
+state.status = `第 ${rec.num} 题填写失败，请手动处理`;
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return { ok: false, failed: true };
+}
+rec.answer = answer.slice();
+rec.src = (chosenData && (chosenData.src || chosenData.source)) || "bank";
+rec.code = 1;
+const fromAI = isModelSource(rec.src);
+rec.msg = fromAI ? "AI 作答，建议核对" : "";
+rec.storeAnswer = Object.assign({}, panelAnswer(chosenData || { src: "bank" }, answer.slice(), rec.src), { msg: rec.msg });
+rec.updatedAt = Date.now();
+log(`上海大学继续教育：第 ${rec.num} 题已作答：${answer.join(" ")}${rec.msg ? "（" + rec.msg + "）" : ""}`);
+state.status = `上海大学继续教育：第 ${rec.num} / ${lnqExam.listBlocks.length} 题已填`;
+lnqExamSyncPanel(lnqExam.listBlocks, true);
+return { ok: true };
+};
+const lnqFindSubmitButton = () => {
+try {
+const list = Array.from(document.querySelectorAll("button, .el-button")).filter((el) => {
+if (!lnqShown(el)) return false;
+if (el.closest(".el-message-box, .el-dialog, .modal")) return false;
+const txt = lnqText(el);
+return /^(提交作业|提交试卷|提交答案|交卷)$/.test(txt);
+});
+if (!list.length) return null;
+const btn = list[0];
+const cls = String(btn.className || "");
+return { el: btn, disabled: !!btn.disabled || /\bis-disabled\b/.test(cls) };
+} catch (_) { return null; }
+};
+const lnqVisibleDialogs = () => {
+try {
+return Array.from(document.querySelectorAll(".el-message-box, .el-dialog, .el-messagebox")).filter(lnqShown);
+} catch (_) { return []; }
+};
+const lnqSubmitDialog = () => {
+try {
+const dialogs = lnqVisibleDialogs();
+for (const dlg of dialogs) {
+const text = lnqText(dlg);
+if (!text) continue;
+if (/还有\s*\d+\s*道题未做|尚未作答|还有.*未做/.test(text)) {
+return { type: "incomplete", el: dlg, text };
+}
+if (/提交|确认|确定|考试|作业/.test(text)) {
+return { type: "confirm", el: dlg, text };
+}
+}
+} catch (_) {}
+return null;
+};
+const lnqDialogButton = (dialog, re) => {
+try {
+const list = Array.from(dialog.querySelectorAll("button, .el-button")).filter(lnqShown);
+for (const el of list) {
+const txt = lnqText(el);
+if (!re.test(txt)) continue;
+const cls = String(el.className || "");
+return { el, text: txt, disabled: !!el.disabled || /\bis-disabled\b/.test(cls) };
+}
+} catch (_) {}
+return null;
+};
+const lnqSuccessVisible = () => {
+try {
+const bodyText = String((document.body && document.body.innerText) || "");
+if (/提交成功|操作成功/.test(bodyText) && lnqVisibleDialogs().some((d) => /提交成功|操作成功/.test(lnqText(d)))) return true;
+return false;
+} catch (_) { return false; }
+};
+const lnqExamTrySubmit = async (blocks, autoOn) => {
+const cfg = useSettingStore().config;
+const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value) && (autoOn || lnqExam.manual);
+if (!autoSubmitOn) {
+state.status = "上海大学继续教育：答案已全部填好，请核对后手动点「提交作业」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）";
+if (!lnqExam.manualSubmitHinted) {
+lnqExam.manualSubmitHinted = true;
+log("上海大学继续教育：作业答案已全部填好，请核对后手动点「提交作业」（需要自动交卷请到「设置 → 提交与刷新」开启「自动交卷」）");
+}
+lnqExamFinishManual();
+return;
+}
+if (lnqExam.submitBlocked) {
+state.status = "上海大学继续教育：提交被取消，请检查未作答题目后手动提交";
+if (!lnqExam.submitBlockedNoted) {
+lnqExam.submitBlockedNoted = true;
+log("上海大学继续教育：页面提示还有未作答题目，已取消提交，请检查后手动提交", "warning");
+}
+lnqExamFinishManual();
+return;
+}
+const now = Date.now();
+if (lnqExam.submitStartedAt && now - lnqExam.submitStartedAt > 15000 && !lnqExam.submitted) {
+if (!lnqExam.submitTimeoutNoted) {
+lnqExam.submitTimeoutNoted = true;
+log("上海大学继续教育：已点「提交作业」，但还没看到提交结果，请手动检查是否已提交", "warning");
+}
+state.status = "上海大学继续教育：等待提交结果，请手动查看";
+lnqExam.submitPending = null;
+lnqExamFinishManual();
+return;
+}
+const dialog = lnqSubmitDialog();
+if (dialog) {
+if (dialog.type === "incomplete") {
+const cancelBtn = lnqDialogButton(dialog.el, /^(继续答题|取消|返回)$/) || lnqDialogButton(dialog.el, /继续答题|取消/);
+lnqExam.submitBlocked = true;
+lnqExam.submitPending = null;
+if (cancelBtn && !cancelBtn.disabled) {
+try { cancelBtn.el.click(); } catch (_) {}
+}
+state.status = "上海大学继续教育：还有题目未作答，已取消提交";
+if (!lnqExam.submitBlockedNoted) {
+lnqExam.submitBlockedNoted = true;
+log("上海大学继续教育：页面提示还有未作答题目，已取消提交，请检查后手动提交", "warning");
+}
+lnqExamFinishManual();
+return;
+}
+const pos = lnqDialogButton(dialog.el, /^(现在提交|确定|确认|提交|确认提交|是|提交作业|提交试卷)$/) || lnqDialogButton(dialog.el, /^(现在提交|确定|确认|提交)$/);
+if (!pos) {
+state.status = "上海大学继续教育：等待提交确认弹窗";
+return;
+}
+if (pos.disabled) {
+state.status = "上海大学继续教育：确认按钮不可点";
+return;
+}
+if (!lnqExam.submitStartedAt) lnqExam.submitStartedAt = now;
+if (!lnqExam.submitPending || lnqExam.submitPending.stage !== "confirm") {
+lnqExam.submitPending = { at: now, stage: "confirm", tries: 0 };
+}
+if (!lnqExam.submitConfirmClickedAt || now - lnqExam.submitConfirmClickedAt > 6000) {
+if ((lnqExam.submitPending.tries || 0) >= 2) {
+state.status = "上海大学继续教育：等待提交结果，请手动查看";
+return;
+}
+lnqExam.submitConfirmClickedAt = now;
+lnqExam.submitPending.tries = (lnqExam.submitPending.tries || 0) + 1;
+try {
+pos.el.click();
+log("上海大学继续教育：作业答案已全部填好，正在确认提交");
+state.status = "上海大学继续教育：正在提交作业…";
+} catch (_) {}
+}
+return;
+}
+const submitBtn = lnqFindSubmitButton();
+if (!submitBtn) {
+state.status = "上海大学继续教育：答案已填好，但没找到「提交作业」按钮，请手动提交";
+lnqWarn("no-submit", "上海大学继续教育：没找到「提交作业」按钮，请手动提交", 60000);
+return;
+}
+if (submitBtn.disabled) {
+state.status = "上海大学继续教育：「提交作业」按钮不可点，请稍候";
+return;
+}
+if (lnqExam.submitPending && lnqExam.submitPending.stage === "submit" && now - lnqExam.submitPending.at < 3500) return;
+if (now - (lnqExam.lastEndClickAt || 0) < 3000) return;
+lnqExam.lastEndClickAt = now;
+lnqExam.submitStartedAt = now;
+lnqExam.submitPending = { at: now, stage: "submit", tries: 0 };
+try {
+submitBtn.el.click();
+state.status = "上海大学继续教育：正在打开提交确认…";
+} catch (_) {}
+};
+const lnqCloseSuccessDialog = (now) => {
+try {
+const dialogs = lnqVisibleDialogs().filter((d) => /提交成功|操作成功/.test(lnqText(d)));
+if (!dialogs.length) return;
+if (now - lnqExam.successCloseAt < 2000) return;
+lnqExam.successCloseAt = now;
+const btn = lnqDialogButton(dialogs[0], /^(是|确定|确认|好的|知道了)$/) || lnqDialogButton(dialogs[0], /是/);
+if (btn && !btn.disabled) { try { btn.el.click(); } catch (_) {} }
+} catch (_) {}
+};
+const lnqExamStep = async () => {
+if (lnqExam.busy) return;
+const cfg = useSettingStore().config;
+const basic = (cfg && cfg.basicConfig) || {};
+const autoOn = !!(basic.autoAnswer && basic.autoAnswer.value);
+if (lnqExam.manual && !state.running) lnqExam.manual = false;
+if (!autoOn && !lnqExam.manual) return;
+if (lnqExam.submitted) {
+state.status = "上海大学继续教育：作业已提交";
+lnqExamFinishManual();
+return;
+}
+if (lnqExam.submitBlocked) {
+state.status = "上海大学继续教育：提交被取消，请检查未作答题目后手动提交";
+lnqExamFinishManual();
+return;
+}
+lnqExam.busy = true;
+try {
+lnqHookNet();
+const net = lnqNet();
+const submit = net.submit;
+if (lnqExam.submitStartedAt && submit && submit.at >= lnqExam.submitStartedAt && submit.submitTopic) {
+if (submit.ok) {
+lnqExam.submitted = true;
+lnqExam.submittedAt = Date.now();
+lnqExam.submitPending = null;
+log("上海大学继续教育：作业提交成功");
+state.status = "上海大学继续教育：作业已提交";
+lnqCloseSuccessDialog(Date.now());
+lnqExamFinishManual();
+return;
+}
+if (lnqExam.submitFailNoted !== submit.at) {
+lnqExam.submitFailNoted = submit.at;
+log("上海大学继续教育：提交失败" + (submit.message ? "（" + String(submit.message).slice(0, 60) + "）" : ""), "warning");
+}
+state.status = "上海大学继续教育：提交失败，请手动处理";
+lnqExam.submitPending = null;
+lnqExamFinishManual();
+return;
+}
+if (lnqExam.submitted || lnqSuccessVisible()) {
+if (!lnqExam.submitted) {
+lnqExam.submitted = true;
+lnqExam.submittedAt = Date.now();
+log("上海大学继续教育：作业提交成功");
+}
+lnqCloseSuccessDialog(Date.now());
+state.status = "上海大学继续教育：作业已提交";
+lnqExamFinishManual();
+return;
+}
+const blocks0 = lnqReadExamDom();
+if (!blocks0.length) {
+state.status = "上海大学继续教育：等待作业题目加载";
+return;
+}
+const listBlocks = lnqExamEnsureBlocks(blocks0);
+if (!listBlocks.length) {
+state.status = "上海大学继续教育：等待题目加载";
+return;
+}
+if (!listBlocks.some((b) => b.canDo)) {
+state.status = "上海大学继续教育：当前页面不可作答（可能已提交或未开始）";
+if (!lnqExam.readOnlyNoted) {
+lnqExam.readOnlyNoted = true;
+log("上海大学继续教育：当前作业页面不可作答（可能已提交或未开始），未执行自动答题", "warning");
+}
+lnqExamFinishManual();
+return;
+}
+try { if (useSettingStore().tabIndex !== "2") useSettingStore().tabIndex = "2"; } catch (_) {}
+lnqExamSyncPanel(listBlocks, false);
+const startedAt = Date.now();
+let processed = 0;
+while (Date.now() - startedAt < 5000 && processed < 8) {
+if (!(lnqExam.manual || !!(useSettingStore().config.basicConfig.autoAnswer && useSettingStore().config.basicConfig.autoAnswer.value))) return;
+if (lnqExam.submitted || lnqExam.submitBlocked) return;
+const blocks = lnqExamEnsureBlocks(lnqReadExamDom());
+let target = null;
+let pendingPick = null;
+let failedCount = 0;
+for (const b of blocks) {
+const rec = lnqExam.records[b.key];
+if (!rec) continue;
+if (rec.code === 1) continue;
+if (!b.canDo) {
+failedCount += 1;
+continue;
+}
+if (rec.code === 0 && rec.storeAnswer && rec.storeAnswer.src === "pick") {
+if (!pendingPick) pendingPick = rec;
+continue;
+}
+if (rec.code === -1 && rec.asked) {
+failedCount += 1;
+continue;
+}
+target = b;
+break;
+}
+if (!target) {
+const allDone = blocks.every((b) => {
+const r = lnqExam.records[b.key];
+return r && r.code === 1;
+});
+if (allDone) {
+await lnqExamTrySubmit(blocks, autoOn);
+return;
+}
+if (pendingPick) {
+state.status = `上海大学继续教育：第 ${pendingPick.num} 题有相似题，请在答题面板选择后继续`;
+return;
+}
+state.status = `上海大学继续教育：已填完可答题目，还有 ${failedCount} 题未作答，请手动处理`;
+lnqWarn("incomplete", `上海大学继续教育：还有 ${failedCount} 题没有答出来，未自动提交，请手动处理后提交`, 120000);
+lnqExamFinishManual();
+return;
+}
+const rec = lnqExam.records[target.key];
+lnqExam.currentIndex = Math.max(0, (rec.num || 1) - 1);
+const outcome = await lnqExamProcessBlock(target, rec);
+processed += 1;
+if (outcome && outcome.cancelled) return;
+}
+state.status = "上海大学继续教育：正在填写答案…";
+} catch (e) {
+log("上海大学继续教育自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+} finally {
+lnqExam.busy = false;
+}
+};
+
+// ===== U 校园 5.0 新教材答题：ucloud / ucontent 外壳 + ipub 阅读器 iframe =====
+// 页面通过自己的学习追踪记录完成度：这里只点页面选项、输入答案、由页面自己提交，
+// 不直接伪造平台接口。默认只填不提交，开启「U 校园答完自动提交」后才点提交按钮。
+const isUschool5ShellHost = () => {
+try { return USCHOOL5.isShellHost() && USCHOOL5.isShellPage(); } catch (_) { return false; }
+};
+const u5PostShellCmd = (cmd) => {
+try {
+const msg = { __xsU5Cmd: String(cmd || "") };
+for (let i = 0; i < window.frames.length; i++) {
+try { window.frames[i].postMessage(msg, "*"); } catch (_) {}
+}
+} catch (_) {}
+};
+const u5Quiz = {
+chapterId: "",
+buildSig: "",
+entries: [],
+skipped: {},
+records: Object.create(null),
+busy: false,
+manual: false,
+stoppedChapter: "",
+manualNoted: Object.create(null),
+manualGroupsNoted: Object.create(null),
+fillDoneNoted: Object.create(null),
+failNoted: Object.create(null),
+submitAttempted: Object.create(null),
+lastSnapSig: ""
+};
+const u5CssEscape = (s) => String(s == null ? "" : s).replace(/["\\]/g, "\\$&");
+const u5Visible = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+const r = el.getBoundingClientRect();
+if (!r || (r.width <= 0 && r.height <= 0)) return false;
+const st = getComputedStyle(el);
+return st.display !== "none" && st.visibility !== "hidden";
+} catch (_) { return false; }
+};
+const u5DomGroups = () => {
+const out = [];
+try {
+document.querySelectorAll("[data-ipublish-question-group-type][id]").forEach((el) => out.push(el));
+} catch (_) {}
+return out;
+};
+const u5FindDomGroup = (groupId) => {
+try {
+if (!groupId) return null;
+const direct = document.getElementById(String(groupId));
+if (direct && direct.hasAttribute && direct.hasAttribute("data-ipublish-question-group-type")) return direct;
+const list = document.querySelectorAll('[data-ipublish-question-group-type][id="' + u5CssEscape(groupId) + '"]');
+return list && list[0] ? list[0] : null;
+} catch (_) { return null; }
+};
+const u5FindItemEl = (groupEl, entry) => {
+try {
+if (!groupEl) return null;
+if (entry && entry.itemId) {
+const q = groupEl.querySelector('[data-question-id="' + u5CssEscape(entry.itemId) + '"]');
+if (q) return q;
+}
+const all = groupEl.querySelectorAll("[data-question-id]");
+if (all.length === 1) return all[0];
+if (entry && entry.itemId && all.length > 1) {
+// 同组多题时 itemId 对不上就不冒险往整组里点
+return null;
+}
+return groupEl;
+} catch (_) { return groupEl; }
+};
+const u5DomSubmitted = (groupEl) => {
+try {
+if (!groupEl) return false;
+const txt = String(groupEl.innerText || groupEl.textContent || "");
+if (/重新作答|得分\s*[：:]/.test(txt)) return true;
+if (groupEl.querySelector('[class*="view-parsing-answer"], [class*="q-answer-and-analysis"], [class*="answerAnalysis"]')) return true;
+} catch (_) {}
+return false;
+};
+const u5NormText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim().toLowerCase();
+const u5TFValue = (s) => {
+const t = USCHOOL5.cleanText(s);
+if (!t) return "";
+if (/^(t|true|正确|正確|对|對|是|√|1)$/i.test(t)) return "T";
+if (/^(f|false|错误|錯誤|错|錯|否|×|x|0)$/i.test(t)) return "F";
+if (/^(正确|对|是)/.test(t) && /\bT\b/i.test(t)) return "T";
+if (/^(错误|错|否)/.test(t) && /\bF\b/i.test(t)) return "F";
+const j = judgeNorm(t);
+if (j === "对") return "T";
+if (j === "错") return "F";
+return "";
+};
+const u5FindOption = (options, raw, tf) => {
+const list = Array.isArray(options) ? options : [];
+const s = String(raw == null ? "" : raw).trim();
+if (!s || !list.length) return null;
+const n = norm(s);
+if (tf) {
+const tv = u5TFValue(s);
+if (tv) {
+const hit = list.find((o) => String(o.label || "").trim().toUpperCase() === tv
+|| String(o.optionId || "").trim().toUpperCase() === tv
+|| u5TFValue(o.text) === tv || u5TFValue(o.label) === tv);
+if (hit) return hit;
+}
+}
+let hit = list.find((o) => norm(o.label) === n || norm(o.optionId) === n);
+if (hit) return hit;
+const cleaned = s.replace(/^(?:选项|答案|选|option|answer)\s*/i, "");
+const lm = cleaned.match(/^([A-Ha-h])(?:\s*[.、,，:：)）]|$)/);
+if (lm) {
+const letter = lm[1].toUpperCase();
+hit = list.find((o) => String(o.label || "").trim().toUpperCase() === letter);
+if (hit) return hit;
+}
+hit = list.find((o) => norm(o.text) === n);
+if (hit) return hit;
+const stripped = stripLetter(s);
+if (stripped && stripped !== s) {
+const sn = norm(stripped);
+hit = list.find((o) => norm(o.text) === sn);
+if (hit) return hit;
+}
+const cands = list.filter((o) => {
+const ot = norm(o.text);
+if (!ot) return false;
+if (ot === n) return true;
+const shortLen = Math.min(ot.length, n.length);
+return shortLen >= 2 && (ot.includes(n) || n.includes(ot));
+});
+if (cands.length === 1) return cands[0];
+if (stripped && stripped !== s) {
+const sn = norm(stripped);
+if (sn.length >= 2) {
+const sc = list.filter((o) => { const ot = norm(o.text); return ot && ot.includes(sn); });
+if (sc.length === 1) return sc[0];
+}
+}
+return null;
+};
+const u5ChildInfo = (ch, item) => ({
+childId: String(ch && (ch.childId || ch.id) || ""),
+questionType: String(ch && ch.questionType || (item && item.questionType) || ""),
+options: USCHOOL5.optionsForChild(ch, item),
+raw: ch
+});
+const u5ChildText = (ch) => {
+if (!ch || typeof ch !== "object") return "";
+const t = USCHOOL5.lexicalPlain(ch.quesText);
+if (t) return t;
+return USCHOOL5.cleanText(String(ch.quesTextString || ""));
+};
+const u5ItemText = (item) => {
+if (!item || typeof item !== "object") return "";
+const t = USCHOOL5.lexicalPlain(item.quesText);
+if (t) return t;
+return USCHOOL5.cleanText(String(item.quesTextString || ""));
+};
+const u5ComposeDisplay = (context, material, direction, body, cLim, mLim, dLim) => {
+const parts = [];
+const ctx = String(context || "").trim();
+const mat = String(material || "").trim();
+const dir = String(direction || "").trim();
+if (ctx) parts.push("【前文】\n" + ctx.slice(-cLim));
+if (mat) parts.push("【材料】\n" + mat.slice(0, mLim));
+if (dir) parts.push("【要求】\n" + dir.slice(0, dLim));
+if (body) parts.push(String(body));
+return USCHOOL5.cleanText(parts.join("\n\n"));
+};
+const u5GroupHasMedia = (group, domGroup) => {
+try {
+const list = Array.isArray(group && group.list) ? group.list : [];
+const probe = JSON.stringify({
+material: group && group.material,
+direction: group && group.direction,
+list: list.map((it) => ({
+q: it && it.quesText,
+qs: it && it.quesTextString,
+c: Array.isArray(it && it.children) ? it.children.map((c) => c && c.quesText) : [],
+o: Array.isArray(it && it.options) ? it.options.map((o) => o && o.optionValue) : []
+}))
+});
+if (/insert-audio|insert-video/i.test(probe)) return true;
+} catch (_) {}
+try {
+if (domGroup && domGroup.querySelector('audio, video, [data-lexical-node-type="insert-audio"], [data-lexical-node-type="insert-video"]')) return true;
+} catch (_) {}
+return false;
+};
+const u5BuildEntries = (chapterId, entryObj) => {
+const groups = Array.isArray(entryObj && entryObj.questionList) ? entryObj.questionList : [];
+const entries = [];
+const skipped = {};
+for (const group of groups) {
+if (!group || !group.groupId) continue;
+const groupType = String(group.groupType || "");
+if (!USCHOOL5.isObjectiveType(groupType)) {
+skipped[groupType] = (skipped[groupType] || 0) + 1;
+continue;
+}
+const groupId = String(group.groupId);
+const context = USCHOOL5.getContextForGroup(chapterId, groupId);
+const direction = USCHOOL5.lexicalPlain(group.direction);
+const materialText = USCHOOL5.lexicalPlain(group.material);
+const mediaNote = u5GroupHasMedia(group, u5FindDomGroup(groupId))
+? "（本题含听力音频或视频，平台没有提供原文，请结合题干和选项合理推断）"
+: "";
+const items = Array.isArray(group.list) ? group.list : [];
+const typeLabel = USCHOOL5.typeLabel(groupType);
+if (groupType === "single_choice_group" || groupType === "true_false_group" || groupType === "multi_choice_group") {
+items.forEach((item, idx) => {
+if (!item) return;
+const children = (Array.isArray(item.children) ? item.children : []).map((ch) => u5ChildInfo(ch, item)).filter((c) => c.childId);
+if (!children.length) return;
+const mode = groupType === "true_false_group" ? "true_false" : groupType === "multi_choice_group" ? "multi" : "single";
+const nonScoring = mode === "multi" && children.every((c) => c.raw && c.raw.isScoring === false);
+// 学习目标 Checklist 是纯展示清单，页面没有可点的题目组，不当作题目
+if (nonScoring) return;
+const baseParts = [];
+const itemT = u5ItemText(item);
+if (itemT && !/^\s*[\d.、．)）]+\s*$/.test(itemT)) baseParts.push(itemT);
+for (const c of children) {
+const ct = u5ChildText(c.raw);
+if (!ct) continue;
+const cn = u5NormText(ct);
+if (!baseParts.length || !baseParts.some((x) => {
+const xn = u5NormText(x);
+return xn && (xn.includes(cn) || cn.includes(xn));
+})) baseParts.push(ct);
+}
+if (!baseParts.length) baseParts.push(itemT || typeLabel);
+const base = baseParts.join("\n");
+const options = (children[0] && children[0].options) || [];
+const optionLines = options.map((o) => `${o.label}. ${o.text}`);
+const body = base + (optionLines.length ? "\n" + optionLines.join("\n") : "");
+const displayText = u5ComposeDisplay(context, materialText, direction, body, 900, 1200, 600);
+let aiTitle = u5ComposeDisplay(context, materialText, direction, base, 1600, 1800, 700);
+if (mode === "multi") aiTitle += "\n请选出所有正确选项，返回选项字母数组（例如 [\"A\", \"C\"]）。";
+if (mode === "true_false") aiTitle += "\n请判断这句话是否正确，返回 \"T\" 或 \"F\"（或「正确」/「错误」）。";
+aiTitle += mediaNote;
+entries.push({
+id: `${groupId}:${item.id || idx}`,
+chapterId, groupId, groupType, typeLabel, mode,
+itemId: String(item.id || ""), item, children, rightOptions: [],
+displayText, aiTitle, optionsText: optionLines,
+context: context.slice(-1600), nonScoringChecklist: nonScoring
+});
+});
+} else if (groupType === "fill_blanks_group" || groupType === "fill_blanks_dropdown_group") {
+items.forEach((item, idx) => {
+if (!item) return;
+const allChildren = Array.isArray(item.children) ? item.children : [];
+const blankNodes = USCHOOL5.extractBlankNodes(item.quesText);
+const byId = Object.create(null);
+for (const ch of allChildren) {
+const info = u5ChildInfo(ch, item);
+if (info.childId) byId[info.childId] = info;
+}
+const ordered = [];
+for (const bn of blankNodes) {
+if (bn.id && byId[bn.id] && !ordered.includes(byId[bn.id])) ordered.push(byId[bn.id]);
+}
+for (const info of Object.values(byId)) {
+if (!ordered.includes(info)) ordered.push(info);
+}
+const children = ordered.length ? ordered : allChildren.map((ch) => u5ChildInfo(ch, item)).filter((c) => c.childId);
+if (!children.length) return;
+const mode = groupType === "fill_blanks_dropdown_group" ? "dropdown" : "fill";
+const itemT = u5ItemText(item) || typeLabel;
+const options = (children[0] && children[0].options) || [];
+const optionLines = mode === "dropdown" ? options.map((o) => `${o.label}. ${o.text}`) : [];
+const body = itemT + (optionLines.length ? "\n选项：\n" + optionLines.join("\n") : "");
+const displayText = u5ComposeDisplay(context, materialText, direction, body, 900, 1200, 600);
+let aiTitle = u5ComposeDisplay(context, materialText, direction, itemT, 1600, 1800, 700);
+if (mode === "fill") {
+aiTitle += `\n本题共 ${children.length} 个空（题面里的【空1】到【空${children.length}】），请按空位顺序填写每个空的答案，返回答案数组（例如 ["word1", "word2"]）。`;
+} else {
+aiTitle += (optionLines.length ? "\n选项：\n" + optionLines.join("\n") : "")
++ `\n本题共 ${children.length} 个空（题面里的【空1】到【空${children.length}】），请按空位顺序选择每个空对应的选项字母，返回答案数组（例如 ["A", "C"]）。`;
+}
+aiTitle += mediaNote;
+entries.push({
+id: `${groupId}:${item.id || idx}`,
+chapterId, groupId, groupType, typeLabel, mode,
+itemId: String(item.id || ""), item, children, rightOptions: [],
+displayText, aiTitle, optionsText: optionLines,
+context: context.slice(-1600), nonScoringChecklist: false
+});
+});
+} else if (groupType === "text_match_group") {
+items.forEach((item, idx) => {
+if (!item) return;
+const children = (Array.isArray(item.children) ? item.children : []).map((ch) => u5ChildInfo(ch, item)).filter((c) => c.childId);
+const rightOptions = USCHOOL5.optionsForChild(null, item);
+if (!children.length || !rightOptions.length) return;
+const leftLines = children.map((c, i) => `${i + 1}. ${u5ChildText(c.raw) || ""}`.trim());
+const rightLines = rightOptions.map((o) => `${o.label}. ${o.text}`);
+const body = `匹配题：请把左侧每一项和右侧正确选项配对。\n左侧：\n${leftLines.join("\n")}\n右侧：\n${rightLines.join("\n")}`;
+const displayText = u5ComposeDisplay(context, materialText, direction, body, 900, 1200, 600);
+const aiTitle = u5ComposeDisplay(context, materialText, direction, body, 1600, 1800, 700)
++ `\n请按左侧 1 到 ${children.length} 的顺序，给出每一项对应的右侧选项字母，返回答案数组（例如 ["C", "A", "B", "D"]）。` + mediaNote;
+entries.push({
+id: `${groupId}:${item.id || idx}`,
+chapterId, groupId, groupType, typeLabel, mode: "match",
+itemId: String(item.id || ""), item, children, rightOptions,
+displayText, aiTitle, optionsText: rightLines,
+context: context.slice(-1600), nonScoringChecklist: false
+});
+});
+} else if (groupType === "sequence_group") {
+items.forEach((item, idx) => {
+if (!item) return;
+const children = (Array.isArray(item.children) ? item.children : []).map((ch) => u5ChildInfo(ch, item)).filter((c) => c.childId);
+if (!children.length) return;
+const options = (children[0] && children[0].options) || [];
+const lines = options.map((o) => `${o.label}. ${o.text}`);
+const body = `排序题：请按正确顺序排列以下内容。\n${lines.join("\n")}`;
+const displayText = u5ComposeDisplay(context, materialText, direction, body, 900, 1200, 600);
+entries.push({
+id: `${groupId}:${item.id || idx}`,
+chapterId, groupId, groupType, typeLabel, mode: "sequence",
+itemId: String(item.id || ""), item, children, rightOptions: [],
+displayText, aiTitle: displayText, optionsText: lines,
+context: context.slice(-1600), nonScoringChecklist: false
+});
+});
+}
+}
+return { entries, skipped };
+};
+const u5EnsureEntries = () => {
+const chapterId = USCHOOL5.getChapterId() || "";
+const chapter = chapterId ? USCHOOL5.getChapter(chapterId) : null;
+if (!chapterId || !chapter) return false;
+const groups = Array.isArray(chapter.questionList) ? chapter.questionList : [];
+const sig = chapterId + "|" + groups.map((g) => `${g.groupId}:${g.groupType}:${Array.isArray(g.list) ? g.list.length : 0}`).join(",");
+if (u5Quiz.buildSig === sig) return true;
+const prevChapter = u5Quiz.chapterId;
+if (prevChapter !== chapterId) {
+state.logs = [];
+u5Quiz.submitAttempted = Object.create(null);
+u5Quiz.lastSnapSig = "";
+}
+u5Quiz.chapterId = chapterId;
+u5Quiz.buildSig = sig;
+const built = u5BuildEntries(chapterId, chapter);
+u5Quiz.entries = built.entries;
+u5Quiz.skipped = built.skipped;
+u5Quiz.records = Object.create(null);
+return true;
+};
+const u5LogManualGroups = () => {
+const chapterId = u5Quiz.chapterId || "";
+if (!chapterId || u5Quiz.manualGroupsNoted[chapterId]) return;
+u5Quiz.manualGroupsNoted[chapterId] = true;
+const skipped = u5Quiz.skipped || {};
+const count = Object.values(skipped).reduce((a, b) => a + b, 0);
+if (!count) return;
+const types = Object.keys(skipped);
+const hasOral = types.some((t) => /oral|video_dubbing|vocabulary|discussion|multi_media|record|speak/i.test(String(t)));
+log(`U校园：本单元另有 ${count} 组${hasOral ? "口语/录音/讨论" : "主观"}类题目需要手动作答，已跳过自动作答`, "warning");
+};
+const u5EntryNumber = (entry) => {
+const i = u5Quiz.entries.indexOf(entry);
+return i >= 0 ? i + 1 : 0;
+};
+const u5Rec = (entry) => {
+let rec = u5Quiz.records[entry.id];
+if (!rec) {
+rec = u5Quiz.records[entry.id] = { status: "pending", answer: { code: -1, answer: [], msg: "" }, touched: false };
+}
+return rec;
+};
+const u5StateAnswersForChild = (st, childId) => {
+const out = [];
+try {
+const list = st && Array.isArray(st.list) ? st.list : [];
+const cid = String(childId || "");
+for (const item of list) {
+const kids = item && Array.isArray(item.children) ? item.children : [];
+for (const ch of kids) {
+if (String((ch && (ch.childId || ch.id)) || "") !== cid) continue;
+const ans = Array.isArray(ch.answers) ? ch.answers : [];
+for (const a of ans) {
+if (a == null) continue;
+const v = a && typeof a === "object"
+? (a.answerValue != null ? a.answerValue : (a.value != null ? a.value : a.answer))
+: a;
+if (v == null) continue;
+if (typeof v === "string") {
+if (v.trim()) out.push(v);
+} else if (typeof v === "object") {
+out.push(JSON.stringify(v));
+} else {
+out.push(String(v));
+}
+}
+}
+}
+} catch (_) {}
+return out;
+};
+const u5ReferenceTargets = (entry) => {
+if (entry.mode === "sequence") return null;
+if (entry.nonScoringChecklist) {
+const ch = entry.children[0];
+const opts = (ch && ch.options) || [];
+if (!ch || !opts.length) return null;
+const targets = {};
+targets[ch.childId] = opts.map((o) => o.optionId);
+return { targets, display: ["勾选全部自评项"], specialMsg: "自评项已全部勾选" };
+}
+const st = USCHOOL5.getStateForGroup(entry.chapterId, entry.groupId);
+if (entry.mode === "single" || entry.mode === "multi" || entry.mode === "true_false") {
+if (!st) return null;
+const targets = {};
+const display = [];
+for (const ch of entry.children) {
+const raws = u5StateAnswersForChild(st, ch.childId);
+const picked = [];
+for (const raw of raws) {
+const o = u5FindOption(ch.options, raw, entry.mode === "true_false");
+if (o && !picked.some((p) => p.optionId === o.optionId)) picked.push(o);
+}
+if (!picked.length) return null;
+if (entry.mode !== "multi") picked.splice(1);
+targets[ch.childId] = picked.map((o) => o.optionId);
+display.push(picked.map((o) => `${o.label}. ${o.text}`).join("；"));
+}
+return { targets, display, specialMsg: "使用平台参考答案" };
+}
+if (entry.mode === "fill") {
+const blanks = USCHOOL5.extractBlankNodes(entry.item && entry.item.quesText);
+const byId = Object.create(null);
+for (const b of blanks) if (b.id) byId[b.id] = b;
+const targets = {};
+const display = [];
+for (const ch of entry.children) {
+const vals = [];
+const bn = byId[ch.childId];
+if (bn && !USCHOOL5.isPlaceholderBlank(bn.value)) vals.push(String(bn.value).trim());
+if (!vals.length && st) {
+for (const raw of u5StateAnswersForChild(st, ch.childId)) {
+const v = USCHOOL5.lexicalPlain(raw);
+if (v && !USCHOOL5.isPlaceholderBlank(v)) vals.push(v);
+}
+}
+const v = vals.length ? String(vals[0]).trim() : "";
+if (!v) return null;
+targets[ch.childId] = [v];
+display.push(v);
+}
+return { targets, display, specialMsg: "使用平台参考答案" };
+}
+if (entry.mode === "dropdown") {
+const blanks = USCHOOL5.extractBlankNodes(entry.item && entry.item.quesText);
+const byId = Object.create(null);
+for (const b of blanks) if (b.id) byId[b.id] = b;
+const targets = {};
+const display = [];
+for (const ch of entry.children) {
+let picked = null;
+if (st) {
+for (const raw of u5StateAnswersForChild(st, ch.childId)) {
+const o = u5FindOption(ch.options, raw, false);
+if (o) { picked = o; break; }
+}
+}
+if (!picked && byId[ch.childId] && !USCHOOL5.isPlaceholderBlank(byId[ch.childId].value)) {
+picked = u5FindOption(ch.options, byId[ch.childId].value, false);
+}
+if (!picked) return null;
+targets[ch.childId] = [picked.optionId];
+display.push(`${picked.label}. ${picked.text}`);
+}
+return { targets, display, specialMsg: "使用平台参考答案" };
+}
+if (entry.mode === "match") {
+if (!st) return null;
+const targets = {};
+const display = [];
+for (let i = 0; i < entry.children.length; i++) {
+const ch = entry.children[i];
+let picked = null;
+for (const raw of u5StateAnswersForChild(st, ch.childId)) {
+const o = u5FindOption(entry.rightOptions, raw, false);
+if (o) { picked = o; break; }
+}
+if (!picked) return null;
+targets[ch.childId] = [picked.optionId];
+display.push(`${i + 1}-${picked.label}. ${picked.text}`);
+}
+return { targets, display, specialMsg: "使用平台参考答案" };
+}
+return null;
+};
+const u5SplitAnswers = (answers, n) => {
+let arr = (Array.isArray(answers) ? answers : [answers])
+.map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+if (arr.length === n) return arr;
+if (arr.length === 1 && n > 1) {
+const raw = arr[0];
+const seps = [/\r?\n+/, /\s*[;；|｜]\s*/, /\s*[、,，]\s*/];
+for (const re of seps) {
+const parts = raw.split(re).map((s) => s.trim()).filter(Boolean);
+if (parts.length === n) return parts;
+}
+const ws = raw.split(/\s+/).map((s) => s.trim()).filter(Boolean);
+if (ws.length === n) return ws;
+}
+if (arr.length > n) return arr.slice(0, n);
+return arr;
+};
+const u5ParseMatchAnswers = (answers, n) => {
+let arr = (Array.isArray(answers) ? answers : [answers])
+.map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+if (arr.length === n) return arr;
+if (arr.length === 1) {
+const raw = arr[0];
+const pairs = {};
+const re = /(?:^|[\s,，;；])(\d+)\s*[-－—:：.、)）>→]+\s*([A-Ha-h])(?=$|[\s,，;；])/g;
+let m = null;
+let count = 0;
+while ((m = re.exec(raw))) {
+const idx = Number(m[1]) - 1;
+if (idx >= 0 && idx < n && !pairs[idx]) {
+pairs[idx] = m[2].toUpperCase();
+count++;
+}
+}
+if (count >= n) return Array.from({ length: n }, (_, i) => pairs[i] || "");
+const compactPairs = {};
+const re2 = /(\d+)\s*[-－—:：.、)）>→]*\s*([A-Ha-h])/g;
+let c2 = 0;
+while ((m = re2.exec(raw))) {
+const idx = Number(m[1]) - 1;
+if (idx >= 0 && idx < n && !compactPairs[idx]) {
+compactPairs[idx] = m[2].toUpperCase();
+c2++;
+}
+}
+if (c2 >= n) return Array.from({ length: n }, (_, i) => compactPairs[i] || "");
+const letters = raw.replace(/[^A-Ha-h]/g, "").toUpperCase();
+if (letters.length === n && /^[A-H]+$/.test(letters)) return letters.split("");
+for (const re3 of [/\r?\n+/, /\s*[;；|｜]\s*/, /\s*[、,，]\s*/, /\s+/]) {
+const parts = raw.split(re3).map((s) => s.trim()).filter(Boolean);
+if (parts.length === n) return parts;
+}
+}
+if (arr.length > n) return arr.slice(0, n);
+return arr;
+};
+const u5PickOptions = (options, answers, multi, tf) => {
+const picked = [];
+for (const raw of answers || []) {
+const s = String(raw == null ? "" : raw).trim();
+if (!s) continue;
+let parts = [s];
+if (multi && /^[A-Ha-h](?:\s*[,，、;；|]\s*[A-Ha-h])+$/.test(s)) {
+parts = s.split(/[\s,，、;；|]+/).filter(Boolean);
+}
+for (const part of parts) {
+const o = u5FindOption(options, part, tf);
+if (o && !picked.some((p) => p.optionId === o.optionId)) picked.push(o);
+if (!multi && picked.length) break;
+}
+if (!multi && picked.length) break;
+}
+return picked;
+};
+const u5TargetsFromAI = (entry, answers) => {
+if (entry.mode === "single" || entry.mode === "multi" || entry.mode === "true_false") {
+const tf = entry.mode === "true_false";
+if (entry.children.length === 1) {
+const ch = entry.children[0];
+const picked = u5PickOptions(ch.options, answers, entry.mode === "multi", tf);
+if (!picked.length) return null;
+if (entry.mode !== "multi") picked.splice(1);
+const targets = {};
+targets[ch.childId] = picked.map((o) => o.optionId);
+const display = [picked.map((o) => `${o.label}. ${o.text}`).join("；")];
+return { targets, display, specialMsg: "已使用自动答案" };
+}
+let arr = answers;
+if (arr.length !== entry.children.length) arr = u5SplitAnswers(answers, entry.children.length);
+if (arr.length < entry.children.length) return null;
+const targets = {};
+const display = [];
+for (let i = 0; i < entry.children.length; i++) {
+const ch = entry.children[i];
+const picked = u5PickOptions(ch.options, [arr[i]], entry.mode === "multi", tf);
+if (!picked.length) return null;
+if (entry.mode !== "multi") picked.splice(1);
+targets[ch.childId] = picked.map((o) => o.optionId);
+display.push(picked.map((o) => `${o.label}. ${o.text}`).join("；"));
+}
+return { targets, display, specialMsg: "已使用自动答案" };
+}
+if (entry.mode === "fill") {
+const n = entry.children.length;
+const vals = u5SplitAnswers(answers, n);
+if (vals.length < n) return null;
+const targets = {};
+const display = [];
+for (let i = 0; i < n; i++) {
+const v = String(vals[i] == null ? "" : vals[i]).trim();
+if (!v) return null;
+targets[entry.children[i].childId] = [v];
+display.push(v);
+}
+return { targets, display, specialMsg: "已使用自动答案" };
+}
+if (entry.mode === "dropdown") {
+const n = entry.children.length;
+const vals = u5SplitAnswers(answers, n);
+if (vals.length < n) return null;
+const targets = {};
+const display = [];
+for (let i = 0; i < n; i++) {
+const ch = entry.children[i];
+const o = u5FindOption(ch.options, vals[i], false);
+if (!o) return null;
+targets[ch.childId] = [o.optionId];
+display.push(`${o.label}. ${o.text}`);
+}
+return { targets, display, specialMsg: "已使用自动答案" };
+}
+if (entry.mode === "match") {
+const n = entry.children.length;
+const vals = u5ParseMatchAnswers(answers, n);
+if (vals.length < n) return null;
+const targets = {};
+const display = [];
+for (let i = 0; i < n; i++) {
+const o = u5FindOption(entry.rightOptions || [], vals[i], false);
+if (!o) return null;
+targets[entry.children[i].childId] = [o.optionId];
+display.push(`${i + 1}-${o.label}. ${o.text}`);
+}
+return { targets, display, specialMsg: "已使用自动答案" };
+}
+return null;
+};
+const u5RequestReason = () => "避免请求过于频繁，稍后重试";
+const u5ChoiceRows = (qEl) => {
+const rows = Array.from(qEl.querySelectorAll('[class*="chioceView_strongListView"]'));
+return rows.map((row) => {
+const labelEl = row.querySelector('[class*="chioceView_strongItem"]') || row;
+const label = String(labelEl.textContent || row.textContent || "").trim();
+return { row, labelEl, label };
+});
+};
+const u5ChoiceIsSelected = (r) => /selected/i.test(String((r.labelEl && r.labelEl.className) || ""))
+|| /selected/i.test(String((r.row && r.row.className) || ""));
+const u5EntryHasExistingAnswer = (entry, groupEl) => {
+try {
+if (entry.mode === "match") {
+return groupEl.querySelectorAll(".react-flow__edge").length > 0;
+}
+if (entry.mode === "single" || entry.mode === "multi") {
+const qEl = u5FindItemEl(groupEl, entry);
+if (!qEl) return false;
+return u5ChoiceRows(qEl).some((r) => u5ChoiceIsSelected(r));
+}
+if (entry.mode === "true_false") {
+const qEl = u5FindItemEl(groupEl, entry);
+if (!qEl) return false;
+const opts = u5TFOptions(qEl);
+return opts.some((o) => u5TFIsSelected(o.el));
+}
+if (entry.mode === "fill") {
+for (const ch of entry.children) {
+const wrap = groupEl.querySelector('[data-dig-empty-id="' + u5CssEscape(ch.childId) + '"]');
+const input = wrap && wrap.querySelector('input:not([type="hidden"]), textarea');
+if (input && String(input.value || "").trim()) return true;
+}
+}
+} catch (_) {}
+return false;
+};
+const u5TFOptions = (qEl) => {
+const all = Array.from(qEl.querySelectorAll('[class*="answer_option"]'))
+.filter((el) => !/answer_options/i.test(String(el.className || "")));
+const leaf = all.filter((el) => !all.some((other) => other !== el && other.contains(el)));
+return leaf.map((el) => ({ el, text: String(el.innerText || el.textContent || "").trim() }));
+};
+const u5TFIsSelected = (el) => {
+const cls = String((el && el.className) || "");
+if (/answer_optionActive(?!False)/i.test(cls)) return true;
+if (/(?:^|\s)(?:selected|active|checked)(?:\s|$)/i.test(cls)) return true;
+const inp = el && el.querySelector && el.querySelector('input[type="radio"], input[type="checkbox"]');
+return !!(inp && inp.checked);
+};
+const u5Retry = (msg) => ({ ok: false, retry: true, msg });
+const u5FillChoiceEntry = async (entry, targets) => {
+const groupEl = u5FindDomGroup(entry.groupId);
+if (!groupEl) return u5Retry("题目还没加载出来");
+const ch = entry.children[0];
+const qEl = u5FindItemEl(groupEl, entry);
+if (!qEl) return u5Retry("题目节点还没加载");
+const rows = u5ChoiceRows(qEl);
+if (!rows.length) return u5Retry("页面上没找到选项");
+const wantIds = (targets && targets[ch.childId]) || [];
+const wantRows = [];
+for (const wid of wantIds) {
+const o = (ch.options || []).find((x) => String(x.optionId) === String(wid));
+if (!o) continue;
+const ol = norm(o.label);
+const ot = norm(o.text);
+let r = rows.find((rr) => {
+const lt = String(rr.label || "").trim();
+return norm(lt) === ol || lt.toUpperCase() === String(o.label || "").toUpperCase()
+|| lt.toUpperCase().startsWith(String(o.label || "").toUpperCase());
+});
+if (!r && ot) {
+const otNorm = norm(o.text);
+r = rows.find((rr) => {
+const rn = norm(rr.row.textContent);
+return rn === otNorm || (otNorm.length >= 2 && rn.includes(otNorm));
+});
+}
+if (r && !wantRows.includes(r)) wantRows.push(r);
+}
+if (!wantRows.length) return { ok: false, msg: "答案没对上页面选项" };
+const multi = entry.mode === "multi" || entry.nonScoringChecklist;
+if (!multi && wantRows.length > 1) wantRows.splice(1);
+for (const r of rows) {
+const want = wantRows.includes(r);
+const sel = u5ChoiceIsSelected(r);
+if (want !== sel) {
+try { r.row.click(); } catch (_) {}
+await sleep(0.28);
+if (u5ChoiceIsSelected(r) !== want) {
+try { r.labelEl.click(); } catch (_) {}
+await sleep(0.28);
+}
+}
+}
+const missed = wantRows.find((r) => !u5ChoiceIsSelected(r));
+if (missed) return { ok: false, msg: "点了选项但页面没有选中" };
+if (!multi) {
+const extra = rows.find((r) => u5ChoiceIsSelected(r) && !wantRows.includes(r));
+if (extra) return { ok: false, msg: "单选的其它选项没有取消" };
+}
+return { ok: true };
+};
+const u5FillTrueFalseEntry = async (entry, targets) => {
+const groupEl = u5FindDomGroup(entry.groupId);
+if (!groupEl) return u5Retry("题目还没加载出来");
+const ch = entry.children[0];
+const qEl = u5FindItemEl(groupEl, entry);
+if (!qEl) return u5Retry("题目节点还没加载");
+const opts = u5TFOptions(qEl);
+if (!opts.length) return u5Retry("页面上没找到判断选项");
+const wantIds = (targets && targets[ch.childId]) || [];
+const o = (ch.options || []).find((x) => wantIds.includes(String(x.optionId)));
+if (!o) return { ok: false, msg: "判断题答案格式不对" };
+const targetVal = u5TFValue(o.label) || u5TFValue(o.text);
+const targetOpt = opts.find((x) => {
+const tv = u5TFValue(x.text);
+if (tv && targetVal && tv === targetVal) return true;
+const tn = norm(x.text);
+const on = norm(o.text);
+return on && (tn === on || tn.includes(on) || on.includes(tn));
+});
+if (!targetOpt) return { ok: false, msg: "判断题选项没对上" };
+for (const opt of opts) {
+const want = opt === targetOpt;
+if (u5TFIsSelected(opt.el) !== want) {
+try { opt.el.click(); } catch (_) {}
+await sleep(0.3);
+}
+}
+if (!u5TFIsSelected(targetOpt.el)) {
+try { targetOpt.el.click(); } catch (_) {}
+await sleep(0.3);
+}
+if (!u5TFIsSelected(targetOpt.el)) return { ok: false, msg: "点了判断选项但页面没有选中" };
+return { ok: true };
+};
+const u5SetInputValue = (input, value) => {
+try {
+const view = (input.ownerDocument && input.ownerDocument.defaultView) || window;
+const proto = input.tagName === "TEXTAREA" ? view.HTMLTextAreaElement.prototype : view.HTMLInputElement.prototype;
+const desc = Object.getOwnPropertyDescriptor(proto, "value");
+if (desc && desc.set) desc.set.call(input, value);
+else input.value = value;
+input.dispatchEvent(new view.Event("input", { bubbles: true }));
+input.dispatchEvent(new view.Event("change", { bubbles: true }));
+return true;
+} catch (_) {
+try {
+input.value = value;
+input.dispatchEvent(new Event("input", { bubbles: true }));
+input.dispatchEvent(new Event("change", { bubbles: true }));
+return true;
+} catch (__) { return false; }
+}
+};
+const u5FillBlanksEntry = async (entry, targets) => {
+const groupEl = u5FindDomGroup(entry.groupId);
+if (!groupEl) return u5Retry("题目还没加载出来");
+const jobs = [];
+for (const ch of entry.children) {
+const val = String((targets[ch.childId] || [])[0] || "").trim();
+if (!val) return { ok: false, msg: "有一个空的答案为空" };
+const wrap = groupEl.querySelector('[data-dig-empty-id="' + u5CssEscape(ch.childId) + '"]');
+if (!wrap) return u5Retry("页面上没找到填空框");
+const input = wrap.querySelector('input:not([type="hidden"]), textarea') || wrap.querySelector("input");
+if (!input) return u5Retry("填空框不能输入");
+jobs.push({ input, val });
+}
+for (const job of jobs) {
+const input = job.input;
+const val = job.val;
+if (String(input.value || "").trim() === val) continue;
+u5SetInputValue(input, val);
+await sleep(0.18);
+if (String(input.value || "").trim() !== val) return { ok: false, msg: "填空内容没有写进去" };
+}
+return { ok: true };
+};
+const u5VisibleDropOptions = () => {
+const list = Array.from(document.querySelectorAll('[role="option"], [class*="digEmptySelectView_optionItem"]')).filter((el) => u5Visible(el));
+return list.filter((el) => !list.some((other) => other !== el && other.contains(el)));
+};
+const u5DropElMatches = (el, o) => {
+const raw = String(el.innerText || el.textContent || "").trim();
+const n = norm(raw);
+if (!n) return false;
+const ol = norm(o.label);
+const ot = norm(o.text);
+if (n === ol || n === ot) return true;
+if (ol && n.startsWith(ol) && norm(raw.replace(/^[A-Ha-h](?:\s*[.、,，:：)）]\s*|\s+)/, "")) === ot) return true;
+if (ot && ot.length >= 2 && n.includes(ot)) return true;
+return false;
+};
+const u5FillDropdownEntry = async (entry, targets) => {
+const groupEl = u5FindDomGroup(entry.groupId);
+if (!groupEl) return u5Retry("题目还没加载出来");
+const jobs = [];
+for (const ch of entry.children) {
+const wid = String((targets[ch.childId] || [])[0] || "");
+const o = (ch.options || []).find((x) => String(x.optionId) === wid);
+if (!o) return { ok: false, msg: "选词答案没映射到选项" };
+const wrap = groupEl.querySelector('[data-dig-empty-id="' + u5CssEscape(ch.childId) + '"]');
+if (!wrap) return u5Retry("页面上没找到选词框");
+jobs.push({ wrap, o });
+}
+for (const job of jobs) {
+const wrap = job.wrap;
+const o = job.o;
+const trigger = wrap.querySelector('[class*="digEmptySelectView_selectTrigger"], [class*="selectTrigger"], [role="combobox"]') || wrap;
+try { trigger.click(); } catch (_) {}
+await sleep(0.35);
+let opts = u5VisibleDropOptions();
+if (!opts.length) {
+try {
+trigger.dispatchEvent(new MouseEvent("mousedown", { bubbles: true, cancelable: true }));
+trigger.click();
+} catch (_) {}
+await sleep(0.35);
+opts = u5VisibleDropOptions();
+}
+const pick = opts.find((el) => u5DropElMatches(el, o));
+if (!pick) {
+try { document.body.click(); } catch (_) {}
+return { ok: false, msg: `下拉里没找到「${String(o.text || o.label).slice(0, 16)}」` };
+}
+try { pick.click(); } catch (_) {}
+await sleep(0.35);
+}
+return { ok: true };
+};
+const u5MatchEdgeExists = (groupEl, leftId, rightId) => {
+try {
+const lis = String(leftId);
+const ris = String(rightId);
+const edges = Array.from(groupEl.querySelectorAll(".react-flow__edge"));
+return edges.some((e) => {
+const al = String(e.getAttribute("aria-label") || "");
+const did = String(e.getAttribute("data-id") || e.getAttribute("data-testid") || "");
+const src = String(e.getAttribute("data-source") || "");
+const tgt = String(e.getAttribute("data-target") || "");
+if (src === lis && tgt === ris) return true;
+const blob = al + " " + did;
+return blob.includes(lis) && blob.includes(ris);
+});
+} catch (_) { return false; }
+};
+const u5FillMatchEntry = async (entry, targets) => {
+const groupEl = u5FindDomGroup(entry.groupId);
+if (!groupEl) return u5Retry("题目还没加载出来");
+for (const ch of entry.children) {
+const rightId = String((targets[ch.childId] || [])[0] || "");
+if (!rightId) return { ok: false, msg: "匹配答案为空" };
+if (u5MatchEdgeExists(groupEl, ch.childId, rightId)) continue;
+const leftNode = groupEl.querySelector('.react-flow__node[data-id="' + u5CssEscape(ch.childId) + '"]');
+const rightNode = groupEl.querySelector('.react-flow__node[data-id="' + u5CssEscape(rightId) + '"]');
+if (!leftNode || !rightNode) return u5Retry("匹配题节点还没加载出来");
+const sourceHandle = leftNode.querySelector('.react-flow__handle-right, [data-handleid="left-handle"]');
+const targetHandle = rightNode.querySelector('.react-flow__handle-left, [data-handleid="right-handle"]');
+if (!sourceHandle || !targetHandle) return { ok: false, msg: "匹配题连接点没找到" };
+try { sourceHandle.click(); } catch (_) {}
+await sleep(0.3);
+try { targetHandle.click(); } catch (_) {}
+await sleep(0.4);
+if (!u5MatchEdgeExists(groupEl, ch.childId, rightId)) {
+try { sourceHandle.dispatchEvent(new MouseEvent("mousedown", { bubbles: true, cancelable: true, view: window })); } catch (_) {}
+try { sourceHandle.click(); } catch (_) {}
+await sleep(0.3);
+try { targetHandle.dispatchEvent(new MouseEvent("mouseup", { bubbles: true, cancelable: true, view: window })); } catch (_) {}
+try { targetHandle.click(); } catch (_) {}
+await sleep(0.45);
+}
+if (!u5MatchEdgeExists(groupEl, ch.childId, rightId)) return { ok: false, msg: "匹配连线没有连上" };
+}
+return { ok: true };
+};
+const u5BuildSnapshot = () => {
+const chapterId = u5Quiz.chapterId || USCHOOL5.getChapterId() || "";
+const items = u5Quiz.entries.map((entry, idx) => {
+const rec = u5Quiz.records[entry.id] || {};
+return {
+index: idx + 1,
+entryId: entry.id,
+groupId: entry.groupId,
+type: entry.typeLabel,
+title: escapeHtml(entry.displayText).replace(/\n/g, "<br>"),
+titleText: entry.displayText,
+optionsText: entry.optionsText || [],
+status: rec.status || "pending",
+answer: rec.answer || { code: -1, answer: [], msg: "" }
+};
+});
+return {
+key: chapterId || "u5",
+chapterId,
+items,
+total: items.length,
+running: !!state.running,
+logs: state.logs.slice(0, 8).map((l) => l.text)
+};
+};
+const u5PostSnapshot = (force) => {
+try {
+const snap = u5BuildSnapshot();
+const sig = JSON.stringify({
+r: snap.running,
+t: snap.total,
+l: snap.logs,
+i: snap.items.map((it) => [
+it.entryId,
+it.status,
+it.answer && it.answer.code,
+it.answer && it.answer.msg,
+(Array.isArray(it.answer && it.answer.answer) ? it.answer.answer : []).join("|").slice(0, 200)
+])
+});
+if (!force && sig === u5Quiz.lastSnapSig) return;
+u5Quiz.lastSnapSig = sig;
+if (window.top && window.top !== window) {
+window.top.postMessage({ __xsU5Bridge: true, snap }, "*");
+}
+} catch (_) {}
+};
+const u5QuizTop = { key: "", seenLogs: Object.create(null) };
+const applyU5Bridge = (snap) => {
+if (!snap || !Array.isArray(snap.items)) return;
+try {
+const store = useQuestionStore();
+const key = String(snap.key || "");
+const changed = key !== u5QuizTop.key;
+u5QuizTop.key = key;
+if (changed) u5QuizTop.seenLogs = Object.create(null);
+const items = snap.items.map((it, i) => {
+const ans = it.answer && typeof it.answer === "object" ? it.answer : { code: -1, answer: [], msg: "" };
+return {
+index: it.index || i + 1,
+title: it.title || "",
+titleText: it.titleText || "",
+type: it.type || "",
+optionsText: Array.isArray(it.optionsText) ? it.optionsText : [],
+status: it.status || "pending",
+answer: ans
+};
+});
+state.items = items;
+state.total = Number(snap.total) || items.length;
+state.running = !!snap.running;
+state.scanning = false;
+const logs = (snap.logs || []).map((t) => String(t || "")).filter(Boolean);
+state.logs = logs.map((t) => ({ at: Date.now(), text: t }));
+try {
+const logStore = useLogStore();
+for (let i = logs.length - 1; i >= 0; i--) {
+const txt = logs[i];
+if (!txt || u5QuizTop.seenLogs[txt]) continue;
+u5QuizTop.seenLogs[txt] = true;
+logStore.insertLog(txt);
+}
+} catch (_) {}
+store.questionList = items.map((it) => ({
+index: it.index - 1,
+title: it.title,
+titleText: it.titleText,
+type: it.type,
+optionsText: it.optionsText,
+answer: it.answer
+}));
+store.currentQuestionIndex = store.questionList.length;
+if (changed) {
+try { useLogStore().insertLog("U 校园 5.0：已读取本单元题目"); } catch (_) {}
+}
+} catch (_) {}
+};
+const u5StartFromPanel = () => {
+const chapterId = USCHOOL5.getChapterId() || "";
+u5Quiz.stoppedChapter = "";
+u5Quiz.manual = true;
+if (u5EnsureEntries()) {
+for (const e of u5Quiz.entries) {
+const rec = u5Quiz.records[e.id];
+if (rec && rec.status === "failed") {
+rec.status = "pending";
+rec.touched = false;
+rec.answer = { code: -1, answer: [], msg: "" };
+}
+if (e.mode === "sequence" && rec && rec.status === "pending") {
+rec.status = "warn";
+rec.answer = { code: 0, answer: [], msg: "排序题需要手动拖动排序，脚本暂不自动作答" };
+}
+}
+}
+u5Quiz.failNoted = Object.create(null);
+u5Quiz.fillDoneNoted = Object.create(null);
+state.running = true;
+try { log("U校园：开始自动作答"); } catch (_) {}
+u5EnsureEntries();
+u5PostSnapshot(true);
+void uschool5QuizTick();
+};
+const u5StopFromPanel = () => {
+u5Quiz.manual = false;
+u5Quiz.stoppedChapter = USCHOOL5.getChapterId() || "";
+USCHOOL5.state.holdScroll = false;
+state.running = false;
+try { log("U校园：已停止自动作答"); } catch (_) {}
+u5PostSnapshot(true);
+};
+const u5ApplyCommand = (cmd) => {
+const c = String(cmd || "");
+if (c === "start") u5StartFromPanel();
+else if (c === "stop") u5StopFromPanel();
+else if (c === "scan") {
+if (u5EnsureEntries()) u5LogManualGroups();
+u5PostSnapshot(true);
+void uschool5QuizTick();
+}
+};
+const u5Canceled = (chapterId) => u5Quiz.stoppedChapter === chapterId && !u5Quiz.manual;
+const u5EntryNearViewport = (entry, groupEl) => {
+try {
+const scroller = u5GetScroller();
+if (!scroller || !groupEl) return false;
+const sr = scroller.getBoundingClientRect();
+if (!sr || (!sr.width && !sr.height)) return false;
+const hit = (el) => {
+const r = el.getBoundingClientRect();
+return !!(r && (r.width || r.height) && r.bottom >= sr.top - 40 && r.top <= sr.bottom + 80);
+};
+const itemEl = u5FindItemEl(groupEl, entry);
+if (itemEl && hit(itemEl)) return true;
+if (itemEl) return false;
+for (const q of Array.from(groupEl.querySelectorAll("[data-question-id]"))) {
+if (hit(q)) return true;
+}
+return hit(groupEl);
+} catch (_) { return false; }
+};
+const u5MountedPendingAnswer = () => {
+const domMap = Object.create(null);
+try {
+for (const g of u5DomGroups()) {
+const gid = String((g && (g.id || g.getAttribute("id"))) || "");
+if (gid) domMap[gid] = g;
+}
+} catch (_) {}
+for (const entry of u5Quiz.entries) {
+if (!entry || entry.mode === "sequence") continue;
+const rec = u5Quiz.records[entry.id];
+if (rec && rec.status && rec.status !== "pending" && rec.status !== "running") continue;
+if (domMap[entry.groupId]) return true;
+}
+return false;
+};
+const uschool5QuizTick = async () => {
+if (u5Quiz.busy) return;
+const chapterId = USCHOOL5.getChapterId() || "";
+if (!chapterId) return;
+if (u5Canceled(chapterId)) {
+USCHOOL5.state.holdScroll = false;
+u5PostSnapshot(false);
+return;
+}
+const basic = useSettingStore().config.basicConfig;
+const autoOn = !!(basic.autoAnswer && basic.autoAnswer.value);
+const assistOn = !basic.assistAnswer || !!basic.assistAnswer.value;
+const shouldRun = u5Quiz.manual || (autoOn && assistOn);
+u5Quiz.busy = true;
+try {
+if (!u5EnsureEntries()) {
+USCHOOL5.state.holdScroll = false;
+u5PostSnapshot(false);
+return;
+}
+u5LogManualGroups();
+for (const entry of u5Quiz.entries) {
+if (entry.mode !== "sequence") continue;
+const rec = u5Rec(entry);
+if (rec.status === "pending") {
+rec.status = "warn";
+rec.answer = { code: 0, answer: [], msg: "排序题需要手动拖动排序，脚本暂不自动作答" };
+if (!u5Quiz.manualNoted[entry.id]) {
+u5Quiz.manualNoted[entry.id] = true;
+log("U校园：排序题需要手动拖动排序，已跳过自动作答", "warning");
+}
+}
+}
+if (!shouldRun) {
+USCHOOL5.state.holdScroll = false;
+state.running = false;
+u5PostSnapshot(false);
+return;
+}
+const hasPendingWork = u5Quiz.entries.some((e) => {
+const r = u5Quiz.records[e.id];
+return !r || r.status === "pending" || r.status === "running";
+});
+if (hasPendingWork) state.running = true;
+const domMap = Object.create(null);
+for (const g of u5DomGroups()) {
+const gid = String(g.id || g.getAttribute("id") || "");
+if (gid) domMap[gid] = g;
+}
+USCHOOL5.state.holdScroll = false;
+let activeCount = 0;
+for (const entry of u5Quiz.entries) {
+USCHOOL5.state.holdScroll = false;
+if (u5Canceled(chapterId) || USCHOOL5.getChapterId() !== chapterId) break;
+if (entry.mode === "sequence") continue;
+const rec = u5Rec(entry);
+if (rec.status === "done" || rec.status === "failed" || rec.status === "warn" || rec.status === "skip" || rec.status === "running") continue;
+const groupEl = domMap[entry.groupId] || u5FindDomGroup(entry.groupId);
+if (!groupEl) continue;
+// 只有正在作答的题目就在屏幕附近时，才暂停自动滚动；远处题目在后台答题，不影响页面继续往下走
+USCHOOL5.state.holdScroll = u5EntryNearViewport(entry, groupEl);
+if (u5DomSubmitted(groupEl)) {
+rec.status = "done";
+rec.answer = { code: 1, answer: ["页面已提交"], src: "page", msg: "该题已提交" };
+u5PostSnapshot(true);
+continue;
+}
+if (!rec.touched && u5EntryHasExistingAnswer(entry, groupEl)) {
+rec.status = "done";
+rec.touched = true;
+rec.answer = { code: 1, answer: ["页面已有答案"], src: "page", msg: "页面已作答，未覆盖" };
+log(`U校园：第 ${u5EntryNumber(entry)} 题页面已有作答，未覆盖`);
+u5PostSnapshot(true);
+continue;
+}
+rec.touched = true;
+let plan = null;
+let originData = { src: "reference" };
+let source = "reference";
+const cachedPlan = rec.retryPlan && rec.retryPlan.plan ? rec.retryPlan : null;
+const ref = cachedPlan ? null : u5ReferenceTargets(entry);
+if (cachedPlan) {
+plan = cachedPlan.plan;
+originData = cachedPlan.originData;
+source = cachedPlan.source;
+} else if (ref) {
+plan = ref;
+} else {
+rec.status = "running";
+rec.answer = searchingAnswer();
+u5PostSnapshot(true);
+try {
+const question = {
+title: entry.aiTitle,
+optionsText: entry.optionsText,
+type: entry.typeLabel,
+refer: location.href,
+context: entry.context
+};
+const res = await askAnswer(question);
+if (u5Canceled(chapterId) || USCHOOL5.getChapterId() !== chapterId) {
+rec.status = "pending";
+rec.touched = false;
+rec.answer = { code: -1, answer: [], msg: "" };
+break;
+}
+if (res && res.code === 1 && res.data) {
+const data = res.data;
+const candidates = Array.isArray(data.candidates) ? data.candidates : [];
+if (data.multimatch && candidates.length) {
+rec.status = "failed";
+rec.answer = { code: 0, answer: [], src: "pick", msg: `有 ${candidates.length} 道相似题，请手动核对`, candidates };
+log(`U校园：第 ${u5EntryNumber(entry)} 题有 ${candidates.length} 道相似题，请手动核对`, "warning");
+u5PostSnapshot(true);
+continue;
+}
+let arr = data.answer;
+if (!Array.isArray(arr)) arr = normalizeLocalBackendAnswers(String(arr == null ? "" : arr), entry.optionsText) || [];
+else arr = normalizeLocalBackendAnswers(arr, entry.optionsText) || arr;
+arr = (Array.isArray(arr) ? arr : [arr]).map((x) => String(x == null ? "" : x).trim()).filter(Boolean);
+const mapped = u5TargetsFromAI(entry, arr);
+if (mapped) {
+plan = mapped;
+originData = data;
+source = "ai";
+} else {
+rec.status = "failed";
+rec.answer = { code: 0, answer: [], src: data.src || "ai", msg: "答案和页面选项对不上" };
+log(`U校园：第 ${u5EntryNumber(entry)} 题答案没对上选项`, "warning");
+u5PostSnapshot(true);
+continue;
+}
+} else {
+rec.status = "failed";
+rec.answer = { code: 0, answer: [], src: "ai", msg: (res && res.msg) || "未搜到答案" };
+log(`U校园：第 ${u5EntryNumber(entry)} 题未搜到答案${res && res.msg ? "（" + String(res.msg).slice(0, 40) + "）" : ""}`, "warning");
+u5PostSnapshot(true);
+continue;
+}
+} catch (e) {
+rec.status = "failed";
+rec.answer = { code: 0, answer: [], src: "ai", msg: String((e && e.message) || e).slice(0, 80) };
+log(`U校园：第 ${u5EntryNumber(entry)} 题自动答题出错：${String((e && e.message) || e).slice(0, 60)}`, "warning");
+u5PostSnapshot(true);
+continue;
+}
+}
+rec.retryPlan = { plan, originData, source };
+rec.status = "running";
+rec.answer = { code: -1, answer: [], searching: true, msg: "正在填写答案…" };
+let fillRes = { ok: false, msg: "" };
+try {
+if (entry.mode === "single" || entry.mode === "multi") fillRes = await u5FillChoiceEntry(entry, plan.targets);
+else if (entry.mode === "true_false") fillRes = await u5FillTrueFalseEntry(entry, plan.targets);
+else if (entry.mode === "fill") fillRes = await u5FillBlanksEntry(entry, plan.targets);
+else if (entry.mode === "dropdown") fillRes = await u5FillDropdownEntry(entry, plan.targets);
+else if (entry.mode === "match") fillRes = await u5FillMatchEntry(entry, plan.targets);
+else fillRes = { ok: false, msg: "暂不支持该题型" };
+} catch (e) {
+fillRes = { ok: false, msg: String((e && e.message) || e).slice(0, 60) };
+}
+if (u5Canceled(chapterId) || USCHOOL5.getChapterId() !== chapterId) {
+rec.status = "pending";
+rec.touched = false;
+rec.answer = { code: -1, answer: [], msg: "" };
+break;
+}
+if (fillRes.retry) {
+rec.touched = false;
+rec.retries = (rec.retries || 0) + 1;
+if (rec.retries <= 30) {
+rec.status = "pending";
+rec.answer = { code: -1, answer: [], msg: fillRes.msg || "正在等待题目内容加载…" };
+u5PostSnapshot(true);
+continue;
+}
+}
+if (fillRes.ok) {
+const isRef = source === "reference";
+const base = isRef ? { src: "reference" } : panelAnswer(originData, plan.display);
+rec.status = "done";
+rec.retries = 0;
+rec.retryPlan = null;
+rec.answer = Object.assign({}, base, { answer: plan.display, msg: plan.specialMsg || (isRef ? "平台参考答案" : "") });
+rec.targets = plan.targets;
+rec.displayAnswer = plan.display;
+const srcLabel = isRef ? "平台参考答案" : (originData && /^ai/i.test(String(originData.src || "")) ? "AI 答案" : "题库答案");
+log(`U校园：第 ${u5EntryNumber(entry)} 题使用${srcLabel}并已填写`);
+activeCount++;
+} else {
+rec.status = "failed";
+rec.retryPlan = null;
+rec.answer = {
+code: 0,
+answer: plan.display || [],
+src: source === "reference" ? "reference" : ((originData && originData.src) || "ai"),
+msg: fillRes.msg || "页面填写失败"
+};
+log(`U校园：第 ${u5EntryNumber(entry)} 题填写失败：${fillRes.msg || "页面没有接受答案"}`, "warning");
+}
+u5PostSnapshot(true);
+}
+const autoSubmit = !!(basic.uschoolAutoSubmit && basic.uschoolAutoSubmit.value);
+if (!u5Canceled(chapterId) && USCHOOL5.getChapterId() === chapterId) {
+if (autoSubmit) {
+const groupIds = Array.from(new Set(u5Quiz.entries.map((e) => e.groupId)));
+for (const gid of groupIds) {
+if (u5Quiz.submitAttempted[gid]) continue;
+const list = u5Quiz.entries.filter((e) => e.groupId === gid);
+if (!list.length) continue;
+if (list.some((e) => e.mode === "sequence")) continue;
+if (!list.every((e) => { const r = u5Quiz.records[e.id]; return r && r.status === "done"; })) continue;
+const groupEl = u5FindDomGroup(gid);
+if (!groupEl) continue;
+if (u5DomSubmitted(groupEl) || USCHOOL5.state.submits[gid]) {
+u5Quiz.submitAttempted[gid] = true;
+continue;
+}
+const btn = groupEl.querySelector('[data-ipublish-event-type="question-submit"]')
+|| groupEl.querySelector('[class*="i-button_default-container"]');
+if (!btn) continue;
+let disabled = false;
+try { disabled = !!btn.disabled || /disabled/i.test(String(btn.className || "")); } catch (_) {}
+if (disabled) continue;
+u5Quiz.submitAttempted[gid] = true;
+try { btn.click(); } catch (_) {}
+log("U校园：已点击提交（自动提交已开启）");
+await sleep(1.4);
+const sub = USCHOOL5.state.submits[gid];
+const scoreTxt = sub && sub.ok && sub.score != null ? `，得分 ${sub.score}` : "";
+if (sub && sub.ok) {
+log(`U校园：提交成功${scoreTxt}`);
+} else if (u5DomSubmitted(groupEl)) {
+log("U校园：已提交，页面已显示判分结果");
+} else {
+log("U校园：已点提交，但暂未确认到提交结果，请到页面上核对", "warning");
+}
+for (const e of list) {
+const r = u5Quiz.records[e.id];
+if (r && r.status === "done") r.answer = Object.assign({}, r.answer, { msg: sub && sub.ok ? `已提交${scoreTxt}` : "已点击提交" });
+}
+u5PostSnapshot(true);
+}
+} else {
+const fillable = u5Quiz.entries.filter((e) => e.mode !== "sequence");
+const allFilled = fillable.length > 0 && fillable.every((e) => { const r = u5Quiz.records[e.id]; return r && r.status === "done"; });
+if (allFilled && !u5Quiz.fillDoneNoted[chapterId]) {
+u5Quiz.fillDoneNoted[chapterId] = true;
+const seqLeft = u5Quiz.entries.some((e) => e.mode === "sequence");
+log(seqLeft ? "U校园：客观题已填好，排序题需手动完成后在页面提交" : "U校园：可作答题目已填好，请在页面上确认后手动提交（自动提交开关默认关闭）");
+}
+}
+}
+let pendingCount = 0;
+let failedCount = 0;
+for (const entry of u5Quiz.entries) {
+const rec = u5Quiz.records[entry.id];
+if (!rec) { pendingCount++; continue; }
+if (rec.status === "pending" || rec.status === "running") pendingCount++;
+else if (rec.status === "failed") failedCount++;
+}
+if (failedCount && !pendingCount && !u5Quiz.failNoted[chapterId]) {
+u5Quiz.failNoted[chapterId] = true;
+log(`U校园：还有 ${failedCount} 题没有填上，请手动作答`, "warning");
+}
+if (u5Quiz.manual && !pendingCount) u5Quiz.manual = false;
+USCHOOL5.state.holdScroll = false;
+state.running = shouldRun && pendingCount > 0;
+u5PostSnapshot(false);
+} catch (e) {
+USCHOOL5.state.holdScroll = false;
+log("U校园自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+} finally {
+u5Quiz.busy = false;
+}
+};
+
+// ===== 智慧航安（smartirsecurity.com）练习/考试：一屏一题，逐题作答、默认只填不交卷 =====
+const smartirQuiz = {
+key: "",
+busy: false,
+manual: false,
+records: Object.create(null),
+total: 0,
+panelSig: "",
+submitting: false,
+submitted: false,
+submitClickedAt: 0,
+confirmClickedAt: 0,
+submittedAt: 0,
+introKey: "",
+introAt: 0,
+introLogAt: 0,
+finishedKey: "",
+lastAdvanceKey: "",
+lastAdvanceAt: 0,
+manualSubmitHinted: false,
+unsupportedNoted: "",
+modalWarnedAt: 0,
+submitTimeoutNoted: false,
+mutexKey: ""
+};
+const smartirQuizText = (el) => String((el && (el.innerText || el.textContent)) || "").replace(/\s+/g, " ").trim();
+const smartirQuizVisible = (el) => {
+try {
+if (!el || !el.isConnected) return false;
+const r = el.getBoundingClientRect();
+if (!r || (r.width <= 0 && r.height <= 0)) return false;
+const st = getComputedStyle(el);
+return st.display !== "none" && st.visibility !== "hidden" && st.opacity !== "0";
+} catch (_) { return false; }
+};
+const smartirQuizCounter = () => {
+try {
+const curEl = document.querySelector(".c-page .current, .question-info .current");
+const totEl = document.querySelector(".c-page .total, .question-info .total");
+if (curEl && totEl) {
+const num = Number(smartirQuizText(curEl));
+const total = Number(smartirQuizText(totEl));
+if (isFinite(num) && num > 0 && isFinite(total) && total > 0) return { num, total };
+}
+const infoEl = document.querySelector(".preview-footer .c-page, .preview-footer .question-info, .question-info");
+const m = smartirQuizText(infoEl).match(/(\d+)\s*\/\s*(\d+)/);
+if (m) return { num: Number(m[1]) || 1, total: Number(m[2]) || 0 };
+} catch (_) {}
+return { num: 0, total: 0 };
+};
+const smartirQuizMutexVisible = () => {
+try {
+const el = document.querySelector("#__mutex__");
+if (!el || !smartirQuizVisible(el)) return false;
+return /终端重复|重复进入|另一个终端/.test(smartirQuizText(el) || String((document.body && document.body.innerText) || ""));
+} catch (_) { return false; }
+};
+const smartirQuizOptionMeta = (input, idx) => {
+const label = input.closest("li.info-item") || input.closest("label") || input.parentElement;
+let text = "";
+const textEl = label && label.querySelector(".option-text, .choice-text");
+if (textEl) text = smartirQuizText(textEl);
+if (!text && label) {
+const clone = label.cloneNode(true);
+clone.querySelectorAll("input, button, script, style, .code, .option-code").forEach((node) => node.remove());
+text = smartirQuizText(clone);
+}
+let letter = "";
+const codeEl = label && label.querySelector(".code, .option-code");
+if (codeEl) letter = smartirQuizText(codeEl).replace(/[^A-Za-z]/g, "").toUpperCase();
+if (!letter) {
+const m = text.match(/^\s*([A-Ha-h])\s*[.、,，:：)）]\s*/);
+if (m) letter = m[1].toUpperCase();
+}
+text = text.replace(/^\s*[A-Ha-h]\s*[.、,，:：)）]\s*/, "").trim();
+if (!letter) letter = String.fromCharCode(65 + Math.min(idx || 0, 25));
+return { letter, text, el: label || input };
+};
+const smartirQuizModal = () => {
+let modal = null;
+try { modal = document.querySelector("#Modal"); } catch (_) { modal = null; }
+if (!modal) return null;
+const win = modal.closest(".k-window") || modal;
+let confirm = win.querySelector('.btn-default[type="submit"]');
+if (!confirm) {
+confirm = Array.from(win.querySelectorAll('button, input[type="submit"], input[type="button"], a.btn')).find((el) => {
+const text = smartirQuizText(el) || String(el.value || "");
+return /确定|确认|交卷|提交/.test(text) && !/取消|关闭/.test(text);
+}) || null;
+}
+const visible = smartirQuizVisible(win) || smartirQuizVisible(modal) || (!!confirm && smartirQuizVisible(confirm));
+if (!visible) return null;
+return { win, confirm, text: smartirQuizText(win).slice(0, 200) };
+};
+const smartirQuizIntroInfo = (intro) => {
+const m = String((intro && intro.infoText) || "").match(/共\s*(\d+)\s*道/);
+return { total: m ? Number(m[1]) || 0 : 0 };
+};
+const smartirQuizIntro = () => {
+let btn = null;
+try { btn = document.querySelector("#btnStartTest, #btnStartImageTest"); } catch (_) { btn = null; }
+if (!btn || !smartirQuizVisible(btn)) return null;
+const isImage = btn.id === "btnStartImageTest";
+const simRaw = String(btn.getAttribute("data-simulation") || "").toLowerCase();
+const simulation = isImage && (simRaw === "true" || simRaw === "1");
+const title = smartirQuizText(document.querySelector(".paper-title"));
+const infoEl = document.querySelector(".paperinfo-content");
+const infoText = smartirQuizText(infoEl);
+const logEl = document.querySelector("a.learning-log");
+const paperType = String((logEl && logEl.getAttribute("data-papertype")) || "");
+const paperId = String(btn.getAttribute("data-paperid") || "");
+return { btn, isImage, simulation, title, infoText, paperId, paperType };
+};
+const smartirQuizReadPage = () => {
+let qEl = null;
+try { qEl = document.querySelector("#question-content"); } catch (_) { qEl = null; }
+if (!qEl) return null;
+const counter = smartirQuizCounter();
+const num = counter.num || 1;
+const total = counter.total || 0;
+// 知识题的判断/选择题选项同样带 question-option 类（input.question-option.chk），
+// 不能只凭这个类名就当成识图题，否则会去找不存在的 #btnSubmitImagePaper / #nextImageQuestion，
+// 被误判成最后一题（做一题就让交卷）。识图题以页面自身的识图按钮/容器为准。
+const isImage = !!(qEl.querySelector(".determine-image-question, #TitleImage, .xray-image")
+|| document.querySelector("#btnSubmitImagePaper, #nextImageQuestion")
+|| /(^|\s|-)determine-image-question(\s|$)/.test(String(qEl.className || ""))
+|| Array.from(qEl.querySelectorAll("input.question-option")).some((input) => !/\bchk\b/.test(String(input.className || ""))));
+const submitBtn = document.querySelector(isImage ? "#btnSubmitImagePaper" : "#btnSubmitPaper");
+const nextBtn = document.querySelector(isImage ? "#nextImageQuestion" : "#nextQuestion");
+const qid = String(qEl.getAttribute("data-questionid") || (submitBtn && submitBtn.getAttribute("data-questionid")) || (nextBtn && nextBtn.getAttribute("data-questionid")) || "");
+const paperId = String((submitBtn && submitBtn.getAttribute("data-paperid")) || "");
+const paperResultId = String((submitBtn && submitBtn.getAttribute("data-paperresultid")) || "");
+const logEl = document.querySelector("a.learning-log");
+const paperType = String((logEl && logEl.getAttribute("data-papertype")) || "");
+if (isImage) {
+const dataType = String((submitBtn && submitBtn.getAttribute("data-type")) || (nextBtn && nextBtn.getAttribute("data-type")) || "");
+const titleEl = qEl.querySelector(".image-title, .question-title, .determine-type h3, h3");
+const title = (smartirQuizText(titleEl) || "识图题").slice(0, 800);
+const typeSign = smartirQuizText(qEl.querySelector(".question-type-sign"));
+const rawInputs = Array.from(new Set(qEl.querySelectorAll('input[name="Answer"], input.question-option, input[type="radio"], input[type="checkbox"]')))
+.filter((input) => /^(radio|checkbox)$/i.test(String(input.type || "")));
+const options = rawInputs.map((input, idx) => {
+const meta = smartirQuizOptionMeta(input, idx);
+let text = meta.text;
+if (!text) {
+const val = String(input.value || "");
+if (/^y$/i.test(val)) text = "是";
+else if (/^n$/i.test(val)) text = "否";
+else if (/^true$/i.test(val)) text = "对";
+else if (/^false$/i.test(val)) text = "错";
+else text = val;
+}
+return { idx, letter: meta.letter, text, raw: text, input, el: meta.el, value: String(input.value || ""), selected: !!input.checked };
+});
+if (!options.length || /指明位置/.test(dataType)) {
+return {
+kind: "unsupported", el: qEl, qid: qid || ("image-" + num), num, total, title,
+type: "识图", typeLabel: "识图题", options: [], nextBtn, submitBtn,
+reason: /指明位置/.test(dataType) ? "指明位置题暂不支持自动作答" : "未识别到识图选项"
+};
+}
+const judgeVals = rawInputs.some((input) => /^(y|n|true|false|right|wrong)$/i.test(String(input.value || "")));
+const judgeTexts = options.length === 2 && options.every((o) => /^(是|否|对|错|正确|错误)$/.test(o.text || ""));
+const isJudge = /判断|快速判断/.test(dataType + " " + typeSign + " " + title) || judgeVals || judgeTexts;
+const hasCheckbox = rawInputs.some((input) => /checkbox/i.test(String(input.type || "")));
+const type = isJudge ? "判断" : (hasCheckbox ? "多选" : "单选");
+const typeLabel = type === "判断" ? "判断题" : type === "多选" ? "多选题" : "单选题";
+return { kind: "image", el: qEl, qid: qid || ("image-" + num), num, total, title, type, typeLabel, dataType, paperId, paperResultId, paperType, options, nextBtn, submitBtn };
+}
+const signText = smartirQuizText(qEl.querySelector(".question-type-sign"));
+let title = "";
+const titleEl = qEl.querySelector(".question-title, .question-stem, .stem, .image-title");
+if (titleEl) title = smartirQuizText(titleEl);
+if (!title) {
+const clone = qEl.cloneNode(true);
+clone.querySelectorAll(".question-answer-info, .question-type-sign, .question-eauip-info, .question-tools, .main-image, script, style").forEach((node) => node.remove());
+title = smartirQuizText(clone);
+}
+title = title.slice(0, 1000);
+// 注意：.multichoiceType 是平台给「多选题」右侧选项容器的类名（里面的复选框就是普通选项），
+// 不能当成匹配/连线题；匹配题会有 .match-question-content / .position-item / #answer-list。
+const specialEl = qEl.querySelector(".match-question-content, .position-item, #answer-list");
+if (specialEl) {
+return {
+kind: "unsupported", el: qEl, qid: qid || ("q-" + num), num, total, title,
+type: "知识", typeLabel: "知识题", options: [], nextBtn, submitBtn,
+reason: "匹配/填空/连线题暂不支持自动作答"
+};
+}
+const rawInputs = Array.from(new Set(qEl.querySelectorAll('input.chk, input[type="checkbox"], input[type="radio"]')))
+.filter((input) => /^(radio|checkbox)$/i.test(String(input.type || "")));
+const options = rawInputs.map((input, idx) => {
+const meta = smartirQuizOptionMeta(input, idx);
+let text = meta.text;
+if (!text) {
+const val = String(input.value || "");
+if (/^right$/i.test(val)) text = "正确";
+else if (/^wrong$/i.test(val)) text = "错误";
+else if (/^y$/i.test(val)) text = "是";
+else if (/^n$/i.test(val)) text = "否";
+else if (/^true$/i.test(val)) text = "对";
+else if (/^false$/i.test(val)) text = "错";
+else text = val;
+}
+return { idx, letter: meta.letter, text, raw: text, input, el: meta.el, value: String(input.value || ""), selected: !!input.checked };
+});
+if (!options.length) {
+return {
+kind: "unsupported", el: qEl, qid: qid || ("q-" + num), num, total, title,
+type: "知识", typeLabel: "知识题", options: [], nextBtn, submitBtn,
+reason: "未识别到题目选项"
+};
+}
+const hasCheckbox = rawInputs.some((input) => /checkbox/i.test(String(input.type || "")));
+const judgeVals = rawInputs.some((input) => /^(right|wrong)$/i.test(String(input.value || "")));
+const judgeTexts = options.length === 2 && options.every((o) => /^(是|否|对|错|正确|错误)$/.test(o.text || ""));
+const isJudge = /判断/.test(signText) || judgeVals || judgeTexts;
+const type = isJudge ? "判断" : (/多选|多项|不定项/.test(signText) || hasCheckbox ? "多选" : "单选");
+const typeLabel = type === "判断" ? "判断题" : type === "多选" ? "多选题" : "单选题";
+return { kind: "knowledge", el: qEl, qid: qid || ("q-" + num), num, total, title, type, typeLabel, signText, paperId, paperResultId, paperType, options, nextBtn, submitBtn };
+};
+const smartirQuizPageBlock = (page, type) => ({
+kind: "choice",
+title: page.title || "",
+type,
+controls: (page.options || []).map((o) => o.input).filter(Boolean),
+options: (page.options || []).map((o) => ({
+idx: o.idx,
+input: o.input,
+el: o.el,
+letter: o.letter,
+text: o.text,
+raw: o.text
+}))
+});
+const smartirQuizNormalizeAnswers = (answer) => {
+const arr = Array.isArray(answer) ? answer.slice() : (answer == null ? [] : [answer]);
+return arr.map((x) => String(x == null ? "" : x).trim()).filter(Boolean).map((x) => {
+if (/^y$/i.test(x)) return "是";
+if (/^n$/i.test(x)) return "否";
+if (/^true$/i.test(x)) return "对";
+if (/^false$/i.test(x)) return "错";
+return x;
+});
+};
+const smartirQuizEnsureRecord = (page) => {
+let rec = smartirQuiz.records[page.num];
+const selected = page.options.filter((o) => o.selected);
+const picked = selected.map((o) => (page.type === "判断" ? (o.text || o.value) : (o.letter || o.text))).filter(Boolean);
+if (!rec) {
+rec = {
+num: page.num,
+qid: page.qid,
+kind: page.kind,
+type: page.type,
+typeLabel: page.typeLabel,
+title: page.title,
+optionsText: page.options.map((o) => o.text),
+optionsMeta: page.options.map((o) => ({ letter: o.letter, text: o.text })),
+answer: picked.slice(),
+src: picked.length ? "page" : "",
+code: picked.length ? 1 : -1,
+msg: picked.length ? "页面已作答" : "",
+storeAnswer: picked.length ? { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" } : { code: -1, answer: [], msg: "" },
+selectedOnLoad: picked.length > 0,
+asked: false,
+askTries: 0,
+asking: false,
+fillAt: 0,
+advanceAt: 0
+};
+smartirQuiz.records[page.num] = rec;
+} else {
+if (page.title) rec.title = page.title;
+if (page.qid) rec.qid = page.qid;
+rec.kind = page.kind;
+rec.type = page.type;
+rec.typeLabel = page.typeLabel;
+rec.optionsText = page.options.map((o) => o.text);
+rec.optionsMeta = page.options.map((o) => ({ letter: o.letter, text: o.text }));
+if (rec.code !== 1 && !rec.asking && picked.length) {
+rec.answer = picked.slice();
+rec.src = "page";
+rec.code = 1;
+rec.msg = "页面已作答";
+rec.storeAnswer = { code: 1, answer: picked.slice(), src: "page", msg: "页面已作答" };
+rec.asked = false;
+}
+}
+return rec;
+};
+const smartirQuizApplyAnswer = async (page, answer, type) => {
+const generation = quizGeneration;
+const route = location.href;
+const active = () => quizGeneration === generation && route === location.href && (smartirQuiz.manual || useSettingStore().config.basicConfig.autoAnswer.value);
+const list = smartirQuizNormalizeAnswers(answer);
+if (!list.length) return { ok: false, reason: "答案为空", unmatched: [] };
+const block = smartirQuizPageBlock(page, type);
+const matched = pickOptions(block, list);
+if (matched.unmatched && matched.unmatched.length) {
+return { ok: false, reason: `有 ${matched.unmatched.length} 个答案没对上选项`, unmatched: matched.unmatched };
+}
+let picked = matched.picked.filter(Boolean);
+if (type !== "多选") picked = picked.slice(0, 1);
+if (!picked.length) return { ok: false, reason: "答案没匹配到任何选项", unmatched: matched.unmatched };
+const want = Array.from(new Set(picked.map((o) => o.idx))).sort((a, b) => a - b);
+const freshPage = () => {
+const p = smartirQuizReadPage();
+return p && p.kind !== "unsupported" && p.qid === page.qid ? p : null;
+};
+const currentSel = () => {
+const p = freshPage();
+if (!p) return null;
+return p.options.filter((o) => o.input && o.input.checked).map((o) => o.idx).sort((a, b) => a - b);
+};
+const sameSel = (sel) => !!sel && sel.length === want.length && sel.every((v, i) => v === want[i]);
+const clickIdx = async (idx) => {
+const p = freshPage();
+if (!p) return false;
+const opt = p.options.find((o) => o.idx === idx) || p.options[idx];
+if (!opt || !opt.input) return false;
+try { opt.input.click(); } catch (_) {}
+await sleep(0.18);
+const p2 = freshPage();
+const opt2 = p2 && (p2.options.find((o) => o.idx === idx) || p2.options[idx]);
+if (opt2 && opt2.input && !opt2.input.checked && opt2.el) {
+try { opt2.el.click(); } catch (_) {}
+await sleep(0.15);
+}
+return true;
+};
+for (let guard = 0; guard < 12; guard += 1) {
+if (!active()) return { cancelled: true };
+const p = freshPage();
+if (!p) return { ok: false, reason: "页面已切换", unmatched: [] };
+const sel = p.options.filter((o) => o.input && o.input.checked).map((o) => o.idx).sort((a, b) => a - b);
+if (sameSel(sel)) break;
+let target = null;
+if (type === "多选") {
+target = p.options.find((o) => o.input && want.includes(o.idx) !== !!o.input.checked) || null;
+} else {
+const wantOpt = p.options.find((o) => o.idx === want[0]);
+if (!wantOpt) return { ok: false, reason: "选项不存在", unmatched: [] };
+if (!wantOpt.input) return { ok: false, reason: "选项无法点击", unmatched: [] };
+if (!wantOpt.input.checked || sel.some((i) => i !== want[0])) target = wantOpt;
+else break;
+}
+if (!target || !target.input) break;
+const clicked = await clickIdx(target.idx);
+if (!clicked) break;
+await sleep(0.1);
+}
+const finalSel = currentSel();
+if (finalSel === null) return { ok: false, reason: "页面已切换", unmatched: [] };
+const ok = sameSel(finalSel);
+return ok ? { ok: true, filled: want.length, unmatched: [] } : { ok: false, reason: "点了选项但页面没有选中", unmatched: [] };
+};
+const smartirQuizFillFromHook = async (question, index) => {
+const num = index + 1;
+const rec = smartirQuiz.records[num];
+const page = smartirQuizReadPage();
+if (!rec || !page || page.kind === "unsupported" || page.num !== num) return false;
+const answer = smartirQuizNormalizeAnswers((question && question.answer && question.answer.answer) || []);
+if (!answer.length) return false;
+const filled = await smartirQuizApplyAnswer(page, answer, rec.type || page.type);
+if (filled.cancelled) return false;
+if (!filled.ok) {
+rec.code = 0;
+rec.msg = filled.reason || "候选答案没点上去";
+rec.storeAnswer = { ...(rec.storeAnswer || {}), code: 0, src: "pick", msg: rec.msg, picked: false };
+smartirQuizSyncPanel(page, true);
+return false;
+}
+rec.answer = answer.slice();
+rec.code = 1;
+rec.src = (question && question.answer && question.answer.src) || "bank";
+rec.msg = "已按你选中的候选题填入答案";
+rec.storeAnswer = { ...panelAnswer(question.answer || {}, answer.slice()), msg: rec.msg, picked: true };
+rec.fillAt = Date.now();
+smartirQuizSyncPanel(page, true);
+return true;
+};
+const smartirQuizNormalizeRecord = (rec) => (rec && rec.storeAnswer) || { code: -1, answer: [], msg: "" };
+const smartirQuizSyncPanel = (page, force) => {
+const total = Math.max(smartirQuiz.total || 0, page && page.total ? page.total : 0, page && page.num ? page.num : 0, 1);
+smartirQuiz.total = total;
+let sig = String(total) + "|" + String(page ? page.num : 0) + "|" + String(page ? page.qid : "") + "|";
+for (let n = 1; n <= total; n += 1) {
+const r = smartirQuiz.records[n];
+if (r) sig += n + ":" + answerSourceText(r.storeAnswer) + ":" + String(r.code) + ":" + (r.answer || []).join(",") + ":" + String((r.storeAnswer && r.storeAnswer.msg) || "") + ":" + ((r.storeAnswer && r.storeAnswer.candidates) ? r.storeAnswer.candidates.length : 0) + ":" + String(r.qid || "") + ";";
+else sig += n + ":-;";
+}
+if (!force && sig === smartirQuiz.panelSig) {
+try { state.total = total; } catch (_) {}
+return;
+}
+smartirQuiz.panelSig = sig;
+const store = useQuestionStore();
+const list = [];
+const questions = [];
+const items = [];
+for (let n = 1; n <= total; n += 1) {
+const rec = smartirQuiz.records[n];
+const ans = rec ? smartirQuizNormalizeRecord(rec) : { code: -1, answer: [], msg: "" };
+list.push({
+index: n - 1,
+title: escapeHtml(rec && rec.title ? rec.title : `第 ${n} 题`),
+titleText: rec && rec.title ? rec.title : "",
+type: rec ? rec.typeLabel || rec.type || "" : "",
+optionsText: rec ? (rec.optionsText || []) : [],
+answer: Object.assign({}, ans)
+});
+const q = {
+num: n,
+title: rec ? rec.title : "",
+type: rec ? rec.type : "",
+optionsText: rec ? (rec.optionsText || []) : [],
+answer: rec ? Object.assign({}, ans) : null
+};
+questions.push(q);
+items.push({
+index: n - 1,
+title: q.title || `第 ${n} 题`,
+type: q.type,
+answer: (ans.answer || []).join(" "),
+...answerOrigin(ans),
+status: ans.code === 1 ? "done" : ans.code === 0 ? "pick" : ans.code === 2 ? "warn" : ans.searching ? "running" : "pending",
+msg: ans.msg || ""
+});
+}
+store.questionList = list;
+store.currentQuestionIndex = page ? Math.max(1, Math.min(page.num || 1, total)) : 1;
+store.accuracy = -1;
+state.total = total;
+state.items = items;
+registerQuestionFillHook({
+refreshesPanel: true,
+questions,
+fillQuestion: (question, index) => smartirQuizFillFromHook(question, index)
+});
+};
+const smartirQuizAskAndFill = async (rec, page) => {
+rec.asking = true;
+rec.asked = true;
+rec.askTries = (rec.askTries || 0) + 1;
+rec.storeAnswer = searchingAnswer();
+smartirQuizSyncPanel(page, true);
+state.status = `智慧航安：正在作答第 ${rec.num} 题`;
+const generation = quizGeneration;
+const route = location.href;
+try {
+const block = smartirQuizPageBlock(page, rec.type || page.type);
+const question = { ...toQuestion(block), element: page.el };
+const res = await askAnswer(question);
+if (generation !== quizGeneration || route !== location.href || (!smartirQuiz.manual && !useSettingStore().config.basicConfig.autoAnswer.value)) return;
+const data = res && res.data;
+const candidates = (data && data.candidates) || [];
+if (res && res.code === 1 && data && data.multimatch && candidates.length) {
+if (getManualWaitMode() === "skip") {
+rec.code = -1;
+rec.answer = [];
+rec.msg = `有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`;
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`智慧航安：第 ${rec.num} 题有 ${candidates.length} 道相似题，已按设置跳过（可在「设置 → 答题设置」修改「手动选择的处理」）`, "warning");
+state.status = `第 ${rec.num} 题有相似题，已跳过，请手动作答`;
+smartirQuizSyncPanel(page, true);
+return;
+}
+rec.code = 0;
+rec.answer = [];
+rec.msg = `有 ${candidates.length} 道相似题，请选择后继续`;
+rec.storeAnswer = { code: 0, answer: [], src: "pick", msg: rec.msg, candidates };
+log(`智慧航安：第 ${rec.num} 题有 ${candidates.length} 道相似题，请在答题面板选择后继续`, "warning");
+state.status = `第 ${rec.num} 题有相似题，请到答题面板选择`;
+smartirQuizSyncPanel(page, true);
+return;
+}
+let answer = smartirQuizNormalizeAnswers(data && data.answer);
+if (!res || res.code !== 1 || !answer.length) {
+rec.code = -1;
+rec.answer = [];
+rec.msg = (res && res.msg) || "未搜到答案";
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`智慧航安：第 ${rec.num} 题未搜到答案${rec.msg ? "（" + String(rec.msg).slice(0, 40) + "）" : ""}`, "warning");
+state.status = `第 ${rec.num} 题未搜到答案，请手动处理后继续`;
+smartirQuizSyncPanel(page, true);
+return;
+}
+rec.answer = answer.slice();
+rec.src = (data && data.src) || "bank";
+const filled = await smartirQuizApplyAnswer(page, answer, rec.type || page.type);
+if (filled.cancelled) return;
+if (!filled.ok) {
+rec.code = -1;
+rec.msg = filled.reason || "填写失败";
+rec.storeAnswer = { code: -1, answer: answer.slice(), ...answerOrigin(data), msg: rec.msg };
+log(`智慧航安：第 ${rec.num} 题${rec.msg}`, "warning");
+state.status = `第 ${rec.num} 题${rec.msg}，请手动处理`;
+smartirQuizSyncPanel(page, true);
+return;
+}
+const fromAI = isModelSource(rec.src);
+rec.code = 1;
+rec.msg = fromAI ? "AI 作答，建议核对" : "";
+rec.storeAnswer = { ...panelAnswer(data, answer.slice()), msg: rec.msg };
+rec.fillAt = Date.now();
+log(`智慧航安：第 ${rec.num} 题已作答：${answer.join(" ")}${rec.msg ? "（" + rec.msg + "）" : ""}`);
+state.status = `第 ${rec.num} 题已填，准备进入下一题`;
+smartirQuizSyncPanel(page, true);
+} catch (e) {
+rec.code = -1;
+rec.msg = String((e && e.message) || e).slice(0, 80);
+rec.storeAnswer = { code: -1, answer: [], msg: rec.msg };
+log(`智慧航安：第 ${rec.num} 题作答出错：${rec.msg}`, "warning");
+state.status = `第 ${rec.num} 题作答出错，请手动处理`;
+smartirQuizSyncPanel(page, true);
+} finally {
+rec.asking = false;
+}
+};
+const smartirQuizFinish = () => {
+smartirQuiz.manual = false;
+state.running = false;
+};
+const smartirExamTick = async () => {
+if (!isSmartirHost()) return;
+if (!isSmartirQuizDom()) return;
+const cfg = useSettingStore().config;
+const basic = cfg.basicConfig || {};
+const autoOn = !!(basic.autoAnswer && basic.autoAnswer.value);
+if (!autoOn && !smartirQuiz.manual) {
+if (state.running && !smartirQuiz.submitting) state.running = false;
+return;
+}
+// 平台检测到同一账号在另一个终端学习时会弹终端重复警告并跳回门户；
+// 这里只暂停答题并提示，绝不拦截或伪造平台的互斥检查。
+if (smartirQuizMutexVisible()) {
+if (smartirQuiz.mutexKey !== location.href) {
+smartirQuiz.mutexKey = location.href;
+log("智慧航安：检测到另一个终端正在学习，已暂停自动答题，请关闭其他终端后刷新页面再试", "warning");
+}
+state.status = "智慧航安：检测到另一个终端正在学习，已暂停自动答题";
+smartirQuizFinish();
+return;
+}
+smartirQuiz.mutexKey = "";
+if (smartirQuiz.busy) return;
+smartirQuiz.busy = true;
+try {
+if (smartirQuiz.submitting) {
+const modal = smartirQuizModal();
+if (modal && !smartirQuiz.submitted) {
+if (smartirQuiz.confirmClickedAt) {
+state.status = "智慧航安：正在等待交卷结果…";
+return;
+}
+if (modal.confirm) {
+smartirQuiz.confirmClickedAt = Date.now();
+log("智慧航安：已点击交卷确认");
+state.status = "智慧航安：正在等待交卷结果…";
+try { modal.confirm.click(); } catch (_) {}
+} else if (!smartirQuiz.modalWarnedAt || Date.now() - smartirQuiz.modalWarnedAt > 10000) {
+smartirQuiz.modalWarnedAt = Date.now();
+log("智慧航安：交卷弹窗里没找到确认按钮，请手动确认", "warning");
+state.status = "智慧航安：请在交卷弹窗里手动点确认";
+}
+return;
+}
+if (smartirQuiz.confirmClickedAt && Date.now() - smartirQuiz.confirmClickedAt > 1500) {
+smartirQuiz.submitted = true;
+smartirQuiz.submitting = false;
+smartirQuiz.submittedAt = Date.now();
+log("智慧航安：已确认交卷");
+state.status = "智慧航安：试卷已提交";
+smartirQuizFinish();
+return;
+}
+if (!smartirQuiz.submitTimeoutNoted && smartirQuiz.submitClickedAt && Date.now() - smartirQuiz.submitClickedAt > 15000) {
+smartirQuiz.submitTimeoutNoted = true;
+smartirQuiz.submitting = false;
+smartirQuiz.confirmClickedAt = 0;
+log("智慧航安：点击交卷后没有出现确认弹窗，请手动检查交卷", "warning");
+state.status = "智慧航安：请手动检查并完成交卷";
+smartirQuizFinish();
+return;
+}
+state.status = "智慧航安：正在交卷…";
+return;
+}
+const intro = smartirQuizIntro();
+if (intro) {
+if (intro.simulation) {
+if (smartirQuiz.unsupportedNoted !== location.href) {
+smartirQuiz.unsupportedNoted = location.href;
+log("智慧航安：仿真训练/指明位置练习暂不支持自动作答，请手动完成", "warning");
+}
+state.status = "智慧航安：仿真训练/指明位置暂不支持自动作答，请手动完成";
+smartirQuizFinish();
+return;
+}
+const info = smartirQuizIntroInfo(intro);
+if (info.total) {
+smartirQuiz.total = info.total;
+state.total = info.total;
+}
+state.running = true;
+// 脚本是 document-start 注入的：页面 HTML 里先出现按钮、底部平台 JS 后绑定点击事件。
+// 在页面还没解析完/jQuery 还没就绪时点「开始/继续练习」会静默失效，表现就是只打一条
+// 「正在开始」后没有任何题目日志，所以必须等 DOM 与平台脚本就绪后再点。
+if (document.readyState === "loading" || typeof window.jQuery !== "function") {
+state.status = "智慧航安：正在等待页面加载…";
+return;
+}
+const now = Date.now();
+// 点击后平台要异步请求 /Paper/Exam 再替换题目区域；10 秒内不重复点击和重复打日志。
+if (smartirQuiz.introKey === location.href && now - smartirQuiz.introAt < 10000) {
+state.status = "智慧航安：正在进入答题…";
+return;
+}
+smartirQuiz.introKey = location.href;
+smartirQuiz.introAt = now;
+smartirQuiz.records = Object.create(null);
+smartirQuiz.total = info.total || 0;
+smartirQuiz.panelSig = "";
+smartirQuiz.finishedKey = "";
+smartirQuiz.submitting = false;
+smartirQuiz.submitted = false;
+smartirQuiz.submitClickedAt = 0;
+smartirQuiz.confirmClickedAt = 0;
+smartirQuiz.submittedAt = 0;
+smartirQuiz.key = "";
+smartirQuiz.manualSubmitHinted = false;
+smartirQuiz.lastAdvanceKey = "";
+smartirQuiz.lastAdvanceAt = 0;
+smartirQuiz.unsupportedNoted = "";
+smartirQuiz.submitTimeoutNoted = false;
+try { if (useSettingStore().tabIndex !== "2") useSettingStore().tabIndex = "2"; } catch (_) {}
+if (now - smartirQuiz.introLogAt > 10000) {
+smartirQuiz.introLogAt = now;
+log(`智慧航安：检测到${info.total ? "共 " + info.total + " 题的" : ""}${intro.paperType || (intro.isImage ? "识图练习" : "知识练习")}，正在开始`);
+}
+state.status = "智慧航安：正在进入答题…";
+try { intro.btn.click(); } catch (_) {}
+return;
+}
+const page = smartirQuizReadPage();
+if (!page) {
+state.status = "智慧航安：等待题目加载";
+return;
+}
+if (page.kind === "unsupported") {
+if (smartirQuiz.unsupportedNoted !== location.href + "|" + page.qid) {
+smartirQuiz.unsupportedNoted = location.href + "|" + page.qid;
+log(`智慧航安：第 ${page.num} 题为${page.reason || "暂不支持的题型"}，请手动完成`, "warning");
+}
+state.status = `智慧航安：第 ${page.num} 题${page.reason || "暂不支持自动作答"}，请手动完成`;
+smartirQuizFinish();
+return;
+}
+const paperKey = [location.pathname, location.search, page.paperId, page.paperResultId].join("|");
+if (smartirQuiz.key !== paperKey) {
+smartirQuiz.key = paperKey;
+smartirQuiz.records = Object.create(null);
+smartirQuiz.total = page.total || 0;
+smartirQuiz.panelSig = "";
+smartirQuiz.submitting = false;
+smartirQuiz.submitted = false;
+smartirQuiz.submitClickedAt = 0;
+smartirQuiz.confirmClickedAt = 0;
+smartirQuiz.submittedAt = 0;
+smartirQuiz.finishedKey = "";
+smartirQuiz.lastAdvanceKey = "";
+smartirQuiz.lastAdvanceAt = 0;
+smartirQuiz.manualSubmitHinted = false;
+smartirQuiz.submitTimeoutNoted = false;
+smartirQuiz.modalWarnedAt = 0;
+}
+if (page.total) smartirQuiz.total = Math.max(smartirQuiz.total || 0, page.total);
+if (smartirQuiz.finishedKey === paperKey) {
+state.running = false;
+state.status = smartirQuiz.submitted ? "智慧航安：试卷已提交" : "智慧航安：答案已填完，请核对后手动交卷";
+return;
+}
+state.running = true;
+try { if (useSettingStore().tabIndex !== "2") useSettingStore().tabIndex = "2"; } catch (_) {}
+const rec = smartirQuizEnsureRecord(page);
+smartirQuizSyncPanel(page, false);
+state.total = smartirQuiz.total || page.total || page.num;
+if (rec.asking) {
+state.status = `智慧航安：正在作答第 ${page.num} 题…`;
+return;
+}
+if (rec.code === 0 && rec.storeAnswer && rec.storeAnswer.src === "pick") {
+state.status = `第 ${page.num} 题请在答题面板选择候选答案`;
+return;
+}
+if (rec.code !== 1) {
+if (rec.asked) {
+state.status = `智慧航安：第 ${page.num} 题${rec.msg ? "：" + rec.msg : "未作答"}，请手动处理后继续`;
+return;
+}
+await smartirQuizAskAndFill(rec, page);
+return;
+}
+state.status = `智慧航安：第 ${page.num} / ${smartirQuiz.total || page.total || page.num} 题已填`;
+const isLast = (page.total > 0 && page.num >= page.total)
+|| (smartirQuiz.total > 0 && page.num >= smartirQuiz.total)
+|| !page.nextBtn
+|| /\bdisabled\b/i.test(String(page.nextBtn.className || ""))
+|| page.nextBtn.getAttribute("aria-disabled") === "true";
+if (!isLast) {
+if (rec.fillAt && Date.now() - rec.fillAt < 1200) return;
+const advKey = page.qid + ":" + page.num;
+if (smartirQuiz.lastAdvanceKey === advKey && Date.now() - smartirQuiz.lastAdvanceAt < 6000) {
+state.status = `智慧航安：第 ${page.num} 题已填，正在进入下一题…`;
+return;
+}
+smartirQuiz.lastAdvanceKey = advKey;
+smartirQuiz.lastAdvanceAt = Date.now();
+rec.advanceAt = Date.now();
+state.status = `智慧航安：第 ${page.num} 题已填，正在进入下一题…`;
+try {
+page.nextBtn.click();
+} catch (_) {
+smartirQuiz.lastAdvanceAt = 0;
+}
+return;
+}
+const autoSubmitOn = !!(cfg.examConfig && cfg.examConfig.autoSubmit && cfg.examConfig.autoSubmit.value);
+if (!autoSubmitOn) {
+smartirQuiz.finishedKey = paperKey;
+if (!smartirQuiz.manualSubmitHinted) {
+smartirQuiz.manualSubmitHinted = true;
+log("智慧航安：答案已全部填好，请核对后手动交卷（需要自动交卷可在设置里开启「自动交卷」）");
+}
+state.status = "智慧航安：答案已全部填好，请核对后手动交卷";
+smartirQuizFinish();
+return;
+}
+if (!page.submitBtn) {
+state.status = "智慧航安：答案已填好，但没找到交卷按钮，请手动交卷";
+smartirQuizFinish();
+return;
+}
+if (rec.fillAt && Date.now() - rec.fillAt < 1200) return;
+smartirQuiz.submitting = true;
+smartirQuiz.submitClickedAt = Date.now();
+smartirQuiz.confirmClickedAt = 0;
+smartirQuiz.finishedKey = paperKey;
+smartirQuiz.submitTimeoutNoted = false;
+log("智慧航安：所有题目已作答，已点击「交卷」");
+state.status = "智慧航安：正在交卷…";
+try {
+page.submitBtn.click();
+} catch (_) {
+smartirQuiz.submitting = false;
+smartirQuiz.finishedKey = "";
+smartirQuiz.submitClickedAt = 0;
+}
+return;
+} catch (e) {
+log("智慧航安自动答题出错：" + String((e && e.message) || e).slice(0, 80), "warning");
+} finally {
+smartirQuiz.busy = false;
+}
+};
+
 const autoExamTick = async () => {
+// U 校园 5.0 新教材：阅读器 iframe 里按单元自动答题；顶层外壳只转发命令、不重复扫题
+if (isUschool5ShellHost()) return;
+if (USCHOOL5.isReaderPage()) {
+await uschool5QuizTick();
+return;
+}
 if (stoppedPage === location.href) return;
 stoppedPage = "";
+// 智慧航安（smartirsecurity.com）练习/考试：一屏一题，逐题作答，默认只填不交卷
+if (isSmartirHost()) {
+await smartirExamTick();
+return;
+}
+// U 校园：关掉进入单元时的告知弹窗；提交后的结果页/已完成页出现「继续学习」时自动点进去
+if (isUschoolHost()) {
+const usBasic = useSettingStore().config.basicConfig;
+const usAutoOn = !!(usBasic.autoAnswer && usBasic.autoAnswer.value && (!usBasic.assistAnswer || usBasic.assistAnswer.value));
+uschoolDismissInfoModal();
+if (usAutoOn
+&& (!usBasic.autoChangeChapter || usBasic.autoChangeChapter.value !== false)
+&& !uschoolAutoBusy && !state.running && !state.scanning && !state.pick) {
+if (await uschoolAutoContinue()) return;
+}
+}
 // 弘成学起Plus 作业/考试页：整卷逐题搜索并填入
 if (isOtsExamPage()) {
 await otsStep();
@@ -49484,38 +59959,117 @@ if (basic.assistAnswer && !basic.assistAnswer.value) return;
 if (state.running || state.scanning || state.pick) return;
 const key = location.href;
 if (uschoolAutoKey === key) return;
-uschoolAutoKey = key;
 state.uschoolSubmitHinted = false;
 uschoolAutoBusy = true;
 try {
 const blocks = scan(true);
-if (!blocks.length) return;
+if (!blocks.length) {
+const info = uschoolSubmitResultInfo();
+const hasQuiz = !!document.querySelector(".question-abs-question");
+// 已提交后的回看页（尤其写作题）输入框会变成只读/禁用，scan 拿不到可填题块；
+// 旧逻辑在这里直接 return，页面没有任何日志也不推进，表现就是「不能完全结束」。
+const locked = hasQuiz && Array.from(document.querySelectorAll(".question-abs-question textarea, .question-abs-question input")).some((el) => {
+const type = String(el.getAttribute("type") || "text").toLowerCase();
+if (["hidden", "checkbox", "radio", "button", "submit", "file"].indexOf(type) >= 0) return false;
+return !!(el.readOnly || el.disabled);
+});
+if (hasQuiz && (info.submitted || locked)) {
+// 等 1.2 秒确认不是页面切换中的短暂空档，再自动去下一节
+if (uschoolEmptyKey !== key) { uschoolEmptyKey = key; uschoolEmptyAt = Date.now(); return; }
+if (Date.now() - uschoolEmptyAt < 1200) return;
+uschoolEmptyKey = "";
+uschoolEmptyAt = 0;
+uschoolAutoKey = key;
+const scoreText = info.score != null ? `（提交平均分 ${info.score}）` : "";
+log(`U 校园：本页已提交过${scoreText}，自动继续下一节`);
+state.uschoolSubmitHinted = false;
+await sleep(0.4);
+let moved = false;
+if (location.href !== key) {
+moved = true;
+} else {
+moved = await uschoolAutoContinue();
+if (!moved && location.href === key) {
+moved = (typeof xsWatch !== "undefined" && xsWatch && typeof xsWatch.uschoolNext === "function")
+? xsWatch.uschoolNext("已提交跳过")
+: false;
+}
+}
+if (!moved) log("U 校园：本页已完成，未自动切到下一节（可能已经完成全部任务）");
+return;
+}
+uschoolEmptyKey = "";
+uschoolEmptyAt = 0;
+return;
+}
+// 等页面题目渲染出来再记 key；刚切地址时题目还没加载完不能把这一页锁死成「已处理」
+uschoolAutoKey = key;
 const preAllDone = blocks.every((block) => isAnswered(block));
 try { useSettingStore().tabIndex = "2"; } catch (_) {}
 log("U 校园：检测到作业页面，开始自动答题");
 if (!(await start({ auto: true }))) return;
 // 还有题没答出来：停在本题，不翻页也不提交；否则先看是不是最后一题（有「提 交」），
 // 不是最后一题就自动点「下一题」继续答（用户反馈一页一题时脚本答完就卡住）
-const left = (state.items || []).filter((it) => it.status !== "done").length;
+const left = (state.items || []).filter((it) => !uschoolEntryFilled(it)).length;
 if (uschoolFootButton(["下一题", "下一页", "下一步", "继续学习"])) {
 if (left) log(`U 校园：还有 ${left} 题没答出来，先进入下一题，稍后可返回补答`, "warning", 4);
 // 同一地址内的「下一页」不会再触发本段，先把 key 清掉；没点动就把 key 恢复，避免死循环
 uschoolAutoKey = "";
 const moved = await uschoolAdvanceNext();
 if (!moved) uschoolAutoKey = key;
-} else if (preAllDone && /提交时间/.test(uschoolFootText())) {
-log("U 校园：本页答案已提交过，不重复提交");
+} else if (preAllDone && /提交时间/.test(uschoolFootText()) && (() => {
+// 已提交过但平均分没满 100：可能是上次答错，页面还允许改完重新提交，不当作已完成
+const m = uschoolFootText().match(/提交平均分\s*[:：]\s*([\d.]+)/);
+return !m || Number(m[1]) >= 100;
+})()) {
+const info = uschoolSubmitResultInfo();
+log(`U 校园：本页答案已提交过${info.score != null ? `（提交平均分 ${info.score}）` : ""}，自动继续下一节`);
+state.uschoolSubmitHinted = false;
+await sleep(0.4);
+let moved = false;
+if (location.href !== key) {
+moved = true;
 } else {
+moved = await uschoolAutoContinue();
+if (!moved && location.href === key) {
+moved = (typeof xsWatch !== "undefined" && xsWatch && typeof xsWatch.uschoolNext === "function")
+? xsWatch.uschoolNext("已提交跳过")
+: false;
+}
+}
+if (!moved) log("U 校园：本页已完成，未自动切到下一节（可能已经完成全部任务）");
+} else {
+// 填完稍等平台把作答状态同步好，再点提交，避免平台误判还有题没作答
+await sleep(0.5);
+const submitHref = location.href;
 const submitted = await uschoolAutoSubmitNow();
 if (submitted) {
-// 等平台保存成绩后，按「下一题 → 下一个顶部标签 → 下一节目录」继续推进
-await sleep(1.5);
+// 平台提交成功后要等约 2 秒才刷新课程目录进度；旧逻辑 1.5 秒就切走，
+// 可能抢在进度刷新前离开，目录里这一节一直显示未完成，后面又重复进来答。
+// 现在等结果页稳定，优先点平台自己的「继续学习」，再回退到脚本切下一节。
+const settleUntil = Date.now() + 2600;
 let moved = false;
-try {
+let continueTried = false;
+let resultScore = null;
+for (let i = 0; i < 24; i += 1) {
+if (location.href !== submitHref) { moved = true; break; }
+const remain = settleUntil - Date.now();
+if (remain > 0) { await sleep(Math.min(0.4, remain / 1000)); continue; }
+const info = uschoolSubmitResultInfo();
+if (info.score != null) resultScore = info.score;
+if (info.hasContinue && !continueTried) {
+continueTried = true;
+if (await uschoolAutoContinue()) { moved = location.href !== submitHref; break; }
+}
+if (!info.hasContinue && i < 18) { await sleep(0.3); continue; }
+break;
+}
+if (resultScore != null) log(`U 校园：提交结果已出，提交平均分 ${resultScore}`);
+if (!moved && location.href === submitHref) {
 moved = (typeof xsWatch !== "undefined" && xsWatch && typeof xsWatch.uschoolNext === "function")
 ? xsWatch.uschoolNext("答题已提交")
 : false;
-} catch (_) {}
+}
 if (!moved) log("U 校园：本题已提交，未自动切到下一节（可能已完成全部任务或关闭了自动切换章节）");
 }
 }
@@ -49633,6 +60187,16 @@ return;
 // 四川干部网络学院 H5 考试页：一屏一题，逐题作答，默认只填不交卷
 if (isScgbEvaluationRoute()) {
 await scgbXStep();
+return;
+}
+// 小象学习平台课后练习：整卷渲染，整卷填写，默认只填不交卷
+if (isXiaoxiangExamPage()) {
+await xxExamStep();
+return;
+}
+// 上海大学继续教育学院作业/考试页：整卷填写，默认只填不交卷
+if (isLearninExamPage()) {
+await lnqExamStep();
 return;
 }
 if (examBusy || state.running || state.pick) return;
@@ -49805,7 +60369,7 @@ background: "var(--t-surface)", cursor: "pointer"
 }
 }, [
 h("div", { style: { color: "var(--t-text3)", fontSize: "11.5px" } },
-cand.source === "ai" ? `AI 参考答案${cand.model ? `（${cand.model}）` : ""}` : `候选 ${ci + 1}${cand.score != null ? `（相似度 ${cand.score}%）` : ""}`),
+cand.source === "ai" ? `AI 参考答案（平台模型）` : `候选 ${ci + 1}${cand.score != null ? `（相似度 ${cand.score}%）` : ""}`),
 h("div", { style: { color: "var(--t-text)", fontSize: "12px", lineHeight: 1.5, maxHeight: "58px", overflow: "hidden" }, innerHTML: panelHtml(String(cand.question || "")) }),
 h("div", { style: { color: "var(--t-primary)", fontSize: "12px" } },
 "答案：" + (Array.isArray(cand.answer) ? cand.answer.join(" ") : String(cand.answer == null ? "" : cand.answer)))
@@ -49839,6 +60403,14 @@ logs.length ? h("div", { style: { display: "flex", flexDirection: "column", gap:
 const OuchnPanel = {
 name: "OuchnAnswerPanel",
 setup() {
+if (isUschool5ShellHost()) {
+return {
+state,
+start: () => { u5PostShellCmd("start"); },
+stop: () => { u5PostShellCmd("stop"); },
+scan: () => { u5PostShellCmd("scan"); }
+};
+}
 return {
 state,
 start: () => { void start(); },
@@ -49901,7 +60473,7 @@ setTimeout(() => { try { scan(true); } catch (_) {} }, 2500);
 setTimeout(() => { try { scan(true); } catch (_) {} }, 6000);
 };
 
-const quizApi = { state, scan, start, stop, inspect, Panel, OuchnPanel, boot, findBlocks, fill, chooseCandidate, startExamWatcher, startScoreWatcher, isStoreQuizPage };
+const quizApi = { state, scan, start, stop, inspect, Panel, OuchnPanel, boot, findBlocks, fill, chooseCandidate, startExamWatcher, startScoreWatcher, isStoreQuizPage, applyU5Bridge, u5ApplyCommand, u5PostSnapshot, u5WaitingAnswer: () => { try { return !!(u5Quiz.busy && u5MountedPendingAnswer()); } catch (_) { return false; } } };
 try {
 (_unsafeWindow || window).__xsQuiz = quizApi;
 } catch (e) {
@@ -49919,10 +60491,10 @@ keyword: "",
 tab: "0",
 logic: () => {
 const host = location.hostname;
-if (/(^|\.)ludong\.tv$/i.test(host) || /(^|\.)jsgccj\.sccchina\.net$/i.test(host)) {
+if (/(^|\.)ludong\.tv$/i.test(host) || /(^|\.)sccchina\.net$/i.test(host) || /(^|\.)jxjystudent\.tsu\.edu\.cn$/i.test(host)) {
 try { xsWatch.attachChildBridge(); } catch (e) {}
 }
-if (/(^|\.)cjstudent\.wust\.edu\.cn$/i.test(host) || /(^|\.)jsgccj\.sccchina\.net$/i.test(host)) {
+if (/(^|\.)cjstudent\.wust\.edu\.cn$/i.test(host) || /(^|\.)sccchina\.net$/i.test(host)) {
 try { xsWatch.openWustEntry(); } catch (e) {}
 setTimeout(() => { try { xsWatch.openWustEntry(); } catch (e) {} }, 1800);
 setTimeout(() => { try { xsWatch.openWustEntry(); } catch (e) {} }, 4200);
@@ -50227,6 +60799,18 @@ showAi: true,
 watchSite: true
 },
 {
+// 泰山学院继续教育（jxjystudent.tsu.edu.cn，弘成学起Plus）：课程学习外框页
+// videolearning.html 负责校方计时，内容在 cstore.chinaedu.net iframe 里，
+// 由 xqplus 视频助手自动播放/切节；作业/考试跳到 exam.chinaedu.net/oxer
+// 由 hongcheng OTS 答题模块处理。
+key: "tsu",
+name: "泰山学院继续教育",
+domains: PANEL_PLATFORM_HOSTS.tsu,
+routes: xsWatchRoutes,
+showAi: true,
+watchSite: true
+},
+{
 // 呼伦贝尔市专业技术人员继续教育在线学习平台（hlbe.chinahrt.cn，老 ASP 平台）：
 // 视频页 onlineVideo.asp 由 xsWatch 的 chinahrtTick 自动播放、倍速、播完切章、
 // 课件学完回课件列表开下一个；考试页由答题助手处理，默认只填不交卷。
@@ -50243,6 +60827,62 @@ watchSite: true
 key: "scgb",
 name: "四川干部网络学院",
 domains: PANEL_PLATFORM_HOSTS.scgb,
+routes: xsWatchRoutes,
+showAi: true,
+watchSite: true
+},
+{
+// 小象学习平台（www.xiaoxiangedu.com）：课程页 /course/<id> 由 xsWatch 的 xiaoxiangTick
+// 自动播放、固定 1 倍速、播完确认后切下一节、跳过已完成；课后练习 /exam/answer 整卷填答案。
+key: "xiaoxiang",
+name: "小象学习平台",
+domains: PANEL_PLATFORM_HOSTS.xiaoxiang,
+routes: xsWatchRoutes,
+showAi: true,
+watchSite: true
+},
+{
+// 上海大学继续教育学院（www.learnin.com.cn）：录播页由 xsWatch 的 learninTick 自动播放、
+// 按设置倍速（平台最高 2 倍速）、播完等平台确认后切下一个未完成内容；作业页整卷填答案。
+key: "learnin",
+name: "上海大学继续教育学院",
+domains: PANEL_PLATFORM_HOSTS.learnin,
+routes: xsWatchRoutes,
+showAi: true,
+watchSite: true
+},
+{
+// 智慧航安（www.smartirsecurity.com）：由 xsWatch 的 smartirTick 自动走学习计划、
+// 逐页学习知识图文/识图并翻页；练习/考试一屏一题，由答题助手逐题作答、默认只填不交卷。
+key: "smartir",
+name: "智慧航安",
+domains: PANEL_PLATFORM_HOSTS.smartir,
+routes: xsWatchRoutes,
+showAi: true,
+watchSite: true
+},
+{
+// 杭州电子科技大学继续教育学院（cjyw.hdu.edu.cn / lmshzdz.sccchina.net，弘成科技）：
+// 门户只挂面板；课程学习页由 xsWatch 的 hduTick 自动进入活动并连播视频，
+// 网页课件走 fjshare → rspcourse（复用 ludongTick），作业/考试在 examtx.chinaedu.net/oxer
+// 复用 hongcheng OTS 答题，默认只填不交卷。
+key: "hdu",
+name: "杭州电子科技大学继续教育学院",
+domains: PANEL_PLATFORM_HOSTS.hdu,
+routes: xsWatchRoutes,
+showAi: true,
+watchSite: true
+},
+{
+// 弘成学起Plus 继续教育平台通用适配（*.sccchina.net，弘成科技）：
+// 各高校继教只是二级域名不同，学生平台 / videolearning.html 外框页 / 作业考试结构一致。
+// 学生平台与 videolearning 外框页挂载统一面板，并通过 child bridge 收子帧日志；
+// 课件 iframe 走 fjshare → rspcourse（复用 ludongTick 旧模板自动播放/按设置倍速/切资源）；
+// 作业/考试走 exam(?:tx).chinaedu.net/oxer（复用 hongcheng OTS 答题，默认只填不交卷）。
+// 鲁东、江苏工程、杭电等有特殊入口或旧模板的学校由前面的专属配置优先匹配。
+key: "sccchina",
+name: "弘成学起Plus继续教育平台",
+domains: PANEL_PLATFORM_HOSTS.sccchina,
 routes: xsWatchRoutes,
 showAi: true,
 watchSite: true
@@ -50400,6 +61040,8 @@ return { setEnabled, dispose: () => setEnabled(false) };
 (function installUnsupportedPageCapture() {
 try {
 const host = location.hostname || "";
+// 雨课堂长江考试系统已由学堂在线考试页答题逻辑接管，不再当未支持平台回传。
+if (/^changjiang-exam\.yuketang\.cn$/i.test(host)) return;
 const plat = findPlatformConfig(host);
 // 只对「只做视频助手」的平台启用；已支持答题的平台不抓。
 // 2026-11-23：以前只看 watchSite，国开（watchSite + showAi）也被算进来，
@@ -50567,7 +61209,7 @@ const init = args[1] || {};
 const reqUrl = typeof first === "string" ? first : (first && first.url) || "";
 const reqMethod = (first && first.method) || init.method || "GET";
 const reqBody = reqBodyText(init.body);
-const p = origFetch.apply(this, args);
+const p = origFetch.apply(pageWin, args);
 try {
 p.then((res) => {
 try {
@@ -50817,7 +61459,7 @@ xsQuiz.state.total;
 try {
 if (xsQuiz.isStoreQuizPage && xsQuiz.isStoreQuizPage()) return xsQuiz.OuchnPanel;
 } catch (e) {}
-const storePlatforms = ["ouchn", "xtzx", "jdz", "uschool", "ulearning", "mooc", "ykt", "mskt", "wlxy", "coolcollege", "hubeizj", "ludong", "wust", "hongcheng", "jsgccj", "chinahrt", "scgb"];
+const storePlatforms = ["ouchn", "xtzx", "jdz", "uschool", "ulearning", "mooc", "ykt", "mskt", "wlxy", "coolcollege", "hubeizj", "ludong", "wust", "hongcheng", "jsgccj", "tsu", "chinahrt", "scgb", "xiaoxiang", "learnin", "smartir", "hdu", "sccchina"];
 if (storePlatforms.includes(key)) return xsQuiz.OuchnPanel;
 // 智慧职教整个平台（含职教云 zjy2/zyk、MOOC 学院考试页）都统一超星面板
 if (key === "icve") return xsQuiz.OuchnPanel;
@@ -51146,7 +61788,9 @@ refreshTimer.value = setInterval(() => {
 if (!setting.config.basicConfig.autoRefresh.value) return;
 if (document.hidden) { lastProgressAt.value = Date.now(); return; }
 const path = String(location.pathname || "") + String(location.hash || "");
-if (/exam|quiz|test|answer|work|submit/i.test(path) || xsQuiz.state.running) { markProgress(); return; }
+// 作业/考试/查看页（含青书 ExercisePaper、ExamPaper、ViewQuiz 等路径）绝对不能防卡死刷新，
+// 否则会把正在作答或已作答的页面整页刷掉，脚本重新解析也容易卡在题目尚未渲染的空档。
+if (/exam|quiz|test|answer|work|submit|exercise|homework|paper|assignment/i.test(path) || xsQuiz.state.running) { markProgress(); return; }
 if (sampleMediaProgress(document)) markProgress();
 if (Date.now() - lastProgressAt.value < 18e5) return;
 if (!canRefreshStudyPage(document)) { markProgress(); return; }
@@ -54137,6 +64781,34 @@ const ABC_LOADED_FLAG = "__xsLoaded";
 // 重复答题、重复提交（用户反馈「重复好几次」）。字符串属性挂在页面真实 window 上，跨扩展通用。
 if (Object.prototype.hasOwnProperty.call(_unsafeWindow, ABC_LOADED_FLAG)) ;
 else {
+// U 校园 5.0 新教材：阅读器 iframe 从文档开始就监听平台自己的接口响应（只读副本）
+try {
+if (!isTopWindow && USCHOOL5.isReaderHost()) USCHOOL5.installHook();
+} catch (e) {}
+// 顶层外壳：接收阅读器同步过来的进度、日志、答题结果和切单元请求
+try {
+if (isTopWindow && USCHOOL5.isShellHost()) {
+window.addEventListener("message", (ev) => {
+const data = ev && ev.data;
+if (!data || typeof data !== "object") return;
+if (data.__xsU5Next === true) {
+USCHOOL5.state.nextRequestAt = Date.now();
+return;
+}
+if (data.__xsU5Bridge === true && data.snap) {
+try { xsQuiz.applyU5Bridge(data.snap); } catch (_) {}
+return;
+}
+if (data.__xsWatchBridge === true) {
+if (data.kind === "log" && data.text) {
+try { xsWatch.u5AppendLog(data.text); } catch (_) {}
+} else if (data.kind === "state") {
+try { xsWatch.u5ApplyState(data); } catch (_) {}
+}
+}
+});
+}
+} catch (e) {}
 let injectCSSIntoShadow = function(shadow) {
 const pendingCSS = globalThis.__abcCSS;
 if (pendingCSS) {
@@ -54434,6 +65106,47 @@ if (xsWatch && xsWatch.startWustPlayer) xsWatch.startWustPlayer();
 setTimeout(kickWust, 800);
 setInterval(kickWust, 5000);
 }
+// U 校园 5.0 新教材：ipub 阅读器在跨域 iframe 里，单独激活状态、启动视频助手和自动答题，
+// 并把结果通过 postMessage 同步给顶层主面板
+if (!isTopWindow && USCHOOL5.isReaderHost()) {
+try {
+const u5Pinia = pinia.createPinia();
+if (typeof pinia.setActivePinia === "function") pinia.setActivePinia(u5Pinia);
+} catch (e) {}
+try { USCHOOL5.installHook(); } catch (e) {}
+try {
+window.addEventListener("message", (ev) => {
+const data = ev && ev.data;
+if (!data || typeof data !== "object") return;
+if (data.__xsU5Cmd) {
+try { xsQuiz.u5ApplyCommand(String(data.__xsU5Cmd)); } catch (_) {}
+return;
+}
+if (data.__xsWatchBridge === true && data.cmd) {
+if (data.cmd === "stop") {
+try { xsWatch.stop("已暂停"); } catch (_) {}
+} else if (data.cmd === "start") {
+try { xsWatch.autoStart(); } catch (_) {}
+}
+}
+});
+} catch (e) {}
+const kickU5Reader = () => {
+try {
+const st = xsWatch && xsWatch.state ? String(xsWatch.state.status || "") : "";
+if (!(xsWatch && xsWatch.state && xsWatch.state.running) && /暂停|已停止|学完|关闭|完成/.test(st)) {
+// 明确停止或全部学完后不再每 5 秒重新拉起
+} else if (xsWatch && typeof xsWatch.autoStart === "function") {
+xsWatch.autoStart();
+}
+} catch (e) {}
+try { if (xsQuiz && typeof xsQuiz.u5PostSnapshot === "function") xsQuiz.u5PostSnapshot(false); } catch (e) {}
+try { if (xsQuiz && typeof xsQuiz.boot === "function") xsQuiz.boot(); } catch (e) {}
+};
+setTimeout(kickU5Reader, 700);
+setTimeout(kickU5Reader, 2400);
+setInterval(kickU5Reader, 5000);
+}
 } catch (e) {}
 const timer = setInterval(() => {
 if (document.readyState === "complete") {
@@ -54505,8 +65218,8 @@ let app = createPanelApp();
 // 视频页原先一直不会自动开始，haha01 2026-12-15 反馈「进入视频后脚本不动」），
 // 面板挂载后兜底启动一次视频助手；刚挂载时设置可能还没读出来，没启动成功就隔一秒再试，最多约 20 秒。
 try {
-const kickWatchHost = /(^|\.)(ouchn\.cn|wlxy\.org\.cn|qingshuxuetang\.com)$/.test(location.hostname);
-const kickQuizHost = /(^|\.)(ouchn\.cn|wlxy\.org\.cn)$/.test(location.hostname);
+const kickWatchHost = /(^|\.)(ouchn\.cn|wlxy\.org\.cn|qingshuxuetang\.com|xiaoxiangedu\.com|learnin\.com\.cn|icce\.shu\.edu\.cn|smartirsecurity\.com)$/.test(location.hostname);
+const kickQuizHost = /(^|\.)(ouchn\.cn|wlxy\.org\.cn|xiaoxiangedu\.com|learnin\.com\.cn|icce\.shu\.edu\.cn|smartirsecurity\.com)$/.test(location.hostname);
 if (kickWatchHost) {
 let kickTries = 16;
 const kickAutoStart = () => {
